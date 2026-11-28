@@ -1,0 +1,31 @@
+{
+  "classification": {
+    "auroc": 0.7525,
+    "acc": 0.5,
+    "sen": 1.0,
+    "spe": 0.0,
+    "f1": 0.6666666666666666,
+    "tp": 20,
+    "tn": 0,
+    "fp": 20,
+    "fn": 0,
+    "threshold": 0.5
+  },
+  "generation_mean_case": {
+    "mae_hu": 121.23678321838379,
+    "psnr_db": 25.882128446476408,
+    "ssim_global": 0.9382229587193118
+  },
+  "cases": 40,
+  "metric_protocol": "MAE in HU-like stored values clipped by model to [-1000,3000]; PSNR peak=4000; global volume SSIM; classification threshold=0.5",
+  "generator": "runs/G1_residual_gen/best.pt",
+  "classifier": "runs/G3_scta_cls/best.pt",
+  "classifier_mode": "scta",
+  "inference_cases": 40,
+  "inference_sec_sum": 821.0388035774231,
+  "inference_sec_mean": 20.525970089435578,
+  "artifact_dirs": [
+    "runs/val_g3_gpu0",
+    "runs/val_g3_gpu1"
+  ]
+}

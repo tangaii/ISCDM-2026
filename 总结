@@ -1,0 +1,215 @@
+# ISCDM-2026 数据目录与实验交接总结
+
+## 1. 总体说明
+
+本目录是一个主动脉平扫与增强 CT 配准数据集及其二分类标签/质量控制清单，不包含模型代码、训练脚本、依赖环境、实验配置或训练日志。数据用于主动脉夹层识别相关实验的可能性较高，但目录本身没有给出具体模型任务定义、标签来源说明、切分协议文档或预处理脚本。开始实验前应以项目方的正式定义核对这些事项。
+
+根目录共 3 个条目：
+
+| 路径 | 内容 | 规模 |
+|---|---|---:|
+| `selected_cases.csv` | 400 例结构化病例清单、划分、标签、人口学/设备信息及配准质控指标 | 401 行含表头，26 列 |
+| `主动脉配准数据400例_标签.xlsx` | 中文 Excel 汇总页和逐例标签/影像信息 | 2 个工作表，约 549 KB |
+| `训练验证/` | 训练和验证两组 plain/enhance NIfTI 影像 | 400 个 `.nii.gz`，约 71 GB |
+| `总结` | 本交接文档 | 当前文件 |
+
+## 2. 目录结构与影像文件
+
+```text
+ISCDM-2026/
+├── selected_cases.csv
+├── 主动脉配准数据400例_标签.xlsx
+├── 总结
+└── 训练验证/
+    ├── train/
+    │   ├── plain/    # 160 例平扫
+    │   └── enhance/  # 160 例增强
+    └── val/
+        ├── plain/    # 40 例平扫
+        └── enhance/  # 40 例增强
+```
+
+本地影像共 200 个病例的成对数据，每个病例一份平扫和一份增强影像，合计 400 个 NIfTI 文件。`train` 为 160 对，`val` 为 40 对。目录没有 `test` 文件夹。CSV 和 Excel 中另有 200 例 `test` 病例的记录，但这 200 例影像未包含在当前目录中。因此本地可直接用于建模开发的样本是 160 train + 40 val，不能把 CSV 中的 200 例 test 当成本地可读取数据。
+
+命名模式：
+
+- 平扫：`CT病例ID_plain_0000.nii.gz`
+- 增强：`CT病例ID_enhance.nii.gz`
+
+文件名 ID 与清单 `id` 字段对应。所有本地文件均可对应清单病例，未发现未知 ID。影像压缩文件单个约数百 MB。抽查 NIfTI-1 头显示数据为三维，常见平面尺寸为 `512×512`，层数因扫描而异；样本的 NIfTI 数据类型代码为 4，即有符号 16 位整数，`bitpix=16`。抽查样本的体素间距包括约 `0.75–0.88 mm` 平面间距和 `0.45–0.8 mm` 层间距。全体间距范围以 CSV 字段统计为准。读取时应使用能正确处理 NIfTI 方向矩阵、缩放参数和空间单位的医学影像库，不应仅凭数组轴顺序推断解剖方向。
+
+## 3. 病例划分与标签
+
+CSV 共 400 例，标签平衡：`label=0` 200 例，`label=1` 200 例。Excel 将其解释为 `0=无主动脉夹层`、`1=主动脉夹层`。按 CSV 的 `split` 字段：
+
+| 划分 | 数量 | 标签 0 | 标签 1 | 目录影像 |
+|---|---:|---:|---:|---|
+| train | 160 | 80 | 80 | 有 160 对 |
+| val | 40 | 20 | 20 | 有 40 对 |
+| test | 200 | 100 | 100 | 当前目录无 |
+
+`cohort_role` 还区分了 200 例 `single_center_development` 与 200 例 `multicenter_external_test`。注意这不是简单地与 `split` 一一对应：切分角色需要同时检查 `split`、`cohort_role`、`hospital` 和 `master_split` 字段。测试集是多中心外部测试队列，训练/验证数据主要来自广西单中心队列。开展实验时应保持该外部测试集不参与训练、调参或阈值选择，并防止患者级数据泄漏。`patient_group` 当前与 `id` 相同，但仍建议按该字段做分组切分校验。
+
+## 4. CSV 字段字典
+
+CSV 为 UTF-8 with BOM，使用逗号分隔。字段共 26 个：
+
+| 字段 | 含义/备注 |
+|---|---|
+| `id` | 病例 ID |
+| `patient_group` | 患者分组 ID，用于分组防泄漏 |
+| `split` | `train`、`val` 或 `test` |
+| `cohort_role` | 队列角色，单中心开发或多中心外部测试 |
+| `label` | 二分类标签，0/1；Excel 明确诊断映射 |
+| `hospital` | 医院编码及名称 |
+| `master_split` | 上游主划分角色，如 internal_train/internal_val/internal_test/external |
+| `sex` | 性别，M/F/unknown |
+| `age` | 年龄；全表有 1 例缺失 |
+| `equipment` | 扫描设备厂家/编码 |
+| `shape` | 影像尺寸字符串，如 `512x512x563` |
+| `spacing_x`, `spacing_y` | 平面像素间距，单位 mm |
+| `spacing_z_nifti` | NIfTI 层间距，单位 mm |
+| `scan_coverage_mm` | 扫描覆盖范围，单位 mm |
+| `aorta_z_span_mm` | 主动脉覆盖长度，单位 mm |
+| `mask_dice` | 配准/掩膜重叠质量指标，具体计算定义未附 |
+| `centroid_distance_mm` | 质心偏移距离，单位 mm |
+| `registration_score` | 配准评分，定义未附 |
+| `aorta_z_continuity` | 主动脉 Z 向连续性指标 |
+| `plain_int_min`, `plain_int_max`, `plain_int_mean` | 平扫强度统计值；是否为 HU 以及统计区域未说明 |
+| `registration_pass` | 配准质控通过标志 |
+| `plain_quality_pass` | 平扫质量通过标志 |
+| `qc_pass` | 综合质量通过标志 |
+
+400 例的 `registration_pass`、`plain_quality_pass`、`qc_pass` 均为 1。年龄 399 例有值，范围 19–91 岁，均值约 60.08 岁，中位数 60 岁。性别记录为 M 317、F 81、unknown 2。医院分布为广西 200、福建协和 55、广东人民 36、清远 33、附二院 20、附四院 20、钦州 15、福建省立 9、惠州 7、北京安贞 5。设备记录主要为 Philips 150、SIEMENS 94、GE 88、TOSHIBA 66，NMS 与 UIH 各 1。
+
+全体连续质控指标的概览：`mask_dice` 范围 0.9186–0.9833、均值 0.9693；`centroid_distance_mm` 范围 0.0209–3.2862、均值 0.6041 mm；`registration_score` 范围 0.8650–0.9827、均值 0.9534。以上是表中描述统计，不代表项目规定的合格阈值。
+
+## 5. Excel 工作簿
+
+工作簿有两个工作表：
+
+1. 汇总页：标题为“主动脉平扫–增强配准数据集（400例）”，列出 train 160 例、val 40 例、标签构成，以及单中心开发集/多中心测试集和医院样本数。
+2. 逐例明细页：400 例，每例包含序号、病例 ID、患者分组 ID、数据集、二分类标签、诊断、医院、中心角色、性别、年龄、设备、平扫/增强文件路径、图像尺寸、层厚、扫描覆盖、主动脉覆盖、Mask Dice、质心偏移、配准评分和质量通过标志。
+
+Excel 中影像路径是数据原始环境路径（以 `/data/新主动脉训练集/LJM/paired_registered_cohort_400/` 开头），在当前工作区未必有效。实际读取请根据病例 ID 映射到本目录的 `训练验证/{train,val}/{plain,enhance}/`。CSV 的 `spacing_z_nifti` 与 Excel 的“层厚(mm)”字段可能描述相关但不一定完全等价的采集/重采样参数，应在预处理中优先从影像头读取实际体素间距并保留来源字段。
+
+## 6. 实验可直接采用的信息与注意事项
+
+- 当前可用监督数据：200 例配对影像，类别在 train 和 val 内各自平衡。
+- 输入模态：每个病例有 plain 和 enhance 两个已配准影像。可在实验方案中决定使用平扫单模态、增强单模态或双模态，但目录没有规定模型输入方式。
+- 标签：通过 `id` 连接 `selected_cases.csv` 的 `label` 字段，或 Excel 明细表的二分类标签。推荐程序启动时校验病例 ID 唯一性、配对完整性、文件存在性、标签合法性与患者分组隔离。
+- 空间信息：不同病例分辨率与层数不一致。需明确采用原始体素、重采样、裁剪/ROI、滑窗/patch 或整卷方案，并记录重采样目标间距、强度窗宽窗位/归一化和方向标准化策略。
+- 强度处理：CSV 给出平扫强度极值及均值，但未说明单位、截断方式和增强影像统计。应读取 NIfTI header 的 slope/intercept，并验证影像强度分布，避免把所有值直接当作未经缩放的 HU。
+- 评估：验证集只有 40 例，适合开发阶段模型选择但统计不确定性较大。200 例外部测试影像当前缺失，外部泛化评估需取得对应影像后进行。分类报告建议至少包含 AUROC、AUPRC、敏感度、特异度、准确率、F1、混淆矩阵及置信区间，并说明阈值来源。
+- 混杂因素：train/val 与 test 的中心角色和医院构成不同。报告结果时应区分内部验证与多中心外部测试，并检查医院、设备、年龄、性别的分布及潜在域偏移。
+- 数据伦理与可追溯性：当前目录未包含许可、脱敏说明、标注协议、伦理审批文件或数据使用限制，相关信息需从数据提供方/项目文档确认。
+
+## 7. 当前目录检查结论
+
+- 文件结构与预期配对一致：train 160 plain + 160 enhance，val 40 plain + 40 enhance。
+- 清单含 400 个病例且 ID 唯一性应作为导入校验项；本次核对中本地影像 ID 均在清单中。
+- 数据存在外部测试队列的病例和标签元数据，但缺少其影像文件。
+- 本目录未发现代码、README、环境文件、训练配置、模型权重或日志，因此无法从现有文件还原既有模型结构、优化器、超参数或曾经的实验结果。
+- XLSX 可正常解包，工作簿结构完整；当前环境缺少 `openpyxl`，本总结通过 XLSX 内部 XML 检查工作表和样例字段。CSV 可直接用 Python `csv` 或 pandas 读取，注意 UTF-8 BOM。
+
+## 8. 后续对话交接提示
+
+
+## 9. Challenge 4 启动期记录（2026-11-28，后续状态见第10-12节）
+
+实验目录：`experiments/experiment01_challenge4_aegis_baselines/`。该目录独立保存代码、配置、缓存、日志、checkpoint、预测和报告。根目录既有数据/代码未修改。本节记录本次执行进展，最终实测状态以该目录 `report.md` 与 runs 内机器可读结果为准。
+
+- PPU 环境：Driver 1.5.1、PPU SDK v2.0.0、PyTorch 2.9.0+PPU、CUDA runtime 12.9；两张 PPU-ZW810E 均被识别，每张 96 GiB。Conv3D、Attention、AMP 前后向分别在两卡通过，NCCL 双进程 all-reduce 通过。未升级驱动或替换 PPU PyTorch。
+- 数据审计：400 个 NIfTI 头均可读，均为 int16 和 512×512×Z；200 对 plain/enhance shape 与 affine 匹配，无缺失配对。采样解压样本非空且 CT 强度值合理。头内 slope/intercept 为 NaN，NIfTI proxy 使用 identity scaling。患者隔离和训练/验证标签/设备审计保存在实验目录审计 JSON 中。
+- 本节最初记录 G0/G1 已启动时的进展，关于训练 pending、G3 未开始和模型尚未选择的内容均已由第10-12节实际训练和评估结果取代。
+- G0、G1、G2、G3 的实际方法、状态和指标见第10节及实验目录 `experiments/experiment01_challenge4_aegis_baselines/report.md`。额外 seed=1 稳定性结果见第12节。
+- 官方 challenge 页面细节、测试影像、评分权重和提交 schema 仍待确认。
+- 环境适配问题：公共 pip 源安装 nibabel/scikit-image 时曾试图把 NumPy/SciPy 升级到不兼容版本，已恢复 NumPy 1.26.0 与 SciPy 1.11.3；scikit-image 非本项目依赖，后续不使用。Nibabel 5.5.0 保留于服务器环境。
+
+本启动期快照的“模型暂未确定”状态已过期，最终结论以第10-12节和实验报告为准。
+
+## 10. Challenge 4 正式基线实验收尾（2026-11-28）
+
+### 实验编号与目的
+
+实验编号：`experiment01_challenge4_aegis_baselines`。目录为 `/model/ISCDM-2026/experiments/experiment01_challenge4_aegis_baselines/`。
+
+本轮目标是建立只依赖 NCCT 的可复现系统，同时完成合成 CTA 生成和主动脉夹层病例级概率预测。新增代码、配置、缓存、日志、checkpoint、指标、AEGIS 参考代码和报告均存放在实验目录内。40 例验证产生的患者级 NIfTI 输出在独立评估后清理，项目根目录既有代码和数据未修改。
+
+### 论文、代码与版本
+
+- AEGIS：`https://github.com/jiahaoxia-list/AEGIS`，浅克隆 commit `8fad3be2f4b4ca9983b614b0936d9d99f38ac25d`。代码依赖 Stable Diffusion v1.5、CLIP 和 CUDA/NVIDIA 生态。本环境为 PPU PyTorch，缺少合法确认的外部权重，因此没有下载或使用权重，G2 判定 `NO_GO`。
+- CTA-GAN：完成公开资料核对，本轮没有使用其代码或权重。
+- MedicalNet：完成公开资料核对，本轮没有使用外部权重。G0 为从零训练小型 3D 网络。
+- 项目路径没有 Git 仓库，无法给出提交号。实验代码/配置指纹保存在 `runs/code_checksums.sha256`，checkpoint SHA256 保存在 `runs/checksums.sha256`。
+
+### 数据与硬件审计
+
+- 仅允许 `split=train` 和 `split=val`，未使用 test 行标签、医院、设备或其他元数据进行训练、阈值选择、模型选择和评估。
+- 200 个本地病例和 400 个 NIfTI 文件全部通过读取检查，plain/enhance 配对完整。train 160 对，val 40 对。shape、affine、int16 类型和有限值检查通过。
+- 原始数据快照位于 `/model/ISCDM-2026/训练验证`，提供方未提供可核验的数据集版本号。`runs/data_checksums.sha256` 对 400 个 train/val NIfTI、CSV 和 XLSX 共 402 项计算 SHA256，复核通过。原数据未复制，恢复缓存需原始服务器数据与 `code/preprocess.py`。
+- train/val 的 `patient_group` 无交集。缓存完整读取无压缩损坏，缓存形状为 Z,Y,X=`96×128×128`，裁剪范围 `[-1000,3000]`，float16。
+- PPU SDK 2.0.0、driver 1.5.1、PyTorch 2.9.0+ppu2.0.0。两张 PPU-ZW810E 各 96 GiB。Conv3D、Attention、AMP 和 NCCL 双卡 all-reduce 通过。没有升级驱动或替换 PPU PyTorch。
+- 公共 pip 解析曾尝试升级 NumPy/SciPy，已恢复 NumPy 1.26.0、SciPy 1.11.3。头内 slope/intercept 为 NaN，当前按照 nibabel identity scaling 的 HU-like 协议记录，需数据提供方最终确认。
+
+### 双卡执行记录
+
+- PPU 0：seed=0 G0/G3-A 训练约 42.29/49.36 秒，seed=1 G0 训练约 52.07 秒。
+- PPU 1：G1/G3-B 训练约 154.22/99.09 秒，seed=1 G3-A 训练约 47.84 秒。
+- seed=0 G3 端到端验证两卡各处理 20 例，平均 20.526 秒/例、共 821.039 秒。seed=1 G3-A 两卡各处理 20 例，平均 21.765 秒/例、共 870.601 秒。推理时单卡约 356 MiB 显存。训练峰值显存没有持续采样，未作推断。
+
+### 实验组与真实结果
+
+| 组别 | 方法 | 实测结果 | 状态 |
+|---|---|---|---|
+| G0 | NCCT-only，轻量 3D 分类器，从零训练 | 缓存验证 AUROC 0.7525，ACC 0.5000，SEN 1.0000，SPE 0，F1 0.6667。完整入口 AUROC 0.7475 | COMPLETE_WITH_LIMITATIONS |
+| G1 | 三邻层 NCCT→对比图的 2.5D residual U-Net，再叠加回 NCCT | 完整体数据 MAE 121.2368 HU，PSNR 25.8821 dB，SSIM 0.938223。切片最佳 epoch 4 的 MAE 70.55595 HU | COMPLETE_WITH_LIMITATIONS |
+| G2 | AEGIS 适配 | 依赖和 PPU 算子移植在预算内未满足，没有下载权重，没有产生可用训练结果 | NO_GO |
+| G3-A | G1 sCTA-only 分类 | 完整入口 AUROC 0.7525，ACC 0.5000，SEN 1.0000，SPE 0，F1 0.6667。缓存路径 AUROC 0.7550 | COMPLETE_WITH_LIMITATIONS |
+| G3-B | NCCT+sCTA 两通道融合 | AUROC 0.6525，ACC 0.5250，SEN 0.8500，SPE 0.2000，F1 0.6415 | COMPLETE_WITH_LIMITATIONS，最终选择 NO-GO |
+| G4 | 层厚、设备强度增强和 ROI 融合 | 未实施额外鲁棒性模块 | NO_GO |
+| G5 | G0、G3-A seed=1 稳定性对照 | 完整 G3-A seed=1 AUROC 0.6975，未复现 seed=0 结果；未做集成 | COMPLETE_WITH_LIMITATIONS |
+
+生成指标为 40 例完整体数据本地协议，分类阈值固定 0.5。官方综合权重和未公开指标细节没有被自行编造。
+
+### 最优模型与提交就绪候选
+
+当前唯一可运行回退标记为 `BEST_READY_TO_SUBMIT`，记录在 `experiments/experiment01_challenge4_aegis_baselines/submission/BEST_READY_TO_SUBMIT.md`。
+
+- 生成器：`runs/G1_residual_gen/best.pt`，最佳 epoch 4，SHA256 见 checksum 文件。
+- 分类器：`runs/G3_scta_cls/best.pt`，最佳 epoch 5，使用 `--classifier-mode scta`。
+- 统一入口：`code/predict.py`。输入只需要 NCCT NIfTI，输出完整 `_scta.nii.gz` 和病例级概率 CSV。
+- 40 例 val/plain 模拟正式推理完成，输出 shape 与 affine 和对应增强图像匹配。真实验证结果保存在 `runs/val_g3_full/evaluation.json`。
+- 本地没有 200 例 test NIfTI，官网提交 schema 与综合评分权重仍未确认。因此当前状态是可运行和验证就绪，不是已经完成官方上传。
+
+### 已解决问题
+
+- 修复 2.5D 推理中的批次维度和 Z/Y/X 写回错误。
+- 修复原始方向恢复逻辑，smoke 和 40 例完整验证均通过 affine 检查。
+- 将 AUROC 改为病例概率 rank 计算，避免少量点的梯形近似误差。
+- 修复后重新完成了统一入口 smoke 检查，确认绝对输出路径、shape、affine、有限值和 int16 保存均正确。40 例验证的患者级 NIfTI 和预测 CSV 在独立重算完成后清理，保留 `evaluation.json`、`evaluation_recheck.json` 和训练结果 JSON。
+
+### 剩余风险与下一步
+
+1. 验证集只有 40 例。seed=0 的 G3-A 相对 G0 完整入口提高 0.0050，但 seed=1 的 G3-A AUROC 降至 0.6975，缓存对照中也没有超过 G0，分类收益没有跨种子复现。
+2. 两个当前分类器在固定 0.5 阈值下均全部判阳性，SPE 为 0，需要依照官方规则确认阈值协议，并只用训练集内部估计阈值。
+3. 需要数据提供方确认 NIfTI slope/intercept 和 HU 解释，官方指标实现需要与本地协议逐项对齐。
+4. 若取得合规 test 影像，优先执行不读标签的全流程推理、设备分层审计和提交格式检查。当前 seed 波动较大，后续应先用训练集内部验证稳定性和校准阈值。
+5. 当前未使用外部预训练权重。若赛事书面确认 MedicalNet 或 AEGIS 权重可用，再单独建立有许可记录的新实验，避免改写本轮基线。
+
+## 11. Challenge 4 收尾核验与产物清理（2026-11-28）
+
+- 独立评估重算完成，`evaluation.json` 与 `evaluation_recheck.json` 的 MAE、PSNR、SSIM、AUROC、ACC、SEN、SPE、F1 和混淆矩阵一致。重算文件缺少生成器、分类器和推理耗时等元数据，数值结果未变。
+- 统一 `code/predict.py` 使用单个 `val/plain` NCCT 重跑通过。输出 CSV 中的 sCTA 路径为绝对路径，输出 NIfTI 与输入 shape、affine 匹配，数据有限且为 int16，随后删除临时文件。
+- 删除 40 例患者级验证 sCTA、预测 CSV 和重复 smoke NIfTI，释放约 6.3 GB。实验目录保留可复现所需的代码、配置、缓存、checkpoint、日志、审计 JSON 和最终指标 JSON。
+- 当前实验最终状态仍为 `COMPLETE_WITH_LIMITATIONS`，唯一可运行回退候选为 G1 生成器 + seed=0 G3-A sCTA 分类器。seed=1 稳定性结果见第12节。官方 test 影像、提交 schema、综合评分权重和外部泛化仍未验证。
+
+## 12. seed=1 分类稳定性补充实验（2026-11-28）
+
+- PPU 0 上 G0 NCCT-only 以 seed=1 训练 20 epoch，耗时 52.07 秒，最佳 AUROC 0.7000，最佳 epoch 11，固定阈值下 SEN=1.0、SPE=0。
+- PPU 1 上 G3-A sCTA-only 以 seed=1 训练 20 epoch，耗时 47.84 秒，缓存最佳 AUROC 0.7000，最佳 epoch 11。其完整 NCCT-only 推理在两卡各处理 20 例，平均 21.765 秒/例、总计 870.601 秒。
+- G3-A seed=1 全卷评估为 MAE=121.2368 HU、PSNR=25.8821 dB、SSIM=0.938223、AUROC=0.6975、ACC=0.5000、SEN=1.0000、SPE=0、F1=0.6667。40 例输出 shape/affine 与 NCCT 输入匹配。汇总记录位于 `runs/G3_scta_seed1/end_to_end_evaluation.json`。
+- seed=1 缓存对照中 G0 与 G3-A 的最佳 AUROC 均为 0.7000；seed=0 的 G3-A 完整入口 0.7525 仅比 G0 完整入口 0.7475 高 0.0050。因此生成 CTA 带来的分类收益没有跨种子复现，当前分类候选存在明显随机波动。
+- 两组 seed=1 最佳模型 SHA256 已追加到 `runs/checksums.sha256`。患者级生成 NIfTI、输入软链接目录和预测 CSV 在评估后删除，仅保留 checkpoint、训练日志、缓存验证结果和完整端到端汇总 JSON。
+- `BEST_READY_TO_SUBMIT` 保留为已经跑通推理和 NIfTI 空间恢复的回退候选标记，不代表达到稳定的竞赛性能。后续优先做训练集内部交叉验证/阈值校准，并等待官方指标及提交协议，不能基于当前 40 例验证结果宣称模型稳定。
+- 数据来源记录为 2026-11-28 服务器本地快照，数据集上游版本未提供。402 条原始数据 SHA256 已复核通过，11 个代码/配置文件的 SHA256 已复核。项目目录无 Git 仓库，因此没有 Git commit。

@@ -1,0 +1,29 @@
+{
+  "seed": 0,
+  "official_split_field": "split",
+  "allowed_splits": ["train", "val"],
+  "cache_shape_xyz": [96, 128, 128],
+  "canonical_orientation": "RAS",
+  "hu_clip": [-1000, 3000],
+  "cache_dtype": "float16",
+  "G0": {
+    "input": "NCCT only",
+    "model": "AortaClassifier3D, base=12, initialized from scratch",
+    "optimizer": "AdamW",
+    "learning_rate": 0.0002,
+    "batch_size": 2,
+    "epochs": 20,
+    "threshold": 0.5
+  },
+  "G1": {
+    "input": "3 neighboring NCCT slices",
+    "target": "(CTA-NCCT)/4000 contrast map",
+    "model": "ResidualUNet2p5D, base=16, initialized from scratch",
+    "optimizer": "AdamW",
+    "learning_rate": 0.0002,
+    "batch_size": 16,
+    "epochs": 10,
+    "slices_per_case": 96,
+    "loss": "SmoothL1 on clipped HU contrast map"
+  }
+}

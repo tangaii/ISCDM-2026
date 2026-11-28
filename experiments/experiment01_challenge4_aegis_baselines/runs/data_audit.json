@@ -1,0 +1,126 @@
+{
+  "scope": "train,val only",
+  "cases": 200,
+  "unique_ids": 200,
+  "patient_group_overlap": [],
+  "files_checked": 400,
+  "errors": [],
+  "devices_and_labels": {
+    "train": {
+      "equipment": {
+        "[2] Philips": 96,
+        "[3] SIEMENS": 39,
+        "[4] TOSHIBA": 25
+      },
+      "label": {
+        "0": 80,
+        "1": 80
+      }
+    },
+    "val": {
+      "equipment": {
+        "[2] Philips": 21,
+        "[4] TOSHIBA": 9,
+        "[3] SIEMENS": 10
+      },
+      "label": {
+        "0": 20,
+        "1": 20
+      }
+    }
+  },
+  "header_sample": [
+    {
+      "id": "CT201709070314",
+      "split": "train",
+      "label": 0,
+      "shape": [
+        512,
+        512,
+        756
+      ],
+      "spacing": [
+        0.904296875,
+        0.904296875,
+        0.44999998807907104
+      ],
+      "orientation": [
+        "L",
+        "A",
+        "S"
+      ],
+      "plain_slope": 1.0,
+      "plain_inter": 0.0,
+      "affine_sha256": "ecdfa927c45d9cc32284cf715d125d5fa8d9f6b876fc3e5877312f2ec3f2be8a"
+    },
+    {
+      "id": "CT201710140427",
+      "split": "train",
+      "label": 0,
+      "shape": [
+        512,
+        512,
+        752
+      ],
+      "spacing": [
+        0.68359375,
+        0.68359375,
+        0.44999998807907104
+      ],
+      "orientation": [
+        "L",
+        "A",
+        "S"
+      ],
+      "plain_slope": 1.0,
+      "plain_inter": 0.0,
+      "affine_sha256": "b379afba8d6caed5d7933ea009c61b7919b58c13e038ed0e0e7358ec85e0eceb"
+    },
+    {
+      "id": "CT201801120477",
+      "split": "train",
+      "label": 0,
+      "shape": [
+        512,
+        512,
+        822
+      ],
+      "spacing": [
+        0.771484375,
+        0.771484375,
+        0.44999998807907104
+      ],
+      "orientation": [
+        "L",
+        "A",
+        "S"
+      ],
+      "plain_slope": 1.0,
+      "plain_inter": 0.0,
+      "affine_sha256": "124127cc5a641dee4fdbcceb1bea5a84f4384646031553066488382bee68339e"
+    },
+    {
+      "id": "CT201808080910",
+      "split": "train",
+      "label": 0,
+      "shape": [
+        512,
+        512,
+        824
+      ],
+      "spacing": [
+        0.830078125,
+        0.830078125,
+        0.44999992847442627
+      ],
+      "orientation": [
+        "L",
+        "A",
+        "S"
+      ],
+      "plain_slope": 1.0,
+      "plain_inter": 0.0,
+      "affine_sha256": "1cc831870a0c9f6e545dac4d5ae12537eedda7e8de840ebf04416acc9e4fbbd5"
+    }
+  ]
+}

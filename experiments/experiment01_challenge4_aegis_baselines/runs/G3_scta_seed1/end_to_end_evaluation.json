@@ -1,0 +1,31 @@
+{
+  "record_type": "independent full-volume validation summary",
+  "seed": 1,
+  "generator": "runs/G1_residual_gen/best.pt",
+  "classifier": "runs/G3_scta_seed1/best.pt",
+  "classifier_mode": "scta",
+  "input": "val/plain NCCT only",
+  "cases": 40,
+  "classification": {
+    "auroc": 0.6975,
+    "acc": 0.5,
+    "sen": 1.0,
+    "spe": 0.0,
+    "f1": 0.6666666666666666,
+    "tp": 20,
+    "tn": 0,
+    "fp": 20,
+    "fn": 0,
+    "threshold": 0.5
+  },
+  "generation_mean_case": {
+    "mae_hu": 121.23678321838379,
+    "psnr_db": 25.882128446476408,
+    "ssim_global": 0.9382229587193118
+  },
+  "inference_sec_sum": 870.6011884212494,
+  "inference_sec_mean": 21.765029710531234,
+  "output_geometry_matches_input": true,
+  "artifacts_retained": false,
+  "metric_protocol": "MAE in HU-like stored values clipped by model to [-1000,3000]; PSNR peak=4000; global volume SSIM; classification threshold=0.5"
+}
