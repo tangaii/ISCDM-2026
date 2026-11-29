@@ -1,0 +1,20 @@
+{
+  "status": "COMPLETE",
+  "name": "scta_G2B",
+  "checkpoint": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G2_ctagan_refine/G2-B/checkpoints/best_slice.pt",
+  "checkpoint_epoch": 2,
+  "device": {
+    "pid": 2122650,
+    "logical_device": "cuda:0",
+    "cuda_visible_devices": "0",
+    "device_name": "PPU-ZW810E",
+    "device_index_visible": 0,
+    "bf16_supported": true
+  },
+  "amp": true,
+  "preprocessing": "canonical RAS, generator HU normalization [-1024,3071], output clip [-1000,3000], resample target spacing 1.5 mm, z-score, center crop/pad to (224,160,160)",
+  "source_contract": "NCCT only, no real CTA or labels read by the generator path",
+  "elapsed_sec": 1866.5701596736908,
+  "cache_files_status": "CLEANED_AFTER_FORMAL_RUN",
+  "cache_cleanup_note": "Large float16 arrays were removed after G3/G4 completed. The manifest preserves IDs, shape and preprocessing contract."
+}

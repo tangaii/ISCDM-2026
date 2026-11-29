@@ -1,0 +1,23 @@
+[2026-11-29 10:59:03] fold=4 seed=0 train=128 test=32 device={'pid': 1932847, 'logical_device': 'cuda:0', 'cuda_visible_devices': '1', 'device_name': 'PPU-ZW810E', 'device_index_visible': 0, 'bf16_supported': True}
+[2026-11-29 10:59:03] fresh official initialization=/model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT/weights/FlexiCT-3D.pth; schedule_total_epochs=32; requested_epochs=20
+[2026-11-29 10:59:10] {"epoch": 1, "train_loss": 0.6869975738227367, "lr_backbone": 1.6e-06, "lr_head": 4e-05, "seconds": 6.789383888244629, "outer_test_used": false}
+[2026-11-29 10:59:16] {"epoch": 2, "train_loss": 0.652125908061862, "lr_backbone": 3.2e-06, "lr_head": 8e-05, "seconds": 6.267027139663696, "outer_test_used": false}
+[2026-11-29 10:59:22] {"epoch": 3, "train_loss": 0.6107226349413395, "lr_backbone": 4.8e-06, "lr_head": 0.00012, "seconds": 6.305175065994263, "outer_test_used": false}
+[2026-11-29 10:59:29] {"epoch": 4, "train_loss": 0.586975391022861, "lr_backbone": 6.4e-06, "lr_head": 0.00016, "seconds": 6.492968559265137, "outer_test_used": false}
+[2026-11-29 10:59:35] {"epoch": 5, "train_loss": 0.5269375238567591, "lr_backbone": 8e-06, "lr_head": 0.0002, "seconds": 6.438911437988281, "outer_test_used": false}
+[2026-11-29 10:59:43] {"epoch": 6, "train_loss": 0.5350981312803924, "lr_backbone": 7.972953430967771e-06, "lr_head": 0.00019932383577419432, "seconds": 5.673677206039429, "outer_test_used": false}
+[2026-11-29 10:59:49] {"epoch": 7, "train_loss": 0.48976012552157044, "lr_backbone": 7.892179482319294e-06, "lr_head": 0.00019730448705798239, "seconds": 6.02160906791687, "outer_test_used": false}
+[2026-11-29 10:59:55] {"epoch": 8, "train_loss": 0.5207165065221488, "lr_backbone": 7.758770483143633e-06, "lr_head": 0.00019396926207859084, "seconds": 6.28114914894104, "outer_test_used": false}
+[2026-11-29 11:00:01] {"epoch": 9, "train_loss": 0.38493607519194484, "lr_backbone": 7.574530561293649e-06, "lr_head": 0.00018936326403234125, "seconds": 6.183291912078857, "outer_test_used": false}
+[2026-11-29 11:00:07] {"epoch": 10, "train_loss": 0.3720088452100754, "lr_backbone": 7.3419512456517455e-06, "lr_head": 0.00018354878114129367, "seconds": 5.855078935623169, "outer_test_used": false}
+[2026-11-29 11:00:17] {"epoch": 11, "train_loss": 0.3250368309672922, "lr_backbone": 7.064177772475912e-06, "lr_head": 0.0001766044443118978, "seconds": 6.694226026535034, "outer_test_used": false}
+[2026-11-29 11:00:23] {"epoch": 12, "train_loss": 0.41114718560129404, "lr_backbone": 6.744966551474935e-06, "lr_head": 0.0001686241637868734, "seconds": 6.30892539024353, "outer_test_used": false}
+[2026-11-29 11:00:29] {"epoch": 13, "train_loss": 0.28085986559744924, "lr_backbone": 6.388634366811145e-06, "lr_head": 0.00015971585917027862, "seconds": 6.551433801651001, "outer_test_used": false}
+[2026-11-29 11:00:35] {"epoch": 14, "train_loss": 0.32953890663338825, "lr_backbone": 6e-06, "lr_head": 0.00015000000000000001, "seconds": 5.925456762313843, "outer_test_used": false}
+[2026-11-29 11:00:42] {"epoch": 15, "train_loss": 0.2919801209354773, "lr_backbone": 5.584319064156627e-06, "lr_head": 0.0001396079766039157, "seconds": 6.3327271938323975, "outer_test_used": false}
+[2026-11-29 11:00:51] {"epoch": 16, "train_loss": 0.2910250368877314, "lr_backbone": 5.147212930844361e-06, "lr_head": 0.00012868032327110904, "seconds": 6.22772479057312, "outer_test_used": false}
+[2026-11-29 11:00:56] {"epoch": 17, "train_loss": 0.3334856684014085, "lr_backbone": 4.694592710667722e-06, "lr_head": 0.00011736481776669306, "seconds": 5.610227584838867, "outer_test_used": false}
+[2026-11-29 11:01:02] {"epoch": 18, "train_loss": 0.22312546670582378, "lr_backbone": 4.232579315641903e-06, "lr_head": 0.00010581448289104758, "seconds": 5.882179021835327, "outer_test_used": false}
+[2026-11-29 11:01:08] {"epoch": 19, "train_loss": 0.22350736515363678, "lr_backbone": 3.7674206843580965e-06, "lr_head": 9.418551710895243e-05, "seconds": 5.824731826782227, "outer_test_used": false}
+[2026-11-29 11:01:15] {"epoch": 20, "train_loss": 0.26090616522378696, "lr_backbone": 3.3054072893322794e-06, "lr_head": 8.2635182233307e-05, "seconds": 6.621437311172485, "outer_test_used": false}
+[2026-11-29 11:01:17] completed fold 4: {"n": 32, "positive_n": 16, "threshold": 0.5, "auroc": 0.8203125, "auprc": 0.8144969323761893, "accuracy": 0.78125, "sensitivity": 0.875, "specificity": 0.6875, "f1": 0.7999999999999999, "balanced_accuracy": 0.78125, "brier_score": 0.19440889102297298, "log_loss": 0.6654254543215561, "ece_10bin": 0.20527199575280977, "confusion_matrix_tn_fp_fn_tp": [11, 5, 2, 14]}

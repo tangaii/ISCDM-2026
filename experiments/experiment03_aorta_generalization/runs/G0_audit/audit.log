@@ -1,0 +1,13 @@
+[2026-11-29 10:42:58] loaded selected_cases.csv train=160 val=40 test=200
+[2026-11-29 10:43:02] fingerprinted 1/200 train+val NCCT cases
+[2026-11-29 10:44:03] fingerprinted 20/200 train+val NCCT cases
+[2026-11-29 10:44:55] fingerprinted 40/200 train+val NCCT cases
+[2026-11-29 10:45:47] fingerprinted 60/200 train+val NCCT cases
+[2026-11-29 10:46:41] fingerprinted 80/200 train+val NCCT cases
+[2026-11-29 10:47:52] fingerprinted 100/200 train+val NCCT cases
+[2026-11-29 10:49:02] fingerprinted 120/200 train+val NCCT cases
+[2026-11-29 10:50:10] fingerprinted 140/200 train+val NCCT cases
+[2026-11-29 10:51:15] fingerprinted 160/200 train+val NCCT cases
+[2026-11-29 10:52:15] fingerprinted 180/200 train+val NCCT cases
+[2026-11-29 10:53:15] fingerprinted 200/200 train+val NCCT cases
+[2026-11-29 10:53:16] G0 audit complete: PASS

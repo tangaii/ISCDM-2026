@@ -1,0 +1,18 @@
+[2026-11-29 10:43:04] preprocessed 1/160 train cases
+[2026-11-29 10:43:36] preprocessed 10/160 train cases
+[2026-11-29 10:44:11] preprocessed 20/160 train cases
+[2026-11-29 10:44:41] preprocessed 30/160 train cases
+[2026-11-29 10:45:11] preprocessed 40/160 train cases
+[2026-11-29 10:45:43] preprocessed 50/160 train cases
+[2026-11-29 10:46:10] preprocessed 60/160 train cases
+[2026-11-29 10:46:42] preprocessed 70/160 train cases
+[2026-11-29 10:47:12] preprocessed 80/160 train cases
+[2026-11-29 10:47:50] preprocessed 90/160 train cases
+[2026-11-29 10:48:27] preprocessed 100/160 train cases
+[2026-11-29 10:49:06] preprocessed 110/160 train cases
+[2026-11-29 10:49:42] preprocessed 120/160 train cases
+[2026-11-29 10:50:20] preprocessed 130/160 train cases
+[2026-11-29 10:50:54] preprocessed 140/160 train cases
+[2026-11-29 10:51:32] preprocessed 150/160 train cases
+[2026-11-29 10:52:06] preprocessed 160/160 train cases
+[2026-11-29 10:52:06] preprocessing completed in 545.7s, cache=/model/ISCDM-2026/experiments/experiment03_aorta_generalization/cache/flexict_train_v1.npy
