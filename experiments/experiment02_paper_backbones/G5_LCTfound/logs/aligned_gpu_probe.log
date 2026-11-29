@@ -1,0 +1,30 @@
+load from /model/ISCDM-2026/experiments/experiment02_paper_backbones/G5_LCTfound/weights/pretrained/ddpm-lung-256-big-3/unet/diffusion_pytorch_model.safetensors; matched=752 missing=40 unexpected=0
+/usr/local/lib/python3.12/site-packages/diffusers/models/unets/unet_2d_blocks.py:1351: FutureWarning: `scale` is deprecated and will be removed in version 1.0.0. The `scale` argument is deprecated and will be ignored. Please remove it, as passing it will raise an error in the future. `scale` should directly be passed while calling the underlying pipeline component i.e., via `cross_attention_kwargs`.
+  deprecate("scale", "1.0.0", deprecation_message)
+/usr/local/lib/python3.12/site-packages/diffusers/models/unets/unet_2d_blocks.py:2535: FutureWarning: `scale` is deprecated and will be removed in version 1.0.0. The `scale` argument is deprecated and will be ignored. Please remove it, as passing it will raise an error in the future. `scale` should directly be passed while calling the underlying pipeline component i.e., via `cross_attention_kwargs`.
+  deprecate("scale", "1.0.0", deprecation_message)
+{
+  "status": "PASS",
+  "device": "cuda:0",
+  "device_name": "PPU-ZW810E",
+  "official_commit": "1040f3cd741be79c7a3adc1cdda86e779b68bd8b",
+  "weight_path": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G5_LCTfound/weights/pretrained/ddpm-lung-256-big-3/unet/diffusion_pytorch_model.safetensors",
+  "pretrained_tensor_count": 752,
+  "shape_matched_tensor_count": 750,
+  "shape_mismatched_or_unexpected_tensor_count": 2,
+  "unmatched_keys": [
+    "conv_out.bias",
+    "conv_out.weight"
+  ],
+  "output_shape": [
+    1,
+    1,
+    256,
+    256
+  ],
+  "output_finite": true,
+  "output_min": -1.4863280057907104,
+  "output_max": 2.742248058319092,
+  "elapsed_seconds": 4.149660348892212,
+  "peak_device_memory_bytes": 1952498176
+}

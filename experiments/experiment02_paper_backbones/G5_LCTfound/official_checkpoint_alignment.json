@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "check": "Network constructor checkpoint alignment without forward pass",
+  "official_commit": "1040f3cd741be79c7a3adc1cdda86e779b68bd8b",
+  "weight_path": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G5_LCTfound/weights/pretrained/ddpm-lung-256-big-3/unet/diffusion_pytorch_model.safetensors",
+  "pretrained_tensor_count": 752,
+  "checkpoint_unexpected_keys": 0,
+  "checkpoint_loaded_tensor_count": 752,
+  "enhancement_only_missing_key_count": 40,
+  "enhancement_only_missing_key_groups": [
+    "down_adjust_blocks",
+    "up_adjust_blocks",
+    "down_temb",
+    "up_temb"
+  ],
+  "mid_block_type": "UNetMidBlock2DCrossAttn",
+  "output_head_adaptation": "Official enhancement code replaces the loaded 3-channel conv_out with a one-channel conv_out.",
+  "device": "cpu",
+  "forward_executed": false
+}

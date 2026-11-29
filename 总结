@@ -213,3 +213,117 @@ Excel 中影像路径是数据原始环境路径（以 `/data/新主动脉训练
 - 两组 seed=1 最佳模型 SHA256 已追加到 `runs/checksums.sha256`。患者级生成 NIfTI、输入软链接目录和预测 CSV 在评估后删除，仅保留 checkpoint、训练日志、缓存验证结果和完整端到端汇总 JSON。
 - `BEST_READY_TO_SUBMIT` 保留为已经跑通推理和 NIfTI 空间恢复的回退候选标记，不代表达到稳定的竞赛性能。后续优先做训练集内部交叉验证/阈值校准，并等待官方指标及提交协议，不能基于当前 40 例验证结果宣称模型稳定。
 - 数据来源记录为 2026-11-28 服务器本地快照，数据集上游版本未提供。402 条原始数据 SHA256 已复核通过，11 个代码/配置文件的 SHA256 已复核。项目目录无 Git 仓库，因此没有 Git commit。
+
+## 13. 实验 02 论文基座正式实验交接（2026-11-28）
+
+### 目标与统一协议
+
+实验目录为 `/model/ISCDM-2026/experiments/experiment02_paper_backbones/`。
+本轮针对 Challenge 4 的 NCCT 到 synthetic CTA 生成和主动脉夹层病例级分类，使用五篇指定论文的原作者代码、记录的 commit 和可核验的官方权重。所有正式训练和验证只读取 `selected_cases.csv` 中 `split=train/val` 的 160/40 例，未读取 test 影像或 test 标签。生成评价统一在 RAS 病例空间、`[-1000,3000]` HU 裁剪下计算 MAE、PSNR 和 `7x7x7` 局部 3-D SSIM，并保留 Identity NCCT 基线。分类评价同时保留固定阈值 0.5 和训练集内 Youden-J 校准阈值，后者不使用验证标签选阈值。
+
+### 五个正式组
+
+- **G1 CTA-GAN** 使用 Radiology 2023 *Generative Adversarial Network-based Noncontrast CT Angiography for Aorta and Carotid Arteries*，官方仓库 `ying-fu/CTA-GAN`，commit `a4e58a6da90c4d28a3434c9ff63e3c4f63612a5c`。保留官方 HdGan 生成器、判别器、配准网络和空间变换器，适配成对 NIfTI、RAS、HU 归一化、切片采样和体积恢复，并加载官方生成器初始化权重。PPU 0、batch 2，完成 6 epoch，best epoch 2，训练耗时 2680.0 秒。40 例生成指标为 MAE `69.887518` HU、PSNR `27.337799` dB、SSIM `0.810845`。状态为 `COMPLETE`，六个 epoch 后按验证退化早停，训练规模低于论文设置，限制记录在 `G1_CTA_GAN/README.md` 和 `formal_run/config.json`。
+- **G2 FlexiCT** 使用 npj Digital Medicine 2026 *Universal CT Representations from Anatomy to Disease Phenotype through Stage-wise Pretraining*，官方仓库 `ricklisz/FlexiCT`，commit `fd74ac06a31813fe02805674e96f811e9b2a5c43`。严格加载 FlexiCT-3D 官方预训练权重，保留 3-D 编码器并接 NCCT-only 二分类头，使用 1.5 mm 物理空间和 `(224,160,160)` 输入。PPU 1、batch 4，完成 32 epoch，best epoch 20，耗时 904.8 秒。固定阈值 0.5 的 AUROC/ACC/SEN/SPE/F1 为 `1.0000/1.0000/1.0000/1.0000/1.0000`，混淆矩阵为 TN=20、FP=0、FN=0、TP=20。训练集内 Youden 阈值 `0.822189` 在验证集给出 ACC `0.9750`、SEN `0.9500`、SPE `1.0000`、F1 `0.9744`。设备、层厚和扫描覆盖审计显示存在采集与标签关联，40 例单中心的完美分离不代表稳定外部泛化。状态为 `COMPLETE`。
+- **G3 AEGIS** 使用 IEEE TCSVT *AEGIS: Using Conditional Multi-View Diffusion Model to Achieve Angiographic Enhancement in Non-contrast CT*，官方仓库 `jiahaoxia-list/AEGIS`，commit `8fad3be2f4b4ca9983b614b0936d9d99f38ac25d`。保留 MHL、CADE 和 MMF，恢复并验证官方 CADE checkpoint，文件大小 `8,601,299,457` bytes，SHA256 为 `560b7f65b4359a25426cc6b5e16cf178626d28fa597a1e78a59395955392079f`。正式训练和 40 例验证未运行，指标为 `NOT_RUN`。阻塞证据包括缺少 SimpleITK、torchslime、prefetch_generator、CLIP 权重、作者本地路径和未完成的成对 NIfTI 多视角/体积适配。状态为 `PARTIAL`，没有将 checkpoint 探针结果当作生成结果。
+- **G4 CMTGF** 使用 IEEE JBHI 2022 *A Cascaded Multi-Task Generative Framework for Detecting Aortic Dissection on 3-D Non-Contrast-Enhanced Computed Tomography*，官方仓库 `yXiangXiong/CMTGF`，commit `569124b345abdc297b7bd4dc7887629a3725124c`。保留官方 3-D `unet_128`、3-D PatchGAN、ResNet-10 分类器和生成-分类联合主体，因项目没有真假腔 voxel 标注而明确标记 `CMTGF-ADAPTED`，只去除无法合法构建的 lumen head/loss。PPU 1、batch 1、workers 0，完成 40 epoch，best epoch 4，训练耗时约 2903 秒，含最终完整评分总耗时约 4500 秒。生成 MAE/PSNR/SSIM 为 `80.226779/26.856350/0.766672`。固定阈值分类 AUROC/ACC/SEN/SPE/F1 为 `0.8550/0.7250/0.4500/1.0000/0.6207`，训练集 Youden 阈值 `0.451810` 后为 ACC `0.7250`、SEN `0.7000`、SPE `0.7500`、F1 `0.7179`。状态为 `COMPLETE`。
+- **G5 LCTfound** 使用 Nature Communications 2025 *A Lung CT Vision Foundation Model Facilitating Disease Diagnosis and Medical Imaging*，官方仓库 `gingerbread000/LCTfound`，commit `1040f3cd741be79c7a3adc1cdda86e779b68bd8b`。保留官方 image-enhancement diffusion UNet、adjustment network 和 timestep conditioning，并对齐官方 ddpm-lung-256-big-3 权重，safetensors SHA256 为 `bf6527830fd28c56a43146976da3af4df64b5e82e3e30552ee3413dc61e2574e`。PPU 0 组件 probe 耗时 4.1497 秒，752 个预训练 tensor 中 750 个 shape matched，输出 `[1,1,256,256]` 且有限。仓库没有 paired NIfTI CTA 训练入口、反向扩散 schedule、全卷重建或验证 loop，因此正式训练和 40 例指标均为 `NOT_RUN`。状态为 `PARTIAL`，组件 probe 不进入模型选择。
+
+### 双 PPU 执行记录
+
+初始阶段按指定分配启动 G1、G2、G3、G4 的准备和可独立运行任务，并分别记录了命令、PPU、PID 和日志。实际正式训练为 PPU 0 的 G1，PPU 1 的 G2 和后续 G4；G3 在依赖、权重和项目数据适配核对阶段阻塞，未占用正式训练时段。G5 在 PPU 0 空闲时完成官方组件 GPU probe。G1/G2/G4 的启动清单分别位于各组 `logs/launch_manifest.json`，现有 PID 均已退出，未有残留训练进程。
+
+### 统一结果表
+
+| 组别 | MAE HU | PSNR dB | SSIM | AUROC | ACC | SEN | SPE | F1 | 状态 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Identity NCCT | 71.1176 | 27.1004 | 0.802015 | N/A | N/A | N/A | N/A | N/A | COMPLETE |
+| G1 CTA-GAN | 69.8875 | 27.3378 | 0.810845 | N/A | N/A | N/A | N/A | N/A | COMPLETE |
+| G2 FlexiCT NCCT-only | N/A | N/A | N/A | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 1.0000 | COMPLETE |
+| G3 AEGIS | NOT_RUN | NOT_RUN | NOT_RUN | N/A | N/A | N/A | N/A | N/A | PARTIAL |
+| G4 CMTGF-ADAPTED | 80.2268 | 26.8564 | 0.766672 | 0.8550 | 0.7250 | 0.4500 | 1.0000 | 0.6207 | COMPLETE |
+| G5 LCTfound | NOT_RUN | NOT_RUN | NOT_RUN | N/A | N/A | N/A | N/A | N/A | PARTIAL |
+
+可重算的机器结果位于 `experiment02_paper_backbones/final_selection/comparison.json`。G2 和 G4 的训练集校准阈值结果保存在各自 `metrics.json`，不替换固定阈值结果。
+
+### 与实验 01 的直接比较
+
+在相同 40 例验证划分和相同分类协议下，G2 FlexiCT AUROC `1.0000` 相比实验 01 G0 NCCT-only `0.7525` 提高 `0.2475`，G4 CMTGF-ADAPTED AUROC `0.8550` 提高 `0.1025`。实验 01 的生成指标使用不同体素和 SSIM 协议，不能与实验 02 的 MAE、PSNR、SSIM 直接比较。实验 02 的统一 Identity 基线为 MAE `71.1176` HU、PSNR `27.1004` dB、SSIM `0.802015`，G1 相对 Identity 分别改善 `1.2301` HU、`0.2374` dB 和 `0.008830`。
+
+### 最佳候选与推理入口
+
+当前 `BEST_READY_TO_SUBMIT` 是官方 CTA-GAN 生成器加 FlexiCT-3D NCCT-only 分类器，checkpoint 为 `experiment02_paper_backbones/G1_CTA_GAN/formal_run/checkpoints/best.pt` 和 `experiment02_paper_backbones/G2_FlexiCT/checkpoints/G2_FlexiCT3D_seed0_best.pt`。40 例端到端验证位于 `final_selection/val_end_to_end/metrics.json`，生成指标与 G1 相同，固定阈值分类指标均为 `1.0`。单病例 NCCT-only 命令如下。
+
+```bash
+python /model/ISCDM-2026/experiments/experiment02_paper_backbones/final_selection/infer_ncct_to_cta.py \
+  --ncct /path/to/case_plain.nii.gz \
+  --out-cta /path/to/case_synthetic_cta.nii.gz \
+  --out-json /path/to/case_prediction.json \
+  --device cuda:0
+```
+
+预测阶段只读取 NCCT，输出 synthetic CTA 的 shape、affine、方向和有限值检查已通过，真实 CTA 只在验证评分阶段读取。当前最优生成模型为 G1，最优分类模型为 G2，最优完整系统为 G1+G2。G4 作为独立联合框架对照保留，不进入最终完整系统。
+
+### 未完成事项与下一轮优先级
+
+1. 在取得合规的 AEGIS 依赖、CLIP 权重和项目适配资源后，优先完成 G3 的多视角扩散和体积重建正式运行，或明确记录新的可复现适配边界。
+2. 为 LCTfound 补齐官方模型所需的 paired-NIfTI 目标构造、扩散训练/采样和全卷重建后再进行正式评估，当前 probe 不能替代结果。
+3. 对 G2 进行 seed=1、训练集内部交叉验证和设备/层厚分层验证，避免将 40 例单中心的完美分离直接当作外部竞赛性能。
+
+详细组内说明、配置、日志、checkpoint 和机器结果见 `experiment02_paper_backbones/report.md` 及各 G1-G5 子目录。
+
+## 14. 实验 02 状态复核补充（2026-11-28）
+
+本节对第 13 节中 G3 环境状态和 G4 启动清单的描述作补充，以后续实测记录为准。G3 的依赖和权重问题已经解决：`G3_AEGIS/vendor` 下 SimpleITK 2.5.8、torchslime 0.1.0、prefetch_generator 均可导入，`weights/clip-vit-large-patch14` 本地快照可用，官方 CADE 与 MMF 权重加载成功。单例 NCCT 的 `8x16x16`、单 DDIM step 三视角 CADE→MMF 探针通过，耗时 40.287 秒。正式训练、全分辨率体积重建和 40 例验证仍为 `NOT_RUN`，所以 G3 保持 `PARTIAL`。剩余工作是成对 NIfTI 适配和全分辨率吞吐量验证，不再把依赖或 CLIP 缺失列为当前阻塞。
+
+G4 CMTGF-ADAPTED 正式训练进程清单为 `G4_CMTGF/logs/launch_manifest.json`。最终训练进程 PID `637161`，PPU 1，命令参数为 `--device cuda:1 --batch-size 1 --workers 0 --epochs 40 --seed 0 --cache-dir cache_test --resume`，启动于 2026-11-28 18:04:40 UTC，训练 40 epoch，于 18:53:08 UTC 结束训练，完整生成和分类评分于 19:19:42 UTC 完成。训练进程退出码为 0，G4 最佳 epoch 为 4。
+
+当前实验 02 的三个正式训练 checkpoint 均存在，最终 40 例 NCCT-only 端到端推理的机器指标仍为 G1 CTA-GAN + G2 FlexiCT。没有残留正式模型训练进程。PID `976515` 是原始 train/val 强度百分位审计，不属于训练；该进程仍在扫描病例，完成时间尚未确认。报告已将 G3 历史依赖故障改为当前准确状态，G3/G5 指标仍为 `NOT_RUN`。
+
+
+## 15. 实验 02 最终状态复核（2026-11-29）
+
+本节取代第 13、14 节中关于 G3 尚未正式训练和 G5 尚未完成的临时状态，记录实验 02 的最终机器结果。实验目标是为 Challenge 4 的 NCCT→synthetic CTA 和主动脉夹层病例级分类寻找有论文和官方代码支持的基座。五篇来源分别为 Radiology 2023 CTA-GAN、npj Digital Medicine 2026 FlexiCT、IEEE TCSVT AEGIS、IEEE JBHI 2022 CMTGF 和 Nature Communications 2025 LCTfound。所有训练与验证只使用 `selected_cases.csv` 的 train 160 例和 val 40 例，没有读取 test 行或 test 影像。
+
+### G1–G5 实际工作
+
+- G1 CTA-GAN 保留官方 HdGan 生成器、判别器、配准网络和空间变换器，适配成对 NIfTI、RAS、HU、切片采样和体积恢复。PPU 0 完成 6 epoch，best epoch 2，训练 2680.0 秒，MAE/PSNR/SSIM 为 `69.8875/27.3378/0.810845`，状态 COMPLETE。
+- G2 FlexiCT 严格加载官方 FlexiCT-3D 预训练权重，使用官方 3-D 编码器和 NCCT-only 分类头。PPU 1 完成 32 epoch，best epoch 20，训练 904.8 秒，固定阈值 AUROC/ACC/SEN/SPE/F1 为 `1/1/1/1/1`。seed 1 作为补充稳定性实验给出 `1.0000/0.9750/1.0000/0.9500/0.9756`。设备、层厚和扫描覆盖混杂风险已记录。
+- G3 AEGIS 保留官方 MHL、CADE、MMF，加载 CADE 官方权重和 MMF 官方权重。项目适配增加成对 NIfTI、RAS/HU、三视角重建，正式训练在 PPU 0 完成 12 个 epoch，best epoch 7。跨初始和恢复进程的已完成 epoch 计时合计 12668.6 秒，从首次启动到训练摘要写入的墙钟跨度为 15267.7 秒（含恢复间隔）。MMF 整卷分配约 175.71 GiB，改为深度 128、步长 32 的重叠滑窗，PPU 0/1 各 20 例并发完成 40 例验证。MAE/PSNR/SSIM 为 `78.6600/27.4657/0.795956`，状态 COMPLETE_WITH_ADAPTATION。
+- G4 CMTGF 保留官方 3-D unet_128、PatchGAN、ResNet-10 和联合生成分类主体。没有真假腔 voxel 标签，因此只移除无法合法构建的 lumen supervision，状态 CMTGF-ADAPTED。PPU 1 完成 40 epoch，best epoch 4，约 2903 秒，生成 `80.2268/26.8564/0.766672`，分类固定阈值 `AUROC/ACC/SEN/SPE/F1=0.8550/0.7250/0.4500/1.0000/0.6207`。
+- G5 LCTfound 保留官方 conditional diffusion enhancement UNet、adjustment network 和 timestep conditioning，并加载官方预训练权重。官方仓库没有论文中 Palette paired virtual-CTA 入口，本轮增加 paired NIfTI、t=0 适配训练和 z-stride 重建，明确标记 LCTfound-ADAPTED。PPU 1 完成 8 epoch，best epoch 7，训练 557.82 秒，40 例验证 3950.39 秒，生成 `79.5709/27.9774/0.799362`。
+
+### 双 PPU 调度和统一结果
+
+G1 使用 PPU 0。G2、G4、G5 先后使用 PPU 1。AEGIS 恢复训练在 PPU 0 完成后，正式验证改为 PPU 0 和 PPU 1 各处理 20 例。G1、G2、G4、G5 没有残留训练进程。统一生成协议为 canonical RAS、`[-1000,3000]` HU 和 `7x7x7` 局部 3-D SSIM，分类同时保留固定 0.5 和训练集内部 Youden 阈值。
+
+| 方法 | MAE | PSNR | SSIM | AUROC | ACC | SEN | SPE | F1 | 状态 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Identity NCCT | 71.1176 | 27.1004 | 0.802015 | N/A | N/A | N/A | N/A | N/A | COMPLETE |
+| G1 CTA-GAN | 69.8875 | 27.3378 | 0.810845 | N/A | N/A | N/A | N/A | N/A | COMPLETE |
+| G2 FlexiCT NCCT-only | N/A | N/A | N/A | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 1.0000 | COMPLETE |
+| G3 AEGIS-ADAPTED | 78.6600 | 27.4657 | 0.795956 | N/A | N/A | N/A | N/A | N/A | COMPLETE_WITH_ADAPTATION |
+| G4 CMTGF-ADAPTED | 80.2268 | 26.8564 | 0.766672 | 0.8550 | 0.7250 | 0.4500 | 1.0000 | 0.6207 | COMPLETE |
+| G5 LCTfound-ADAPTED | 79.5709 | 27.9774 | 0.799362 | N/A | N/A | N/A | N/A | N/A | COMPLETE_WITH_ADAPTATION |
+
+### 与实验 01、候选和推理
+
+实验 01 G0 NCCT-only 和 G3-A sCTA-only 的 seed 0 AUROC 均为 `0.7525`。G2 FlexiCT 的 `1.0000` 提升 `0.2475`，G4 的 `0.8550` 提升 `0.1025`，均使用同一 40 例验证划分和固定阈值协议。实验 01 生成指标采用不同体素与 SSIM 协议，未跨协议比较。实验 02 Identity 基线为 `71.1176/27.1004/0.802015`，G1 改善 MAE `1.2301` HU、PSNR `0.2374` dB、SSIM `0.008830`。
+
+最优分类模型为 `G2_FlexiCT/checkpoints/G2_FlexiCT3D_seed0_best.pt`。本轮唯一完整端到端系统为 G1 CTA-GAN 加 G2 FlexiCT，checkpoint 分别为 `G1_CTA_GAN/formal_run/checkpoints/best.pt` 和上述 G2 checkpoint，验证记录在 `final_selection/val_end_to_end/metrics.json`。单病例推理命令为：
+
+```bash
+python /model/ISCDM-2026/experiments/experiment02_paper_backbones/final_selection/infer_ncct_to_cta.py \
+  --ncct /path/to/case_plain.nii.gz \
+  --out-cta /path/to/case_synthetic_cta.nii.gz \
+  --out-json /path/to/case_prediction.json \
+  --device cuda:0
+```
+
+G3/G5 生成 CTA 加 FlexiCT 的可选组合没有执行，因为正式评估没有保留患者级生成体积，避免保存大量可再生成数据。Challenge 4 官方提交 schema 和综合权重仍未找到可核验说明。
+
+### 未完成事项和下一轮优先级
+
+1. 对 G2 做设备和层厚分层、训练集内部交叉验证和概率校准，确认完美 40 例分离是否可泛化。
+2. 重新生成并保留必要的 train/val 临时数据，执行 G3/G5 生成 CTA 加同一 FlexiCT 分类器组合，比较诊断贡献。
+3. 在取得赛事书面提交 schema 后，做一次只读 NCCT 的提交格式检查，并针对 AEGIS/LCTfound 的主动脉 ROI 和跨切片连续性优化。

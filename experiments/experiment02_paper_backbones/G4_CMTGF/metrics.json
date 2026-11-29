@@ -1,0 +1,57 @@
+{
+  "status": "COMPLETE",
+  "group_status": "COMPLETE",
+  "adaptation": "CMTGF-ADAPTED",
+  "paper": "A Cascaded Multi-Task Generative Framework for Detecting Aortic Dissection on 3-D Non-Contrast-Enhanced CT",
+  "official_repository": "https://github.com/yXiangXiong/CMTGF",
+  "official_commit": "569124b345abdc297b7bd4dc7887629a3725124c",
+  "pretrained_weights_loaded": false,
+  "physical_ppu": 1,
+  "device": "cuda:1",
+  "batch_size": 1,
+  "workers": 0,
+  "epochs_requested": 40,
+  "epochs_completed": 40,
+  "training_time_sec": 2903.0,
+  "full_run_wall_time_sec": 4500.0,
+  "seed": 0,
+  "missing_supervision": "No true/false lumen annotation exists in project data. The unannotated lumen prediction head is removed, while the official CTA generator, PatchGAN discriminator, and ResNet-10 classifier are retained.",
+  "best_epoch": 4,
+  "classification_threshold_0.5": {
+    "auroc": 0.855,
+    "sensitivity": 0.45,
+    "specificity": 1.0,
+    "accuracy": 0.725,
+    "f1": 0.6206896551724138,
+    "confusion_matrix": {
+      "tn": 20,
+      "fp": 0,
+      "fn": 11,
+      "tp": 9
+    },
+    "threshold": 0.5
+  },
+  "classification_train_calibrated": {
+    "threshold_source": "training-set predictions from the selected checkpoint, Youden-J; validation labels were not used to choose the threshold",
+    "auroc": 0.855,
+    "sensitivity": 0.7,
+    "specificity": 0.75,
+    "accuracy": 0.725,
+    "f1": 0.717948717948718,
+    "confusion_matrix": {
+      "tn": 15,
+      "fp": 5,
+      "fn": 6,
+      "tp": 14
+    },
+    "threshold": 0.45181021094322205
+  },
+  "generation_mean": {
+    "mae_hu": 80.22677872860402,
+    "psnr_db": 26.856350253276123,
+    "ssim_local_3d": 0.7666723489450693
+  },
+  "generation_per_case_csv": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G4_CMTGF/runs/seed0/generation_per_case.csv",
+  "val_case_probabilities": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G4_CMTGF/runs/seed0/val_case_probabilities.csv",
+  "checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G4_CMTGF/checkpoints/G4_CMTGF_ADAPTED_seed0_best.pt"
+}

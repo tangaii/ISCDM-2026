@@ -1,0 +1,3 @@
+{"epoch": 1, "train_loss": 0.07101207500672899, "val_slice_loss": 0.0779545328579843, "train_batches": 120, "val_batches": 30, "elapsed_sec": 1043.0546653270721}
+{"epoch": 2, "train_loss": 0.05871243083189862, "val_slice_loss": 0.06913275017092625, "train_batches": 120, "val_batches": 30, "elapsed_sec": 1041.5903792381287}
+{"epoch": 3, "train_loss": 0.05630501545092557, "val_slice_loss": 0.06983272705692797, "train_batches": 120, "val_batches": 30, "elapsed_sec": 1042.5002541542053}

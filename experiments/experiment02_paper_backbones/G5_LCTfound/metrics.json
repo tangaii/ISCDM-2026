@@ -1,0 +1,80 @@
+{
+  "status": "COMPLETE",
+  "group_status": "COMPLETE",
+  "method_variant": "LCTfound-ADAPTED",
+  "paper": "A Lung CT Vision Foundation Model Facilitating Disease Diagnosis and Medical Imaging",
+  "venue": "Nature Communications",
+  "paper_url": "https://www.nature.com/articles/s41467-025-66620-z",
+  "official_repository": "https://github.com/gingerbread000/LCTfound",
+  "official_commit": "1040f3cd741be79c7a3adc1cdda86e779b68bd8b",
+  "architecture": [
+    "official conditional 2-D diffusion UNet from image_enhancement/patch_cold_diffusion.py",
+    "official adjustment network and timestep conditioning",
+    "official residual center-slice output"
+  ],
+  "pretrained_weights_loaded": true,
+  "pretrained_weight_path": "weights/pretrained/ddpm-lung-256-big-3/unet/diffusion_pytorch_model.safetensors",
+  "pretrained_weight_tensor_count": 752,
+  "pretrained_weight_sha256": "bf6527830fd28c56a43146976da3af4df64b5e82e3e30552ee3413dc61e2574e",
+  "checkpoint_alignment": "official_checkpoint_alignment.json",
+  "component_probe": "official_patch_probe.json",
+  "component_probe_device": "cuda:0",
+  "component_probe_elapsed_seconds": 4.149660348892212,
+  "component_probe_output_shape": [1, 1, 256, 256],
+  "component_probe_output_finite": true,
+  "formal_training": "COMPLETE",
+  "formal_validation_40_cases": "COMPLETE",
+  "training_epoch": 8,
+  "best_epoch": 7,
+  "training_time_sec": 557.8202369213104,
+  "inference_time_sec": 3950.3948147296906,
+  "physical_ppu": 1,
+  "logical_device": "cuda:0 with CUDA_VISIBLE_DEVICES=1",
+  "batch_size": 8,
+  "checkpoint": "formal_run/best.pt",
+  "checkpoint_sha256": "07edf3565dbbca5a4899ad30a750b5b13bf1d2f6e46c6f340aa061bce5834389",
+  "val_cases": 40,
+  "generation_metrics": {
+    "mae_hu": 79.57089173672749,
+    "psnr_db": 27.97744183558502,
+    "ssim_local_3d": 0.7993623144209242
+  },
+  "per_case_csv": "formal_run/generation_metrics/per_case.csv",
+  "method_boundary_audit": {
+    "paper_virtual_cta_training": "Janspiry/Palette-Image-to-Image-Diffusion-Models conditional diffusion retrained on paired NCCT/CTA",
+    "paper_intensity_window_hu": [-200, 200],
+    "official_repository_contains_palette_path": false,
+    "official_repository_contains_paired_nifti_cta_path": false,
+    "official_network_role_in_this_run": "official conditional diffusion UNet used by the LCTfound-ADAPTED paired-NIfTI adapter",
+    "adaptation": "paired NIfTI loader, 2-D slice sampling, direct t=0 conditional enhancement objective, and z-stride full-volume reconstruction were added under this experiment",
+    "paper_fidelity_boundary": "The checked repository does not contain the paper's Palette paired virtual-CTA path, so this is an adapted experiment and not a claim of native repository reproduction"
+  },
+  "resource_probe": {
+    "device": "cuda:0",
+    "dtype": "bfloat16",
+    "resolution": [256, 256],
+    "forward_only": true,
+    "batch_results": [
+      {"batch_size": 1, "elapsed_seconds": 1.5952608585, "peak_device_memory_gb": 1.952498176},
+      {"batch_size": 2, "elapsed_seconds": 1.6306571960, "peak_device_memory_gb": 2.144197632},
+      {"batch_size": 4, "elapsed_seconds": 1.7554912567, "peak_device_memory_gb": 2.511213568}
+    ]
+  },
+  "ppu": 1,
+  "mae": 79.57089173672749,
+  "psnr": 27.97744183558502,
+  "ssim": 0.7993623144209242,
+  "roi_metrics": "NOT_REPORTED_NO_VERIFIED_AORTIC_MASKS",
+  "repository_limitations": [
+    "The checked official commit does not ship a paired CTA training entry point or full-volume virtual-CTA sampling path.",
+    "This experiment adds a paired-NIfTI adapter and direct t=0 conditional enhancement objective around the official model, so the result is LCTfound-ADAPTED rather than the paper's native Palette virtual-CTA implementation."
+  ],
+  "attempted_fixes": [
+    "Cloned and preserved the official repository at the recorded commit.",
+    "Extracted the official ddpm-lung-256-big-3 weights and verified checkpoint alignment.",
+    "Patched only the official mid-block configuration required to match the checkpoint and recorded the one-channel enhancement-head adaptation already present in the official code.",
+    "Ran a GPU component probe on PPU 0 with the official Network, three-channel 256x256 input, two conditioning channels, timestep, and 768-dimensional prompt embedding.",
+    "Audited all repository files and found no official paired-NIfTI training, reverse-diffusion, or volume-reconstruction entry point."
+  ],
+  "notes": "Formal metrics come from 40 val cases using LCTfound-ADAPTED. The run reads NCCT during prediction and reads paired CTA only in the scoring loop. It is retained as an adapted candidate and is not presented as the paper's native Palette virtual-CTA implementation. No project test row or test image was read."
+}

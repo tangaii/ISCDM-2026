@@ -1,0 +1,113 @@
+{
+  "status": "COMPLETE",
+  "checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G3_AEGIS/weights/CADE.ckpt",
+  "size_bytes": 8601299457,
+  "sha256": "560b7f65b4359a25426cc6b5e16cf178626d28fa597a1e78a59395955392079f",
+  "load_mode": "torch.load(map_location=meta, weights_only=False)",
+  "load_elapsed_sec": 9.754,
+  "checkpoint_type": "dict",
+  "top_level_keys": [
+    "epoch",
+    "global_step",
+    "pytorch-lightning_version",
+    "state_dict",
+    "callbacks",
+    "optimizer_states",
+    "lr_schedulers"
+  ],
+  "epoch": 1,
+  "global_step": 176239,
+  "pytorch_lightning_version": "1.5.0",
+  "state_dict_key_count": 1484,
+  "state_dict_tensor_count": 1484,
+  "state_dict_sample_shapes": {
+    "betas": [
+      1000
+    ],
+    "alphas_cumprod": [
+      1000
+    ],
+    "alphas_cumprod_prev": [
+      1000
+    ],
+    "sqrt_alphas_cumprod": [
+      1000
+    ],
+    "sqrt_one_minus_alphas_cumprod": [
+      1000
+    ],
+    "log_one_minus_alphas_cumprod": [
+      1000
+    ],
+    "sqrt_recip_alphas_cumprod": [
+      1000
+    ],
+    "sqrt_recipm1_alphas_cumprod": [
+      1000
+    ],
+    "posterior_variance": [
+      1000
+    ],
+    "posterior_log_variance_clipped": [
+      1000
+    ],
+    "posterior_mean_coef1": [
+      1000
+    ],
+    "posterior_mean_coef2": [
+      1000
+    ],
+    "logvar": [
+      1000
+    ],
+    "model.diffusion_model.time_embed.0.weight": [
+      1280,
+      320
+    ],
+    "model.diffusion_model.time_embed.0.bias": [
+      1280
+    ],
+    "model.diffusion_model.time_embed.2.weight": [
+      1280,
+      1280
+    ],
+    "model.diffusion_model.time_embed.2.bias": [
+      1280
+    ],
+    "model.diffusion_model.input_blocks.0.0.weight": [
+      320,
+      4,
+      3,
+      3
+    ],
+    "model.diffusion_model.input_blocks.0.0.bias": [
+      320
+    ],
+    "model.diffusion_model.input_blocks.1.0.in_layers.0.weight": [
+      320
+    ]
+  },
+  "state_dict_sample_dtypes": {
+    "betas": "torch.float32",
+    "alphas_cumprod": "torch.float32",
+    "alphas_cumprod_prev": "torch.float32",
+    "sqrt_alphas_cumprod": "torch.float32",
+    "sqrt_one_minus_alphas_cumprod": "torch.float32",
+    "log_one_minus_alphas_cumprod": "torch.float32",
+    "sqrt_recip_alphas_cumprod": "torch.float32",
+    "sqrt_recipm1_alphas_cumprod": "torch.float32",
+    "posterior_variance": "torch.float32",
+    "posterior_log_variance_clipped": "torch.float32",
+    "posterior_mean_coef1": "torch.float32",
+    "posterior_mean_coef2": "torch.float32",
+    "logvar": "torch.float32",
+    "model.diffusion_model.time_embed.0.weight": "torch.float32",
+    "model.diffusion_model.time_embed.0.bias": "torch.float32",
+    "model.diffusion_model.time_embed.2.weight": "torch.float32",
+    "model.diffusion_model.time_embed.2.bias": "torch.float32",
+    "model.diffusion_model.input_blocks.0.0.weight": "torch.float32",
+    "model.diffusion_model.input_blocks.0.0.bias": "torch.float32",
+    "model.diffusion_model.input_blocks.1.0.in_layers.0.weight": "torch.float32"
+  },
+  "optimizer_state_count": 1
+}

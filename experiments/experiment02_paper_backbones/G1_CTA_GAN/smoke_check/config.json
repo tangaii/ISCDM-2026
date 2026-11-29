@@ -1,0 +1,24 @@
+{
+  "model": "official CTA-GAN HdGan Generator + Discriminator + Reg",
+  "source_commit": "a4e58a6da90c4d28a3434c9ff63e3c4f63612a5c",
+  "init_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G1_CTA_GAN/source/output/Hd/model/netG_A2B_45_32.6358_0.939.pth",
+  "device": "cuda:0",
+  "epochs_requested": 1,
+  "image_size_train": 128,
+  "slice_step": 64,
+  "batch_size": 1,
+  "normalization": {
+    "low_hu": -1024.0,
+    "high_hu": 3071.0
+  },
+  "train_cases": 1,
+  "val_cases": 1,
+  "train_slices": 2,
+  "seed": 0,
+  "loss": {
+    "registration_l1": 20.0,
+    "smoothness": 10.0,
+    "generator_adversarial": 1.0,
+    "discriminator_lsgan": 1.0
+  }
+}

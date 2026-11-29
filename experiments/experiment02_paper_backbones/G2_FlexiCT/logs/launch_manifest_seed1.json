@@ -1,0 +1,9 @@
+{
+  "command": "cd /model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT && env PYTHONUNBUFFERED=1 PYTHONPATH=source CUDA_VISIBLE_DEVICES=1 python -u train_dissection.py --device cuda:0 --epochs 32 --batch-size 4 --workers 2 --patience 12 --seed 1",
+  "physical_ppu": 1,
+  "logical_device": "cuda:0 with CUDA_VISIBLE_DEVICES=1",
+  "pid": 1323395,
+  "log": "logs/formal_seed1.log",
+  "checkpoint": "checkpoints/G2_FlexiCT3D_seed1_best.pt",
+  "started_at_utc": "2026-11-29T01:09:15Z"
+}

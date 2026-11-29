@@ -1,0 +1,9 @@
+2026-11-28 18:01:06 UTC
+The first formal epoch completed all 160 training batches on cuda:1. Before
+the first checkpoint could be written, validation BCE raised this runtime
+error because val_probs were float64 while the labels tensor was float32.
+
+RuntimeError: Found dtype Float but expected Double
+
+The fix is in train_cmtgf.py and only aligns the two BCE operands to float64.
+No model or loss term was changed.

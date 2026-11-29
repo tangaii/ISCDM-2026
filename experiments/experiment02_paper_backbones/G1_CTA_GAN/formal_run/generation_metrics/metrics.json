@@ -1,0 +1,29 @@
+{
+  "status": "COMPLETE",
+  "group_status": "COMPLETE",
+  "paper_model": "CTA-GAN official HdGan Generator",
+  "checkpoint": "formal_run/checkpoints/best.pt",
+  "official_commit": "a4e58a6da90c4d28a3434c9ff63e3c4f63612a5c",
+  "pretrained_weights_loaded": true,
+  "physical_ppu": 0,
+  "device": "cuda:0",
+  "batch_size": 2,
+  "epochs_requested": 45,
+  "epochs_completed": 6,
+  "best_epoch": 2,
+  "training_time_sec": 2680.0,
+  "seed": 0,
+  "val_cases": 40,
+  "mean": {
+    "mae_hu": 69.88751821722428,
+    "psnr_db": 27.337799120887507,
+    "ssim_local_3d": 0.8108453535079143
+  },
+  "protocol": {
+    "voxel_space": "canonical RAS patient-space volume, no output resampling beyond in-plane model resize",
+    "intensity": "common metrics clip both volumes to [-1000, 3000] HU",
+    "ssim": "common metrics local 3-D SSIM with 7x7x7 window",
+    "roi": "not reported because no verified aortic ROI masks are supplied for all cases"
+  },
+  "per_case_csv": "formal_run/generation_metrics/per_case.csv"
+}

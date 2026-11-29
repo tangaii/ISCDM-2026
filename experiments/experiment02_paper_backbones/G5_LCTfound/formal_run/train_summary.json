@@ -1,0 +1,24 @@
+{
+  "status": "TRAINED",
+  "method": "LCTfound-ADAPTED",
+  "official_commit": "1040f3cd741be79c7a3adc1cdda86e779b68bd8b",
+  "official_weight_path": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G5_LCTfound/weights/pretrained/ddpm-lung-256-big-3/unet/diffusion_pytorch_model.safetensors",
+  "pretrained_backbone_loaded": true,
+  "trainable_parameter_policy": "official UNet backbone frozen; conv_out and official adjustment/timestep modules fine-tuned",
+  "train_cases": 160,
+  "val_cases": 40,
+  "epochs": 8,
+  "best_epoch": 7,
+  "best_slice_val_loss": 0.0037711285753175617,
+  "elapsed_seconds": 557.8202369213104,
+  "device": "cuda:0",
+  "batch_size": 8,
+  "image_size": 128,
+  "slices_per_case": 8,
+  "checkpoint": "formal_run/best.pt",
+  "normalization_hu": [
+    -1000.0,
+    3000.0
+  ],
+  "adaptation_note": "paired NIfTI train/val adapter and direct t=0 conditional enhancement objective added because official release has no virtual-CTA runner; no CTA is read during inference"
+}

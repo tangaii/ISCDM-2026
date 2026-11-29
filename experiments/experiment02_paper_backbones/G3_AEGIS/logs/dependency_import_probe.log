@@ -1,0 +1,13 @@
+G3 AEGIS direct dependency import check
+Date: 2026-11-28
+PYTHONPATH=G3_AEGIS/vendor:G3_AEGIS/source
+
+torch 2.9.0
+torchvision 0.24.0
+pytorch_lightning 2.6.6
+SimpleITK 2.5.8
+torchslime 0.1.0
+prefetch_generator imported
+transformers 5.2.0
+
+Result: PASS

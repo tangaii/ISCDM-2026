@@ -1,0 +1,39 @@
+{
+  "status": "COMPLETE",
+  "config": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G3_AEGIS/source/CADE_utils/z2_my_cldm_v15.yaml",
+  "checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G3_AEGIS/weights/CADE.ckpt",
+  "clip_path": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G3_AEGIS/weights/clip-vit-large-patch14",
+  "device": "cuda:0",
+  "input_shape_bchw": [
+    1,
+    3,
+    64,
+    64
+  ],
+  "ddim_steps": 1,
+  "missing_keys": [],
+  "unexpected_keys": [
+    "cond_stage_model.transformer.text_model.embeddings.position_ids"
+  ],
+  "context_shape": [
+    1,
+    77,
+    768
+  ],
+  "latent_shape": [
+    1,
+    4,
+    8,
+    8
+  ],
+  "decoded_shape": [
+    1,
+    3,
+    64,
+    64
+  ],
+  "decoded_finite": true,
+  "decoded_min": -1.5262078046798706,
+  "decoded_max": 1.3508775234222412,
+  "elapsed_sec": 56.452192306518555
+}

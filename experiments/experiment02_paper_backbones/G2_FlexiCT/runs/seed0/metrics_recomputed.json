@@ -1,0 +1,41 @@
+{
+  "split": "val",
+  "n_cases": 40,
+  "threshold_source": "Youden-J maximization on train-split probabilities from the selected checkpoint; in-sample calibration, not OOF",
+  "fixed_0_5": {
+    "auroc": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "accuracy": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": {
+      "tn": 20,
+      "fp": 0,
+      "fn": 0,
+      "tp": 20
+    },
+    "threshold": 0.5
+  },
+  "train_calibrated": {
+    "auroc": 1.0,
+    "sensitivity": 0.95,
+    "specificity": 1.0,
+    "accuracy": 0.975,
+    "f1": 0.9743589743589743,
+    "confusion_matrix": {
+      "tn": 20,
+      "fp": 0,
+      "fn": 1,
+      "tp": 19
+    },
+    "threshold": 0.8221890926361084
+  },
+  "probability_summary": {
+    "min": 1.5534977819697815e-06,
+    "p25": 0.0012855316454079002,
+    "median": 0.432809442281723,
+    "p75": 0.9998015612363815,
+    "max": 0.9999992847442627
+  },
+  "val_predictions": "runs/seed0/val_case_probabilities.csv"
+}

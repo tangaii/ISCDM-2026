@@ -1,0 +1,11 @@
+{
+  "group": "G5_LCTfound",
+  "method": "LCTfound-ADAPTED",
+  "physical_ppu": 1,
+  "logical_device": "cuda:0 with CUDA_VISIBLE_DEVICES=1",
+  "pid": 1172075,
+  "command": "env CUDA_VISIBLE_DEVICES=1 PYTHONUNBUFFERED=1 python -u train_cta_adapted.py --device cuda:0 --epochs 8 --batch-size 8 --workers 2 --preload-workers 4 --image-size 128 --slices-per-case 8 --val-slices-per-case 4 --lr 2e-4 --seed 0 --output formal_run",
+  "started_at_utc": "2026-11-28T15:20:35Z",
+  "stdout_log": "logs/formal_train_seed0.log",
+  "checkpoint_policy": "latest.pt and best.pt only"
+}

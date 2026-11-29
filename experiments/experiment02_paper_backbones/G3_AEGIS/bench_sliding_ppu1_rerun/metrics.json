@@ -1,0 +1,32 @@
+{
+  "status": "PARTIAL",
+  "paper_model": "AEGIS official CADE + MMF",
+  "checkpoint": "experiments/experiment02_paper_backbones/G3_AEGIS/formal_run_hu_fixed/best.pt",
+  "mmf_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G3_AEGIS/weights/MMF_16_32_64_128.pth",
+  "checkpoint_epoch": 7,
+  "checkpoint_best_epoch": 7,
+  "device": "cuda:0",
+  "batch_size": 8,
+  "ddim_steps": 10,
+  "guidance_scale": 1.0,
+  "mmf_patch_depth": 128,
+  "mmf_stride_depth": 32,
+  "seed": 0,
+  "val_cases": 1,
+  "validation_scope": "full-resolution throughput benchmark only",
+  "training_time_sec": null,
+  "inference_time_sec": 562.5501992702484,
+  "mean": {
+    "mae_hu": 68.52853083496271,
+    "psnr_db": 28.27768583796552,
+    "ssim_local_3d": 0.8243397978873309
+  },
+  "protocol": {
+    "voxel_space": "canonical RAS patient-space volume, no output resampling",
+    "input": "NCCT only for inference; paired CTA used only by the scoring loop",
+    "normalization": "HU clipped to [0,2048] after -1024 offset, matching the adapter training path",
+    "ssim": "common metrics local 3-D SSIM with 7x7x7 window",
+    "roi": "not reported because no verified aortic ROI masks are supplied for all cases"
+  },
+  "per_case_csv": "experiments/experiment02_paper_backbones/G3_AEGIS/bench_sliding_ppu1_rerun/per_case.csv"
+}

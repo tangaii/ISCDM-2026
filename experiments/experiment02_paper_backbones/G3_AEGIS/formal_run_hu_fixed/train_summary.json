@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE",
+  "epochs": 20,
+  "best_epoch": 7,
+  "best_val_slice_loss": 0.053495240133876604,
+  "training_time_sec": 5323.192116498947,
+  "cases": 160,
+  "slices_per_case_per_view": 1,
+  "samples_per_epoch": 480,
+  "device": "cuda:0",
+  "batch_size": 4,
+  "official_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G3_AEGIS/weights/CADE.ckpt",
+  "trainable_module": "official CADE ControlNet only, Stable Diffusion UNet and CLIP frozen"
+}

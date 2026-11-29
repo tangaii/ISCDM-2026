@@ -1,0 +1,10 @@
+{
+  "completed_epochs": 12,
+  "best_epoch": 7,
+  "completed_epoch_elapsed_sec": 12668.5582447052,
+  "resumed_process_elapsed_sec": 5323.192116498947,
+  "wall_clock_span_sec_including_recovery_gap": 15267.682050228119,
+  "initial_launch_utc": "2026-11-28T15:18:07.000000+00:00",
+  "summary_mtime_epoch": 1795894354.6820502,
+  "note": "completed epoch timings sum across the initial and resumed processes; wall-clock span includes the restart gap after the initial process interruption"
+}

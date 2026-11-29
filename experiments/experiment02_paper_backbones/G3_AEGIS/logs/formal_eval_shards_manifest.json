@@ -1,0 +1,28 @@
+{
+  "started_epoch_utc": "2026-11-28T19:33:43Z",
+  "checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G3_AEGIS/formal_run_hu_fixed/best.pt",
+  "ddim_steps": 10,
+  "batch_size": 32,
+  "mmf_patch_depth": 128,
+  "mmf_stride_depth": 32,
+  "shards": [
+    {
+      "pid": 1499379,
+      "physical_ppu": 0,
+      "logical_device": "cuda:0",
+      "case_offset": 0,
+      "case_count": 20,
+      "out": "formal_run_hu_fixed/shard0",
+      "log": "logs/formal_eval_shard0_ppu0.log"
+    },
+    {
+      "pid": 1499380,
+      "physical_ppu": 1,
+      "logical_device": "cuda:0",
+      "case_offset": 20,
+      "case_count": 20,
+      "out": "formal_run_hu_fixed/shard1",
+      "log": "logs/formal_eval_shard1_ppu1.log"
+    }
+  ]
+}

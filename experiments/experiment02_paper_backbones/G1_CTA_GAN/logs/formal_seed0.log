@@ -1,0 +1,26 @@
+paired NIfTI cases train=160 val=40; device=cuda:0; input=256x256
+slice-cache 1/160 cases, 25 slices, max_rss=3.2 GiB, elapsed=4.0s
+slice-cache 10/160 cases, 235 slices, max_rss=3.4 GiB, elapsed=39.2s
+slice-cache 20/160 cases, 468 slices, max_rss=4.1 GiB, elapsed=79.0s
+slice-cache 30/160 cases, 665 slices, max_rss=4.3 GiB, elapsed=111.6s
+slice-cache 40/160 cases, 859 slices, max_rss=4.3 GiB, elapsed=143.4s
+slice-cache 50/160 cases, 1078 slices, max_rss=4.6 GiB, elapsed=179.9s
+slice-cache 60/160 cases, 1248 slices, max_rss=4.6 GiB, elapsed=207.4s
+slice-cache 70/160 cases, 1462 slices, max_rss=5.6 GiB, elapsed=244.4s
+slice-cache 80/160 cases, 1645 slices, max_rss=5.7 GiB, elapsed=275.7s
+slice-cache 90/160 cases, 1905 slices, max_rss=5.7 GiB, elapsed=319.9s
+slice-cache 100/160 cases, 2160 slices, max_rss=5.7 GiB, elapsed=363.5s
+slice-cache 110/160 cases, 2422 slices, max_rss=5.7 GiB, elapsed=408.8s
+slice-cache 120/160 cases, 2666 slices, max_rss=5.9 GiB, elapsed=450.3s
+slice-cache 130/160 cases, 2937 slices, max_rss=7.1 GiB, elapsed=494.8s
+slice-cache 140/160 cases, 3169 slices, max_rss=7.1 GiB, elapsed=533.5s
+slice-cache 150/160 cases, 3434 slices, max_rss=7.2 GiB, elapsed=578.3s
+slice-cache 160/160 cases, 3652 slices, max_rss=7.2 GiB, elapsed=616.7s
+/usr/local/lib/python3.12/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at ../aten/src/ATen/native/TensorShape.cpp:4317.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+{"epoch": 1, "seconds": 350.7652475833893, "train": {"g": 1.0461933209039556, "d": 0.14303219110448923, "reg": 0.025608766851038852, "smooth": 0.0019018957469330283, "adv": 0.5149990259613617}, "val": {"slice_subset_mae_norm": 0.03631734210648574, "slice_subset_psnr_norm": 20.53548478814408, "n_pixels": 20971520}}
+{"epoch": 2, "seconds": 344.6260390281677, "train": {"g": 1.06917503329253, "d": 0.11264102702217252, "reg": 0.022336133410960336, "smooth": 0.002254686959450993, "adv": 0.5999054956328438}, "val": {"slice_subset_mae_norm": 0.03525731870904565, "slice_subset_psnr_norm": 20.726153956908902, "n_pixels": 20971520}}
+{"epoch": 3, "seconds": 338.2320613861084, "train": {"g": 1.0777534500400965, "d": 0.1049283088018112, "reg": 0.021626338130628194, "smooth": 0.0022640884486356035, "adv": 0.6225858021441844}, "val": {"slice_subset_mae_norm": 0.03533112531004008, "slice_subset_psnr_norm": 20.70760886756196, "n_pixels": 20971520}}
+{"epoch": 4, "seconds": 340.84482192993164, "train": {"g": 1.0949826841971961, "d": 0.10248821029258634, "reg": 0.0213569233200114, "smooth": 0.0023071527229759714, "adv": 0.6447726899037813}, "val": {"slice_subset_mae_norm": 0.035860300887725315, "slice_subset_psnr_norm": 20.612330044814257, "n_pixels": 20971520}}
+{"epoch": 5, "seconds": 343.9541161060333, "train": {"g": 1.099365208538704, "d": 0.10129915147130801, "reg": 0.021177151907023208, "smooth": 0.0023178009766812954, "adv": 0.6526441611961624}, "val": {"slice_subset_mae_norm": 0.03601344795315527, "slice_subset_psnr_norm": 20.5673937584194, "n_pixels": 20971520}}
+{"epoch": 6, "seconds": 344.87933373451233, "train": {"g": 1.110263434421324, "d": 0.09677639063807288, "reg": 0.021132240333030284, "smooth": 0.0023532346453821657, "adv": 0.6640862817901543}, "val": {"slice_subset_mae_norm": 0.035737268341472374, "slice_subset_psnr_norm": 20.62654856084183, "n_pixels": 20971520}}

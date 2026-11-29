@@ -1,0 +1,13 @@
+{
+  "device": "cuda:0",
+  "epochs": 20,
+  "slices_per_case": 1,
+  "batch_size": 4,
+  "patience": 5,
+  "seed": 0,
+  "lr": 1e-05,
+  "amp": true,
+  "resume": null,
+  "config_path": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G3_AEGIS/source/CADE_utils/z2_my_cldm_v15.yaml",
+  "official_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G3_AEGIS/weights/CADE.ckpt"
+}

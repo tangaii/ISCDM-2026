@@ -1,0 +1,8 @@
+load from /model/ISCDM-2026/experiments/experiment02_paper_backbones/G5_LCTfound/weights/pretrained/ddpm-lung-256-big-3/unet/diffusion_pytorch_model.safetensors; matched=752 missing=40 unexpected=0
+/usr/local/lib/python3.12/site-packages/diffusers/models/unets/unet_2d_blocks.py:1351: FutureWarning: `scale` is deprecated and will be removed in version 1.0.0. The `scale` argument is deprecated and will be ignored. Please remove it, as passing it will raise an error in the future. `scale` should directly be passed while calling the underlying pipeline component i.e., via `cross_attention_kwargs`.
+  deprecate("scale", "1.0.0", deprecation_message)
+/usr/local/lib/python3.12/site-packages/diffusers/models/unets/unet_2d_blocks.py:2535: FutureWarning: `scale` is deprecated and will be removed in version 1.0.0. The `scale` argument is deprecated and will be ignored. Please remove it, as passing it will raise an error in the future. `scale` should directly be passed while calling the underlying pipeline component i.e., via `cross_attention_kwargs`.
+  deprecate("scale", "1.0.0", deprecation_message)
+21/40 CT202207111382 MAE=82.5368 PSNR=27.6883 SSIM=0.768195
+22/40 CT202207180378 MAE=67.9227 PSNR=28.7214 SSIM=0.828303
+23/40 CT202210040011 MAE=104.2846 PSNR=25.0368 SSIM=0.775469

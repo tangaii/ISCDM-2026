@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "case_id": "CT201604030139",
+  "split": "val",
+  "plain_path": "/model/ISCDM-2026/\u8bad\u7ec3\u9a8c\u8bc1/val/plain/CT201604030139_plain_0000.nii.gz",
+  "device": "cuda:0",
+  "formal_metrics_included": false,
+  "target_cta_read": false,
+  "target_shape_dhw": [
+    8,
+    16,
+    16
+  ],
+  "ddim_steps": 1,
+  "input_shape_canonical": [
+    512,
+    512,
+    833
+  ],
+  "adapter_volume_shape_dhw": [
+    8,
+    16,
+    16
+  ],
+  "cade_missing_key_count": 0,
+  "cade_unexpected_key_count": 1,
+  "view_tensor_shape_bcdhw": [
+    1,
+    3,
+    8,
+    16,
+    16
+  ],
+  "mmf_missing_key_count": 0,
+  "mmf_unexpected_key_count": 0,
+  "mmf_output_shape": [
+    1,
+    1,
+    8,
+    16,
+    16
+  ],
+  "prediction_shape": [
+    8,
+    16,
+    16
+  ],
+  "prediction_finite": true,
+  "contrast_map_min_max": [
+    -0.7299776077270508,
+    0.6365402936935425
+  ],
+  "prediction_normalized_min_max": [
+    -0.7299776077270508,
+    0.6365402936935425
+  ],
+  "elapsed_sec": 40.287341833114624
+}

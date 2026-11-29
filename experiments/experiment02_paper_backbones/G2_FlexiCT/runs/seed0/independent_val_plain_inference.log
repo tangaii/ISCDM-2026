@@ -1,0 +1,11 @@
+[2026-11-28 17:36:52] PID=595567 device=cuda:0 PPU=PPU-ZW810E
+[2026-11-28 17:36:52] checkpoint=/model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT/checkpoints/G2_FlexiCT3D_seed0_best.pt sha256=ca1c85f809f0f95c79890156b25dc809c31423352ec6ca72409a7e03e6df88c8
+[2026-11-28 17:37:58] preprocessed 20/40 val/plain cases
+[2026-11-28 17:39:05] preprocessed 40/40 val/plain cases
+[2026-11-28 17:39:05] preprocessing wall_sec=132.2
+[2026-11-28 17:40:31] PID=600904 device=cuda:0 PPU=PPU-ZW810E
+[2026-11-28 17:40:32] checkpoint=/model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT/checkpoints/G2_FlexiCT3D_seed0_best.pt sha256=ca1c85f809f0f95c79890156b25dc809c31423352ec6ca72409a7e03e6df88c8
+[2026-11-28 17:41:37] preprocessed 20/40 val/plain cases
+[2026-11-28 17:42:43] preprocessed 40/40 val/plain cases
+[2026-11-28 17:42:43] preprocessing wall_sec=131.0
+[2026-11-28 17:42:51] {"n_cases": 40, "probabilities_finite": true, "probability_min_max": [1.5534977819697815e-06, 0.9999992847442627], "elapsed_wall_sec": 139.5275547504425}

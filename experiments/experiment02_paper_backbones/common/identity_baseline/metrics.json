@@ -1,0 +1,16 @@
+{
+  "split": "val",
+  "n_cases": 40,
+  "protocol": {
+    "voxel_space": "original patient-space volume after RAS canonical orientation, no resampling",
+    "intensity": "clip both volumes to [-1000, 3000] HU, fixed data_range=4000",
+    "ssim": "scikit-image local 3-D SSIM, 7x7x7 voxel window, uniform weights, sample covariance",
+    "roi": "not reported because no verified aortic lumen/ROI masks are supplied for all cases"
+  },
+  "mean": {
+    "mae_hu": 71.11758697734697,
+    "psnr_db": 27.100367322422244,
+    "ssim_local_3d": 0.8020149842438522
+  },
+  "per_case_csv": "experiments/experiment02_paper_backbones/common/identity_baseline/per_case.csv"
+}

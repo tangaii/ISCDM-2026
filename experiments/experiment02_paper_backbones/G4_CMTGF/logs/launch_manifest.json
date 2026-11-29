@@ -1,0 +1,23 @@
+{
+  "group": "G4_CMTGF",
+  "adaptation": "CMTGF-ADAPTED",
+  "seed": 0,
+  "pid": 637161,
+  "physical_ppu": 1,
+  "device": "cuda:1",
+  "command": "python -u train_cmtgf.py --device cuda:1 --batch-size 1 --workers 0 --epochs 40 --seed 0 --cache-dir cache_test --resume",
+  "start_utc": "2026-11-28T18:04:40Z",
+  "training_end_utc": "2026-11-28T18:53:08Z",
+  "full_evaluation_end_utc": "2026-11-28T19:19:42Z",
+  "epochs_completed": 40,
+  "best_epoch": 4,
+  "batch_size": 1,
+  "workers": 0,
+  "amp": "bfloat16 model path, fp32 BCE evaluation",
+  "exit_code": 0,
+  "stdout_log": "logs/formal_seed0.stdout",
+  "stderr_log": "logs/formal_seed0.log",
+  "pid_file": "logs/formal_seed0.pid",
+  "exit_file": "logs/formal_seed0.exit",
+  "recovery_note": "An initial attempt exposed a validation BCE dtype mismatch before checkpointing. The BCE operands were aligned to float64 and the final 40-epoch process was launched with --resume. The corrected run completed with exit code 0."
+}

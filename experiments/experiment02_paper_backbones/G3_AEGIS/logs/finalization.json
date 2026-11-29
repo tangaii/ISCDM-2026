@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "completed_at_utc": "2026-11-28T21:58:25Z",
+  "combined_metrics": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G3_AEGIS/formal_run_hu_fixed/generation_metrics/metrics.json",
+  "comparison": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/final_selection/comparison.json",
+  "report": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/report.md",
+  "summary": "/model/ISCDM-2026/总结"
+}

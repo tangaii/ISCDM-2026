@@ -1,0 +1,4 @@
+source=HuggingFace SharkAsuka/AEGIS main
+expected_bytes=8601299457
+observed_bytes=1808076509
+failure=PytorchStreamReader failed finding central directory

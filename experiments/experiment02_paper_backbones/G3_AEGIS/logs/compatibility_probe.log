@@ -1,0 +1,47 @@
+G3 AEGIS compatibility probe
+Date: 2026-11-28
+Source commit: 8fad3be2f4b4ca9983b614b0936d9d99f38ac25d
+
+Python package probe
+torch                    OK       2.9.0
+torchvision              OK       0.24.0
+pytorch_lightning        OK       2.6.6
+omegaconf                OK       2.3.0
+einops                   OK       0.6.1
+transformers             OK       5.2.0
+cv2                      OK       4.13.0
+tqdm                     OK       4.67.3
+SimpleITK                MISSING  ModuleNotFoundError
+torchslime               MISSING  ModuleNotFoundError
+prefetch_generator       MISSING  ModuleNotFoundError
+
+Official source path audit
+z0_my_preprocess.py       contains YOUR_DATASET_ROOT
+z1_my_dataset.py          requires a caller-supplied root_path
+z2_my_train.py            contains YOUR_PREPROCESSED_DATASET
+z3_prediction.py          contains YOUR_DATSET_ROOT and YOUR_VERSION placeholders
+z6_inference.py           uses /media/F/xjh/shengjiguan, log_Heart, and log_mmf_Heart
+MMF_utils/z0_my_config.py contains YOUR_DATASET_ROOT
+
+External model assets
+CADE checkpoint           verified by torch.load(map_location=meta, weights_only=False)
+CADE checkpoint SHA256    560b7f65b4359a25426cc6b5e16cf178626d28fa597a1e78a59395955392079f
+MMF checkpoints           present, not loaded in a formal run
+CLIP                      openai/clip-vit-large-patch14 not present in local Hugging Face cache
+
+Conclusion
+The official source and a valid CADE checkpoint are available. Formal training and 40-case inference remain pending until the missing dependencies, CLIP asset, and paired-NIfTI data adapter are resolved.
+
+Follow-up probe, 2026-11-28
+The missing-dependency and missing-CLIP observations above describe the initial probe only and are superseded by the follow-up checks.
+
+Dependency import check
+With G3_AEGIS/vendor and G3_AEGIS/source on PYTHONPATH, imports passed for SimpleITK 2.5.8, torchslime 0.1.0, and prefetch_generator under torch 2.9.0, torchvision 0.24.0, and pytorch_lightning 2.6.6. Full captured output: logs/dependency_import_probe.log.
+
+Model/adapter checks
+- The local openai/clip-vit-large-patch14 snapshot exists and official CADE conditioning produced finite decoded output on cuda:0. Report: cade_official_forward_probe.json.
+- The official CADE checkpoint was instantiated and loaded with zero missing keys. The only unexpected key is CLIP text_model.embeddings.position_ids. The official MMF checkpoint loaded strictly with zero missing and unexpected keys.
+- paired_adapter_probe.py used one val/plain NCCT and did not read the paired CTA. It resampled the case to 8x16x16, ran one DDIM step in transverse, coronal, and sagittal views, fused the maps through MMF, and produced finite output. It took 40.287 seconds including model construction and checkpoint loading. Report: paired_adapter_probe.json.
+
+Formal status
+Formal training, full-resolution volume reconstruction, and 40-case validation remain NOT_RUN. The tiny one-case adapter probe validates compatibility only and is not a generation metric or a proxy for full-resolution throughput. Official training scripts still require replacement of author-local paths/placeholders with the project split and a measured full-resolution run plan.

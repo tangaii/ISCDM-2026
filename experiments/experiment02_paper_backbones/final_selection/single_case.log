@@ -1,0 +1,112 @@
+{
+  "status": "COMPLETE",
+  "input_contract": "single NCCT NIfTI only; no CTA path is read",
+  "ncct": "训练验证/val/plain/CT201707310619_plain_0000.nii.gz",
+  "synthetic_cta": "experiments/experiment02_paper_backbones/final_selection/single_case_cta.nii.gz",
+  "dissection_probability": 0.14223189651966095,
+  "cta_finite": true,
+  "cta_hu_min_max": [
+    -1024.0,
+    2376.113525390625
+  ],
+  "input_shape": [
+    512,
+    512,
+    761
+  ],
+  "output_shape": [
+    512,
+    512,
+    761
+  ],
+  "affine_equal": true,
+  "orientation_codes": [
+    "L",
+    "A",
+    "S"
+  ],
+  "generator_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G1_CTA_GAN/formal_run/checkpoints/best.pt",
+  "classifier_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT/checkpoints/G2_FlexiCT3D_seed0_best.pt",
+  "device": "cuda:0",
+  "classifier_preprocess": {
+    "source_shape_xyz": [
+      512,
+      512,
+      761
+    ],
+    "canonical_spacing_xyz_mm": [
+      0.732421875,
+      0.732421875,
+      0.5
+    ],
+    "resampled_shape_dhw": [
+      224,
+      160,
+      160
+    ],
+    "target_spacing_mm": 1.5,
+    "target_shape_dhw": [
+      224,
+      160,
+      160
+    ],
+    "normalization": "clip HU [-1000,1000], then per-volume z-score before center crop/pad",
+    "source_affine": [
+      [
+        -0.732421875,
+        -0.0,
+        0.0,
+        185.5
+      ],
+      [
+        -0.0,
+        0.732421875,
+        -0.0,
+        -356.767578125
+      ],
+      [
+        0.0,
+        0.0,
+        0.5,
+        -786.2999267578125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "canonical_affine": [
+      [
+        0.732421875,
+        0.0,
+        0.0,
+        -188.767578125
+      ],
+      [
+        0.0,
+        0.732421875,
+        0.0,
+        -356.767578125
+      ],
+      [
+        0.0,
+        0.0,
+        0.5,
+        -786.2999267578125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "orientation_codes": [
+      "R",
+      "A",
+      "S"
+    ]
+  }
+}

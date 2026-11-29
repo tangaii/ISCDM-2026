@@ -1,0 +1,119 @@
+{
+  "status": "COMPLETE",
+  "paper": "Universal CT Representations from Anatomy to Disease Phenotype through Stage-wise Pretraining (FlexiCT)",
+  "official_repository": "https://github.com/ricklisz/FlexiCT",
+  "official_commit": "fd74ac06a31813fe02805674e96f811e9b2a5c43",
+  "official_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT/weights/FlexiCT-3D.pth",
+  "checkpoint_size_bytes": 762211343,
+  "pretrained_weights_loaded": true,
+  "checkpoint_load": "official Flexi_CT_3D wrapper loaded teacher backbone with strict=True",
+  "fine_tuned_components": "all 16 FlexiCT-3D transformer blocks, patch embedding, normalization and binary MLP task head",
+  "input_modalities": [
+    "NCCT only"
+  ],
+  "preprocessing": {
+    "target_spacing_mm": 1.5,
+    "target_shape_dhw": [
+      224,
+      160,
+      160
+    ],
+    "clip_hu": [
+      -1000.0,
+      1000.0
+    ],
+    "normalization": "per-volume z-score after HU clipping",
+    "spatial_policy": "NIfTI reoriented to closest RAS, resampled to 1.5 mm isotropic, then centered crop/pad; 224 slices cover the 340 mm median cranio-caudal scan extent",
+    "runtime_patch_size": 16
+  },
+  "seed": 1,
+  "device": "cuda:0",
+  "device_name": "PPU-ZW810E",
+  "batch_size": 4,
+  "workers": 2,
+  "epochs_requested": 32,
+  "epochs_completed": 20,
+  "best_epoch": 20,
+  "best_val_auroc": 1.0,
+  "elapsed_wall_sec": 876.8405725955963,
+  "train_n": 160,
+  "val_n": 40,
+  "threshold_source": "Youden J threshold selected using in-sample train probabilities from the selected checkpoint; not OOF and not an independent calibration estimate",
+  "val_metrics_threshold_0_5": {
+    "threshold": 0.5,
+    "auroc": 1.0,
+    "accuracy": 0.975,
+    "sensitivity": 1.0,
+    "specificity": 0.95,
+    "f1": 0.975609756097561,
+    "confusion_matrix_tn_fp_fn_tp": [
+      19,
+      1,
+      0,
+      20
+    ]
+  },
+  "val_metrics_train_calibrated_threshold": {
+    "threshold": 0.8469578623771667,
+    "auroc": 1.0,
+    "accuracy": 0.95,
+    "sensitivity": 0.9,
+    "specificity": 1.0,
+    "f1": 0.9473684210526316,
+    "confusion_matrix_tn_fp_fn_tp": [
+      20,
+      0,
+      2,
+      18
+    ]
+  },
+  "train_metrics_threshold_0_5": {
+    "threshold": 0.5,
+    "auroc": 0.99515625,
+    "accuracy": 0.975,
+    "sensitivity": 0.9875,
+    "specificity": 0.9625,
+    "f1": 0.9753086419753086,
+    "confusion_matrix_tn_fp_fn_tp": [
+      77,
+      3,
+      1,
+      79
+    ]
+  },
+  "train_calibrated_threshold": 0.8469578623771667,
+  "val_probability_distribution": {
+    "min": 9.516251338936854e-06,
+    "p10": 0.00013332449234439994,
+    "median": 0.690751850605011,
+    "p90": 0.9999382734298706,
+    "max": 0.9999798536300659,
+    "positive_mean": 0.9655785083770752,
+    "negative_mean": 0.044891028138545154
+  },
+  "val_by_equipment_audit_n_ge_3": {
+    "[2] Philips": {
+      "n": 21,
+      "positive_rate": 0.7142857142857143,
+      "mean_probability": 0.7369198053742626,
+      "mean_spacing_z_mm": 0.49285714285714266,
+      "auroc": 1.0
+    },
+    "[3] SIEMENS": {
+      "n": 10,
+      "positive_rate": 0.2,
+      "mean_probability": 0.17930478185044194,
+      "mean_spacing_z_mm": 0.9800000000000001,
+      "auroc": 1.0
+    },
+    "[4] TOSHIBA": {
+      "n": 9,
+      "positive_rate": 0.3333333333333333,
+      "mean_probability": 0.3267807776609415,
+      "mean_spacing_z_mm": 0.6,
+      "auroc": 1.0
+    }
+  },
+  "validation_protocol": "40 CSV-selected val cases, train-only threshold calibration, no test split read",
+  "best_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT/checkpoints/G2_FlexiCT3D_seed1_best.pt"
+}

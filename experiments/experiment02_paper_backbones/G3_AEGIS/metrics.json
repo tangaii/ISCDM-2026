@@ -1,0 +1,73 @@
+{
+  "status": "COMPLETE",
+  "group_status": "COMPLETE_WITH_ADAPTATION",
+  "method_variant": "AEGIS-ADAPTED",
+  "paper": "AEGIS: Using Conditional Multi-View Diffusion Model to Achieve Angiographic Enhancement in Non-contrast CT",
+  "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "paper_url": "https://ieeexplore.ieee.org/document/11296873/",
+  "official_repository": "https://github.com/jiahaoxia-list/AEGIS",
+  "official_commit": "8fad3be2f4b4ca9983b614b0936d9d99f38ac25d",
+  "architecture": [
+    "official MHL multi-view contrast-map pathway",
+    "official CADE conditional diffusion model",
+    "official MMF 3-D multi-view fusion and refinement"
+  ],
+  "pretrained_weights_loaded": true,
+  "cade_checkpoint": "weights/CADE.ckpt",
+  "cade_checkpoint_size_bytes": 8601299457,
+  "cade_checkpoint_sha256": "560b7f65b4359a25426cc6b5e16cf178626d28fa597a1e78a59395955392079f",
+  "mmf_checkpoint": "weights/MMF_16_32_64_128.pth",
+  "mmf_checkpoint_loaded_strict": true,
+  "formal_training": "COMPLETE",
+  "requested_epochs": 20,
+  "completed_epochs": 12,
+  "best_epoch": 7,
+  "best_val_slice_loss": 0.053495240133876604,
+  "training_time_sec": 12668.5582447052,
+  "training_device": "cuda:0",
+  "training_physical_ppu": 0,
+  "training_batch_size": 4,
+  "trainable_module": "official CADE ControlNet only, Stable Diffusion UNet and CLIP frozen",
+  "checkpoint": "formal_run_hu_fixed/best.pt",
+  "formal_validation_40_cases": "COMPLETE",
+  "validation_device_logical": [
+    "cuda:0",
+    "cuda:0"
+  ],
+  "validation_physical_ppus": [
+    0,
+    1
+  ],
+  "validation_batch_sizes": [
+    32,
+    32
+  ],
+  "ddim_steps": 10,
+  "mmf_patch_depth": 128,
+  "mmf_stride_depth": 32,
+  "inference_wall_time_sec": 8648.955424785614,
+  "generation_metrics": {
+    "mae_hu": 78.66001524930341,
+    "psnr_db": 27.465659082261755,
+    "ssim_local_3d": 0.7959558130691395
+  },
+  "per_case_csv": "formal_run_hu_fixed/generation_metrics/per_case.csv",
+  "protocol": {
+    "voxel_space": "canonical RAS patient-space volume, no output resampling",
+    "input": "NCCT only for inference; paired CTA used only by the scoring loop",
+    "normalization": "HU clipped to [0,2048] after -1024 offset, matching the adapter training path",
+    "ssim": "common metrics local 3-D SSIM with 7x7x7 window",
+    "roi": "not reported because no verified aortic ROI masks are supplied for all cases"
+  },
+  "adaptation": [
+    "paired NIfTI train/val reader with canonical RAS and HU normalization",
+    "three-view z/y/x reconstruction around the official CADE sampler",
+    "official MMF applied with a depth sliding window because whole-volume allocation requested about 175.71 GiB",
+    "no verified aortic ROI masks were available, so ROI metrics are not reported"
+  ],
+  "paper_fidelity_boundary": "The official MHL, CADE, and MMF methods are retained. Project-local paired-NIfTI preprocessing, slice sampling, volume reconstruction, and MMF depth sliding are adaptations required by the available data and memory.",
+  "optional_classifier_combo": "NOT_RUN",
+  "training_resumed_process_time_sec": 5323.192116498947,
+  "training_wall_clock_span_sec_including_recovery_gap": 15267.682050228119,
+  "training_time_accounting_note": "completed epoch timings sum across the initial and resumed processes; wall-clock span includes the restart gap after the initial process interruption"
+}

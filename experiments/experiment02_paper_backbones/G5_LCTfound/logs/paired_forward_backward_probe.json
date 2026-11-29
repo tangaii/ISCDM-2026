@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "physical_ppu": 1,
+  "case_id": "CT201604050519",
+  "output_shape": [
+    1,
+    1,
+    128,
+    128
+  ],
+  "loss": 0.0008410303853452206,
+  "trainable_parameters": 570177,
+  "gradient_norm_sum": 0.008758525364100933,
+  "peak_memory_gb": 2.306355712
+}

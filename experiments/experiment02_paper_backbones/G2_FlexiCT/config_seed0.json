@@ -1,0 +1,23 @@
+{
+  "experiment": "G2_FlexiCT_NCCT_dissection",
+  "paper_model": "Flexi_CT_3D official 144M-parameter DINOv3 backbone",
+  "official_commit": "fd74ac06a31813fe02805674e96f811e9b2a5c43",
+  "official_checkpoint": "weights/FlexiCT-3D.pth",
+  "seed": 0,
+  "device": "cuda:0",
+  "physical_ppu": 1,
+  "cuda_visible_devices": "1",
+  "epochs": 60,
+  "batch_size": 4,
+  "workers": 2,
+  "patience": 12,
+  "target_spacing_mm": 1.5,
+  "target_shape_dhw": [224,160,160],
+  "runtime_patch_size": 16,
+  "input": "NCCT only, train/val selected_cases.csv split fields",
+  "normalization": "HU clip [-1000,1000], per-volume z-score",
+  "augmentation": ["random flips", "random 90-degree in-plane rotations", "intensity scale/shift", "Gaussian noise"],
+  "optimizer": "AdamW, backbone lr 8e-6, head lr 2e-4, weight_decay 0.05, cosine decay with five-epoch warm-up",
+  "amp": "bfloat16 autocast",
+  "checkpoint_policy": "best validation AUROC, resume checkpoint every 5 epochs only"
+}

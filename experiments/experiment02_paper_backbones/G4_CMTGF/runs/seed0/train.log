@@ -1,0 +1,467 @@
+[2026-11-28 17:07:25] PID=548978 device=cuda:1 PPU=PPU-ZW810E
+[2026-11-28 17:07:25] official CMTGF commit=569124b345abdc297b7bd4dc7887629a3725124c train=160 val=40
+[2026-11-28 17:07:25] official model configuration=unet_128/3D PatchGAN/ResNet-10, D/H/W=(128, 128, 128), batch=1, AMP=bfloat16 with BCE evaluated in fp32
+[2026-11-28 17:09:44] preprocessed 20/160 train cases
+[2026-11-28 17:11:56] preprocessed 40/160 train cases
+[2026-11-28 17:14:04] preprocessed 60/160 train cases
+[2026-11-28 17:16:06] preprocessed 80/160 train cases
+[2026-11-28 17:18:05] preprocessed 100/160 train cases
+[2026-11-28 17:20:08] preprocessed 120/160 train cases
+[2026-11-28 17:21:56] preprocessed 140/160 train cases
+[2026-11-28 17:23:50] preprocessed 160/160 train cases
+[2026-11-28 17:23:50] preprocessing 160 train cases took 985.2s
+[2026-11-28 17:25:52] preprocessed 20/40 val cases
+[2026-11-28 17:27:46] preprocessed 40/40 val cases
+[2026-11-28 17:27:46] preprocessing 40 val cases took 236.0s
+[2026-11-28 17:27:49] loaded official networks3d.define_G(unet_128), define_D(basic), define_C(resnet_10); no pretrained CMTGF weights were provided
+[2026-11-28 17:35:59] PID=594236 device=cuda:0 PPU=PPU-ZW810E
+[2026-11-28 17:35:59] official CMTGF commit=569124b345abdc297b7bd4dc7887629a3725124c train=160 val=40
+[2026-11-28 17:35:59] official model configuration=unet_128/3D PatchGAN/ResNet-10, D/H/W=(128, 128, 128), batch=2, AMP=bfloat16 with BCE evaluated in fp32
+[2026-11-28 17:38:20] preprocessed 20/160 train cases
+[2026-11-28 17:40:35] preprocessed 40/160 train cases
+[2026-11-28 17:44:11] PID=606125 device=cuda:1 PPU=PPU-ZW810E
+[2026-11-28 17:44:11] official CMTGF commit=569124b345abdc297b7bd4dc7887629a3725124c train=160 val=40
+[2026-11-28 17:44:11] official model configuration=unet_128/3D PatchGAN/ResNet-10, D/H/W=(128, 128, 128), batch=1, AMP=bfloat16 with BCE evaluated in fp32
+[2026-11-28 17:44:11] preprocessed 20/160 train cases
+[2026-11-28 17:44:11] preprocessed 40/160 train cases
+[2026-11-28 17:45:53] preprocessed 60/160 train cases
+[2026-11-28 17:47:56] preprocessed 80/160 train cases
+[2026-11-28 17:49:53] preprocessed 100/160 train cases
+[2026-11-28 17:51:55] preprocessed 120/160 train cases
+[2026-11-28 17:53:51] preprocessed 140/160 train cases
+[2026-11-28 17:55:54] preprocessed 160/160 train cases
+[2026-11-28 17:55:54] preprocessing 160 train cases from cache took 702.8s
+[2026-11-28 17:58:03] preprocessed 20/40 val cases
+[2026-11-28 17:59:58] preprocessed 40/40 val cases
+[2026-11-28 17:59:58] preprocessing 40 val cases from cache took 244.7s
+[2026-11-28 18:00:01] loaded official networks3d.define_G(unet_128), define_D(basic), define_C(resnet_10); no pretrained CMTGF weights were provided
+[2026-11-28 18:00:02] epoch 1/40 first training batch started on cuda:1
+[2026-11-28 18:00:11] epoch 1/40 batch 20/160 loss_G_L1=26.9762 loss_C=0.7748
+[2026-11-28 18:00:20] epoch 1/40 batch 40/160 loss_G_L1=10.6913 loss_C=0.2994
+[2026-11-28 18:00:27] epoch 1/40 batch 60/160 loss_G_L1=10.9150 loss_C=1.1243
+[2026-11-28 18:00:35] epoch 1/40 batch 80/160 loss_G_L1=9.2246 loss_C=0.1574
+[2026-11-28 18:00:42] epoch 1/40 batch 100/160 loss_G_L1=8.9561 loss_C=1.3004
+[2026-11-28 18:00:50] epoch 1/40 batch 120/160 loss_G_L1=8.6127 loss_C=0.2726
+[2026-11-28 18:00:58] epoch 1/40 batch 140/160 loss_G_L1=10.5536 loss_C=0.2383
+[2026-11-28 18:01:06] epoch 1/40 batch 160/160 loss_G_L1=9.7872 loss_C=0.3218
+[2026-11-28 18:04:40] PID=637161 device=cuda:1 PPU=PPU-ZW810E
+[2026-11-28 18:04:40] official CMTGF commit=569124b345abdc297b7bd4dc7887629a3725124c train=160 val=40
+[2026-11-28 18:04:40] official model configuration=unet_128/3D PatchGAN/ResNet-10, D/H/W=(128, 128, 128), batch=1, AMP=bfloat16 with BCE evaluated in fp32
+[2026-11-28 18:04:40] preprocessed 20/160 train cases
+[2026-11-28 18:04:41] preprocessed 40/160 train cases
+[2026-11-28 18:04:41] preprocessed 60/160 train cases
+[2026-11-28 18:04:41] preprocessed 80/160 train cases
+[2026-11-28 18:04:41] preprocessed 100/160 train cases
+[2026-11-28 18:04:41] preprocessed 120/160 train cases
+[2026-11-28 18:04:41] preprocessed 140/160 train cases
+[2026-11-28 18:04:42] preprocessed 160/160 train cases
+[2026-11-28 18:04:42] preprocessing 160 train cases from cache took 1.3s
+[2026-11-28 18:04:42] preprocessed 20/40 val cases
+[2026-11-28 18:04:42] preprocessed 40/40 val cases
+[2026-11-28 18:04:42] preprocessing 40 val cases from cache took 0.3s
+[2026-11-28 18:04:44] loaded official networks3d.define_G(unet_128), define_D(basic), define_C(resnet_10); no pretrained CMTGF weights were provided
+[2026-11-28 18:04:45] epoch 1/40 first training batch started on cuda:1
+[2026-11-28 18:04:55] epoch 1/40 batch 20/160 loss_G_L1=26.7253 loss_C=0.8085
+[2026-11-28 18:05:03] epoch 1/40 batch 40/160 loss_G_L1=10.8237 loss_C=0.3191
+[2026-11-28 18:05:11] epoch 1/40 batch 60/160 loss_G_L1=10.9835 loss_C=1.0787
+[2026-11-28 18:05:18] epoch 1/40 batch 80/160 loss_G_L1=9.2643 loss_C=0.1579
+[2026-11-28 18:05:26] epoch 1/40 batch 100/160 loss_G_L1=8.9692 loss_C=1.2652
+[2026-11-28 18:05:33] epoch 1/40 batch 120/160 loss_G_L1=8.6951 loss_C=0.2662
+[2026-11-28 18:05:41] epoch 1/40 batch 140/160 loss_G_L1=10.5141 loss_C=0.2717
+[2026-11-28 18:05:49] epoch 1/40 batch 160/160 loss_G_L1=9.3154 loss_C=0.3332
+[2026-11-28 18:05:56] {"epoch": 1, "train_auroc": 0.5375, "val_auroc": 0.4975, "val_bce": 0.8438128332482016, "epoch_sec": 70.94398379325867, "D": 1.5671005166135727, "G_GAN": 1.6313991465605795, "G_L1_CTA": 18.93483557999134, "G_CE": 0.42711652321740984, "C": 0.7458781957626343}
+[2026-11-28 18:05:57] new best checkpoint epoch=1 val_AUROC=0.4975
+[2026-11-28 18:05:59] epoch 2/40 first training batch started on cuda:1
+[2026-11-28 18:06:07] epoch 2/40 batch 20/160 loss_G_L1=10.8509 loss_C=1.3463
+[2026-11-28 18:06:15] epoch 2/40 batch 40/160 loss_G_L1=10.4026 loss_C=0.2736
+[2026-11-28 18:06:22] epoch 2/40 batch 60/160 loss_G_L1=13.3299 loss_C=0.5698
+[2026-11-28 18:06:30] epoch 2/40 batch 80/160 loss_G_L1=10.0118 loss_C=0.7830
+[2026-11-28 18:06:38] epoch 2/40 batch 100/160 loss_G_L1=10.4855 loss_C=0.3288
+[2026-11-28 18:06:45] epoch 2/40 batch 120/160 loss_G_L1=8.5303 loss_C=0.7104
+[2026-11-28 18:06:53] epoch 2/40 batch 140/160 loss_G_L1=8.3333 loss_C=0.5513
+[2026-11-28 18:07:01] epoch 2/40 batch 160/160 loss_G_L1=7.3262 loss_C=0.8014
+[2026-11-28 18:07:09] {"epoch": 2, "train_auroc": 0.686484375, "val_auroc": 0.76, "val_bce": 0.6682562301595212, "epoch_sec": 69.60677409172058, "D": 0.6460764001123607, "G_GAN": 1.5835705225355923, "G_L1_CTA": 9.58598073720932, "G_CE": 0.5270744634792208, "C": 0.7432298481464386}
+[2026-11-28 18:07:10] new best checkpoint epoch=2 val_AUROC=0.7600
+[2026-11-28 18:07:14] epoch 3/40 first training batch started on cuda:1
+[2026-11-28 18:07:21] epoch 3/40 batch 20/160 loss_G_L1=9.9154 loss_C=0.3427
+[2026-11-28 18:07:29] epoch 3/40 batch 40/160 loss_G_L1=8.1738 loss_C=0.7368
+[2026-11-28 18:07:37] epoch 3/40 batch 60/160 loss_G_L1=11.5583 loss_C=0.5969
+[2026-11-28 18:07:45] epoch 3/40 batch 80/160 loss_G_L1=9.3702 loss_C=0.3709
+[2026-11-28 18:07:52] epoch 3/40 batch 100/160 loss_G_L1=7.4340 loss_C=0.9863
+[2026-11-28 18:08:00] epoch 3/40 batch 120/160 loss_G_L1=9.6538 loss_C=0.8960
+[2026-11-28 18:08:07] epoch 3/40 batch 140/160 loss_G_L1=10.2538 loss_C=0.4726
+[2026-11-28 18:08:15] epoch 3/40 batch 160/160 loss_G_L1=8.6016 loss_C=0.6738
+[2026-11-28 18:08:23] {"epoch": 3, "train_auroc": 0.688203125, "val_auroc": 0.7625000000000001, "val_bce": 0.64108021713143, "epoch_sec": 69.26806354522705, "D": 0.5209644891787321, "G_GAN": 2.2307733353227377, "G_L1_CTA": 9.2814601957798, "G_CE": 0.5861032282933593, "C": 0.7162373699247837}
+[2026-11-28 18:08:24] new best checkpoint epoch=3 val_AUROC=0.7625
+[2026-11-28 18:08:28] epoch 4/40 first training batch started on cuda:1
+[2026-11-28 18:08:35] epoch 4/40 batch 20/160 loss_G_L1=13.1696 loss_C=0.3648
+[2026-11-28 18:08:43] epoch 4/40 batch 40/160 loss_G_L1=8.7550 loss_C=0.6567
+[2026-11-28 18:08:51] epoch 4/40 batch 60/160 loss_G_L1=7.9615 loss_C=0.3875
+[2026-11-28 18:08:58] epoch 4/40 batch 80/160 loss_G_L1=9.6387 loss_C=0.6335
+[2026-11-28 18:09:06] epoch 4/40 batch 100/160 loss_G_L1=9.4896 loss_C=0.6441
+[2026-11-28 18:09:13] epoch 4/40 batch 120/160 loss_G_L1=8.2623 loss_C=1.0436
+[2026-11-28 18:09:21] epoch 4/40 batch 140/160 loss_G_L1=8.3013 loss_C=0.4978
+[2026-11-28 18:09:28] epoch 4/40 batch 160/160 loss_G_L1=8.2273 loss_C=0.8746
+[2026-11-28 18:09:36] {"epoch": 4, "train_auroc": 0.760546875, "val_auroc": 0.855, "val_bce": 0.6108123677556384, "epoch_sec": 68.40847969055176, "D": 0.4319822535733692, "G_GAN": 2.5496869881404565, "G_L1_CTA": 8.793392580747604, "G_CE": 0.5661617103964091, "C": 0.7003599376417696}
+[2026-11-28 18:09:38] new best checkpoint epoch=4 val_AUROC=0.8550
+[2026-11-28 18:09:42] epoch 5/40 first training batch started on cuda:1
+[2026-11-28 18:09:49] epoch 5/40 batch 20/160 loss_G_L1=9.3796 loss_C=0.4629
+[2026-11-28 18:09:57] epoch 5/40 batch 40/160 loss_G_L1=9.4023 loss_C=1.2070
+[2026-11-28 18:10:04] epoch 5/40 batch 60/160 loss_G_L1=14.0370 loss_C=0.3305
+[2026-11-28 18:10:12] epoch 5/40 batch 80/160 loss_G_L1=7.6445 loss_C=0.5949
+[2026-11-28 18:10:20] epoch 5/40 batch 100/160 loss_G_L1=6.8540 loss_C=0.4284
+[2026-11-28 18:10:27] epoch 5/40 batch 120/160 loss_G_L1=8.6580 loss_C=0.3853
+[2026-11-28 18:10:35] epoch 5/40 batch 140/160 loss_G_L1=8.3158 loss_C=0.6140
+[2026-11-28 18:10:43] epoch 5/40 batch 160/160 loss_G_L1=7.2763 loss_C=0.5460
+[2026-11-28 18:10:50] {"epoch": 5, "train_auroc": 0.7649999999999999, "val_auroc": 0.8200000000000001, "val_bce": 0.5788146357607584, "epoch_sec": 68.61121487617493, "D": 0.5113483530236408, "G_GAN": 2.1901810310781, "G_L1_CTA": 8.934233358502388, "G_CE": 0.5629961080849171, "C": 0.6935832593590021}
+[2026-11-28 18:10:54] epoch 6/40 first training batch started on cuda:1
+[2026-11-28 18:11:02] epoch 6/40 batch 20/160 loss_G_L1=8.7573 loss_C=0.6317
+[2026-11-28 18:11:10] epoch 6/40 batch 40/160 loss_G_L1=7.2103 loss_C=0.3932
+[2026-11-28 18:11:17] epoch 6/40 batch 60/160 loss_G_L1=8.0215 loss_C=0.8758
+[2026-11-28 18:11:25] epoch 6/40 batch 80/160 loss_G_L1=8.1073 loss_C=0.2884
+[2026-11-28 18:11:32] epoch 6/40 batch 100/160 loss_G_L1=22.2471 loss_C=0.5476
+[2026-11-28 18:11:40] epoch 6/40 batch 120/160 loss_G_L1=10.6696 loss_C=1.2359
+[2026-11-28 18:11:47] epoch 6/40 batch 140/160 loss_G_L1=15.0532 loss_C=0.6490
+[2026-11-28 18:11:55] epoch 6/40 batch 160/160 loss_G_L1=8.5943 loss_C=0.7365
+[2026-11-28 18:12:03] {"epoch": 6, "train_auroc": 0.71265625, "val_auroc": 0.725, "val_bce": 0.627016524970572, "epoch_sec": 69.31086921691895, "D": 0.4845331080025062, "G_GAN": 2.1999827421968803, "G_L1_CTA": 8.935033118724823, "G_CE": 0.5483417975716293, "C": 0.6829029081389308}
+[2026-11-28 18:12:07] epoch 7/40 first training batch started on cuda:1
+[2026-11-28 18:12:14] epoch 7/40 batch 20/160 loss_G_L1=8.5427 loss_C=0.4428
+[2026-11-28 18:12:22] epoch 7/40 batch 40/160 loss_G_L1=7.3850 loss_C=0.4401
+[2026-11-28 18:12:29] epoch 7/40 batch 60/160 loss_G_L1=10.1715 loss_C=0.7369
+[2026-11-28 18:12:38] epoch 7/40 batch 80/160 loss_G_L1=8.3512 loss_C=0.8045
+[2026-11-28 18:12:45] epoch 7/40 batch 100/160 loss_G_L1=7.2911 loss_C=1.1099
+[2026-11-28 18:12:53] epoch 7/40 batch 120/160 loss_G_L1=9.9637 loss_C=1.1369
+[2026-11-28 18:13:01] epoch 7/40 batch 140/160 loss_G_L1=6.9864 loss_C=0.3637
+[2026-11-28 18:13:08] epoch 7/40 batch 160/160 loss_G_L1=8.1325 loss_C=0.6421
+[2026-11-28 18:13:16] {"epoch": 7, "train_auroc": 0.68140625, "val_auroc": 0.78, "val_bce": 0.7867849116769726, "epoch_sec": 69.2299280166626, "D": 0.4955585534451529, "G_GAN": 2.047212737053633, "G_L1_CTA": 8.93856040239334, "G_CE": 0.5466517764143646, "C": 0.6883811906911432}
+[2026-11-28 18:13:19] epoch 8/40 first training batch started on cuda:1
+[2026-11-28 18:13:27] epoch 8/40 batch 20/160 loss_G_L1=7.3884 loss_C=1.0215
+[2026-11-28 18:13:34] epoch 8/40 batch 40/160 loss_G_L1=12.1688 loss_C=0.2662
+[2026-11-28 18:13:42] epoch 8/40 batch 60/160 loss_G_L1=7.2212 loss_C=0.4349
+[2026-11-28 18:13:51] epoch 8/40 batch 80/160 loss_G_L1=7.1999 loss_C=0.7718
+[2026-11-28 18:13:58] epoch 8/40 batch 100/160 loss_G_L1=8.1190 loss_C=0.8595
+[2026-11-28 18:14:06] epoch 8/40 batch 120/160 loss_G_L1=9.3382 loss_C=0.7500
+[2026-11-28 18:14:13] epoch 8/40 batch 140/160 loss_G_L1=13.0849 loss_C=1.3061
+[2026-11-28 18:14:21] epoch 8/40 batch 160/160 loss_G_L1=11.3775 loss_C=0.7241
+[2026-11-28 18:14:29] {"epoch": 8, "train_auroc": 0.786171875, "val_auroc": 0.855, "val_bce": 0.539804496579024, "epoch_sec": 69.33732032775879, "D": 0.514887890452519, "G_GAN": 1.8725906252861022, "G_L1_CTA": 8.917465776205063, "G_CE": 0.527665857039392, "C": 0.6609988357871771}
+[2026-11-28 18:14:32] epoch 9/40 first training batch started on cuda:1
+[2026-11-28 18:14:40] epoch 9/40 batch 20/160 loss_G_L1=9.0706 loss_C=0.4837
+[2026-11-28 18:14:47] epoch 9/40 batch 40/160 loss_G_L1=10.2557 loss_C=1.0215
+[2026-11-28 18:14:55] epoch 9/40 batch 60/160 loss_G_L1=9.5009 loss_C=0.8053
+[2026-11-28 18:15:03] epoch 9/40 batch 80/160 loss_G_L1=9.6505 loss_C=0.3479
+[2026-11-28 18:15:10] epoch 9/40 batch 100/160 loss_G_L1=7.9524 loss_C=0.5323
+[2026-11-28 18:15:18] epoch 9/40 batch 120/160 loss_G_L1=12.2392 loss_C=0.7049
+[2026-11-28 18:15:26] epoch 9/40 batch 140/160 loss_G_L1=12.8764 loss_C=0.4591
+[2026-11-28 18:15:33] epoch 9/40 batch 160/160 loss_G_L1=7.4915 loss_C=0.1206
+[2026-11-28 18:15:41] {"epoch": 9, "train_auroc": 0.69109375, "val_auroc": 0.6625, "val_bce": 0.8213799297028818, "epoch_sec": 68.85278558731079, "D": 0.48796781776472925, "G_GAN": 1.871059695072472, "G_L1_CTA": 8.975212264060975, "G_CE": 0.48910154071636497, "C": 0.6359239466488361}
+[2026-11-28 18:15:44] epoch 10/40 first training batch started on cuda:1
+[2026-11-28 18:15:52] epoch 10/40 batch 20/160 loss_G_L1=9.7335 loss_C=0.8071
+[2026-11-28 18:15:59] epoch 10/40 batch 40/160 loss_G_L1=7.8258 loss_C=0.2612
+[2026-11-28 18:16:08] epoch 10/40 batch 60/160 loss_G_L1=9.6644 loss_C=1.2680
+[2026-11-28 18:16:15] epoch 10/40 batch 80/160 loss_G_L1=10.4337 loss_C=0.8160
+[2026-11-28 18:16:23] epoch 10/40 batch 100/160 loss_G_L1=10.8751 loss_C=0.6010
+[2026-11-28 18:16:30] epoch 10/40 batch 120/160 loss_G_L1=9.5859 loss_C=1.5817
+[2026-11-28 18:16:38] epoch 10/40 batch 140/160 loss_G_L1=8.6516 loss_C=1.1852
+[2026-11-28 18:16:46] epoch 10/40 batch 160/160 loss_G_L1=6.6355 loss_C=0.8582
+[2026-11-28 18:16:55] {"epoch": 10, "train_auroc": 0.75421875, "val_auroc": 0.76, "val_bce": 0.8217536410360371, "epoch_sec": 70.26605176925659, "D": 0.4970592187019065, "G_GAN": 1.7782980520743876, "G_L1_CTA": 8.951849356293678, "G_CE": 0.48537366311065855, "C": 0.657181115122512}
+[2026-11-28 18:16:58] epoch 11/40 first training batch started on cuda:1
+[2026-11-28 18:17:06] epoch 11/40 batch 20/160 loss_G_L1=10.4046 loss_C=0.2603
+[2026-11-28 18:17:13] epoch 11/40 batch 40/160 loss_G_L1=6.7644 loss_C=0.7972
+[2026-11-28 18:17:21] epoch 11/40 batch 60/160 loss_G_L1=7.4837 loss_C=0.5827
+[2026-11-28 18:17:28] epoch 11/40 batch 80/160 loss_G_L1=12.7382 loss_C=0.1937
+[2026-11-28 18:17:36] epoch 11/40 batch 100/160 loss_G_L1=10.6606 loss_C=0.3548
+[2026-11-28 18:17:44] epoch 11/40 batch 120/160 loss_G_L1=10.2951 loss_C=0.7978
+[2026-11-28 18:17:52] epoch 11/40 batch 140/160 loss_G_L1=6.4438 loss_C=0.2722
+[2026-11-28 18:17:59] epoch 11/40 batch 160/160 loss_G_L1=8.7618 loss_C=0.1691
+[2026-11-28 18:18:07] {"epoch": 11, "train_auroc": 0.7535156249999999, "val_auroc": 0.7225, "val_bce": 0.6334289707456706, "epoch_sec": 68.66269636154175, "D": 0.3908386022958439, "G_GAN": 2.6380858567543326, "G_L1_CTA": 9.035431078076362, "G_CE": 0.49475470669567584, "C": 0.6295404984615743}
+[2026-11-28 18:18:10] epoch 12/40 first training batch started on cuda:1
+[2026-11-28 18:18:18] epoch 12/40 batch 20/160 loss_G_L1=10.0333 loss_C=0.4203
+[2026-11-28 18:18:26] epoch 12/40 batch 40/160 loss_G_L1=11.2886 loss_C=0.8021
+[2026-11-28 18:18:34] epoch 12/40 batch 60/160 loss_G_L1=7.2880 loss_C=0.5367
+[2026-11-28 18:18:41] epoch 12/40 batch 80/160 loss_G_L1=6.9261 loss_C=0.3394
+[2026-11-28 18:18:49] epoch 12/40 batch 100/160 loss_G_L1=10.3791 loss_C=0.6108
+[2026-11-28 18:18:56] epoch 12/40 batch 120/160 loss_G_L1=9.7650 loss_C=0.9692
+[2026-11-28 18:19:04] epoch 12/40 batch 140/160 loss_G_L1=7.4932 loss_C=1.0184
+[2026-11-28 18:19:12] epoch 12/40 batch 160/160 loss_G_L1=8.2108 loss_C=0.8448
+[2026-11-28 18:19:20] {"epoch": 12, "train_auroc": 0.77828125, "val_auroc": 0.7775, "val_bce": 0.5916512747161708, "epoch_sec": 69.46140623092651, "D": 0.4724506840342656, "G_GAN": 2.0268464209511876, "G_L1_CTA": 8.930569550395012, "G_CE": 0.44902987950481477, "C": 0.6142492044717074}
+[2026-11-28 18:19:23] epoch 13/40 first training batch started on cuda:1
+[2026-11-28 18:19:31] epoch 13/40 batch 20/160 loss_G_L1=7.9292 loss_C=0.5507
+[2026-11-28 18:19:38] epoch 13/40 batch 40/160 loss_G_L1=11.5525 loss_C=0.2662
+[2026-11-28 18:19:46] epoch 13/40 batch 60/160 loss_G_L1=13.0752 loss_C=0.3727
+[2026-11-28 18:19:53] epoch 13/40 batch 80/160 loss_G_L1=9.0557 loss_C=0.0930
+[2026-11-28 18:20:01] epoch 13/40 batch 100/160 loss_G_L1=8.1587 loss_C=1.0153
+[2026-11-28 18:20:08] epoch 13/40 batch 120/160 loss_G_L1=13.3342 loss_C=0.4550
+[2026-11-28 18:20:16] epoch 13/40 batch 140/160 loss_G_L1=7.0263 loss_C=0.6107
+[2026-11-28 18:20:24] epoch 13/40 batch 160/160 loss_G_L1=9.2630 loss_C=0.6854
+[2026-11-28 18:20:31] {"epoch": 13, "train_auroc": 0.63046875, "val_auroc": 0.62, "val_bce": 0.6741848725948729, "epoch_sec": 68.27853035926819, "D": 0.46172370442654936, "G_GAN": 2.0000969257438554, "G_L1_CTA": 9.054681819677352, "G_CE": 0.4329119846690446, "C": 0.5904862405266613}
+[2026-11-28 18:20:35] epoch 14/40 first training batch started on cuda:1
+[2026-11-28 18:20:42] epoch 14/40 batch 20/160 loss_G_L1=6.9843 loss_C=0.7114
+[2026-11-28 18:20:50] epoch 14/40 batch 40/160 loss_G_L1=10.2509 loss_C=1.3724
+[2026-11-28 18:20:57] epoch 14/40 batch 60/160 loss_G_L1=12.2806 loss_C=0.9900
+[2026-11-28 18:21:05] epoch 14/40 batch 80/160 loss_G_L1=10.2567 loss_C=0.4828
+[2026-11-28 18:21:13] epoch 14/40 batch 100/160 loss_G_L1=8.6200 loss_C=0.3399
+[2026-11-28 18:21:20] epoch 14/40 batch 120/160 loss_G_L1=9.8514 loss_C=1.6823
+[2026-11-28 18:21:28] epoch 14/40 batch 140/160 loss_G_L1=8.8701 loss_C=0.5068
+[2026-11-28 18:21:35] epoch 14/40 batch 160/160 loss_G_L1=8.3829 loss_C=0.9499
+[2026-11-28 18:21:43] {"epoch": 14, "train_auroc": 0.8074218750000001, "val_auroc": 0.8325, "val_bce": 0.5665097267386534, "epoch_sec": 68.0548951625824, "D": 0.4452118191635236, "G_GAN": 2.193940727878362, "G_L1_CTA": 8.946789455413818, "G_CE": 0.42858288367278874, "C": 0.6165882314555347}
+[2026-11-28 18:21:46] epoch 15/40 first training batch started on cuda:1
+[2026-11-28 18:21:54] epoch 15/40 batch 20/160 loss_G_L1=7.4252 loss_C=0.6544
+[2026-11-28 18:22:01] epoch 15/40 batch 40/160 loss_G_L1=8.9953 loss_C=0.6103
+[2026-11-28 18:22:09] epoch 15/40 batch 60/160 loss_G_L1=10.0885 loss_C=0.2124
+[2026-11-28 18:22:16] epoch 15/40 batch 80/160 loss_G_L1=6.5978 loss_C=0.4873
+[2026-11-28 18:22:24] epoch 15/40 batch 100/160 loss_G_L1=7.6356 loss_C=0.5175
+[2026-11-28 18:22:32] epoch 15/40 batch 120/160 loss_G_L1=7.7177 loss_C=0.1255
+[2026-11-28 18:22:39] epoch 15/40 batch 140/160 loss_G_L1=9.6317 loss_C=0.4660
+[2026-11-28 18:22:47] epoch 15/40 batch 160/160 loss_G_L1=7.9922 loss_C=0.5268
+[2026-11-28 18:22:54] {"epoch": 15, "train_auroc": 0.848359375, "val_auroc": 0.855, "val_bce": 0.5692422137668244, "epoch_sec": 68.17228579521179, "D": 0.4574969417997636, "G_GAN": 2.227962255803868, "G_L1_CTA": 9.038596457242965, "G_CE": 0.3853953649755567, "C": 0.5625535050407052}
+[2026-11-28 18:22:58] epoch 16/40 first training batch started on cuda:1
+[2026-11-28 18:23:05] epoch 16/40 batch 20/160 loss_G_L1=8.0397 loss_C=1.2526
+[2026-11-28 18:23:13] epoch 16/40 batch 40/160 loss_G_L1=9.9973 loss_C=0.4845
+[2026-11-28 18:23:20] epoch 16/40 batch 60/160 loss_G_L1=10.7755 loss_C=0.8655
+[2026-11-28 18:23:28] epoch 16/40 batch 80/160 loss_G_L1=7.2041 loss_C=0.4414
+[2026-11-28 18:23:36] epoch 16/40 batch 100/160 loss_G_L1=6.4118 loss_C=1.5141
+[2026-11-28 18:23:43] epoch 16/40 batch 120/160 loss_G_L1=10.6840 loss_C=0.4015
+[2026-11-28 18:23:51] epoch 16/40 batch 140/160 loss_G_L1=8.0161 loss_C=0.0923
+[2026-11-28 18:23:58] epoch 16/40 batch 160/160 loss_G_L1=10.1636 loss_C=0.7918
+[2026-11-28 18:24:06] {"epoch": 16, "train_auroc": 0.7449218750000001, "val_auroc": 0.54125, "val_bce": 0.6868208127466311, "epoch_sec": 68.13143301010132, "D": 0.4624831999768503, "G_GAN": 1.8478065681643785, "G_L1_CTA": 9.08775717318058, "G_CE": 0.3596061532618478, "C": 0.535099089378491}
+[2026-11-28 18:24:09] epoch 17/40 first training batch started on cuda:1
+[2026-11-28 18:24:17] epoch 17/40 batch 20/160 loss_G_L1=7.4110 loss_C=0.2036
+[2026-11-28 18:24:25] epoch 17/40 batch 40/160 loss_G_L1=7.7004 loss_C=0.4383
+[2026-11-28 18:24:32] epoch 17/40 batch 60/160 loss_G_L1=9.4663 loss_C=0.1896
+[2026-11-28 18:24:40] epoch 17/40 batch 80/160 loss_G_L1=7.6768 loss_C=0.2434
+[2026-11-28 18:24:47] epoch 17/40 batch 100/160 loss_G_L1=8.7593 loss_C=0.6731
+[2026-11-28 18:24:55] epoch 17/40 batch 120/160 loss_G_L1=9.1299 loss_C=0.9943
+[2026-11-28 18:25:02] epoch 17/40 batch 140/160 loss_G_L1=5.7038 loss_C=0.8552
+[2026-11-28 18:25:10] epoch 17/40 batch 160/160 loss_G_L1=9.4914 loss_C=0.3776
+[2026-11-28 18:25:18] {"epoch": 17, "train_auroc": 0.83359375, "val_auroc": 0.7925, "val_bce": 0.6150558462621334, "epoch_sec": 68.08727955818176, "D": 0.47387185995467007, "G_GAN": 2.06355178183876, "G_L1_CTA": 9.087089556455613, "G_CE": 0.3430376069853082, "C": 0.5300165575230494}
+[2026-11-28 18:25:21] epoch 18/40 first training batch started on cuda:1
+[2026-11-28 18:25:28] epoch 18/40 batch 20/160 loss_G_L1=11.0007 loss_C=0.1591
+[2026-11-28 18:25:36] epoch 18/40 batch 40/160 loss_G_L1=8.7823 loss_C=0.7701
+[2026-11-28 18:25:44] epoch 18/40 batch 60/160 loss_G_L1=9.3726 loss_C=0.4444
+[2026-11-28 18:25:51] epoch 18/40 batch 80/160 loss_G_L1=10.5374 loss_C=1.2042
+[2026-11-28 18:25:59] epoch 18/40 batch 100/160 loss_G_L1=6.9673 loss_C=0.0969
+[2026-11-28 18:26:06] epoch 18/40 batch 120/160 loss_G_L1=7.3432 loss_C=0.1376
+[2026-11-28 18:26:14] epoch 18/40 batch 140/160 loss_G_L1=9.7964 loss_C=0.7234
+[2026-11-28 18:26:21] epoch 18/40 batch 160/160 loss_G_L1=12.9067 loss_C=0.1302
+[2026-11-28 18:26:29] {"epoch": 18, "train_auroc": 0.8358593750000001, "val_auroc": 0.7625, "val_bce": 0.7630165625438543, "epoch_sec": 68.06030488014221, "D": 0.4520106919459067, "G_GAN": 1.9946023090742528, "G_L1_CTA": 9.05856027007103, "G_CE": 0.2931212290422991, "C": 0.4968413566006348}
+[2026-11-28 18:26:33] epoch 19/40 first training batch started on cuda:1
+[2026-11-28 18:26:40] epoch 19/40 batch 20/160 loss_G_L1=7.8642 loss_C=0.5310
+[2026-11-28 18:26:48] epoch 19/40 batch 40/160 loss_G_L1=8.8085 loss_C=0.4837
+[2026-11-28 18:26:55] epoch 19/40 batch 60/160 loss_G_L1=9.6018 loss_C=0.4015
+[2026-11-28 18:27:03] epoch 19/40 batch 80/160 loss_G_L1=7.3856 loss_C=0.2262
+[2026-11-28 18:27:10] epoch 19/40 batch 100/160 loss_G_L1=8.4120 loss_C=0.0995
+[2026-11-28 18:27:18] epoch 19/40 batch 120/160 loss_G_L1=8.1159 loss_C=0.1437
+[2026-11-28 18:27:25] epoch 19/40 batch 140/160 loss_G_L1=8.4887 loss_C=0.2207
+[2026-11-28 18:27:33] epoch 19/40 batch 160/160 loss_G_L1=10.0609 loss_C=0.1602
+[2026-11-28 18:27:41] {"epoch": 19, "train_auroc": 0.8671093750000001, "val_auroc": 0.77, "val_bce": 0.606185525010325, "epoch_sec": 68.07872247695923, "D": 0.4777249011909589, "G_GAN": 1.9798915509134531, "G_L1_CTA": 9.007647088170051, "G_CE": 0.265117924218066, "C": 0.5025981139624491}
+[2026-11-28 18:27:44] epoch 20/40 first training batch started on cuda:1
+[2026-11-28 18:27:52] epoch 20/40 batch 20/160 loss_G_L1=13.8116 loss_C=0.0777
+[2026-11-28 18:27:59] epoch 20/40 batch 40/160 loss_G_L1=10.7161 loss_C=0.5386
+[2026-11-28 18:28:07] epoch 20/40 batch 60/160 loss_G_L1=7.7685 loss_C=0.1356
+[2026-11-28 18:28:14] epoch 20/40 batch 80/160 loss_G_L1=8.1567 loss_C=0.1108
+[2026-11-28 18:28:22] epoch 20/40 batch 100/160 loss_G_L1=10.0952 loss_C=0.0831
+[2026-11-28 18:28:29] epoch 20/40 batch 120/160 loss_G_L1=7.5362 loss_C=0.2116
+[2026-11-28 18:28:37] epoch 20/40 batch 140/160 loss_G_L1=10.3466 loss_C=0.2874
+[2026-11-28 18:28:44] epoch 20/40 batch 160/160 loss_G_L1=7.0372 loss_C=0.3935
+[2026-11-28 18:28:52] {"epoch": 20, "train_auroc": 0.8682812499999999, "val_auroc": 0.7575, "val_bce": 0.6844641048947286, "epoch_sec": 68.09085083007812, "D": 0.49739533711690453, "G_GAN": 1.9698369068093597, "G_L1_CTA": 9.123278892040252, "G_CE": 0.2697806930518709, "C": 0.48799918168224393}
+[2026-11-28 18:28:56] epoch 21/40 first training batch started on cuda:1
+[2026-11-28 18:29:03] epoch 21/40 batch 20/160 loss_G_L1=11.6356 loss_C=0.4342
+[2026-11-28 18:29:11] epoch 21/40 batch 40/160 loss_G_L1=11.1555 loss_C=0.2326
+[2026-11-28 18:29:18] epoch 21/40 batch 60/160 loss_G_L1=8.1838 loss_C=0.1518
+[2026-11-28 18:29:27] epoch 21/40 batch 80/160 loss_G_L1=9.2758 loss_C=0.1153
+[2026-11-28 18:29:34] epoch 21/40 batch 100/160 loss_G_L1=8.3260 loss_C=0.8015
+[2026-11-28 18:29:42] epoch 21/40 batch 120/160 loss_G_L1=13.0975 loss_C=0.4715
+[2026-11-28 18:29:49] epoch 21/40 batch 140/160 loss_G_L1=16.3753 loss_C=0.2468
+[2026-11-28 18:29:57] epoch 21/40 batch 160/160 loss_G_L1=10.2819 loss_C=0.7646
+[2026-11-28 18:30:05] {"epoch": 21, "train_auroc": 0.760703125, "val_auroc": 0.6749999999999999, "val_bce": 0.6975544002781378, "epoch_sec": 69.3727478981018, "D": 0.413638619449921, "G_GAN": 2.042642016336322, "G_L1_CTA": 8.994034928083419, "G_CE": 0.27607340100221334, "C": 0.4980305033037439}
+[2026-11-28 18:30:08] epoch 22/40 first training batch started on cuda:1
+[2026-11-28 18:30:16] epoch 22/40 batch 20/160 loss_G_L1=9.4199 loss_C=0.0536
+[2026-11-28 18:30:23] epoch 22/40 batch 40/160 loss_G_L1=10.1711 loss_C=0.5624
+[2026-11-28 18:30:31] epoch 22/40 batch 60/160 loss_G_L1=7.1068 loss_C=0.2050
+[2026-11-28 18:30:39] epoch 22/40 batch 80/160 loss_G_L1=7.8223 loss_C=0.0536
+[2026-11-28 18:30:46] epoch 22/40 batch 100/160 loss_G_L1=11.4451 loss_C=0.1052
+[2026-11-28 18:30:54] epoch 22/40 batch 120/160 loss_G_L1=9.7581 loss_C=0.3039
+[2026-11-28 18:31:02] epoch 22/40 batch 140/160 loss_G_L1=6.8383 loss_C=0.7581
+[2026-11-28 18:31:09] epoch 22/40 batch 160/160 loss_G_L1=12.6718 loss_C=0.8355
+[2026-11-28 18:31:17] {"epoch": 22, "train_auroc": 0.7924218749999999, "val_auroc": 0.5325, "val_bce": 0.7346963730889494, "epoch_sec": 68.38466477394104, "D": 0.4492795772035606, "G_GAN": 2.202742256782949, "G_L1_CTA": 8.817727634310723, "G_CE": 0.25179051894228904, "C": 0.44681993490085004}
+[2026-11-28 18:31:20] epoch 23/40 first training batch started on cuda:1
+[2026-11-28 18:31:28] epoch 23/40 batch 20/160 loss_G_L1=7.5829 loss_C=0.4702
+[2026-11-28 18:31:35] epoch 23/40 batch 40/160 loss_G_L1=6.8573 loss_C=0.1685
+[2026-11-28 18:31:43] epoch 23/40 batch 60/160 loss_G_L1=7.5377 loss_C=0.0813
+[2026-11-28 18:31:51] epoch 23/40 batch 80/160 loss_G_L1=10.0402 loss_C=0.3519
+[2026-11-28 18:31:58] epoch 23/40 batch 100/160 loss_G_L1=8.2917 loss_C=0.3427
+[2026-11-28 18:32:06] epoch 23/40 batch 120/160 loss_G_L1=9.6547 loss_C=0.0689
+[2026-11-28 18:32:14] epoch 23/40 batch 140/160 loss_G_L1=10.8301 loss_C=0.3572
+[2026-11-28 18:32:22] epoch 23/40 batch 160/160 loss_G_L1=11.7775 loss_C=0.1772
+[2026-11-28 18:32:29] {"epoch": 23, "train_auroc": 0.8875000000000001, "val_auroc": 0.80375, "val_bce": 0.6300019111561646, "epoch_sec": 69.31726884841919, "D": 0.4496619606623426, "G_GAN": 2.074820391833782, "G_L1_CTA": 9.051051276922227, "G_CE": 0.23277234913548456, "C": 0.44311873307451605}
+[2026-11-28 18:32:33] epoch 24/40 first training batch started on cuda:1
+[2026-11-28 18:32:40] epoch 24/40 batch 20/160 loss_G_L1=8.2050 loss_C=0.1673
+[2026-11-28 18:32:48] epoch 24/40 batch 40/160 loss_G_L1=8.3918 loss_C=0.3684
+[2026-11-28 18:32:56] epoch 24/40 batch 60/160 loss_G_L1=11.5736 loss_C=2.9966
+[2026-11-28 18:33:03] epoch 24/40 batch 80/160 loss_G_L1=7.7352 loss_C=1.4522
+[2026-11-28 18:33:11] epoch 24/40 batch 100/160 loss_G_L1=9.6260 loss_C=0.1529
+[2026-11-28 18:33:18] epoch 24/40 batch 120/160 loss_G_L1=8.0344 loss_C=0.1192
+[2026-11-28 18:33:26] epoch 24/40 batch 140/160 loss_G_L1=9.2350 loss_C=0.0457
+[2026-11-28 18:33:33] epoch 24/40 batch 160/160 loss_G_L1=8.3068 loss_C=0.8566
+[2026-11-28 18:33:41] {"epoch": 24, "train_auroc": 0.86953125, "val_auroc": 0.6475, "val_bce": 0.6897709781782908, "epoch_sec": 68.14030408859253, "D": 0.45895227370783687, "G_GAN": 1.872114785760641, "G_L1_CTA": 8.907796236872674, "G_CE": 0.20303643319057302, "C": 0.41014661053195595}
+[2026-11-28 18:33:45] epoch 25/40 first training batch started on cuda:1
+[2026-11-28 18:33:53] epoch 25/40 batch 20/160 loss_G_L1=7.9741 loss_C=0.0850
+[2026-11-28 18:34:00] epoch 25/40 batch 40/160 loss_G_L1=12.2212 loss_C=0.1876
+[2026-11-28 18:34:08] epoch 25/40 batch 60/160 loss_G_L1=12.8563 loss_C=0.3819
+[2026-11-28 18:34:15] epoch 25/40 batch 80/160 loss_G_L1=8.2889 loss_C=0.1401
+[2026-11-28 18:34:23] epoch 25/40 batch 100/160 loss_G_L1=7.6010 loss_C=0.5011
+[2026-11-28 18:34:31] epoch 25/40 batch 120/160 loss_G_L1=7.7237 loss_C=0.8173
+[2026-11-28 18:34:38] epoch 25/40 batch 140/160 loss_G_L1=6.9825 loss_C=0.0461
+[2026-11-28 18:34:46] epoch 25/40 batch 160/160 loss_G_L1=7.0312 loss_C=0.0896
+[2026-11-28 18:34:54] {"epoch": 25, "train_auroc": 0.88125, "val_auroc": 0.7, "val_bce": 0.7061196860075011, "epoch_sec": 69.26445746421814, "D": 0.44544582612579686, "G_GAN": 1.8937842283397912, "G_L1_CTA": 8.925793823599815, "G_CE": 0.169916294363793, "C": 0.3697317566839047}
+[2026-11-28 18:34:57] epoch 26/40 first training batch started on cuda:1
+[2026-11-28 18:35:05] epoch 26/40 batch 20/160 loss_G_L1=7.8322 loss_C=0.2792
+[2026-11-28 18:35:12] epoch 26/40 batch 40/160 loss_G_L1=7.5252 loss_C=0.0471
+[2026-11-28 18:35:20] epoch 26/40 batch 60/160 loss_G_L1=10.2872 loss_C=1.5171
+[2026-11-28 18:35:27] epoch 26/40 batch 80/160 loss_G_L1=7.7321 loss_C=0.0528
+[2026-11-28 18:35:36] epoch 26/40 batch 100/160 loss_G_L1=7.9946 loss_C=0.1336
+[2026-11-28 18:35:43] epoch 26/40 batch 120/160 loss_G_L1=7.7662 loss_C=0.2238
+[2026-11-28 18:35:51] epoch 26/40 batch 140/160 loss_G_L1=8.3034 loss_C=0.7119
+[2026-11-28 18:35:58] epoch 26/40 batch 160/160 loss_G_L1=6.3338 loss_C=0.5374
+[2026-11-28 18:36:06] {"epoch": 26, "train_auroc": 0.846953125, "val_auroc": 0.56, "val_bce": 0.8521522336745322, "epoch_sec": 68.57827806472778, "D": 0.5229996240930632, "G_GAN": 2.216467215400189, "G_L1_CTA": 8.888696879148483, "G_CE": 0.16047189335804432, "C": 0.36731961456825957}
+[2026-11-28 18:36:09] epoch 27/40 first training batch started on cuda:1
+[2026-11-28 18:36:17] epoch 27/40 batch 20/160 loss_G_L1=8.6245 loss_C=0.5501
+[2026-11-28 18:36:25] epoch 27/40 batch 40/160 loss_G_L1=9.7508 loss_C=0.2554
+[2026-11-28 18:36:32] epoch 27/40 batch 60/160 loss_G_L1=7.4401 loss_C=0.0813
+[2026-11-28 18:36:40] epoch 27/40 batch 80/160 loss_G_L1=8.9048 loss_C=0.0592
+[2026-11-28 18:36:48] epoch 27/40 batch 100/160 loss_G_L1=7.9236 loss_C=0.7161
+[2026-11-28 18:36:55] epoch 27/40 batch 120/160 loss_G_L1=10.9071 loss_C=0.1930
+[2026-11-28 18:37:03] epoch 27/40 batch 140/160 loss_G_L1=13.1771 loss_C=0.0282
+[2026-11-28 18:37:10] epoch 27/40 batch 160/160 loss_G_L1=12.0227 loss_C=2.1476
+[2026-11-28 18:37:18] {"epoch": 27, "train_auroc": 0.84484375, "val_auroc": 0.6475, "val_bce": 0.8244125890144405, "epoch_sec": 68.67350339889526, "D": 0.4820665267063305, "G_GAN": 1.9875146361999214, "G_L1_CTA": 8.931221508979798, "G_CE": 0.14138448461308145, "C": 0.358721910614986}
+[2026-11-28 18:37:23] epoch 28/40 first training batch started on cuda:1
+[2026-11-28 18:37:31] epoch 28/40 batch 20/160 loss_G_L1=12.3895 loss_C=0.0295
+[2026-11-28 18:37:38] epoch 28/40 batch 40/160 loss_G_L1=8.9139 loss_C=0.3349
+[2026-11-28 18:37:46] epoch 28/40 batch 60/160 loss_G_L1=7.4858 loss_C=0.0528
+[2026-11-28 18:37:53] epoch 28/40 batch 80/160 loss_G_L1=8.8337 loss_C=0.0493
+[2026-11-28 18:38:01] epoch 28/40 batch 100/160 loss_G_L1=10.3141 loss_C=0.0710
+[2026-11-28 18:38:09] epoch 28/40 batch 120/160 loss_G_L1=10.3621 loss_C=0.1293
+[2026-11-28 18:38:17] epoch 28/40 batch 140/160 loss_G_L1=7.3167 loss_C=0.1401
+[2026-11-28 18:38:24] epoch 28/40 batch 160/160 loss_G_L1=10.4226 loss_C=0.1317
+[2026-11-28 18:38:32] {"epoch": 28, "train_auroc": 0.930390625, "val_auroc": 0.7625, "val_bce": 0.8225251306934787, "epoch_sec": 68.75218915939331, "D": 0.4433311400003731, "G_GAN": 2.0710435257758943, "G_L1_CTA": 8.88981627225876, "G_CE": 0.13053264299524017, "C": 0.31387771224253813}
+[2026-11-28 18:38:35] epoch 29/40 first training batch started on cuda:1
+[2026-11-28 18:38:43] epoch 29/40 batch 20/160 loss_G_L1=8.3830 loss_C=0.0606
+[2026-11-28 18:38:51] epoch 29/40 batch 40/160 loss_G_L1=10.5161 loss_C=0.1145
+[2026-11-28 18:38:59] epoch 29/40 batch 60/160 loss_G_L1=10.7075 loss_C=0.3490
+[2026-11-28 18:39:07] epoch 29/40 batch 80/160 loss_G_L1=9.0225 loss_C=0.1585
+[2026-11-28 18:39:14] epoch 29/40 batch 100/160 loss_G_L1=7.8686 loss_C=0.0493
+[2026-11-28 18:39:22] epoch 29/40 batch 120/160 loss_G_L1=8.7599 loss_C=0.1260
+[2026-11-28 18:39:29] epoch 29/40 batch 140/160 loss_G_L1=8.1817 loss_C=1.3579
+[2026-11-28 18:39:37] epoch 29/40 batch 160/160 loss_G_L1=8.2012 loss_C=0.2286
+[2026-11-28 18:39:45] {"epoch": 29, "train_auroc": 0.930234375, "val_auroc": 0.7424999999999999, "val_bce": 0.7320253330229216, "epoch_sec": 69.46630811691284, "D": 0.42591411974281074, "G_GAN": 2.071358389407396, "G_L1_CTA": 9.00024310052395, "G_CE": 0.10926107459235937, "C": 0.2954760100226849}
+[2026-11-28 18:39:48] epoch 30/40 first training batch started on cuda:1
+[2026-11-28 18:39:56] epoch 30/40 batch 20/160 loss_G_L1=8.7781 loss_C=0.0061
+[2026-11-28 18:40:04] epoch 30/40 batch 40/160 loss_G_L1=6.6029 loss_C=0.1120
+[2026-11-28 18:40:11] epoch 30/40 batch 60/160 loss_G_L1=9.5537 loss_C=0.6423
+[2026-11-28 18:40:19] epoch 30/40 batch 80/160 loss_G_L1=13.3564 loss_C=0.0501
+[2026-11-28 18:40:26] epoch 30/40 batch 100/160 loss_G_L1=13.2227 loss_C=0.2978
+[2026-11-28 18:40:34] epoch 30/40 batch 120/160 loss_G_L1=10.4755 loss_C=0.0447
+[2026-11-28 18:40:42] epoch 30/40 batch 140/160 loss_G_L1=8.1155 loss_C=0.0259
+[2026-11-28 18:40:50] epoch 30/40 batch 160/160 loss_G_L1=6.5219 loss_C=0.0658
+[2026-11-28 18:40:58] {"epoch": 30, "train_auroc": 0.8228125, "val_auroc": 0.465, "val_bce": 0.8307358896605581, "epoch_sec": 69.69226431846619, "D": 0.4479335046838969, "G_GAN": 2.2274208568036555, "G_L1_CTA": 8.952492108941078, "G_CE": 0.13705864271032625, "C": 0.3398766804253682}
+[2026-11-28 18:41:01] epoch 31/40 first training batch started on cuda:1
+[2026-11-28 18:41:09] epoch 31/40 batch 20/160 loss_G_L1=9.3880 loss_C=0.0658
+[2026-11-28 18:41:17] epoch 31/40 batch 40/160 loss_G_L1=7.6298 loss_C=0.0172
+[2026-11-28 18:41:24] epoch 31/40 batch 60/160 loss_G_L1=7.2080 loss_C=0.2057
+[2026-11-28 18:41:32] epoch 31/40 batch 80/160 loss_G_L1=7.2931 loss_C=0.1747
+[2026-11-28 18:41:39] epoch 31/40 batch 100/160 loss_G_L1=7.7751 loss_C=0.0102
+[2026-11-28 18:41:48] epoch 31/40 batch 120/160 loss_G_L1=7.7371 loss_C=0.1317
+[2026-11-28 18:41:55] epoch 31/40 batch 140/160 loss_G_L1=12.1243 loss_C=0.2215
+[2026-11-28 18:42:03] epoch 31/40 batch 160/160 loss_G_L1=9.2517 loss_C=0.0202
+[2026-11-28 18:42:10] {"epoch": 31, "train_auroc": 0.9403124999999999, "val_auroc": 0.8200000000000001, "val_bce": 0.7657109885022271, "epoch_sec": 69.22130131721497, "D": 0.45790431555360556, "G_GAN": 1.8842336057685316, "G_L1_CTA": 8.941711488366128, "G_CE": 0.10702897990704514, "C": 0.2491288573248312}
+[2026-11-28 18:42:14] epoch 32/40 first training batch started on cuda:1
+[2026-11-28 18:42:21] epoch 32/40 batch 20/160 loss_G_L1=8.0919 loss_C=0.3382
+[2026-11-28 18:42:29] epoch 32/40 batch 40/160 loss_G_L1=12.8504 loss_C=0.0358
+[2026-11-28 18:42:37] epoch 32/40 batch 60/160 loss_G_L1=7.3160 loss_C=0.0520
+[2026-11-28 18:42:44] epoch 32/40 batch 80/160 loss_G_L1=10.4477 loss_C=0.1545
+[2026-11-28 18:42:52] epoch 32/40 batch 100/160 loss_G_L1=5.7939 loss_C=0.0269
+[2026-11-28 18:43:00] epoch 32/40 batch 120/160 loss_G_L1=8.8191 loss_C=1.1703
+[2026-11-28 18:43:08] epoch 32/40 batch 140/160 loss_G_L1=11.6028 loss_C=2.1442
+[2026-11-28 18:43:16] epoch 32/40 batch 160/160 loss_G_L1=8.3942 loss_C=0.0606
+[2026-11-28 18:43:23] {"epoch": 32, "train_auroc": 0.9192187499999999, "val_auroc": 0.6599999999999999, "val_bce": 0.8082756228412528, "epoch_sec": 69.72871375083923, "D": 0.5289638312417082, "G_GAN": 1.820433863834478, "G_L1_CTA": 8.785233715176583, "G_CE": 0.08483734865003498, "C": 0.2833648885120056}
+[2026-11-28 18:43:27] epoch 33/40 first training batch started on cuda:1
+[2026-11-28 18:43:34] epoch 33/40 batch 20/160 loss_G_L1=12.1450 loss_C=0.5225
+[2026-11-28 18:43:42] epoch 33/40 batch 40/160 loss_G_L1=7.1401 loss_C=0.1747
+[2026-11-28 18:43:50] epoch 33/40 batch 60/160 loss_G_L1=14.9648 loss_C=0.5849
+[2026-11-28 18:43:58] epoch 33/40 batch 80/160 loss_G_L1=5.3985 loss_C=0.1013
+[2026-11-28 18:44:05] epoch 33/40 batch 100/160 loss_G_L1=9.2670 loss_C=0.0148
+[2026-11-28 18:44:13] epoch 33/40 batch 120/160 loss_G_L1=7.1885 loss_C=0.0155
+[2026-11-28 18:44:21] epoch 33/40 batch 140/160 loss_G_L1=7.7569 loss_C=1.1703
+[2026-11-28 18:44:29] epoch 33/40 batch 160/160 loss_G_L1=7.4152 loss_C=0.0493
+[2026-11-28 18:44:36] {"epoch": 33, "train_auroc": 0.9314843749999999, "val_auroc": 0.7050000000000001, "val_bce": 0.8349617357527943, "epoch_sec": 69.55698132514954, "D": 0.46024526017718015, "G_GAN": 1.7453505270183087, "G_L1_CTA": 8.6976789355278, "G_CE": 0.07653695439366856, "C": 0.24620406729663954}
+[2026-11-28 18:44:40] epoch 34/40 first training batch started on cuda:1
+[2026-11-28 18:44:47] epoch 34/40 batch 20/160 loss_G_L1=11.3073 loss_C=0.0375
+[2026-11-28 18:44:56] epoch 34/40 batch 40/160 loss_G_L1=7.8736 loss_C=1.1395
+[2026-11-28 18:45:03] epoch 34/40 batch 60/160 loss_G_L1=8.2692 loss_C=0.1401
+[2026-11-28 18:45:11] epoch 34/40 batch 80/160 loss_G_L1=11.2874 loss_C=2.9521
+[2026-11-28 18:45:18] epoch 34/40 batch 100/160 loss_G_L1=7.6725 loss_C=0.6883
+[2026-11-28 18:45:26] epoch 34/40 batch 120/160 loss_G_L1=10.1391 loss_C=0.0490
+[2026-11-28 18:45:34] epoch 34/40 batch 140/160 loss_G_L1=8.5980 loss_C=0.2511
+[2026-11-28 18:45:42] epoch 34/40 batch 160/160 loss_G_L1=8.6121 loss_C=0.0505
+[2026-11-28 18:45:49] {"epoch": 34, "train_auroc": 0.935546875, "val_auroc": 0.7625, "val_bce": 0.7877891917977052, "epoch_sec": 69.51393270492554, "D": 0.34858179903239944, "G_GAN": 2.443337766546756, "G_L1_CTA": 8.837258827686309, "G_CE": 0.06618224932753947, "C": 0.2519849594013067}
+[2026-11-28 18:45:53] epoch 35/40 first training batch started on cuda:1
+[2026-11-28 18:46:00] epoch 35/40 batch 20/160 loss_G_L1=8.6361 loss_C=0.0336
+[2026-11-28 18:46:09] epoch 35/40 batch 40/160 loss_G_L1=10.1672 loss_C=0.2192
+[2026-11-28 18:46:16] epoch 35/40 batch 60/160 loss_G_L1=7.9171 loss_C=0.0831
+[2026-11-28 18:46:24] epoch 35/40 batch 80/160 loss_G_L1=7.9420 loss_C=0.1817
+[2026-11-28 18:46:32] epoch 35/40 batch 100/160 loss_G_L1=8.0401 loss_C=0.1145
+[2026-11-28 18:46:39] epoch 35/40 batch 120/160 loss_G_L1=10.7791 loss_C=0.2550
+[2026-11-28 18:46:47] epoch 35/40 batch 140/160 loss_G_L1=7.4628 loss_C=0.1075
+[2026-11-28 18:46:55] epoch 35/40 batch 160/160 loss_G_L1=8.2812 loss_C=0.0838
+[2026-11-28 18:47:02] {"epoch": 35, "train_auroc": 0.9578125, "val_auroc": 0.6775, "val_bce": 0.7847918476428088, "epoch_sec": 69.73013305664062, "D": 0.5291454738704487, "G_GAN": 2.2170302311016714, "G_L1_CTA": 8.750849515199661, "G_CE": 0.05629761318996316, "C": 0.1877046960114967}
+[2026-11-28 18:47:06] epoch 36/40 first training batch started on cuda:1
+[2026-11-28 18:47:14] epoch 36/40 batch 20/160 loss_G_L1=8.3325 loss_C=0.0479
+[2026-11-28 18:47:22] epoch 36/40 batch 40/160 loss_G_L1=7.3140 loss_C=0.0095
+[2026-11-28 18:47:30] epoch 36/40 batch 60/160 loss_G_L1=7.8242 loss_C=0.0265
+[2026-11-28 18:47:37] epoch 36/40 batch 80/160 loss_G_L1=9.1662 loss_C=0.3589
+[2026-11-28 18:47:45] epoch 36/40 batch 100/160 loss_G_L1=9.9700 loss_C=0.8983
+[2026-11-28 18:47:53] epoch 36/40 batch 120/160 loss_G_L1=9.6211 loss_C=0.3283
+[2026-11-28 18:48:00] epoch 36/40 batch 140/160 loss_G_L1=8.0818 loss_C=0.4236
+[2026-11-28 18:48:08] epoch 36/40 batch 160/160 loss_G_L1=7.3242 loss_C=0.0165
+[2026-11-28 18:48:16] {"epoch": 36, "train_auroc": 0.95, "val_auroc": 0.735, "val_bce": 0.7708281967728376, "epoch_sec": 69.62006568908691, "D": 0.506280085281469, "G_GAN": 1.9411947309970856, "G_L1_CTA": 8.692018663883209, "G_CE": 0.05229943860176718, "C": 0.2097494349756744}
+[2026-11-28 18:48:20] epoch 37/40 first training batch started on cuda:1
+[2026-11-28 18:48:28] epoch 37/40 batch 20/160 loss_G_L1=7.2087 loss_C=0.2442
+[2026-11-28 18:48:35] epoch 37/40 batch 40/160 loss_G_L1=7.1345 loss_C=0.0610
+[2026-11-28 18:48:43] epoch 37/40 batch 60/160 loss_G_L1=8.0690 loss_C=0.0760
+[2026-11-28 18:48:51] epoch 37/40 batch 80/160 loss_G_L1=9.3619 loss_C=0.2028
+[2026-11-28 18:48:59] epoch 37/40 batch 100/160 loss_G_L1=9.3987 loss_C=0.0408
+[2026-11-28 18:49:06] epoch 37/40 batch 120/160 loss_G_L1=8.2646 loss_C=0.2731
+[2026-11-28 18:49:14] epoch 37/40 batch 140/160 loss_G_L1=8.4724 loss_C=0.0229
+[2026-11-28 18:49:21] epoch 37/40 batch 160/160 loss_G_L1=8.3842 loss_C=0.0219
+[2026-11-28 18:49:29] {"epoch": 37, "train_auroc": 0.913359375, "val_auroc": 0.675, "val_bce": 0.9268521155049164, "epoch_sec": 69.02094221115112, "D": 0.4299559802049771, "G_GAN": 1.9130403777584433, "G_L1_CTA": 8.739976894855499, "G_CE": 0.053161086927866565, "C": 0.18178547435381914}
+[2026-11-28 18:49:32] epoch 38/40 first training batch started on cuda:1
+[2026-11-28 18:49:40] epoch 38/40 batch 20/160 loss_G_L1=7.9560 loss_C=0.0044
+[2026-11-28 18:49:48] epoch 38/40 batch 40/160 loss_G_L1=10.8545 loss_C=1.9637
+[2026-11-28 18:49:56] epoch 38/40 batch 60/160 loss_G_L1=9.0222 loss_C=0.0592
+[2026-11-28 18:50:04] epoch 38/40 batch 80/160 loss_G_L1=8.1866 loss_C=0.1896
+[2026-11-28 18:50:11] epoch 38/40 batch 100/160 loss_G_L1=8.3282 loss_C=0.0267
+[2026-11-28 18:50:19] epoch 38/40 batch 120/160 loss_G_L1=8.7595 loss_C=0.0160
+[2026-11-28 18:50:26] epoch 38/40 batch 140/160 loss_G_L1=7.7906 loss_C=0.0227
+[2026-11-28 18:50:34] epoch 38/40 batch 160/160 loss_G_L1=9.9794 loss_C=0.0293
+[2026-11-28 18:50:42] {"epoch": 38, "train_auroc": 0.946171875, "val_auroc": 0.7449999999999999, "val_bce": 0.861906579637532, "epoch_sec": 69.29346871376038, "D": 0.4357127871015109, "G_GAN": 1.9483484756201506, "G_L1_CTA": 8.613559144735337, "G_CE": 0.04485751548490953, "C": 0.17602949861466186}
+[2026-11-28 18:50:45] epoch 39/40 first training batch started on cuda:1
+[2026-11-28 18:50:53] epoch 39/40 batch 20/160 loss_G_L1=6.2040 loss_C=0.0066
+[2026-11-28 18:51:00] epoch 39/40 batch 40/160 loss_G_L1=7.0581 loss_C=0.0541
+[2026-11-28 18:51:08] epoch 39/40 batch 60/160 loss_G_L1=5.8595 loss_C=0.0131
+[2026-11-28 18:51:16] epoch 39/40 batch 80/160 loss_G_L1=6.5691 loss_C=0.0131
+[2026-11-28 18:51:23] epoch 39/40 batch 100/160 loss_G_L1=8.1107 loss_C=0.0114
+[2026-11-28 18:51:31] epoch 39/40 batch 120/160 loss_G_L1=9.7509 loss_C=0.0998
+[2026-11-28 18:51:39] epoch 39/40 batch 140/160 loss_G_L1=12.0573 loss_C=0.0304
+[2026-11-28 18:51:46] epoch 39/40 batch 160/160 loss_G_L1=6.6727 loss_C=0.0267
+[2026-11-28 18:51:54] {"epoch": 39, "train_auroc": 0.949375, "val_auroc": 0.6825, "val_bce": 0.8299048749548383, "epoch_sec": 69.35356974601746, "D": 0.4636963777709752, "G_GAN": 1.960138112679124, "G_L1_CTA": 8.53120219707489, "G_CE": 0.0328194257861469, "C": 0.12215526693762513}
+[2026-11-28 18:51:58] epoch 40/40 first training batch started on cuda:1
+[2026-11-28 18:52:05] epoch 40/40 batch 20/160 loss_G_L1=10.6759 loss_C=0.0057
+[2026-11-28 18:52:13] epoch 40/40 batch 40/160 loss_G_L1=7.6668 loss_C=0.0102
+[2026-11-28 18:52:21] epoch 40/40 batch 60/160 loss_G_L1=9.5141 loss_C=0.4752
+[2026-11-28 18:52:28] epoch 40/40 batch 80/160 loss_G_L1=7.6907 loss_C=0.0231
+[2026-11-28 18:52:36] epoch 40/40 batch 100/160 loss_G_L1=13.1152 loss_C=0.3050
+[2026-11-28 18:52:44] epoch 40/40 batch 120/160 loss_G_L1=9.6632 loss_C=0.0085
+[2026-11-28 18:52:52] epoch 40/40 batch 140/160 loss_G_L1=7.0137 loss_C=0.0085
+[2026-11-28 18:53:00] epoch 40/40 batch 160/160 loss_G_L1=6.0449 loss_C=0.0173
+[2026-11-28 18:53:08] {"epoch": 40, "train_auroc": 0.956328125, "val_auroc": 0.69875, "val_bce": 0.9047020478238631, "epoch_sec": 69.84482526779175, "D": 0.45513764981878924, "G_GAN": 1.8952838709577917, "G_L1_CTA": 8.645183557271958, "G_CE": 0.035945710758460335, "C": 0.1835799362947}
+[2026-11-28 19:19:42] {"status": "COMPLETE", "adaptation": "CMTGF-ADAPTED", "paper": "A Cascaded Multi-Task Generative Framework for Detecting Aortic Dissection on 3-D Non-Contrast-Enhanced CT", "official_repository": "https://github.com/yXiangXiong/CMTGF", "official_commit": "569124b345abdc297b7bd4dc7887629a3725124c", "pretrained_weights_loaded": false, "missing_supervision": "No true/false lumen annotation exists in project data. The unannotated lumen prediction head is removed, while the official CTA generator, PatchGAN discriminator, and ResNet-10 classifier are retained.", "best_epoch": 4, "classification_threshold_0.5": {"auroc": 0.855, "sensitivity": 0.45, "specificity": 1.0, "accuracy": 0.725, "f1": 0.6206896551724138, "confusion_matrix": {"tn": 20, "fp": 0, "fn": 11, "tp": 9}, "threshold": 0.5}, "classification_train_calibrated": {"threshold_source": "training-set predictions from the selected checkpoint, Youden-J; validation labels were not used to choose the threshold", "auroc": 0.855, "sensitivity": 0.7, "specificity": 0.75, "accuracy": 0.725, "f1": 0.717948717948718, "confusion_matrix": {"tn": 15, "fp": 5, "fn": 6, "tp": 14}, "threshold": 0.45181021094322205}, "generation_mean": {"mae_hu": 80.22677872860402, "psnr_db": 26.856350253276123, "ssim_local_3d": 0.7666723489450693}, "generation_per_case_csv": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G4_CMTGF/runs/seed0/generation_per_case.csv", "val_case_probabilities": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G4_CMTGF/runs/seed0/val_case_probabilities.csv", "checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G4_CMTGF/checkpoints/G4_CMTGF_ADAPTED_seed0_best.pt"}

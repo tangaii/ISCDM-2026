@@ -1,0 +1,9 @@
+{
+  "group": "G1_CTA_GAN",
+  "command": "env CUDA_VISIBLE_DEVICES=0 python -u source/train_nifti_adapter.py --epochs 45 --batch-size 2 --image-size 256 --slice-step 32 --workers 0 --out formal_run --device cuda:0 --seed 0",
+  "device": "PPU 0",
+  "seed": 0,
+  "slice_step": 32,
+  "start_utc": "2026-11-28T16:54:00Z",
+  "checkpoint_policy": "latest.pt and best.pt only"
+}
