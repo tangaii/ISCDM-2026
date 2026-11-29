@@ -364,3 +364,5 @@ python /model/ISCDM-2026/experiments/experiment03_aorta_generalization/final_sel
 入口只读取单个 NCCT，输出 synthetic CTA、夹层概率、固定 0.5 二分类结果和运行状态。单病例 shape、affine、方向和有限值检查已通过。
 
 完整审计、配置、指标、可视化、模型选择和限制见 `experiments/experiment03_aorta_generalization/report.md`。Challenge 4 的任务和公开指标已核实，提交文件格式、综合权重和推理限制仍标记为 `OFFICIAL_SCHEMA_UNVERIFIED`。
+
+实验 03 的必要代码、配置、指标、少量可视化和本总结已推送到 GitHub，实验主提交为 `c2cff8a34bb362e118f3397bb7921b7c2bdf7253`。服务器 checkpoint、原始 NIfTI 和临时缓存保留在本机，没有上传。

@@ -217,3 +217,7 @@ python /model/ISCDM-2026/experiments/experiment03_aorta_generalization/final_sel
 2. 在新的患者级或多中心数据上优先复验 FlexiCT OOF 风险和设备分层，避免继续围绕 40 例满分内部验证调参。
 3. 若有新增患者数据，再对 G4 做固定折 OOF，重点检验 Log Loss、Brier 和错误病例是否稳定改善。
 
+## 18. GitHub 更新情况
+
+实验 03 的必要代码、配置、指标、少量可视化和更新后的 `总结` 已提交并推送到 `https://github.com/tangaii/ISCDM-2026`。实验主提交为 `c2cff8a34bb362e118f3397bb7921b7c2bdf7253`。服务器 checkpoint、原始 NIfTI 和临时缓存没有上传。
+
