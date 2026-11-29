@@ -1,0 +1,18 @@
+{
+  "base_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G1_CTA_GAN/formal_run/checkpoints/best.pt",
+  "official_model": "CTA-GAN HdGan Generator + Discriminator + Reg + Transformer_2D",
+  "new_epochs": 8,
+  "seed": 103,
+  "batch_size": 2,
+  "image_size": 256,
+  "slice_step": 32,
+  "learning_rate": 0.000005,
+  "optimizer": "Adam betas=(0.5,0.999)",
+  "amp": "bf16 when supported, otherwise float32",
+  "original_losses": {"registration_l1": 20.0, "smoothness": 10.0, "generator_adversarial": 1.0, "discriminator_lsgan": 1.0},
+  "direct_l1_weight": 10.0,
+  "focus_l1_weight": 10.0,
+  "focus_proxy_lambda": 2.0,
+  "focus_proxy": "non-air tissue only; delta clipped at 320 HU; 1+2*clip((abs(CTA-NCCT)-40)/160,0,1)",
+  "g2a_g2b_same_initial_checkpoint": true
+}

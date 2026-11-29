@@ -1,0 +1,23 @@
+{
+  "model": "official FlexiCT-3D with E02 binary head",
+  "input": "NCCT only",
+  "outer_folds": 5,
+  "fold_seed": 0,
+  "training_seed": 0,
+  "epochs": 20,
+  "schedule_total_epochs": 32,
+  "batch_size": 4,
+  "workers": 2,
+  "backbone_lr": 0.000008,
+  "head_lr": 0.0002,
+  "weight_decay": 0.05,
+  "warmup_epochs": 5,
+  "optimizer": "AdamW",
+  "amp": "bfloat16 when device supports it",
+  "target_spacing_mm": 1.5,
+  "target_shape_dhw": [224, 160, 160],
+  "input_clip_hu": [-1000, 1000],
+  "preprocessing": "E02 canonical RAS, native-grid crop, 1.5 mm resampling, per-volume z-score, center crop/pad",
+  "threshold": 0.5,
+  "outer_test_used_for_checkpoint_selection": false
+}

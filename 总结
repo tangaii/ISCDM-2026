@@ -327,3 +327,40 @@ G3/G5 生成 CTA 加 FlexiCT 的可选组合没有执行，因为正式评估没
 1. 对 G2 做设备和层厚分层、训练集内部交叉验证和概率校准，确认完美 40 例分离是否可泛化。
 2. 重新生成并保留必要的 train/val 临时数据，执行 G3/G5 生成 CTA 加同一 FlexiCT 分类器组合，比较诊断贡献。
 3. 在取得赛事书面提交 schema 后，做一次只读 NCCT 的提交格式检查，并针对 AEGIS/LCTfound 的主动脉 ROI 和跨切片连续性优化。
+
+## 16. 实验 03：主动脉泛化、CTA-GAN 改进与融合验证（2026-11-29）
+
+### 实验目的和数据边界
+
+实验 03 用于检验实验 02 FlexiCT-3D 在 40 例内部验证上的 AUROC=1.0 是否能够在患者级五折 OOF 中保持，继续改进官方 CTA-GAN，并测量 synthetic CTA 单模态和 NCCT 加 synthetic CTA 融合的诊断价值。正式运行只使用 `selected_cases.csv` 的 160 例 train 和 40 例 val。200 条 test 记录、test 标签和 test 影像没有参与建模、调参、阈值或模型选择。
+
+### 各组执行和结论
+
+- G0 数据与性能审计：检查 train/val ID、patient_group、文件存在性、完全重复、抽样指纹相似度、标签和概率流程、分类器输入、元数据对照、设备分层、阈值和校准。train/val ID 与 patient_group 交集为 0，完全或抽样文件匹配为 0。FlexiCT forward 只接收影像张量，没有把病例 ID、patient_group、split、label 或真实 CTA 拼入输入。历史 seed0/seed1 概率可以复算，seed0 独立推理逐病例完全一致。G0 实现审计为 PASS。元数据 train-only 对照在 val AUROC 为 `0.7425`，提示设备和采集参数存在捷径信号，但不足以解释历史图像分类满分。实验 02 seed1 实际完成 32 epoch 的记录错误已在实验 03 审计文件中纠正。
+- G1 FlexiCT 严格五折：固定 seed=0、固定患者级折清单、每折从官方预训练权重重新初始化、固定 20 epoch、外层测试折不参与 checkpoint 或阈值选择。160 例 OOF AUROC `0.8893`，AUPRC `0.8902`，ACC `0.8063`，SEN `0.8625`，SPE `0.7500`，F1 `0.8166`，Brier `0.1588`，Log Loss `0.6190`，ECE `0.1299`，混淆矩阵 `TN/FP/FN/TP=60/20/11/69`，bootstrap AUROC 95% CI `[0.8419,0.9356]`。由于低于预设 0.90 门槛，seed1 五折没有启动。五折模型对原始 40 例 val 的平均概率为 AUROC `0.9950`，ACC `0.9750`，但仍低于 E02 seed0 的固定阈值结果。
+- G2-A CTA-GAN direct L1：从实验 02 同一 `best.pt` 继续 8 epoch，保留 GAN、registration、smoothness 并增加直接 CTA L1。40 例完整结果为 MAE `68.9671`、PSNR `27.4492`、SSIM `0.813880`，相对 E02 统一复核改善 `0.9721` HU、`0.1165` dB、`0.003188`。
+- G2-B 增强变化加权：从相同实验 02 `best.pt` 独立开始，使用截断的 `abs(CTA-NCCT)` 连续权重和非空气代理区域。40 例完整结果为 MAE `68.3740`、PSNR `27.5245`、SSIM `0.815706`，相对 E02 改善 `1.5652` HU、`0.1919` dB、`0.005014`。相比 E02，MAE 39/40 例改善，SSIM 40/40 例改善。G2-B 为实验 03 Selected Generator。
+- G3 sCTA-only：使用 G2-B 从 NCCT 生成的 sCTA 和官方 FlexiCT，20 epoch 后在原始 40 例 val 评价。AUROC `0.9875`，ACC/SEN/SPE/F1 均为 `0.9500`，Brier `0.0461`，Log Loss `0.1600`，ECE `0.0501`，混淆矩阵 `19/1/1/19`。sCTA 有诊断信号，但没有超过 E02 NCCT-only。
+- G4 NCCT+sCTA 融合：两个模态进入共享 FlexiCT 编码器，cls token 拼接后由轻量分类头预测。AUROC `0.9975`，AUPRC `0.9976`，ACC/SEN/SPE/F1 均为 `0.9500`，Brier `0.0210`，Log Loss `0.0643`，ECE `0.0467`，混淆矩阵 `19/1/1/19`。NCCT 和 sCTA 输入梯度 L2 分别为 `0.3537` 和 `0.4220`，确认融合分支真实参与输出。G4 比 G3 校准更好，但没有超过 E02 seed0，当前保留为探索性对照。
+
+### 与实验 02 的比较和当前选择
+
+实验 02 E02 CTA-GAN 统一复核为 `69.9392/27.3327/0.810692`，实验 03 G2-B 改善为 `68.3740/27.5245/0.815706`。实验 02 seed0 FlexiCT 在 40 例内部 val 为 `AUROC/ACC/SEN/SPE/F1=1.0000/1.0000/1.0000/1.0000/1.0000`，实验 03 G1 160 例 OOF 为 `0.8893`，因此不能把 40 例满分写成已证明的外部泛化能力。当前最终候选为 G2-B 生成器加 E02 seed0 NCCT-only 分类器。G3 和 G4 已完成但没有稳定的独立 OOF 增益证据。
+
+### 双 PPU 和推理入口
+
+PPU0 先运行 G2-A，随后生成 G2-A 缓存并运行 G3。PPU1 运行 G1 五折，复核 E02 CTA-GAN，随后运行 G2-B 和 G4。正式训练阶段没有长时间空闲，结束时没有残留实验 03 进程。实验 03 专用临时 float16 体积缓存已在正式运行后清理，保留 manifest 和配置。G2-B、E02 seed0 和官方 FlexiCT 权重的路径与 SHA256 在 `experiments/experiment03_aorta_generalization/final_selection/checksums.json`。
+
+最终单病例入口为：
+
+```bash
+python /model/ISCDM-2026/experiments/experiment03_aorta_generalization/final_selection/infer_ncct_to_cta.py \
+  --ncct /path/to/case_plain_0000.nii.gz \
+  --out-cta /path/to/case_synthetic_cta.nii.gz \
+  --out-json /path/to/case_prediction.json \
+  --device cuda:0
+```
+
+入口只读取单个 NCCT，输出 synthetic CTA、夹层概率、固定 0.5 二分类结果和运行状态。单病例 shape、affine、方向和有限值检查已通过。
+
+完整审计、配置、指标、可视化、模型选择和限制见 `experiments/experiment03_aorta_generalization/report.md`。Challenge 4 的任务和公开指标已核实，提交文件格式、综合权重和推理限制仍标记为 `OFFICIAL_SCHEMA_UNVERIFIED`。

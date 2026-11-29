@@ -1,0 +1,72 @@
+{
+  "status": "COMPLETE",
+  "seed": 0,
+  "data_split": "original 40-case val, used only after all fold training",
+  "n": 40,
+  "metrics_threshold_0_5": {
+    "n": 40,
+    "positive_n": 20,
+    "threshold": 0.5,
+    "auroc": 0.995,
+    "auprc": 0.9954545454545454,
+    "accuracy": 0.975,
+    "sensitivity": 0.95,
+    "specificity": 1.0,
+    "f1": 0.9743589743589743,
+    "balanced_accuracy": 0.975,
+    "brier_score": 0.028756836780102813,
+    "log_loss": 0.1093956915267501,
+    "ece_10bin": 0.059378523848727105,
+    "confusion_matrix_tn_fp_fn_tp": [
+      20,
+      0,
+      1,
+      19
+    ],
+    "bootstrap_auroc_95ci": {
+      "n_boot": 1000,
+      "valid_bootstrap": 1000,
+      "ci95": [
+        0.9774393369788106,
+        1.0
+      ]
+    }
+  },
+  "checkpoints": [
+    {
+      "fold": 1,
+      "checkpoint": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G1_flexict_cv/seed0/fold1_seed0_final.pt",
+      "checkpoint_epoch": 20
+    },
+    {
+      "fold": 2,
+      "checkpoint": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G1_flexict_cv/seed0/fold2_seed0_final.pt",
+      "checkpoint_epoch": 20
+    },
+    {
+      "fold": 3,
+      "checkpoint": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G1_flexict_cv/seed0/fold3_seed0_final.pt",
+      "checkpoint_epoch": 20
+    },
+    {
+      "fold": 4,
+      "checkpoint": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G1_flexict_cv/seed0/fold4_seed0_final.pt",
+      "checkpoint_epoch": 20
+    },
+    {
+      "fold": 5,
+      "checkpoint": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G1_flexict_cv/seed0/fold5_seed0_final.pt",
+      "checkpoint_epoch": 20
+    }
+  ],
+  "per_case_csv": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G1_flexict_cv/seed0/val_5fold_ensemble_seed0.csv",
+  "device": {
+    "pid": 1972745,
+    "logical_device": "cuda:0",
+    "cuda_visible_devices": "1",
+    "device_name": "PPU-ZW810E",
+    "device_index_visible": 0,
+    "bf16_supported": true
+  },
+  "probability_definition": "arithmetic mean of five fold checkpoint probabilities, each fold trained without the case"
+}

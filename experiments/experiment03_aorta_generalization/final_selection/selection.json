@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "selected_generator": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G2_ctagan_refine/G2-B/checkpoints/best_slice.pt",
+  "selected_generator_variant": "G2-B best_slice epoch 2, selected by 40-case full validation generation metrics",
+  "selected_ncct_classifier": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT/checkpoints/G2_FlexiCT3D_seed0_best.pt",
+  "classification_primary_basis": "E02 FlexiCT seed0 remains the NCCT-only primary classifier because E03 G1 160-case OOF AUROC was 0.8893 and 40-case internal val was already perfect for E02 seed0",
+  "scta_classification_status": "G3 and G4 completed on the original 40-case validation set using G2-B sCTA. Their validation results are exploratory and do not replace G1 OOF evidence.",
+  "inference_entry": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/final_selection/infer_ncct_to_cta.py",
+  "checksums": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/final_selection/checksums.json"
+}

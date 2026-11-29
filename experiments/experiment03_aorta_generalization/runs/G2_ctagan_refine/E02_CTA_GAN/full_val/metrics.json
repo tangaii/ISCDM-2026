@@ -1,0 +1,55 @@
+{
+  "status": "COMPLETE",
+  "name": "E02_CTA_GAN",
+  "checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G1_CTA_GAN/formal_run/checkpoints/best.pt",
+  "checkpoint_epoch": 2,
+  "device": {
+    "pid": 1979022,
+    "logical_device": "cuda:0",
+    "cuda_visible_devices": "1",
+    "device_name": "PPU-ZW810E",
+    "device_index_visible": 0,
+    "bf16_supported": true
+  },
+  "amp": true,
+  "val_cases": 40,
+  "mean": {
+    "mae_hu": 69.93915161403918,
+    "psnr_db": 27.332657103681832,
+    "ssim_local_3d": 0.8106917467475515
+  },
+  "per_case_csv": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G2_ctagan_refine/E02_CTA_GAN/full_val/per_case.csv",
+  "protocol": {
+    "voxel_space": "canonical RAS patient space",
+    "intensity": "common metrics clip both volumes to [-1000,3000] HU",
+    "psnr_data_range": 4000,
+    "ssim": "E02 common metrics 7x7x7 local 3-D SSIM",
+    "roi": "no official aortic ROI used"
+  },
+  "visualization_cases": [
+    {
+      "id": "CT201707310619",
+      "label": 0
+    },
+    {
+      "id": "CT201901210756",
+      "label": 0
+    },
+    {
+      "id": "CT201910110551",
+      "label": 0
+    },
+    {
+      "id": "CT201604030139",
+      "label": 1
+    },
+    {
+      "id": "CT201611080420",
+      "label": 1
+    },
+    {
+      "id": "CT201712190543",
+      "label": 1
+    }
+  ]
+}

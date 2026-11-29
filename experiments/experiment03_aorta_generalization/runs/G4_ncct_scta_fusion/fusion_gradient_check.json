@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "probe_loss": 0.09033800661563873,
+  "ncct_input_gradient_l2": 0.35372036695480347,
+  "scta_input_gradient_l2": 0.42203599214553833,
+  "batch_size": 8
+}

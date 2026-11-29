@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+/cache/*
+!/cache/.gitkeep
+/runs/**/checkpoints/*.pt
+/runs/**/*.log
+/runs/**/*.jsonl
+/runs/**/*.npy
+/runs/**/*.npz

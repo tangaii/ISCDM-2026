@@ -1,0 +1,44 @@
+{
+  "status": "COMPLETE",
+  "variant": "G2-B",
+  "base_model": "official CTA-GAN HdGan Generator + Discriminator + Reg + Transformer_2D",
+  "official_source_commit": "a4e58a6da90c4d28a3434c9ff63e3c4f63612a5c",
+  "init_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G1_CTA_GAN/formal_run/checkpoints/best.pt",
+  "init_checkpoint_sha256": "70225f7ae3b5b774d692d9d8c57b7526ea7593a0c8e6836aa5fad80d1ba5b571",
+  "device": {
+    "pid": 2018364,
+    "logical_device": "cuda:0",
+    "cuda_visible_devices": "1",
+    "device_name": "PPU-ZW810E",
+    "device_index_visible": 0,
+    "bf16_supported": true
+  },
+  "amp": {
+    "requested": "auto",
+    "enabled": true,
+    "dtype": "bfloat16"
+  },
+  "epochs_requested": 8,
+  "batch_size": 8,
+  "image_size": 256,
+  "slice_step": 32,
+  "workers": 0,
+  "learning_rate": 5e-06,
+  "seed": 103,
+  "train_cases": 160,
+  "val_cases": 40,
+  "train_slices": 3652,
+  "loss": {
+    "registration_l1": 20.0,
+    "smoothness": 10.0,
+    "generator_adversarial": 1.0,
+    "discriminator_lsgan": 1.0,
+    "direct_l1": 10.0,
+    "focus_weighted_l1": 10.0,
+    "focus_proxy_formula": "w=1+2*clip((abs(CTA-NCCT)_HU-40)/160,0,1) on non-air proxy voxels, delta clipped at 320 HU"
+  },
+  "fair_initialization": "G2-A and G2-B both load the identical E02 best.pt; G2-B never loads G2-A output",
+  "completed_epoch": 8,
+  "best_slice_subset_mae_norm": 0.034660965311923066,
+  "elapsed_wall_sec": 2309.1792278289795
+}

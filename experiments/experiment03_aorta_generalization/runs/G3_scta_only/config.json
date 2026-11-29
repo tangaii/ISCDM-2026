@@ -1,0 +1,19 @@
+{
+  "status": "RUNNING",
+  "mode": "G3-scta-only",
+  "cache_name": "scta_G2B",
+  "epochs": 20,
+  "batch_size": 4,
+  "workers": 0,
+  "seed": 203,
+  "device": {
+    "pid": 2159939,
+    "logical_device": "cuda:0",
+    "cuda_visible_devices": "0",
+    "device_name": "PPU-ZW810E",
+    "device_index_visible": 0,
+    "bf16_supported": true
+  },
+  "schedule_total_epochs": 32,
+  "scta_cache_contract": "synthetic CTA generated from NCCT only"
+}

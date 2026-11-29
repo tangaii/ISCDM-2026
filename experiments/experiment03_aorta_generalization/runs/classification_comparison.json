@@ -1,0 +1,1011 @@
+{
+  "status": "COMPLETE",
+  "data_split": "40-case original val, all probability files aligned by id and patient_group",
+  "models": {
+    "e02_seed0": {
+      "n": 40,
+      "positive_n": 20,
+      "threshold": 0.5,
+      "auroc": 1.0,
+      "auprc": 1.0000000000000002,
+      "accuracy": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "brier_score": 0.006415274949950511,
+      "log_loss": 0.03609643329634152,
+      "ece_10bin": 0.032140320306447714,
+      "confusion_matrix_tn_fp_fn_tp": [
+        20,
+        0,
+        0,
+        20
+      ],
+      "bootstrap_auroc_95ci": {
+        "n_boot": 1000,
+        "valid_bootstrap": 1000,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "e02_seed1": {
+      "n": 40,
+      "positive_n": 20,
+      "threshold": 0.5,
+      "auroc": 1.0,
+      "auprc": 1.0,
+      "accuracy": 0.975,
+      "sensitivity": 1.0,
+      "specificity": 0.95,
+      "f1": 0.975609756097561,
+      "balanced_accuracy": 0.975,
+      "brier_score": 0.014989307428486523,
+      "log_loss": 0.05303110247070251,
+      "ece_10bin": 0.039656259880734956,
+      "confusion_matrix_tn_fp_fn_tp": [
+        19,
+        1,
+        0,
+        20
+      ],
+      "bootstrap_auroc_95ci": {
+        "n_boot": 1000,
+        "valid_bootstrap": 1000,
+        "ci95": [
+          0.9999999999999999,
+          1.0
+        ]
+      }
+    },
+    "e03_g1_ensemble": {
+      "n": 40,
+      "positive_n": 20,
+      "threshold": 0.5,
+      "auroc": 0.995,
+      "auprc": 0.9954545454545454,
+      "accuracy": 0.975,
+      "sensitivity": 0.95,
+      "specificity": 1.0,
+      "f1": 0.9743589743589743,
+      "balanced_accuracy": 0.975,
+      "brier_score": 0.028756836780102813,
+      "log_loss": 0.10939569152675006,
+      "ece_10bin": 0.059378523848727084,
+      "confusion_matrix_tn_fp_fn_tp": [
+        20,
+        0,
+        1,
+        19
+      ],
+      "bootstrap_auroc_95ci": {
+        "n_boot": 1000,
+        "valid_bootstrap": 1000,
+        "ci95": [
+          0.9749984335839599,
+          1.0
+        ]
+      }
+    },
+    "e03_g3_scta": {
+      "n": 40,
+      "positive_n": 20,
+      "threshold": 0.5,
+      "auroc": 0.9875,
+      "auprc": 0.9875451887293993,
+      "accuracy": 0.95,
+      "sensitivity": 0.95,
+      "specificity": 0.95,
+      "f1": 0.9500000000000001,
+      "balanced_accuracy": 0.95,
+      "brier_score": 0.04610656641085583,
+      "log_loss": 0.16003974743988006,
+      "ece_10bin": 0.050075290679561166,
+      "confusion_matrix_tn_fp_fn_tp": [
+        19,
+        1,
+        1,
+        19
+      ],
+      "bootstrap_auroc_95ci": {
+        "n_boot": 1000,
+        "valid_bootstrap": 1000,
+        "ci95": [
+          0.9545454545454546,
+          1.0
+        ]
+      }
+    },
+    "e03_g4_fusion": {
+      "n": 40,
+      "positive_n": 20,
+      "threshold": 0.5,
+      "auroc": 0.9974999999999999,
+      "auprc": 0.9976190476190476,
+      "accuracy": 0.95,
+      "sensitivity": 0.95,
+      "specificity": 0.95,
+      "f1": 0.9500000000000001,
+      "balanced_accuracy": 0.95,
+      "brier_score": 0.02102169887310913,
+      "log_loss": 0.0643235781437588,
+      "ece_10bin": 0.046735178124419165,
+      "confusion_matrix_tn_fp_fn_tp": [
+        19,
+        1,
+        1,
+        19
+      ],
+      "bootstrap_auroc_95ci": {
+        "n_boot": 1000,
+        "valid_bootstrap": 1000,
+        "ci95": [
+          0.9848484848484849,
+          1.0
+        ]
+      }
+    }
+  },
+  "pairwise": {
+    "e02_seed0__vs__e02_seed1": {
+      "prediction_agreement": 0.975,
+      "mean_absolute_probability_difference": 0.029945279150334146,
+      "error_intersection_ids": [],
+      "left_error_ids": [],
+      "right_error_ids": [
+        "CT201707310619"
+      ]
+    },
+    "e02_seed0__vs__e03_g1_ensemble": {
+      "prediction_agreement": 0.975,
+      "mean_absolute_probability_difference": 0.06363689232056058,
+      "error_intersection_ids": [],
+      "left_error_ids": [],
+      "right_error_ids": [
+        "CT202212150060"
+      ]
+    },
+    "e02_seed0__vs__e03_g3_scta": {
+      "prediction_agreement": 0.95,
+      "mean_absolute_probability_difference": 0.06151072596256315,
+      "error_intersection_ids": [],
+      "left_error_ids": [],
+      "right_error_ids": [
+        "CT201707310619",
+        "CT202307251860"
+      ]
+    },
+    "e02_seed0__vs__e03_g4_fusion": {
+      "prediction_agreement": 0.95,
+      "mean_absolute_probability_difference": 0.050849353045125986,
+      "error_intersection_ids": [],
+      "left_error_ids": [],
+      "right_error_ids": [
+        "CT201707310619",
+        "CT201712190543"
+      ]
+    },
+    "e02_seed1__vs__e03_g1_ensemble": {
+      "prediction_agreement": 0.95,
+      "mean_absolute_probability_difference": 0.062145667359141045,
+      "error_intersection_ids": [],
+      "left_error_ids": [
+        "CT201707310619"
+      ],
+      "right_error_ids": [
+        "CT202212150060"
+      ]
+    },
+    "e02_seed1__vs__e03_g3_scta": {
+      "prediction_agreement": 0.975,
+      "mean_absolute_probability_difference": 0.0471233730937598,
+      "error_intersection_ids": [
+        "CT201707310619"
+      ],
+      "left_error_ids": [
+        "CT201707310619"
+      ],
+      "right_error_ids": [
+        "CT201707310619",
+        "CT202307251860"
+      ]
+    },
+    "e02_seed1__vs__e03_g4_fusion": {
+      "prediction_agreement": 0.975,
+      "mean_absolute_probability_difference": 0.03835158703204215,
+      "error_intersection_ids": [
+        "CT201707310619"
+      ],
+      "left_error_ids": [
+        "CT201707310619"
+      ],
+      "right_error_ids": [
+        "CT201707310619",
+        "CT201712190543"
+      ]
+    },
+    "e03_g1_ensemble__vs__e03_g3_scta": {
+      "prediction_agreement": 0.925,
+      "mean_absolute_probability_difference": 0.08962928674592203,
+      "error_intersection_ids": [],
+      "left_error_ids": [
+        "CT202212150060"
+      ],
+      "right_error_ids": [
+        "CT201707310619",
+        "CT202307251860"
+      ]
+    },
+    "e03_g1_ensemble__vs__e03_g4_fusion": {
+      "prediction_agreement": 0.925,
+      "mean_absolute_probability_difference": 0.07517903907176202,
+      "error_intersection_ids": [],
+      "left_error_ids": [
+        "CT202212150060"
+      ],
+      "right_error_ids": [
+        "CT201707310619",
+        "CT201712190543"
+      ]
+    },
+    "e03_g3_scta__vs__e03_g4_fusion": {
+      "prediction_agreement": 0.95,
+      "mean_absolute_probability_difference": 0.055719299469254094,
+      "error_intersection_ids": [
+        "CT201707310619"
+      ],
+      "left_error_ids": [
+        "CT201707310619",
+        "CT202307251860"
+      ],
+      "right_error_ids": [
+        "CT201707310619",
+        "CT201712190543"
+      ]
+    }
+  },
+  "subgroups": {
+    "equipment": {
+      "[2] Philips": {
+        "e02_seed0": {
+          "n": 21,
+          "positive_n": 15,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.010628499823282445,
+          "log_loss": 0.053639996939645294,
+          "ece_10bin": 0.046982158662840015,
+          "confusion_matrix_tn_fp_fn_tp": [
+            6,
+            0,
+            0,
+            15
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 998,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "e02_seed1": {
+          "n": 21,
+          "positive_n": 15,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 0.9523809523809523,
+          "sensitivity": 1.0,
+          "specificity": 0.8333333333333334,
+          "f1": 0.967741935483871,
+          "balanced_accuracy": 0.9166666666666667,
+          "brier_score": 0.026208327672230317,
+          "log_loss": 0.07999551243926871,
+          "ece_10bin": 0.055844164287139224,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5,
+            1,
+            0,
+            15
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 998,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "e03_g1_ensemble": {
+          "n": 21,
+          "positive_n": 15,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.03332176572414168,
+          "log_loss": 0.12805401024205829,
+          "ece_10bin": 0.10544461010112643,
+          "confusion_matrix_tn_fp_fn_tp": [
+            6,
+            0,
+            0,
+            15
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 1000,
+            "ci95": [
+              0.9999999999999999,
+              1.0
+            ]
+          }
+        },
+        "e03_g3_scta": {
+          "n": 21,
+          "positive_n": 15,
+          "threshold": 0.5,
+          "auroc": 0.9888888888888889,
+          "auprc": 0.9958333333333333,
+          "accuracy": 0.9523809523809523,
+          "sensitivity": 1.0,
+          "specificity": 0.8333333333333334,
+          "f1": 0.967741935483871,
+          "balanced_accuracy": 0.9166666666666667,
+          "brier_score": 0.04600552338614059,
+          "log_loss": 0.1732988308041795,
+          "ece_10bin": 0.060211322016714655,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5,
+            1,
+            0,
+            15
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 999,
+            "ci95": [
+              0.9372916666666666,
+              1.0
+            ]
+          }
+        },
+        "e03_g4_fusion": {
+          "n": 21,
+          "positive_n": 15,
+          "threshold": 0.5,
+          "auroc": 0.9888888888888889,
+          "auprc": 0.9958333333333333,
+          "accuracy": 0.9047619047619048,
+          "sensitivity": 0.9333333333333333,
+          "specificity": 0.8333333333333334,
+          "f1": 0.9333333333333333,
+          "balanced_accuracy": 0.8833333333333333,
+          "brier_score": 0.03309254898536932,
+          "log_loss": 0.08994818769999818,
+          "ece_10bin": 0.06071836427283757,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5,
+            1,
+            1,
+            14
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 999,
+            "ci95": [
+              0.9387755102040816,
+              1.0
+            ]
+          }
+        }
+      },
+      "[3] SIEMENS": {
+        "e02_seed0": {
+          "n": 10,
+          "positive_n": 2,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.0026331554061351323,
+          "log_loss": 0.022142460464646643,
+          "ece_10bin": 0.02067453256063343,
+          "confusion_matrix_tn_fp_fn_tp": [
+            8,
+            0,
+            0,
+            2
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 881,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "e02_seed1": {
+          "n": 10,
+          "positive_n": 2,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.004502138258368313,
+          "log_loss": 0.03555192044883406,
+          "ece_10bin": 0.03298826545105836,
+          "confusion_matrix_tn_fp_fn_tp": [
+            8,
+            0,
+            0,
+            2
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 881,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "e03_g1_ensemble": {
+          "n": 10,
+          "positive_n": 2,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 0.9,
+          "sensitivity": 0.5,
+          "specificity": 1.0,
+          "f1": 0.6666666666666666,
+          "balanced_accuracy": 0.75,
+          "brier_score": 0.04084161909645774,
+          "log_loss": 0.12806198052716072,
+          "ece_10bin": 0.09466913695807302,
+          "confusion_matrix_tn_fp_fn_tp": [
+            8,
+            0,
+            1,
+            1
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 877,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "e03_g3_scta": {
+          "n": 10,
+          "positive_n": 2,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 0.9,
+          "sensitivity": 0.5,
+          "specificity": 1.0,
+          "f1": 0.6666666666666666,
+          "balanced_accuracy": 0.75,
+          "brier_score": 0.08311023634949388,
+          "log_loss": 0.24737805788702733,
+          "ece_10bin": 0.09563320565317784,
+          "confusion_matrix_tn_fp_fn_tp": [
+            8,
+            0,
+            1,
+            1
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 885,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "e03_g4_fusion": {
+          "n": 10,
+          "positive_n": 2,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.008983985293877032,
+          "log_loss": 0.03869243530912668,
+          "ece_10bin": 0.0330539536304882,
+          "confusion_matrix_tn_fp_fn_tp": [
+            8,
+            0,
+            0,
+            2
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 888,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "[4] TOSHIBA": {
+        "e02_seed0": {
+          "n": 9,
+          "positive_n": 3,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.0007867719608597507,
+          "log_loss": 0.010665865719404819,
+          "ece_10bin": 0.010249128303548266,
+          "confusion_matrix_tn_fp_fn_tp": [
+            6,
+            0,
+            0,
+            3
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 979,
+            "ci95": [
+              0.9999999999999999,
+              1.0
+            ]
+          }
+        },
+        "e02_seed1": {
+          "n": 9,
+          "positive_n": 3,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.00046400371543791767,
+          "log_loss": 0.009535459235012983,
+          "ece_10bin": 0.009293365632098934,
+          "confusion_matrix_tn_fp_fn_tp": [
+            6,
+            0,
+            0,
+            3
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 979,
+            "ci95": [
+              0.9999999999999999,
+              1.0
+            ]
+          }
+        },
+        "e03_g1_ensemble": {
+          "n": 9,
+          "positive_n": 3,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.004677800003617749,
+          "log_loss": 0.04511929341279677,
+          "ece_10bin": 0.04257204021551936,
+          "confusion_matrix_tn_fp_fn_tp": [
+            6,
+            0,
+            0,
+            3
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 975,
+            "ci95": [
+              0.9999999999999999,
+              1.0
+            ]
+          }
+        },
+        "e03_g3_scta": {
+          "n": 9,
+          "positive_n": 3,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.005227144647815791,
+          "log_loss": 0.032059319093017846,
+          "ece_10bin": 0.02901427813958432,
+          "confusion_matrix_tn_fp_fn_tp": [
+            6,
+            0,
+            0,
+            3
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 967,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "e03_g4_fusion": {
+          "n": 9,
+          "positive_n": 3,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 1.0,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.006231619254759904,
+          "log_loss": 0.03301187010656933,
+          "ece_10bin": 0.029309104326921593,
+          "confusion_matrix_tn_fp_fn_tp": [
+            6,
+            0,
+            0,
+            3
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 970,
+            "ci95": [
+              0.9999999999999999,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    "sex": {
+      "F": {
+        "e02_seed0": {
+          "n": 12,
+          "positive_n": 7,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 0.9999999999999998,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.0051486949568599815,
+          "log_loss": 0.03749225247947169,
+          "ece_10bin": 0.03450523966845747,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5,
+            0,
+            0,
+            7
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 997,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "e02_seed1": {
+          "n": 12,
+          "positive_n": 7,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 0.9999999999999998,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.0011007064056363497,
+          "log_loss": 0.021172124500278246,
+          "ece_10bin": 0.020597612504692088,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5,
+            0,
+            0,
+            7
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 997,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "e03_g1_ensemble": {
+          "n": 12,
+          "positive_n": 7,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 0.9999999999999998,
+          "accuracy": 0.9166666666666666,
+          "sensitivity": 0.8571428571428571,
+          "specificity": 1.0,
+          "f1": 0.923076923076923,
+          "balanced_accuracy": 0.9285714285714286,
+          "brier_score": 0.034726041578931034,
+          "log_loss": 0.1288215109653477,
+          "ece_10bin": 0.10090660750089833,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5,
+            0,
+            1,
+            6
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 999,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "e03_g3_scta": {
+          "n": 12,
+          "positive_n": 7,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 0.9999999999999998,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.004891611587386618,
+          "log_loss": 0.03937468410790798,
+          "ece_10bin": 0.03658312592309212,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5,
+            0,
+            0,
+            7
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 998,
+            "ci95": [
+              0.9999999999999999,
+              1.0
+            ]
+          }
+        },
+        "e03_g4_fusion": {
+          "n": 12,
+          "positive_n": 7,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 0.9999999999999999,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.004691400111730151,
+          "log_loss": 0.026135138452951425,
+          "ece_10bin": 0.023349104266950818,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5,
+            0,
+            0,
+            7
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 996,
+            "ci95": [
+              0.9999999999999999,
+              1.0
+            ]
+          }
+        }
+      },
+      "M": {
+        "e02_seed0": {
+          "n": 28,
+          "positive_n": 13,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 0.9999999999999998,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.006958094946989307,
+          "log_loss": 0.03549822507500002,
+          "ece_10bin": 0.031126783437014974,
+          "confusion_matrix_tn_fp_fn_tp": [
+            15,
+            0,
+            0,
+            13
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 1000,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "e02_seed1": {
+          "n": 28,
+          "positive_n": 13,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 0.9999999999999998,
+          "accuracy": 0.9642857142857143,
+          "sensitivity": 1.0,
+          "specificity": 0.9333333333333333,
+          "f1": 0.962962962962963,
+          "balanced_accuracy": 0.9666666666666667,
+          "brier_score": 0.02094156500970803,
+          "log_loss": 0.0666849501723129,
+          "ece_10bin": 0.04782425161332477,
+          "confusion_matrix_tn_fp_fn_tp": [
+            14,
+            1,
+            0,
+            13
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 1000,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "e03_g1_ensemble": {
+          "n": 28,
+          "positive_n": 13,
+          "threshold": 0.5,
+          "auroc": 1.0,
+          "auprc": 0.9999999999999998,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "f1": 1.0,
+          "balanced_accuracy": 1.0,
+          "brier_score": 0.02619860615203357,
+          "log_loss": 0.10107034033877967,
+          "ece_10bin": 0.08333204477261716,
+          "confusion_matrix_tn_fp_fn_tp": [
+            15,
+            0,
+            0,
+            13
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 1000,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "e03_g3_scta": {
+          "n": 28,
+          "positive_n": 13,
+          "threshold": 0.5,
+          "auroc": 0.9897435897435898,
+          "auprc": 0.9885883347421809,
+          "accuracy": 0.9285714285714286,
+          "sensitivity": 0.9230769230769231,
+          "specificity": 0.9333333333333333,
+          "f1": 0.9230769230769231,
+          "balanced_accuracy": 0.9282051282051282,
+          "brier_score": 0.06377011847805693,
+          "log_loss": 0.21175334601072526,
+          "ece_10bin": 0.07197338510103386,
+          "confusion_matrix_tn_fp_fn_tp": [
+            14,
+            1,
+            1,
+            12
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 1000,
+            "ci95": [
+              0.9532163742690059,
+              1.0
+            ]
+          }
+        },
+        "e03_g4_fusion": {
+          "n": 28,
+          "positive_n": 13,
+          "threshold": 0.5,
+          "auroc": 0.9948717948717949,
+          "auprc": 0.9945054945054944,
+          "accuracy": 0.9285714285714286,
+          "sensitivity": 0.9230769230769231,
+          "specificity": 0.9333333333333333,
+          "f1": 0.9230769230769231,
+          "balanced_accuracy": 0.9282051282051282,
+          "brier_score": 0.028020398342271553,
+          "log_loss": 0.08069005229696195,
+          "ece_10bin": 0.05675778120619126,
+          "confusion_matrix_tn_fp_fn_tp": [
+            14,
+            1,
+            1,
+            12
+          ],
+          "bootstrap_auroc_95ci": {
+            "n_boot": 1000,
+            "valid_bootstrap": 1000,
+            "ci95": [
+              0.9692307692307692,
+              1.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "interpretation": "These 40-case comparisons are internal validation. They do not replace the 160-case G1 OOF result."
+}

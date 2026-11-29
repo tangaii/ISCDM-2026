@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETE",
+  "seed": 0,
+  "fold_manifest": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/configs/g1_folds_seed0.json",
+  "train_n": 160,
+  "epochs": 20,
+  "schedule_total_epochs": 32,
+  "batch_size": 4,
+  "workers": 2,
+  "device": {
+    "pid": 1932847,
+    "logical_device": "cuda:0",
+    "cuda_visible_devices": "1",
+    "device_name": "PPU-ZW810E",
+    "device_index_visible": 0,
+    "bf16_supported": true
+  },
+  "official_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT/weights/FlexiCT-3D.pth",
+  "official_checkpoint_sha256": "640aa0a33c006d89bfdfbd0150b13e37f298b83b938ca02985fae6a06e8ef1c1",
+  "preprocessing_cache": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/cache/flexict_train_v1.npy",
+  "cache_info": {
+    "shape": [
+      160,
+      1,
+      224,
+      160,
+      160
+    ],
+    "preprocessing": "E02 exact NCCT preprocessing"
+  },
+  "outer_test_used_for_selection": false,
+  "summary": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G1_flexict_cv/seed0/summary_seed0.json"
+}

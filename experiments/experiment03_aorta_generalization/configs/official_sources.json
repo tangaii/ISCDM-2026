@@ -1,0 +1,15 @@
+{
+  "flexict": {
+    "repository": "https://github.com/ricklisz/FlexiCT",
+    "source_commit": "fd74ac06a31813fe02805674e96f811e9b2a5c43",
+    "copied_path": "code/vendor_flexict/flexi_ct",
+    "pretrained_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT/weights/FlexiCT-3D.pth",
+    "pretrained_sha256": "640aa0a33c006d89bfdfbd0150b13e37f298b83b938ca02985fae6a06e8ef1c1"
+  },
+  "cta_gan": {
+    "repository": "https://github.com/ying-fu/CTA-GAN",
+    "source_commit": "a4e58a6da90c4d28a3434c9ff63e3c4f63612a5c",
+    "copied_paths": ["code/vendor_ctagan/Model/HdGan.py", "code/vendor_ctagan/trainer/common.py", "code/vendor_ctagan/trainer/layers.py", "code/vendor_ctagan/trainer/reg.py", "code/vendor_ctagan/trainer/transformer.py"],
+    "initial_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G1_CTA_GAN/formal_run/checkpoints/best.pt"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "status": "VERIFIED_CORRECTION",
+  "source": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT/runs/seed1/epochs.jsonl",
+  "historical_model": "E02 G2 FlexiCT-3D seed=1",
+  "reported_completed_epochs_in_e02_summary": 20,
+  "actual_completed_epochs": 32,
+  "best_epoch": 20,
+  "evidence": "epochs.jsonl contains epochs 1 through 32 and formal_seed1.log records early stopping after epoch 32",
+  "action": "Experiment 03 audit and report use 32 as completed training epochs while retaining the historical best epoch 20 and original checkpoint result. Experiment 02 files are left unchanged."
+}

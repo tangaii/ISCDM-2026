@@ -1,0 +1,57 @@
+{
+  "selected_generator": {
+    "path": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G2_ctagan_refine/G2-B/checkpoints/best_slice.pt",
+    "size_bytes": 194433275,
+    "sha256": "0002ae3baed21740e198a6c914ad7ac43fff56f6e586aa8e34b0b14d3858976a"
+  },
+  "g2a_generator": {
+    "path": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G2_ctagan_refine/G2-A/checkpoints/best_slice.pt",
+    "size_bytes": 194433275,
+    "sha256": "01edc3c606872105d03a10954e55fa8b2695628683fadfdab12b046bc071e660"
+  },
+  "ncct_classifier_e02_seed0": {
+    "path": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT/checkpoints/G2_FlexiCT3D_seed0_best.pt",
+    "size_bytes": 576984557,
+    "sha256": "ca1c85f809f0f95c79890156b25dc809c31423352ec6ca72409a7e03e6df88c8"
+  },
+  "official_flexict_pretrained": {
+    "path": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT/weights/FlexiCT-3D.pth",
+    "size_bytes": 762211343,
+    "sha256": "640aa0a33c006d89bfdfbd0150b13e37f298b83b938ca02985fae6a06e8ef1c1"
+  },
+  "g3_scta_classifier": {
+    "path": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G3_scta_only/final.pt",
+    "size_bytes": 576948719,
+    "sha256": "8d4a40fbfeab0bf02b17b0feef832b35540ff11abdcfc165d78880e8ff95c081"
+  },
+  "g4_fusion_classifier": {
+    "path": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G4_ncct_scta_fusion/final.pt",
+    "size_bytes": 577840367,
+    "sha256": "e068bf8cb819c42490ff57bcce4f19eb613ef65fd654cfe8f3e28089edf7fadf"
+  },
+  "g1_fold1_seed0": {
+    "path": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G1_flexict_cv/seed0/fold1_seed0_final.pt",
+    "size_bytes": 576969667,
+    "sha256": "12125ea88869333dd5c02e792bc4a5afff3abbe9141e974a262f310e29352a77"
+  },
+  "g1_fold2_seed0": {
+    "path": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G1_flexict_cv/seed0/fold2_seed0_final.pt",
+    "size_bytes": 576969667,
+    "sha256": "91157e8307e0038251fc52760979f428046dd94b4f3def2a76757f255cfbebb9"
+  },
+  "g1_fold3_seed0": {
+    "path": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G1_flexict_cv/seed0/fold3_seed0_final.pt",
+    "size_bytes": 576969667,
+    "sha256": "e3151927786f1080cff18cf93267ca9d29ce5f568662628591c19d5ce1b89c0f"
+  },
+  "g1_fold4_seed0": {
+    "path": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G1_flexict_cv/seed0/fold4_seed0_final.pt",
+    "size_bytes": 576969667,
+    "sha256": "1622d537e1adc544937772b4fd48ec4bbe68b6b7e3755995b5f2757e09e16dde"
+  },
+  "g1_fold5_seed0": {
+    "path": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G1_flexict_cv/seed0/fold5_seed0_final.pt",
+    "size_bytes": 576969667,
+    "sha256": "2823f37360b0fc5a1abcacb63391d9d1ac89f490ea49efa35dc5a58fd983f104"
+  }
+}

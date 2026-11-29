@@ -1,0 +1,26 @@
+{
+  "checked_at_utc": "2026-11-29",
+  "source_url": "https://www.imagecomputing.org/isicdm2026/#/Challenge",
+  "challenge": 4,
+  "status": "PARTIALLY_VERIFIED",
+  "verified_from_official_page": {
+    "tasks": [
+      "Generate CTA enhancement images from paired NCCT/CTA training data",
+      "Predict aortic dissection from synthetic CTA, optionally combined with NCCT and aortic segmentation priors"
+    ],
+    "test_input": "NCCT only; reference CTA and labels are held by organizers",
+    "required_outputs": ["synthetic CTA", "case-level aortic dissection prediction probability"],
+    "metrics": ["MAE", "PSNR", "SSIM", "AUROC", "sensitivity", "specificity"],
+    "ranking": "Combined score over generation quality and diagnostic performance"
+  },
+  "not_found_on_public_challenge_4_page": [
+    "numeric score weights and aggregation formula",
+    "submission deadline",
+    "exact filenames, directory layout, and file schema",
+    "model/code/container submission requirement",
+    "inference time or resource limit",
+    "official test entrypoint example"
+  ],
+  "submission_schema_status": "OFFICIAL_SCHEMA_UNVERIFIED",
+  "retrieval_note": "The official site is a client-rendered page. Its published Challenge 4 content was inspected from the official page bundle because the hosted web reader returned no readable challenge body."
+}
