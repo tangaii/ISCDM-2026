@@ -428,3 +428,66 @@ CUDA_VISIBLE_DEVICES=0 python /model/ISCDM-2026/experiments/experiment04_scta_di
 主要限制是 G1 尚未完成经病例谱系证明的完整 E02→E03 两阶段 fold-safe 重放，40 例 val 已被历史实验使用，没有外部 test 影像，没有可靠主动脉 ROI mask，官方综合权重和提交 schema 未核实。下一步优先取得病例级外部权重谱系，重跑完整两阶段 fold-safe 生成器，并用相同五折确认 R2 的诊断贡献。
 
 详细报告在 `experiments/experiment04_scta_diagnostic_optimization/report.md`，G1 逐病例结果在 `runs/G1_fold_safe_cv/summary.json`，G4 40 例结果在 `runs/G4_final/verified_batch_val/val_evaluation.json`。
+
+
+## 18. 实验 05：外部泛化、密集 sCTA 生成与诊断验证（2026-12-01）
+
+### 实验目的和数据边界
+
+实验 05 建立只输入 NCCT 的完整系统，先生成 synthetic CTA，再输出主动脉夹层患者级概率。训练与开发使用 train160、val40。G0 发现 `CT202202080242` 和 `CT202208040959` 的 plain/enhance 文件分别完全相同，这两例从训练、checkpoint 选择、阈值和模型选择中排除，正式开发队列为 198 例，其中 train158、val40。test200 在最终预测文件冻结前没有读取 enhance 或 label，也没有参与训练、阈值、损失、超参数或结构选择。
+
+生成评价沿用 E03/E04 统一协议，使用 canonical RAS、HU clip `[-1000,3000]`、PSNR data range 4000、`7x7x7` 局部 3D SSIM 和病例等权平均。分类评价为患者级，主结果使用固定阈值 0.5，开发 OOF 阈值单独报告。公开 Challenge 4 页面为 [ISICDM 2026 Challenge 4](https://www.imagecomputing.org/isicdm2026/#/Challenge/Four)，详细官方提交 schema、指标实现和综合权重仍未公开核验。
+
+### G0 数据审计
+
+运行代码为 `experiments/experiment05_external_generalization/code/audit.py`，结果为 `runs/G0_audit/audit.json` 和 `runs/G0_audit/report.md`。800 个 NIfTI 全部可读取，固定后缀解析的 400 个病例 ID 与 CSV、Excel 一一对应，plain/enhance 配对的 shape、affine、direction、spacing、slope/intercept 一致，无 NaN/Inf。train、val、test 的 patient_group 无交集。train160、val40、test200 的 z 间距均值/中位数分别为 0.5525/0.4500、0.6387/0.5000、1.5764/1.2500 mm，test 有 53 例 z 间距不小于 2.5 mm，train 没有该层厚病例。设备分布为 train Philips96、SIEMENS39、TOSHIBA25，val Philips21、SIEMENS10、TOSHIBA9，test GE88、SIEMENS45、Philips33、TOSHIBA32、NMS1、UIH1。train/val 为广西病例，test 包含 9 家医院。test 体素数中位数 77,987,840，train 为 196,739,072，层数和 z 采样是主要域差异。未发现需要停止病例推理的几何错误。
+
+### G1_Dense_NativeRes_CTAGAN
+
+PPU0 以 E03 G2-B 初始化 CTA-GAN，`slice_step=16`，每病例均衡采样 48 片，保留 GAN、registration、smoothness、direct reconstruction、focus weighted L1，并加入同步空间和配对强度增强，BF16 AMP 训练 12 epoch。G1-A 不重训的残差恢复在 val40 上 MAE/PSNR/SSIM 为 69.8595/27.2618/0.809970，NO_GO。G1-B 密集训练直接恢复为 67.5910/27.6266/0.820050，较 E03 G2-B 的 MAE、PSNR、SSIM 改善 0.7829 HU、0.1020 dB、0.004344，GO。G1-B 残差恢复为 69.0836/27.3668/0.814046，NO_GO。训练耗时 3633.14 秒，峰值显存 7.47 GiB。最佳开发权重为 `runs/G1_dense_ctagan/best.pt`，SHA256 为 `25eeb8f69ebdacbdc27639ae449023843dd18286ba5c43382ce8bab00bd1f6e5`。
+
+### G2_DomainRobust_FlexiCT
+
+PPU1 使用官方 FlexiCT-3D 主干，完成 sCTA-only 和 NCCT+sCTA 两组。增强包括基于物理 spacing 的 z 重采样、抗混叠平均池化、低通模糊、HU 扰动、噪声以及双模态同步空间变换。每折重新初始化分类器，先完成两个 pilot，再完成五折 OOF。G2-A sCTA-only 在 158 例 OOF 上 AUROC/AUPRC/ACC/SEN/SPE/F1 为 0.8995/0.8896/0.8291/0.8205/0.8375/0.8258。G2-B NCCT+sCTA DeltaFusion 为 0.9085/0.8981/0.8418/0.8462/0.8375/0.8408，较匹配 E04 R2 AUROC 增加 0.0232，bootstrap 95% CI 为 -0.0023 至 0.0508。开发 OOF 得到的融合阈值为 0.812048，未用于 test 选择。G2-B 作为 G5 分类器来源。单折分类训练约 662 至 698 秒，sCTA-only 约 217 至 228 秒。
+
+### G3_AortaFocused_Generation
+
+核查 TotalSegmentator 官方代码和资源后，服务器上没有可复现的模型权重，少量定位无法形成可靠连续主动脉 voxel mask。没有读取 test enhance 或 label，也没有用不可靠 mask 训练 ROI loss。G3 记为 NO_GO，原因保存在 `runs/G3_aorta_generation/decision.json`。
+
+### G4_Generator_Diagnosis_OOF
+
+沿用实验 03 五折病例划分，在 158 个合格开发病例上执行严格折外两阶段评价。每折生成器只用 outer-train 配对病例适配 8 epoch，outer-test 只提供 NCCT，分类器每折重新初始化。G4-C1 sCTA-only AUROC 0.8804，G4-C2 NCCT+sCTA AUROC 0.8869。G4-C2 相对 E04 R2 的差值为 +0.0017，bootstrap 95% CI 为 -0.0230 至 0.0257，相对 G2-B 低 0.0216，因此没有替代 G2-B。PPU0 运行 fold1、fold3、fold5，PPU1 运行 fold2、fold4，生成单折约 510 至 555 秒，融合分类单折约 663 至 690 秒。官方 CTA-GAN 初始化的患者级预训练清单不可核验，报告保留该谱系限制。
+
+### G5_Final_External_Test
+
+G4 选型完成后冻结配置，使用 198 个开发病例训练最终生成器 4 epoch 和融合分类器 20 epoch，另保留 sCTA-only fallback。冻结文件为 `final_selection/frozen_config.json`，SHA256 为 `6c9cfad1177af49e6481644d93ce90f64bf60a41252e395536eae89d289d708d`。正式入口 `final_selection/infer_ncct_only.py` 只读取 `训练验证/test/plain`，批量大小固定为 1，以保证单病例和批量数值一致。两张 PPU 各处理 100 例，PPU0 用时 1003.20 秒，PPU1 用时 926.23 秒，峰值显存均为 1.14 GiB。200 例预测 CSV 冻结后才读取 test/enhance 和 label 进行一次外部评价。
+
+test200 生成质量为 MAE 68.6401 HU、PSNR 27.3903 dB、SSIM 0.823811。固定阈值 0.5 的分类结果为 AUROC 0.89645、AUPRC 0.88098、ACC 0.815、SEN 0.790、SPE 0.840、F1 0.8103、Brier 0.16972、LogLoss 1.49032、ECE 0.16746，TN/FP/FN/TP 为 84/16/21/79，AUROC bootstrap 95% CI 为 0.84932 至 0.93821。GE n=88 AUROC 0.8388，SIEMENS n=45 为 0.8502，Philips n=33 为 0.9722，TOSHIBA n=32 为 0.9885。z 间距 `<0.8` mm、`0.8-<1.5` mm、`1.5-<2.5` mm、`>=2.5` mm 的样本数和 AUROC 分别为 36/0.9965、110/0.8410、1/N/A、53/0.9085。
+
+### 统一结果和模型选择
+
+| 实验组 | 方法 | 数据集 | n | MAE | PSNR | SSIM | AUROC | ACC | SEN | SPE | F1 | 状态 |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| G0 | 数据、配对和域偏移审计 | train/val/test | 400 | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | COMPLETE_WITH_LIMITATIONS |
+| G1 | 密集 CTA-GAN 直接恢复 | val | 40 | 67.5910 | 27.6266 | 0.820050 | N/A | N/A | N/A | N/A | N/A | GO |
+| G1-A | 高频残差恢复 | val | 40 | 69.8595 | 27.2618 | 0.809970 | N/A | N/A | N/A | N/A | N/A | NO_GO |
+| G2-A | sCTA-only 域增强 FlexiCT | OOF | 158 | N/A | N/A | N/A | 0.8995 | 0.8291 | 0.8205 | 0.8375 | 0.8258 | GO |
+| G2-B | NCCT+sCTA DeltaFusion 域增强 | OOF | 158 | N/A | N/A | N/A | 0.9085 | 0.8418 | 0.8462 | 0.8375 | 0.8408 | GO，进入 G5 |
+| G3 | 主动脉 ROI 生成优化 | 开发可行性 | 0 | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | NO_GO |
+| G4-C1 | 折内生成加 sCTA-only | OOF | 158 | N/A | N/A | N/A | 0.8804 | 0.8038 | 0.7949 | 0.8125 | 0.8000 | NO_GO 作为最终分类器 |
+| G4-C2 | 折内生成加 NCCT+sCTA | OOF | 158 | N/A | N/A | N/A | 0.8869 | 0.8354 | 0.8333 | 0.8375 | 0.8333 | NO_GO 作为最终分类器 |
+| G5 | 冻结 G1-B 生成加 G2-B 融合分类 | test 外部评价 | 200 | 68.6401 | 27.3903 | 0.823811 | 0.8965 | 0.8150 | 0.7900 | 0.8400 | 0.8103 | COMPLETE_WITH_LIMITATIONS |
+
+最佳生成器为 `final_selection/weights/generator_final.pt`，SHA256 为 `c2fb7b13eb6efbe6cd3680f583b2ef7cc94e368ca93b12f3249cd8b0134dda7b`。最佳分类器为 `final_selection/weights/classifier_fusion_final.pt`，SHA256 为 `1f227866b2018ec5b6cbb4903aa54bbc0e37673cd9d9e58f67c43ee2f7081ece`。sCTA-only fallback 为 `final_selection/weights/classifier_scta_fallback.pt`，SHA256 为 `4250752f11c8910285de1c30d5e5c9dd0cab43f2dfffc2f01f9b377562d03e85`。
+
+### 与实验 02、03、04 的比较
+
+生成方面，E02 Identity 为 71.1176/27.1004/0.802015，E03 G2-B 为 68.3740/27.5245/0.815706，E04 G2-C 为 68.3531/27.5276/0.815752。G1-B val 为 67.5910/27.6266/0.820050，相对 E03 G2-B 改善 0.7829 HU、0.1020 dB、0.004344。分类方面，G2-A AUROC 0.8995，较 E04 R1 0.8683 增加 0.0340；G2-B 0.9085，较 E04 R2 0.8880 增加 0.0232，较匹配 E04 R0 0.8868 增加 0.0217。G4-C2 为 0.8869，没有超过 G2-B。最终 test AUROC 0.89645，较 G2-B OOF 低 0.0120，较 E04 R2 同病例 OOF 高 0.0112。GE 和福建协和子组低于整体，跨设备、跨医院稳定性仍有限。
+
+### 最终提交产物和限制
+
+`final_selection/submission/scta/` 包含 200 个 synthetic CTA，`final_selection/submission/predictions.csv` 保存 200 个唯一病例 ID、概率和状态。两卡同病例 sCTA 最大绝对差和概率差均为 0，输出重读后的 shape、affine、有限值和 HU 范围检查通过。正式系统流程为 `NCCT -> canonical RAS/HU clip -> G1-B CTA-GAN -> sCTA -> NCCT 与 sCTA 同步 FlexiCT -> DeltaFusionClassifier -> 概率`。推理程序不读取 test/enhance、label、医院或设备编码。
+
+官方提交 schema 和官方完整评价实现仍为 `OFFICIAL_SCHEMA_UNVERIFIED`，当前产物未声称已经通过官方上传检查。CTA-GAN 初始化的患者级预训练谱系不可核验。G3 没有可靠主动脉 mask，因此没有执行 ROI 训练。test 外部评价是在预测文件和冻结配置固定后进行，独立性遵守本地协议，但本地文件身份与组委会盲测身份仍待确认。
+
+完整报告为 `experiments/experiment05_external_generalization/report.md`。代码、配置、审计、轻量日志和结果摘要位于 `experiments/experiment05_external_generalization/`。原始 NIfTI、合成 CTA 大文件、checkpoint 和巨型缓存不上传 GitHub，最终权重和提交产物保留在服务器。

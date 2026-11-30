@@ -1,0 +1,14 @@
+.cache/
+__pycache__/
+*.pt
+*.pth
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.pid
+*.tmp
+*.log
+final_selection/vendor/cta_gan/
+final_selection/submission/
+final_selection/weights/

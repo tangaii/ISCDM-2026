@@ -1,0 +1,76 @@
+{
+  "status": "FROZEN",
+  "freeze_time_utc": "2026-11-30",
+  "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED",
+  "external_evaluation_status": "FROZEN_PREDICTIONS_ONLY",
+  "generator": {
+    "mode": "G1-B_dense_direct",
+    "checkpoint": "weights/generator_final.pt",
+    "sha256": "c2fb7b13eb6efbe6cd3680f583b2ef7cc94e368ca93b12f3249cd8b0134dda7b",
+    "source": "G1 dense best generator continued 4 fixed epochs on all eligible development cases",
+    "training": "runs/G5_final_external/final_train_generator/training.json"
+  },
+  "classifier": {
+    "mode": "fusion",
+    "checkpoint": "weights/classifier_fusion_final.pt",
+    "sha256": "1f227866b2018ec5b6cbb4903aa54bbc0e37673cd9d9e58f67c43ee2f7081ece",
+    "source": "G2-B domain-robust DeltaFusionClassifier trained 20 fixed epochs on all eligible development cases",
+    "training": "runs/G5_final_external/classifier_fusion/training.json"
+  },
+  "fallback_classifier": {
+    "mode": "scta",
+    "checkpoint": "weights/classifier_scta_fallback.pt",
+    "sha256": "4250752f11c8910285de1c30d5e5c9dd0cab43f2dfffc2f01f9b377562d03e85"
+  },
+  "inference": {
+    "generator_batch_size": 1,
+    "canonical_orientation": "RAS",
+    "generation_hu_clip": [
+      -1000,
+      3000
+    ],
+    "classifier_target_spacing_mm": 1.5,
+    "classifier_input_shape_dhw": [
+      224,
+      160,
+      160
+    ],
+    "classifier_threshold_fixed": 0.5,
+    "calibrated_threshold_development_oof": 0.8120481967926025,
+    "restoration": "direct",
+    "input_contract": "test/plain only",
+    "batch_consistency_revision": "Formal inference uses slice batch 1 after pre-evaluation consistency check found batch-dependent generator output"
+  },
+  "training": {
+    "development_case_n": 198,
+    "train_case_n": 158,
+    "val_case_n": 40,
+    "excluded_duplicate_ids": [
+      "CT202202080242",
+      "CT202208040959"
+    ],
+    "generator_epochs_final": 4,
+    "classifier_epochs_final": 20,
+    "pretrained_ctagan_patient_roster_verifiable": false,
+    "test_used_for_fit_or_selection": false
+  },
+  "source": {
+    "cta_gan_repo": "https://github.com/ying-fu/CTA-GAN",
+    "cta_gan_commit": "a4e58a6da90c4d28a3434c9ff63e3c4f63612a5c",
+    "flexict_repo": "https://github.com/ricklisz/FlexiCT",
+    "flexict_commit": "fd74ac06a31813fe02805674e96f811e9b2a5c43",
+    "official_flexict_sha256": "640aa0a33c006d89bfdfbd0150b13e37f298b83b938ca02985fae6a06e8ef1c1"
+  },
+  "submission": {
+    "input_dir": "训练验证/test/plain",
+    "expected_cases": 200,
+    "predictions_csv": "final_selection/submission/scta/predictions.csv",
+    "predictions_sha256": "5dfa4232dc3bbb884ca0b587063ce576241f85b7c62b9f0b9276e0c852c8c97c",
+    "completed_case_count": 200
+  },
+  "protocol": {
+    "generation": "canonical RAS, HU clip [-1000,3000], PSNR data_range 4000, local 7x7x7 3D SSIM, equal case weighting",
+    "classification": "patient-level, fixed threshold 0.5, development OOF threshold reported separately"
+  },
+  "freeze_revision": 2
+}

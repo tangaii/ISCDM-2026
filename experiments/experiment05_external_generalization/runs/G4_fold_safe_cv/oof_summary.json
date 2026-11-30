@@ -1,0 +1,1934 @@
+{
+  "status": "COMPLETE",
+  "n": 158,
+  "positive_n": 78,
+  "excluded_ids": [
+    "CT202202080242",
+    "CT202208040959"
+  ],
+  "fold_held_sizes": {
+    "1": 31,
+    "2": 32,
+    "3": 32,
+    "4": 32,
+    "5": 31
+  },
+  "generator_initialization": "official CTA-GAN checkpoint, patient-level pretraining roster not verifiable",
+  "models": {
+    "e04_r0_ncct": {
+      "n": 158,
+      "positive_n": 78,
+      "threshold": 0.5,
+      "auroc": 0.8867788461538462,
+      "auprc": 0.885015950452885,
+      "accuracy": 0.8037974683544303,
+      "sensitivity": 0.8589743589743589,
+      "specificity": 0.75,
+      "f1": 0.8121212121212121,
+      "balanced_accuracy": 0.8044871794871795,
+      "brier_score": 0.16082411624620094,
+      "log_loss": 0.6268682001079738,
+      "ece_10bin": 0.13158354882766463,
+      "confusion_matrix_tn_fp_fn_tp": [
+        60,
+        20,
+        11,
+        67
+      ],
+      "bootstrap_auc_ci95": [
+        0.8352127839751227,
+        0.9322118506493505
+      ],
+      "youden_threshold_development_only": 0.4821852743625641,
+      "calibrated_threshold_metrics": {
+        "n": 158,
+        "positive_n": 78,
+        "threshold": 0.4821852743625641,
+        "auroc": 0.8867788461538462,
+        "auprc": 0.885015950452885,
+        "accuracy": 0.8164556962025317,
+        "sensitivity": 0.8846153846153846,
+        "specificity": 0.75,
+        "f1": 0.8263473053892216,
+        "balanced_accuracy": 0.8173076923076923,
+        "brier_score": 0.16082411624620094,
+        "log_loss": 0.6268682001079738,
+        "ece_10bin": 0.13158354882766463,
+        "confusion_matrix_tn_fp_fn_tp": [
+          60,
+          20,
+          9,
+          69
+        ]
+      },
+      "paired_auc_delta_vs_e04_r2": {
+        "difference_left_minus_right": 0.0015224358974358365,
+        "bootstrap_ci95": [
+          -0.024118906853281934,
+          0.028842029600301744
+        ]
+      },
+      "threshold_0_5": {
+        "n": 158,
+        "positive_n": 78,
+        "threshold": 0.5,
+        "auroc": 0.8867788461538462,
+        "auprc": 0.885015950452885,
+        "accuracy": 0.8037974683544303,
+        "sensitivity": 0.8589743589743589,
+        "specificity": 0.75,
+        "f1": 0.8121212121212121,
+        "balanced_accuracy": 0.8044871794871795,
+        "brier_score": 0.16082411624620094,
+        "log_loss": 0.6268682001079738,
+        "ece_10bin": 0.13158354882766463,
+        "confusion_matrix_tn_fp_fn_tp": [
+          60,
+          20,
+          11,
+          67
+        ]
+      },
+      "device_metrics_threshold_0_5": [
+        {
+          "n": 94,
+          "positive_n": 61,
+          "threshold": 0.5,
+          "auroc": 0.8678589170392449,
+          "auprc": 0.929744985093256,
+          "accuracy": 0.7872340425531915,
+          "sensitivity": 0.9344262295081968,
+          "specificity": 0.5151515151515151,
+          "f1": 0.8507462686567165,
+          "balanced_accuracy": 0.7247888723298559,
+          "brier_score": 0.17393802288535165,
+          "log_loss": 0.6444178504618105,
+          "ece_10bin": 0.16698065994460964,
+          "confusion_matrix_tn_fp_fn_tp": [
+            17,
+            16,
+            4,
+            57
+          ],
+          "group": "[2] Philips"
+        },
+        {
+          "n": 39,
+          "positive_n": 14,
+          "threshold": 0.5,
+          "auroc": 0.8571428571428571,
+          "auprc": 0.7483458534929124,
+          "accuracy": 0.8461538461538461,
+          "sensitivity": 0.7142857142857143,
+          "specificity": 0.92,
+          "f1": 0.7692307692307692,
+          "balanced_accuracy": 0.8171428571428572,
+          "brier_score": 0.14967846601483478,
+          "log_loss": 0.6917776367652537,
+          "ece_10bin": 0.17092089532637217,
+          "confusion_matrix_tn_fp_fn_tp": [
+            23,
+            2,
+            4,
+            10
+          ],
+          "group": "[3] SIEMENS"
+        },
+        {
+          "n": 25,
+          "positive_n": 3,
+          "threshold": 0.5,
+          "auroc": 0.7575757575757576,
+          "auprc": 0.2935897435897436,
+          "accuracy": 0.8,
+          "sensitivity": 0.0,
+          "specificity": 0.9090909090909091,
+          "f1": 0.0,
+          "balanced_accuracy": 0.45454545454545453,
+          "brier_score": 0.1289030416439253,
+          "log_loss": 0.4596227935921916,
+          "ece_10bin": 0.16170072028557572,
+          "confusion_matrix_tn_fp_fn_tp": [
+            20,
+            2,
+            3,
+            0
+          ],
+          "group": "[4] TOSHIBA"
+        }
+      ],
+      "spacing_metrics_threshold_0_5": [
+        {
+          "n": 124,
+          "positive_n": 71,
+          "threshold": 0.5,
+          "auroc": 0.8725750730799894,
+          "auprc": 0.9013677321529805,
+          "accuracy": 0.7983870967741935,
+          "sensitivity": 0.8732394366197183,
+          "specificity": 0.6981132075471698,
+          "f1": 0.832214765100671,
+          "balanced_accuracy": 0.785676322083444,
+          "brier_score": 0.16905172587024764,
+          "log_loss": 0.6756576401449906,
+          "ece_10bin": 0.15366298357959401,
+          "confusion_matrix_tn_fp_fn_tp": [
+            37,
+            16,
+            9,
+            62
+          ],
+          "group": "<0.8"
+        },
+        {
+          "n": 34,
+          "positive_n": 7,
+          "threshold": 0.5,
+          "auroc": 0.8888888888888888,
+          "auprc": 0.694047619047619,
+          "accuracy": 0.8235294117647058,
+          "sensitivity": 0.7142857142857143,
+          "specificity": 0.8518518518518519,
+          "f1": 0.6250000000000001,
+          "balanced_accuracy": 0.783068783068783,
+          "brier_score": 0.13081753997026585,
+          "log_loss": 0.4489302423259129,
+          "ece_10bin": 0.14658527286285133,
+          "confusion_matrix_tn_fp_fn_tp": [
+            23,
+            4,
+            2,
+            5
+          ],
+          "group": "0.8-<1.5"
+        }
+      ]
+    },
+    "e04_r1_scta": {
+      "n": 158,
+      "positive_n": 78,
+      "threshold": 0.5,
+      "auroc": 0.8655448717948718,
+      "auprc": 0.8675413439099293,
+      "accuracy": 0.7911392405063291,
+      "sensitivity": 0.8461538461538461,
+      "specificity": 0.7375,
+      "f1": 0.8,
+      "balanced_accuracy": 0.791826923076923,
+      "brier_score": 0.18221824642540008,
+      "log_loss": 0.7931939074867754,
+      "ece_10bin": 0.16697116656281008,
+      "confusion_matrix_tn_fp_fn_tp": [
+        59,
+        21,
+        12,
+        66
+      ],
+      "bootstrap_auc_ci95": [
+        0.8073005351130352,
+        0.9160082866604606
+      ],
+      "youden_threshold_development_only": 0.5920586585998535,
+      "calibrated_threshold_metrics": {
+        "n": 158,
+        "positive_n": 78,
+        "threshold": 0.5920586585998535,
+        "auroc": 0.8655448717948718,
+        "auprc": 0.8675413439099293,
+        "accuracy": 0.7974683544303798,
+        "sensitivity": 0.8333333333333334,
+        "specificity": 0.7625,
+        "f1": 0.8024691358024691,
+        "balanced_accuracy": 0.7979166666666666,
+        "brier_score": 0.18221824642540008,
+        "log_loss": 0.7931939074867754,
+        "ece_10bin": 0.16697116656281008,
+        "confusion_matrix_tn_fp_fn_tp": [
+          61,
+          19,
+          13,
+          65
+        ]
+      },
+      "paired_auc_delta_vs_e04_r2": {
+        "difference_left_minus_right": -0.019711538461538503,
+        "bootstrap_ci95": [
+          -0.04408103974237344,
+          0.0022523520700393996
+        ]
+      },
+      "threshold_0_5": {
+        "n": 158,
+        "positive_n": 78,
+        "threshold": 0.5,
+        "auroc": 0.8655448717948718,
+        "auprc": 0.8675413439099293,
+        "accuracy": 0.7911392405063291,
+        "sensitivity": 0.8461538461538461,
+        "specificity": 0.7375,
+        "f1": 0.8,
+        "balanced_accuracy": 0.791826923076923,
+        "brier_score": 0.18221824642540008,
+        "log_loss": 0.7931939074867754,
+        "ece_10bin": 0.16697116656281008,
+        "confusion_matrix_tn_fp_fn_tp": [
+          59,
+          21,
+          12,
+          66
+        ]
+      },
+      "device_metrics_threshold_0_5": [
+        {
+          "n": 94,
+          "positive_n": 61,
+          "threshold": 0.5,
+          "auroc": 0.821659215101838,
+          "auprc": 0.89982748836406,
+          "accuracy": 0.776595744680851,
+          "sensitivity": 0.9344262295081968,
+          "specificity": 0.48484848484848486,
+          "f1": 0.8444444444444444,
+          "balanced_accuracy": 0.7096373571783408,
+          "brier_score": 0.1940427471537541,
+          "log_loss": 0.9058010325779604,
+          "ece_10bin": 0.1945718124597408,
+          "confusion_matrix_tn_fp_fn_tp": [
+            16,
+            17,
+            4,
+            57
+          ],
+          "group": "[2] Philips"
+        },
+        {
+          "n": 39,
+          "positive_n": 14,
+          "threshold": 0.5,
+          "auroc": 0.8371428571428572,
+          "auprc": 0.7529817404817404,
+          "accuracy": 0.7948717948717948,
+          "sensitivity": 0.6428571428571429,
+          "specificity": 0.88,
+          "f1": 0.6923076923076924,
+          "balanced_accuracy": 0.7614285714285715,
+          "brier_score": 0.19360672605381424,
+          "log_loss": 0.7903566147225164,
+          "ece_10bin": 0.20165025659186472,
+          "confusion_matrix_tn_fp_fn_tp": [
+            22,
+            3,
+            5,
+            9
+          ],
+          "group": "[3] SIEMENS"
+        },
+        {
+          "n": 25,
+          "positive_n": 3,
+          "threshold": 0.5,
+          "auroc": 0.9090909090909091,
+          "auprc": 0.5,
+          "accuracy": 0.84,
+          "sensitivity": 0.0,
+          "specificity": 0.9545454545454546,
+          "f1": 0.0,
+          "balanced_accuracy": 0.4772727272727273,
+          "brier_score": 0.11999209546646297,
+          "log_loss": 0.3742172938561638,
+          "ece_10bin": 0.1358384837924314,
+          "confusion_matrix_tn_fp_fn_tp": [
+            21,
+            1,
+            3,
+            0
+          ],
+          "group": "[4] TOSHIBA"
+        }
+      ],
+      "spacing_metrics_threshold_0_5": [
+        {
+          "n": 124,
+          "positive_n": 71,
+          "threshold": 0.5,
+          "auroc": 0.8474621312782354,
+          "auprc": 0.8842431269170298,
+          "accuracy": 0.8064516129032258,
+          "sensitivity": 0.8873239436619719,
+          "specificity": 0.6981132075471698,
+          "f1": 0.8400000000000001,
+          "balanced_accuracy": 0.7927185756045708,
+          "brier_score": 0.17931009745486245,
+          "log_loss": 0.8377159239487982,
+          "ece_10bin": 0.17477317416717508,
+          "confusion_matrix_tn_fp_fn_tp": [
+            37,
+            16,
+            8,
+            63
+          ],
+          "group": "<0.8"
+        },
+        {
+          "n": 34,
+          "positive_n": 7,
+          "threshold": 0.5,
+          "auroc": 0.8306878306878307,
+          "auprc": 0.6280534941249227,
+          "accuracy": 0.7352941176470589,
+          "sensitivity": 0.42857142857142855,
+          "specificity": 0.8148148148148148,
+          "f1": 0.39999999999999997,
+          "balanced_accuracy": 0.6216931216931216,
+          "brier_score": 0.1928244367885373,
+          "log_loss": 0.6308194945076334,
+          "ece_10bin": 0.2181971480565474,
+          "confusion_matrix_tn_fp_fn_tp": [
+            22,
+            5,
+            4,
+            3
+          ],
+          "group": "0.8-<1.5"
+        }
+      ]
+    },
+    "e04_r2_fusion": {
+      "n": 158,
+      "positive_n": 78,
+      "threshold": 0.5,
+      "auroc": 0.8852564102564103,
+      "auprc": 0.8787838420503155,
+      "accuracy": 0.8227848101265823,
+      "sensitivity": 0.8589743589743589,
+      "specificity": 0.7875,
+      "f1": 0.8271604938271606,
+      "balanced_accuracy": 0.8232371794871794,
+      "brier_score": 0.1561303420008269,
+      "log_loss": 0.8918086271427678,
+      "ece_10bin": 0.15141964714153694,
+      "confusion_matrix_tn_fp_fn_tp": [
+        63,
+        17,
+        11,
+        67
+      ],
+      "bootstrap_auc_ci95": [
+        0.8318329091515869,
+        0.9318589973168286
+      ],
+      "youden_threshold_development_only": 0.7551734447479248,
+      "calibrated_threshold_metrics": {
+        "n": 158,
+        "positive_n": 78,
+        "threshold": 0.7551734447479248,
+        "auroc": 0.8852564102564103,
+        "auprc": 0.8787838420503155,
+        "accuracy": 0.8354430379746836,
+        "sensitivity": 0.8205128205128205,
+        "specificity": 0.85,
+        "f1": 0.8311688311688312,
+        "balanced_accuracy": 0.8352564102564102,
+        "brier_score": 0.1561303420008269,
+        "log_loss": 0.8918086271427678,
+        "ece_10bin": 0.15141964714153694,
+        "confusion_matrix_tn_fp_fn_tp": [
+          68,
+          12,
+          14,
+          64
+        ]
+      },
+      "paired_auc_delta_vs_e04_r2": {
+        "difference_left_minus_right": 0.0,
+        "bootstrap_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "threshold_0_5": {
+        "n": 158,
+        "positive_n": 78,
+        "threshold": 0.5,
+        "auroc": 0.8852564102564103,
+        "auprc": 0.8787838420503155,
+        "accuracy": 0.8227848101265823,
+        "sensitivity": 0.8589743589743589,
+        "specificity": 0.7875,
+        "f1": 0.8271604938271606,
+        "balanced_accuracy": 0.8232371794871794,
+        "brier_score": 0.1561303420008269,
+        "log_loss": 0.8918086271427678,
+        "ece_10bin": 0.15141964714153694,
+        "confusion_matrix_tn_fp_fn_tp": [
+          63,
+          17,
+          11,
+          67
+        ]
+      },
+      "device_metrics_threshold_0_5": [
+        {
+          "n": 94,
+          "positive_n": 61,
+          "threshold": 0.5,
+          "auroc": 0.8420268256333829,
+          "auprc": 0.9070132588088585,
+          "accuracy": 0.8191489361702128,
+          "sensitivity": 0.9344262295081968,
+          "specificity": 0.6060606060606061,
+          "f1": 0.8702290076335878,
+          "balanced_accuracy": 0.7702434177844014,
+          "brier_score": 0.16088970562626448,
+          "log_loss": 1.0101284696716981,
+          "ece_10bin": 0.1646716183324625,
+          "confusion_matrix_tn_fp_fn_tp": [
+            20,
+            13,
+            4,
+            57
+          ],
+          "group": "[2] Philips"
+        },
+        {
+          "n": 39,
+          "positive_n": 14,
+          "threshold": 0.5,
+          "auroc": 0.8857142857142857,
+          "auprc": 0.7796282220195264,
+          "accuracy": 0.8205128205128205,
+          "sensitivity": 0.6428571428571429,
+          "specificity": 0.92,
+          "f1": 0.7200000000000001,
+          "balanced_accuracy": 0.7814285714285715,
+          "brier_score": 0.17003851031639874,
+          "log_loss": 0.8804239586447644,
+          "ece_10bin": 0.18372339283253655,
+          "confusion_matrix_tn_fp_fn_tp": [
+            23,
+            2,
+            5,
+            9
+          ],
+          "group": "[3] SIEMENS"
+        },
+        {
+          "n": 25,
+          "positive_n": 3,
+          "threshold": 0.5,
+          "auroc": 0.8939393939393939,
+          "auprc": 0.6095238095238096,
+          "accuracy": 0.84,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.9090909090909091,
+          "f1": 0.3333333333333333,
+          "balanced_accuracy": 0.6212121212121212,
+          "brier_score": 0.11653839219688951,
+          "log_loss": 0.46468610209087424,
+          "ece_10bin": 0.11936504867983809,
+          "confusion_matrix_tn_fp_fn_tp": [
+            20,
+            2,
+            2,
+            1
+          ],
+          "group": "[4] TOSHIBA"
+        }
+      ],
+      "spacing_metrics_threshold_0_5": [
+        {
+          "n": 124,
+          "positive_n": 71,
+          "threshold": 0.5,
+          "auroc": 0.8626096199840552,
+          "auprc": 0.8904235569941412,
+          "accuracy": 0.8225806451612904,
+          "sensitivity": 0.8732394366197183,
+          "specificity": 0.7547169811320755,
+          "f1": 0.8493150684931506,
+          "balanced_accuracy": 0.8139782088758969,
+          "brier_score": 0.16115226953884473,
+          "log_loss": 1.0095301227214581,
+          "ece_10bin": 0.16197272047728462,
+          "confusion_matrix_tn_fp_fn_tp": [
+            40,
+            13,
+            9,
+            62
+          ],
+          "group": "<0.8"
+        },
+        {
+          "n": 34,
+          "positive_n": 7,
+          "threshold": 0.5,
+          "auroc": 0.8888888888888888,
+          "auprc": 0.6467643467643467,
+          "accuracy": 0.8235294117647058,
+          "sensitivity": 0.7142857142857143,
+          "specificity": 0.8518518518518519,
+          "f1": 0.6250000000000001,
+          "balanced_accuracy": 0.783068783068783,
+          "brier_score": 0.13781507686217356,
+          "log_loss": 0.46247140797342695,
+          "ece_10bin": 0.15771523705707313,
+          "confusion_matrix_tn_fp_fn_tp": [
+            23,
+            4,
+            2,
+            5
+          ],
+          "group": "0.8-<1.5"
+        }
+      ]
+    },
+    "g2_a_scta_2epoch_generator": {
+      "n": 158,
+      "positive_n": 78,
+      "threshold": 0.5,
+      "auroc": 0.8995192307692308,
+      "auprc": 0.8895711346302821,
+      "accuracy": 0.8291139240506329,
+      "sensitivity": 0.8205128205128205,
+      "specificity": 0.8375,
+      "f1": 0.8258064516129032,
+      "balanced_accuracy": 0.8290064102564103,
+      "brier_score": 0.1566803524542075,
+      "log_loss": 1.0367280531599614,
+      "ece_10bin": 0.15711487351553252,
+      "confusion_matrix_tn_fp_fn_tp": [
+        67,
+        13,
+        14,
+        64
+      ],
+      "bootstrap_auc_ci95": [
+        0.8477067027801127,
+        0.944084561225529
+      ],
+      "youden_threshold_development_only": 0.0155957071110606,
+      "calibrated_threshold_metrics": {
+        "n": 158,
+        "positive_n": 78,
+        "threshold": 0.0155957071110606,
+        "auroc": 0.8995192307692308,
+        "auprc": 0.8895711346302821,
+        "accuracy": 0.8670886075949367,
+        "sensitivity": 0.9615384615384616,
+        "specificity": 0.775,
+        "f1": 0.8771929824561403,
+        "balanced_accuracy": 0.8682692307692308,
+        "brier_score": 0.1566803524542075,
+        "log_loss": 1.0367280531599614,
+        "ece_10bin": 0.15711487351553252,
+        "confusion_matrix_tn_fp_fn_tp": [
+          62,
+          18,
+          3,
+          75
+        ]
+      },
+      "paired_auc_delta_vs_e04_r2": {
+        "difference_left_minus_right": 0.014262820512820462,
+        "bootstrap_ci95": [
+          -0.01378249358151482,
+          0.04280882459607322
+        ]
+      },
+      "threshold_0_5": {
+        "n": 158,
+        "positive_n": 78,
+        "threshold": 0.5,
+        "auroc": 0.8995192307692308,
+        "auprc": 0.8895711346302821,
+        "accuracy": 0.8291139240506329,
+        "sensitivity": 0.8205128205128205,
+        "specificity": 0.8375,
+        "f1": 0.8258064516129032,
+        "balanced_accuracy": 0.8290064102564103,
+        "brier_score": 0.1566803524542075,
+        "log_loss": 1.0367280531599614,
+        "ece_10bin": 0.15711487351553252,
+        "confusion_matrix_tn_fp_fn_tp": [
+          67,
+          13,
+          14,
+          64
+        ]
+      },
+      "device_metrics_threshold_0_5": [
+        {
+          "n": 94,
+          "positive_n": 61,
+          "threshold": 0.5,
+          "auroc": 0.8658718330849479,
+          "auprc": 0.9264270647609225,
+          "accuracy": 0.8191489361702128,
+          "sensitivity": 0.8852459016393442,
+          "specificity": 0.696969696969697,
+          "f1": 0.864,
+          "balanced_accuracy": 0.7911077993045206,
+          "brier_score": 0.166463750189369,
+          "log_loss": 1.2074210626021122,
+          "ece_10bin": 0.16998012577231003,
+          "confusion_matrix_tn_fp_fn_tp": [
+            23,
+            10,
+            7,
+            54
+          ],
+          "group": "[2] Philips"
+        },
+        {
+          "n": 39,
+          "positive_n": 14,
+          "threshold": 0.5,
+          "auroc": 0.9114285714285714,
+          "auprc": 0.814310572713934,
+          "accuracy": 0.8205128205128205,
+          "sensitivity": 0.6428571428571429,
+          "specificity": 0.92,
+          "f1": 0.7200000000000001,
+          "balanced_accuracy": 0.7814285714285715,
+          "brier_score": 0.1611677034605384,
+          "log_loss": 0.8879064405138445,
+          "ece_10bin": 0.1830189248706993,
+          "confusion_matrix_tn_fp_fn_tp": [
+            23,
+            2,
+            5,
+            9
+          ],
+          "group": "[3] SIEMENS"
+        },
+        {
+          "n": 25,
+          "positive_n": 3,
+          "threshold": 0.5,
+          "auroc": 0.9545454545454546,
+          "auprc": 0.6388888888888888,
+          "accuracy": 0.88,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.9545454545454546,
+          "f1": 0.4,
+          "balanced_accuracy": 0.6439393939393939,
+          "brier_score": 0.11289450940012424,
+          "log_loss": 0.6270840533854185,
+          "ece_10bin": 0.1270478781709557,
+          "confusion_matrix_tn_fp_fn_tp": [
+            21,
+            1,
+            2,
+            1
+          ],
+          "group": "[4] TOSHIBA"
+        }
+      ],
+      "spacing_metrics_threshold_0_5": [
+        {
+          "n": 124,
+          "positive_n": 71,
+          "threshold": 0.5,
+          "auroc": 0.8873239436619718,
+          "auprc": 0.907351167586232,
+          "accuracy": 0.8225806451612904,
+          "sensitivity": 0.8450704225352113,
+          "specificity": 0.7924528301886793,
+          "f1": 0.8450704225352113,
+          "balanced_accuracy": 0.8187616263619453,
+          "brier_score": 0.16169347079540503,
+          "log_loss": 1.1181122840844326,
+          "ece_10bin": 0.15921477818686303,
+          "confusion_matrix_tn_fp_fn_tp": [
+            42,
+            11,
+            11,
+            60
+          ],
+          "group": "<0.8"
+        },
+        {
+          "n": 34,
+          "positive_n": 7,
+          "threshold": 0.5,
+          "auroc": 0.8941798941798942,
+          "auprc": 0.6517316017316017,
+          "accuracy": 0.8529411764705882,
+          "sensitivity": 0.5714285714285714,
+          "specificity": 0.9259259259259259,
+          "f1": 0.6153846153846153,
+          "balanced_accuracy": 0.7486772486772486,
+          "brier_score": 0.13839721497454588,
+          "log_loss": 0.7399149756707148,
+          "ece_10bin": 0.16709741958024604,
+          "confusion_matrix_tn_fp_fn_tp": [
+            25,
+            2,
+            3,
+            4
+          ],
+          "group": "0.8-<1.5"
+        }
+      ]
+    },
+    "g2_b_fusion_2epoch_generator": {
+      "n": 158,
+      "positive_n": 78,
+      "threshold": 0.5,
+      "auroc": 0.9084935897435897,
+      "auprc": 0.8981011572895574,
+      "accuracy": 0.8417721518987342,
+      "sensitivity": 0.8461538461538461,
+      "specificity": 0.8375,
+      "f1": 0.840764331210191,
+      "balanced_accuracy": 0.8418269230769231,
+      "brier_score": 0.14891233177120122,
+      "log_loss": 1.137324509546611,
+      "ece_10bin": 0.145967864037786,
+      "confusion_matrix_tn_fp_fn_tp": [
+        67,
+        13,
+        12,
+        66
+      ],
+      "bootstrap_auc_ci95": [
+        0.8606198152337858,
+        0.9494528147664419
+      ],
+      "youden_threshold_development_only": 0.8120481967926025,
+      "calibrated_threshold_metrics": {
+        "n": 158,
+        "positive_n": 78,
+        "threshold": 0.8120481967926025,
+        "auroc": 0.9084935897435897,
+        "auprc": 0.8981011572895574,
+        "accuracy": 0.8481012658227848,
+        "sensitivity": 0.8333333333333334,
+        "specificity": 0.8625,
+        "f1": 0.8441558441558442,
+        "balanced_accuracy": 0.8479166666666667,
+        "brier_score": 0.14891233177120122,
+        "log_loss": 1.137324509546611,
+        "ece_10bin": 0.145967864037786,
+        "confusion_matrix_tn_fp_fn_tp": [
+          69,
+          11,
+          13,
+          65
+        ]
+      },
+      "paired_auc_delta_vs_e04_r2": {
+        "difference_left_minus_right": 0.023237179487179405,
+        "bootstrap_ci95": [
+          -0.002334459111467923,
+          0.05075577512791251
+        ]
+      },
+      "threshold_0_5": {
+        "n": 158,
+        "positive_n": 78,
+        "threshold": 0.5,
+        "auroc": 0.9084935897435897,
+        "auprc": 0.8981011572895574,
+        "accuracy": 0.8417721518987342,
+        "sensitivity": 0.8461538461538461,
+        "specificity": 0.8375,
+        "f1": 0.840764331210191,
+        "balanced_accuracy": 0.8418269230769231,
+        "brier_score": 0.14891233177120122,
+        "log_loss": 1.137324509546611,
+        "ece_10bin": 0.145967864037786,
+        "confusion_matrix_tn_fp_fn_tp": [
+          67,
+          13,
+          12,
+          66
+        ]
+      },
+      "device_metrics_threshold_0_5": [
+        {
+          "n": 94,
+          "positive_n": 61,
+          "threshold": 0.5,
+          "auroc": 0.886984600099354,
+          "auprc": 0.9362040154718999,
+          "accuracy": 0.8404255319148937,
+          "sensitivity": 0.9016393442622951,
+          "specificity": 0.7272727272727273,
+          "f1": 0.88,
+          "balanced_accuracy": 0.8144560357675112,
+          "brier_score": 0.15453701596804567,
+          "log_loss": 1.1788104913325763,
+          "ece_10bin": 0.1565256370247607,
+          "confusion_matrix_tn_fp_fn_tp": [
+            24,
+            9,
+            6,
+            55
+          ],
+          "group": "[2] Philips"
+        },
+        {
+          "n": 39,
+          "positive_n": 14,
+          "threshold": 0.5,
+          "auroc": 0.887142857142857,
+          "auprc": 0.7780265894236484,
+          "accuracy": 0.8205128205128205,
+          "sensitivity": 0.6428571428571429,
+          "specificity": 0.92,
+          "f1": 0.7200000000000001,
+          "balanced_accuracy": 0.7814285714285715,
+          "brier_score": 0.16685775369920633,
+          "log_loss": 1.422493305967237,
+          "ece_10bin": 0.1599527190351348,
+          "confusion_matrix_tn_fp_fn_tp": [
+            23,
+            2,
+            5,
+            9
+          ],
+          "group": "[3] SIEMENS"
+        },
+        {
+          "n": 25,
+          "positive_n": 3,
+          "threshold": 0.5,
+          "auroc": 0.9393939393939394,
+          "auprc": 0.7222222222222222,
+          "accuracy": 0.88,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 0.9090909090909091,
+          "f1": 0.5714285714285715,
+          "balanced_accuracy": 0.7878787878787878,
+          "brier_score": 0.09976866098337801,
+          "log_loss": 0.5364738956152059,
+          "ece_10bin": 0.10373116529443302,
+          "confusion_matrix_tn_fp_fn_tp": [
+            20,
+            2,
+            1,
+            2
+          ],
+          "group": "[4] TOSHIBA"
+        }
+      ],
+      "spacing_metrics_threshold_0_5": [
+        {
+          "n": 124,
+          "positive_n": 71,
+          "threshold": 0.5,
+          "auroc": 0.8970236513420143,
+          "auprc": 0.9137681011383094,
+          "accuracy": 0.8387096774193549,
+          "sensitivity": 0.8732394366197183,
+          "specificity": 0.7924528301886793,
+          "f1": 0.861111111111111,
+          "balanced_accuracy": 0.8328461334041988,
+          "brier_score": 0.15439750115248177,
+          "log_loss": 1.244303080800221,
+          "ece_10bin": 0.15668548390215808,
+          "confusion_matrix_tn_fp_fn_tp": [
+            42,
+            11,
+            9,
+            62
+          ],
+          "group": "<0.8"
+        },
+        {
+          "n": 34,
+          "positive_n": 7,
+          "threshold": 0.5,
+          "auroc": 0.9153439153439153,
+          "auprc": 0.7449812092669235,
+          "accuracy": 0.8529411764705882,
+          "sensitivity": 0.5714285714285714,
+          "specificity": 0.9259259259259259,
+          "f1": 0.6153846153846153,
+          "balanced_accuracy": 0.7486772486772486,
+          "brier_score": 0.12890759638064866,
+          "log_loss": 0.7471673673275632,
+          "ece_10bin": 0.12131210012709777,
+          "confusion_matrix_tn_fp_fn_tp": [
+            25,
+            2,
+            3,
+            4
+          ],
+          "group": "0.8-<1.5"
+        }
+      ]
+    },
+    "g4_c1_scta_8epoch_generator": {
+      "n": 158,
+      "positive_n": 78,
+      "threshold": 0.5,
+      "auroc": 0.8804487179487179,
+      "auprc": 0.8660381305954427,
+      "accuracy": 0.8037974683544303,
+      "sensitivity": 0.7948717948717948,
+      "specificity": 0.8125,
+      "f1": 0.8,
+      "balanced_accuracy": 0.8036858974358974,
+      "brier_score": 0.18007235154486884,
+      "log_loss": 1.2222280079577166,
+      "ece_10bin": 0.1861761587994734,
+      "confusion_matrix_tn_fp_fn_tp": [
+        65,
+        15,
+        16,
+        62
+      ],
+      "bootstrap_auc_ci95": [
+        0.8245183799871301,
+        0.9308241093422416
+      ],
+      "youden_threshold_development_only": 0.0499826110899448,
+      "calibrated_threshold_metrics": {
+        "n": 158,
+        "positive_n": 78,
+        "threshold": 0.0499826110899448,
+        "auroc": 0.8804487179487179,
+        "auprc": 0.8660381305954427,
+        "accuracy": 0.8417721518987342,
+        "sensitivity": 0.9102564102564102,
+        "specificity": 0.775,
+        "f1": 0.8502994011976048,
+        "balanced_accuracy": 0.8426282051282051,
+        "brier_score": 0.18007235154486884,
+        "log_loss": 1.2222280079577166,
+        "ece_10bin": 0.1861761587994734,
+        "confusion_matrix_tn_fp_fn_tp": [
+          62,
+          18,
+          7,
+          71
+        ]
+      },
+      "paired_auc_delta_vs_e04_r2": {
+        "difference_left_minus_right": -0.004807692307692402,
+        "bootstrap_ci95": [
+          -0.04345124830121642,
+          0.03225573130828292
+        ]
+      },
+      "threshold_0_5": {
+        "n": 158,
+        "positive_n": 78,
+        "threshold": 0.5,
+        "auroc": 0.8804487179487179,
+        "auprc": 0.8660381305954427,
+        "accuracy": 0.8037974683544303,
+        "sensitivity": 0.7948717948717948,
+        "specificity": 0.8125,
+        "f1": 0.8,
+        "balanced_accuracy": 0.8036858974358974,
+        "brier_score": 0.18007235154486884,
+        "log_loss": 1.2222280079577166,
+        "ece_10bin": 0.1861761587994734,
+        "confusion_matrix_tn_fp_fn_tp": [
+          65,
+          15,
+          16,
+          62
+        ]
+      },
+      "device_metrics_threshold_0_5": [
+        {
+          "n": 94,
+          "positive_n": 61,
+          "threshold": 0.5,
+          "auroc": 0.8355688027819175,
+          "auprc": 0.899270460864255,
+          "accuracy": 0.7872340425531915,
+          "sensitivity": 0.8360655737704918,
+          "specificity": 0.696969696969697,
+          "f1": 0.8360655737704918,
+          "balanced_accuracy": 0.7665176353700944,
+          "brier_score": 0.20308198560277765,
+          "log_loss": 1.4859445564780347,
+          "ece_10bin": 0.21861714560320664,
+          "confusion_matrix_tn_fp_fn_tp": [
+            23,
+            10,
+            10,
+            51
+          ],
+          "group": "[2] Philips"
+        },
+        {
+          "n": 39,
+          "positive_n": 14,
+          "threshold": 0.5,
+          "auroc": 0.92,
+          "auprc": 0.8279852092352094,
+          "accuracy": 0.8205128205128205,
+          "sensitivity": 0.7142857142857143,
+          "specificity": 0.88,
+          "f1": 0.7407407407407408,
+          "balanced_accuracy": 0.7971428571428572,
+          "brier_score": 0.15017731684574445,
+          "log_loss": 0.9216460009150794,
+          "ece_10bin": 0.15799800582915605,
+          "confusion_matrix_tn_fp_fn_tp": [
+            22,
+            3,
+            4,
+            10
+          ],
+          "group": "[3] SIEMENS"
+        },
+        {
+          "n": 25,
+          "positive_n": 3,
+          "threshold": 0.5,
+          "auroc": 0.9090909090909091,
+          "auprc": 0.4777777777777778,
+          "accuracy": 0.84,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.9090909090909091,
+          "f1": 0.3333333333333333,
+          "balanced_accuracy": 0.6212121212121212,
+          "brier_score": 0.14019238161776568,
+          "log_loss": 0.6995617165078342,
+          "ece_10bin": 0.16035363560353033,
+          "confusion_matrix_tn_fp_fn_tp": [
+            20,
+            2,
+            2,
+            1
+          ],
+          "group": "[4] TOSHIBA"
+        }
+      ],
+      "spacing_metrics_threshold_0_5": [
+        {
+          "n": 124,
+          "positive_n": 71,
+          "threshold": 0.5,
+          "auroc": 0.8655328195588626,
+          "auprc": 0.8863281097742888,
+          "accuracy": 0.7983870967741935,
+          "sensitivity": 0.8028169014084507,
+          "specificity": 0.7924528301886793,
+          "f1": 0.8201438848920864,
+          "balanced_accuracy": 0.797634865798565,
+          "brier_score": 0.18652964681517198,
+          "log_loss": 1.2939016154914171,
+          "ece_10bin": 0.19283205438491174,
+          "confusion_matrix_tn_fp_fn_tp": [
+            42,
+            11,
+            14,
+            57
+          ],
+          "group": "<0.8"
+        },
+        {
+          "n": 34,
+          "positive_n": 7,
+          "threshold": 0.5,
+          "auroc": 0.8941798941798942,
+          "auprc": 0.6335557299843013,
+          "accuracy": 0.8235294117647058,
+          "sensitivity": 0.7142857142857143,
+          "specificity": 0.8518518518518519,
+          "f1": 0.6250000000000001,
+          "balanced_accuracy": 0.783068783068783,
+          "brier_score": 0.15652221585317494,
+          "log_loss": 0.9608301451877495,
+          "ece_10bin": 0.16190171607611023,
+          "confusion_matrix_tn_fp_fn_tp": [
+            23,
+            4,
+            2,
+            5
+          ],
+          "group": "0.8-<1.5"
+        }
+      ]
+    },
+    "g4_c2_fusion_8epoch_generator": {
+      "n": 158,
+      "positive_n": 78,
+      "threshold": 0.5,
+      "auroc": 0.8869391025641025,
+      "auprc": 0.8712543396268004,
+      "accuracy": 0.8354430379746836,
+      "sensitivity": 0.8333333333333334,
+      "specificity": 0.8375,
+      "f1": 0.8333333333333334,
+      "balanced_accuracy": 0.8354166666666667,
+      "brier_score": 0.1501950919811736,
+      "log_loss": 1.3223655963945393,
+      "ece_10bin": 0.16225970361719938,
+      "confusion_matrix_tn_fp_fn_tp": [
+        67,
+        13,
+        13,
+        65
+      ],
+      "bootstrap_auc_ci95": [
+        0.8328739924395915,
+        0.9345329898946175
+      ],
+      "youden_threshold_development_only": 0.2952948212623596,
+      "calibrated_threshold_metrics": {
+        "n": 158,
+        "positive_n": 78,
+        "threshold": 0.2952948212623596,
+        "auroc": 0.8869391025641025,
+        "auprc": 0.8712543396268004,
+        "accuracy": 0.8481012658227848,
+        "sensitivity": 0.8717948717948718,
+        "specificity": 0.825,
+        "f1": 0.8500000000000001,
+        "balanced_accuracy": 0.8483974358974359,
+        "brier_score": 0.1501950919811736,
+        "log_loss": 1.3223655963945393,
+        "ece_10bin": 0.16225970361719938,
+        "confusion_matrix_tn_fp_fn_tp": [
+          66,
+          14,
+          10,
+          68
+        ]
+      },
+      "paired_auc_delta_vs_e04_r2": {
+        "difference_left_minus_right": 0.0016826923076921352,
+        "bootstrap_ci95": [
+          -0.02302897114774899,
+          0.025702867877634577
+        ]
+      },
+      "threshold_0_5": {
+        "n": 158,
+        "positive_n": 78,
+        "threshold": 0.5,
+        "auroc": 0.8869391025641025,
+        "auprc": 0.8712543396268004,
+        "accuracy": 0.8354430379746836,
+        "sensitivity": 0.8333333333333334,
+        "specificity": 0.8375,
+        "f1": 0.8333333333333334,
+        "balanced_accuracy": 0.8354166666666667,
+        "brier_score": 0.1501950919811736,
+        "log_loss": 1.3223655963945393,
+        "ece_10bin": 0.16225970361719938,
+        "confusion_matrix_tn_fp_fn_tp": [
+          67,
+          13,
+          13,
+          65
+        ]
+      },
+      "device_metrics_threshold_0_5": [
+        {
+          "n": 94,
+          "positive_n": 61,
+          "threshold": 0.5,
+          "auroc": 0.8638847491306507,
+          "auprc": 0.9020569371159723,
+          "accuracy": 0.8404255319148937,
+          "sensitivity": 0.9016393442622951,
+          "specificity": 0.7272727272727273,
+          "f1": 0.88,
+          "balanced_accuracy": 0.8144560357675112,
+          "brier_score": 0.1464091958339037,
+          "log_loss": 1.3309021700355104,
+          "ece_10bin": 0.16036881234119804,
+          "confusion_matrix_tn_fp_fn_tp": [
+            24,
+            9,
+            6,
+            55
+          ],
+          "group": "[2] Philips"
+        },
+        {
+          "n": 39,
+          "positive_n": 14,
+          "threshold": 0.5,
+          "auroc": 0.8342857142857143,
+          "auprc": 0.7367825626754197,
+          "accuracy": 0.7948717948717948,
+          "sensitivity": 0.6428571428571429,
+          "specificity": 0.88,
+          "f1": 0.6923076923076924,
+          "balanced_accuracy": 0.7614285714285715,
+          "brier_score": 0.17673297602373683,
+          "log_loss": 1.5567276286108838,
+          "ece_10bin": 0.20223419881986268,
+          "confusion_matrix_tn_fp_fn_tp": [
+            22,
+            3,
+            5,
+            9
+          ],
+          "group": "[3] SIEMENS"
+        },
+        {
+          "n": 25,
+          "positive_n": 3,
+          "threshold": 0.5,
+          "auroc": 0.803030303030303,
+          "auprc": 0.3833333333333333,
+          "accuracy": 0.88,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.9545454545454546,
+          "f1": 0.4,
+          "balanced_accuracy": 0.6439393939393939,
+          "brier_score": 0.12303096238850993,
+          "log_loss": 0.9246633092469908,
+          "ece_10bin": 0.12850838971397088,
+          "confusion_matrix_tn_fp_fn_tp": [
+            21,
+            1,
+            2,
+            1
+          ],
+          "group": "[4] TOSHIBA"
+        }
+      ],
+      "spacing_metrics_threshold_0_5": [
+        {
+          "n": 124,
+          "positive_n": 71,
+          "threshold": 0.5,
+          "auroc": 0.8673930374701035,
+          "auprc": 0.8830838574139335,
+          "accuracy": 0.8387096774193549,
+          "sensitivity": 0.8450704225352113,
+          "specificity": 0.8301886792452831,
+          "f1": 0.8571428571428571,
+          "balanced_accuracy": 0.8376295508902472,
+          "brier_score": 0.15610905350245116,
+          "log_loss": 1.5072841921840316,
+          "ece_10bin": 0.1643775841537261,
+          "confusion_matrix_tn_fp_fn_tp": [
+            44,
+            9,
+            11,
+            60
+          ],
+          "group": "<0.8"
+        },
+        {
+          "n": 34,
+          "positive_n": 7,
+          "threshold": 0.5,
+          "auroc": 0.9047619047619049,
+          "auprc": 0.6570655534941248,
+          "accuracy": 0.8235294117647058,
+          "sensitivity": 0.7142857142857143,
+          "specificity": 0.8518518518518519,
+          "f1": 0.6250000000000001,
+          "balanced_accuracy": 0.783068783068783,
+          "brier_score": 0.12862652643298486,
+          "log_loss": 0.6479565999858015,
+          "ece_10bin": 0.1657065819476206,
+          "confusion_matrix_tn_fp_fn_tp": [
+            23,
+            4,
+            2,
+            5
+          ],
+          "group": "0.8-<1.5"
+        }
+      ]
+    }
+  },
+  "paired_auc_comparisons": {
+    "g4_c2_fusion_minus_e04_r0_ncct": {
+      "difference_left_minus_right": 0.00016025641025629866,
+      "bootstrap_ci95": [
+        -0.030247111681643072,
+        0.030633828354616425
+      ]
+    },
+    "g4_c2_fusion_minus_e04_r2_fusion": {
+      "difference_left_minus_right": 0.0016826923076921352,
+      "bootstrap_ci95": [
+        -0.02302897114774899,
+        0.025702867877634577
+      ]
+    },
+    "g4_c1_scta_minus_e04_r1_scta": {
+      "difference_left_minus_right": 0.014903846153846101,
+      "bootstrap_ci95": [
+        -0.02533325712831533,
+        0.056245089645447284
+      ]
+    },
+    "g4_c2_fusion_minus_g4_c1_scta": {
+      "difference_left_minus_right": 0.006490384615384537,
+      "bootstrap_ci95": [
+        -0.029601135439951243,
+        0.042174685327062804
+      ]
+    }
+  },
+  "error_intersections_threshold_0_5": {
+    "e04_r0_ncct__e04_r1_scta": {
+      "intersection_n": 25,
+      "union_n": 39,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201801120477",
+        "CT201811210901",
+        "CT201904260244",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202102200298",
+        "CT202111301384",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202203230089",
+        "CT202203270542",
+        "CT202205240723",
+        "CT202206050841",
+        "CT202210190003",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202308160819",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202312170622"
+      ]
+    },
+    "e04_r0_ncct__e04_r2_fusion": {
+      "intersection_n": 23,
+      "union_n": 36,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201801120477",
+        "CT201811210901",
+        "CT201904260244",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202203270542",
+        "CT202205240723",
+        "CT202206050841",
+        "CT202210190003",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202304241955",
+        "CT202307050820",
+        "CT202308011649",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202312170622"
+      ]
+    },
+    "e04_r0_ncct__g2_a_scta_2epoch_generator": {
+      "intersection_n": 20,
+      "union_n": 38,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201801120477",
+        "CT201811210901",
+        "CT201904260244",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202210190003",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202308011649",
+        "CT202308160819",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202312170622"
+      ]
+    },
+    "e04_r0_ncct__g2_b_fusion_2epoch_generator": {
+      "intersection_n": 18,
+      "union_n": 38,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201801120477",
+        "CT201811210901",
+        "CT201904260244",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202210190003",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202308011649",
+        "CT202309111256",
+        "CT202312170622"
+      ]
+    },
+    "e04_r0_ncct__g4_c1_scta_8epoch_generator": {
+      "intersection_n": 18,
+      "union_n": 44,
+      "shared_error_ids": [
+        "CT201705110698",
+        "CT201904260244",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202203270542",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202308011649",
+        "CT202308160819",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202312170622"
+      ]
+    },
+    "e04_r0_ncct__g4_c2_fusion_8epoch_generator": {
+      "intersection_n": 18,
+      "union_n": 39,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201904260244",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202203270542",
+        "CT202205240723",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202308011649",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202312170622"
+      ]
+    },
+    "e04_r1_scta__e04_r2_fusion": {
+      "intersection_n": 23,
+      "union_n": 38,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201801120477",
+        "CT201811210901",
+        "CT201904260244",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202203270542",
+        "CT202205240723",
+        "CT202206050841",
+        "CT202210190003",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202307281383",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202312170622"
+      ]
+    },
+    "e04_r1_scta__g2_a_scta_2epoch_generator": {
+      "intersection_n": 22,
+      "union_n": 38,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201801120477",
+        "CT201811210901",
+        "CT201904260244",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202210190003",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202307281383",
+        "CT202308160819",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202312170622",
+        "CT202312192115"
+      ]
+    },
+    "e04_r1_scta__g2_b_fusion_2epoch_generator": {
+      "intersection_n": 20,
+      "union_n": 38,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201801120477",
+        "CT201811210901",
+        "CT201904260244",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202210190003",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202307281383",
+        "CT202309111256",
+        "CT202312170622",
+        "CT202312192115"
+      ]
+    },
+    "e04_r1_scta__g4_c1_scta_8epoch_generator": {
+      "intersection_n": 19,
+      "union_n": 45,
+      "shared_error_ids": [
+        "CT201904260244",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202203270542",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202308160819",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202311100873",
+        "CT202312170622",
+        "CT202312192115"
+      ]
+    },
+    "e04_r1_scta__g4_c2_fusion_8epoch_generator": {
+      "intersection_n": 20,
+      "union_n": 39,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201904260244",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202203270542",
+        "CT202205240723",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202307281383",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202312170622",
+        "CT202312192115"
+      ]
+    },
+    "e04_r2_fusion__g2_a_scta_2epoch_generator": {
+      "intersection_n": 22,
+      "union_n": 33,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201801120477",
+        "CT201811210901",
+        "CT201904260244",
+        "CT201906200446",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202210190003",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202307281383",
+        "CT202308011649",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202312170622"
+      ]
+    },
+    "e04_r2_fusion__g2_b_fusion_2epoch_generator": {
+      "intersection_n": 21,
+      "union_n": 32,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201801120477",
+        "CT201811210901",
+        "CT201904260244",
+        "CT201906200446",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202210190003",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202307281383",
+        "CT202308011649",
+        "CT202309111256",
+        "CT202312170622"
+      ]
+    },
+    "e04_r2_fusion__g4_c1_scta_8epoch_generator": {
+      "intersection_n": 18,
+      "union_n": 41,
+      "shared_error_ids": [
+        "CT201904260244",
+        "CT201906200446",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202203270542",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202308011649",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202312170622"
+      ]
+    },
+    "e04_r2_fusion__g4_c2_fusion_8epoch_generator": {
+      "intersection_n": 21,
+      "union_n": 33,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201904260244",
+        "CT201906200446",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202203270542",
+        "CT202205240723",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202307281383",
+        "CT202308011649",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202312170622"
+      ]
+    },
+    "g2_a_scta_2epoch_generator__g2_b_fusion_2epoch_generator": {
+      "intersection_n": 23,
+      "union_n": 29,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201801120477",
+        "CT201811210901",
+        "CT201904260244",
+        "CT201906200446",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202206070124",
+        "CT202210190003",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202307281383",
+        "CT202308011649",
+        "CT202309111256",
+        "CT202312170622",
+        "CT202312192115"
+      ]
+    },
+    "g2_a_scta_2epoch_generator__g4_c1_scta_8epoch_generator": {
+      "intersection_n": 22,
+      "union_n": 36,
+      "shared_error_ids": [
+        "CT201801250618",
+        "CT201904260244",
+        "CT201906200446",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202206070124",
+        "CT202212130001",
+        "CT202302130329",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202308011649",
+        "CT202308160819",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202312170622",
+        "CT202312192115"
+      ]
+    },
+    "g2_a_scta_2epoch_generator__g4_c2_fusion_8epoch_generator": {
+      "intersection_n": 20,
+      "union_n": 33,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201904260244",
+        "CT201906200446",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202307281383",
+        "CT202308011649",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202312170622",
+        "CT202312192115"
+      ]
+    },
+    "g2_b_fusion_2epoch_generator__g4_c1_scta_8epoch_generator": {
+      "intersection_n": 20,
+      "union_n": 36,
+      "shared_error_ids": [
+        "CT201904260244",
+        "CT201906200446",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202206070124",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202308011649",
+        "CT202309111256",
+        "CT202309280298",
+        "CT202311201489",
+        "CT202312170622",
+        "CT202312192115"
+      ]
+    },
+    "g2_b_fusion_2epoch_generator__g4_c2_fusion_8epoch_generator": {
+      "intersection_n": 20,
+      "union_n": 31,
+      "shared_error_ids": [
+        "CT201709070314",
+        "CT201904260244",
+        "CT201906200446",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202307281383",
+        "CT202308011649",
+        "CT202309111256",
+        "CT202311201489",
+        "CT202312170622",
+        "CT202312192115"
+      ]
+    },
+    "g4_c1_scta_8epoch_generator__g4_c2_fusion_8epoch_generator": {
+      "intersection_n": 21,
+      "union_n": 36,
+      "shared_error_ids": [
+        "CT201904260244",
+        "CT201906200446",
+        "CT202004171089",
+        "CT202011300941",
+        "CT202110260019",
+        "CT202201280457",
+        "CT202202210932",
+        "CT202203181313",
+        "CT202203270542",
+        "CT202212100015",
+        "CT202212130001",
+        "CT202302131241",
+        "CT202302171021",
+        "CT202303151041",
+        "CT202307050820",
+        "CT202308011649",
+        "CT202309111209",
+        "CT202309111256",
+        "CT202311201489",
+        "CT202312170622",
+        "CT202312192115"
+      ]
+    }
+  }
+}

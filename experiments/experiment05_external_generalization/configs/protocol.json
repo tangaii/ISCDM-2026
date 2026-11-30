@@ -1,0 +1,24 @@
+{
+  "metric_protocol": {"orientation":"RAS", "hu_clip":[-1000,3000], "psnr_range":4000, "ssim_window":[7,7,7], "equal_case_weight":true, "classification_fixed_threshold":0.5},
+  "selection": {
+    "generation_min_mae_gain_hu":0.20, "generation_min_paired_ci_lower_hu":0.0, "psnr_allowed_loss_db":0.02, "ssim_allowed_loss":0.0003, "proxy_roi_allowed_mae_loss_hu":0.5,
+    "check_epochs":[2,4,8,12], "stop_after_consecutive_below_baseline_checks":2,
+    "classifier_pilot_folds":[1,2], "pilot_auroc_drop":0.03, "pilot_requires_brier_worsening_on_both":true,
+    "classifier_epochs":20, "classifier_min_oof_auc_gain":0.005, "max_oof_brier_loss":0.005
+  },
+  "dense_generator": {
+    "epochs":12, "slice_step":16, "slices_per_patient":48, "lr":0.000005, "seed":103, "image_size":256,
+    "weights":{"registration":20.0,"smoothness":10.0,"adversarial":1.0,"direct_l1":10.0,"focus_l1":10.0},
+    "synchronous_augmentation":"LR flip, small paired translations and gain with reflection boundary"
+  },
+  "external": {
+    "expected_cases":200, "schema":"OFFICIAL_SCHEMA_UNVERIFIED",
+    "use":"Independent local external evaluation after model and prediction hashes are frozen",
+    "official_page":"https://www.imagecomputing.org/isicdm2026/#/Challenge/Four",
+    "official_page_asset":"https://www.imagecomputing.org/isicdm2026/assets/index-D-dQ6A2Y.js",
+    "verified_date_utc":"2026-11-30",
+    "official_excerpt":"测试阶段仅提供平扫 CT 影像，参考 CTA 及真实诊断标签由组委会保留",
+    "verified":"NCCT-only test input and synthetic CTA plus patient probability outputs. Local test references and labels have no verification as officially released evaluation data.",
+    "unverified":["submission schema","metric implementation","combined score weighting","December 9 deadline on public page","identity of server reference data as the official blind reference"]
+  }
+}

@@ -1,0 +1,3 @@
+# G3 Aorta-focused generation
+
+Status: **NO_GO**. No voxel-level aorta masks or reproducible proxy segmentations are present. The G0 metadata field describing an aorta span is not a voxel mask and cannot safely weight the CTA-GAN loss. The official TotalSegmentator repository was checked and its dependencies and task resources were staged in an isolated temporary environment, but this runtime did not produce a reproducible voxel mask. No ROI-weighted training was run and no test data were used. Source checked at commit `88060518cc3d556fbcf1894d05f1d1e65de52277` from `https://github.com/wasserth/TotalSegmentator`.

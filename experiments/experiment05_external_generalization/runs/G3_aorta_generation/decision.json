@@ -1,0 +1,11 @@
+{
+  "status": "NO_GO",
+  "reason": "No voxel-level aorta proxy masks are available in the project data. The audit metadata has only aorta span descriptors, which cannot define voxel weights. The official TotalSegmentator repository and task resources were checked and isolated dependencies were staged, but this runtime did not produce a reproducible voxel mask, so no ROI-weighted training was run.",
+  "totalsegmentator_source": "https://github.com/wasserth/TotalSegmentator",
+  "totalsegmentator_commit_checked": "88060518cc3d556fbcf1894d05f1d1e65de52277",
+  "totalsegmentator_mask_success": false,
+  "audit_source": "/model/ISCDM-2026/experiments/experiment05_external_generalization/runs/G0_audit/audit.json",
+  "candidate_mask_files": [],
+  "uses_test_data": false,
+  "decision": "Do not train an ROI-weighted generator. Preserve G1 direct restoration as the generation candidate."
+}
