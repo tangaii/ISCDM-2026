@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "fold": 2,
+  "n_cases": 160,
+  "generator_checkpoint": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G1_fold_safe_cv/fold2/checkpoints/generator_final.pt",
+  "generator_sha256": "a9cf454a5d2c6eb63530251d0f507b889d1aa820f2479015ca06b5852307f57f",
+  "source_contract": "NCCT-only synthesis; raw CTA never read",
+  "window_z": 224,
+  "stride_z": 112,
+  "target_spacing_mm": 1.5,
+  "elapsed_sec": 1776.852596282959,
+  "max_windows": 2
+}

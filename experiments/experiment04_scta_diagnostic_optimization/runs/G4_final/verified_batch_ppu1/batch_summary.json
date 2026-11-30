@@ -1,0 +1,539 @@
+{
+  "status": "COMPLETE",
+  "input_contract": "NCCT directory glob only. Labels and selected_cases.csv are not read.",
+  "n": 20,
+  "records": [
+    {
+      "status": "COMPLETE",
+      "case_id": "CT201611080420",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT201611080420_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT201611080420_synthetic_cta.nii.gz",
+      "dissection_probability": 0.9999985694885254,
+      "binary_prediction_threshold_0_5": 1,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        825
+      ],
+      "output_shape": [
+        512,
+        512,
+        825
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 36.86559057235718
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT201805060194",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT201805060194_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT201805060194_synthetic_cta.nii.gz",
+      "dissection_probability": 0.9999892711639404,
+      "binary_prediction_threshold_0_5": 1,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        851
+      ],
+      "output_shape": [
+        512,
+        512,
+        851
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 33.7942636013031
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT201812191037",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT201812191037_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT201812191037_synthetic_cta.nii.gz",
+      "dissection_probability": 0.9032942056655884,
+      "binary_prediction_threshold_0_5": 1,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        690
+      ],
+      "output_shape": [
+        512,
+        512,
+        690
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 28.641716718673706
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT201901210756",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT201901210756_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT201901210756_synthetic_cta.nii.gz",
+      "dissection_probability": 0.012431650422513485,
+      "binary_prediction_threshold_0_5": 0,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        664
+      ],
+      "output_shape": [
+        512,
+        512,
+        664
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 23.258333683013916
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202007220572",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202007220572_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202007220572_synthetic_cta.nii.gz",
+      "dissection_probability": 0.9995272159576416,
+      "binary_prediction_threshold_0_5": 1,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        793
+      ],
+      "output_shape": [
+        512,
+        512,
+        793
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 29.18531036376953
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202011290008",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202011290008_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202011290008_synthetic_cta.nii.gz",
+      "dissection_probability": 0.00010229986219201237,
+      "binary_prediction_threshold_0_5": 0,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        453
+      ],
+      "output_shape": [
+        512,
+        512,
+        453
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 17.649879932403564
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202112230330",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202112230330_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202112230330_synthetic_cta.nii.gz",
+      "dissection_probability": 2.6995778057425923e-07,
+      "binary_prediction_threshold_0_5": 0,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        447
+      ],
+      "output_shape": [
+        512,
+        512,
+        447
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 17.375251531600952
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202201170714",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202201170714_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202201170714_synthetic_cta.nii.gz",
+      "dissection_probability": 0.9998205304145813,
+      "binary_prediction_threshold_0_5": 1,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        501
+      ],
+      "output_shape": [
+        512,
+        512,
+        501
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 20.795133590698242
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202204071447",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202204071447_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202204071447_synthetic_cta.nii.gz",
+      "dissection_probability": 0.970687747001648,
+      "binary_prediction_threshold_0_5": 1,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        418
+      ],
+      "output_shape": [
+        512,
+        512,
+        418
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 16.755397081375122
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202205030479",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202205030479_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202205030479_synthetic_cta.nii.gz",
+      "dissection_probability": 0.0003569706459529698,
+      "binary_prediction_threshold_0_5": 0,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        479
+      ],
+      "output_shape": [
+        512,
+        512,
+        479
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 18.047570943832397
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202210040011",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202210040011_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202210040011_synthetic_cta.nii.gz",
+      "dissection_probability": 0.9999992847442627,
+      "binary_prediction_threshold_0_5": 1,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        730
+      ],
+      "output_shape": [
+        512,
+        512,
+        730
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 28.63643479347229
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202212051043",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202212051043_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202212051043_synthetic_cta.nii.gz",
+      "dissection_probability": 0.0023231625091284513,
+      "binary_prediction_threshold_0_5": 0,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        352
+      ],
+      "output_shape": [
+        512,
+        512,
+        352
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 15.184268712997437
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202212150060",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202212150060_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202212150060_synthetic_cta.nii.gz",
+      "dissection_probability": 0.9711290597915649,
+      "binary_prediction_threshold_0_5": 1,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        470
+      ],
+      "output_shape": [
+        512,
+        512,
+        470
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 19.4179048538208
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202302150655",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202302150655_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202302150655_synthetic_cta.nii.gz",
+      "dissection_probability": 1.0467402056235642e-08,
+      "binary_prediction_threshold_0_5": 0,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        369
+      ],
+      "output_shape": [
+        512,
+        512,
+        369
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 14.942441701889038
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202304101609",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202304101609_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202304101609_synthetic_cta.nii.gz",
+      "dissection_probability": 9.931194000500909e-08,
+      "binary_prediction_threshold_0_5": 0,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        1197
+      ],
+      "output_shape": [
+        512,
+        512,
+        1197
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 42.85805702209473
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202307060600",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202307060600_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202307060600_synthetic_cta.nii.gz",
+      "dissection_probability": 6.962256520637311e-06,
+      "binary_prediction_threshold_0_5": 0,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        1022
+      ],
+      "output_shape": [
+        512,
+        512,
+        1022
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 36.8284215927124
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202307251860",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202307251860_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202307251860_synthetic_cta.nii.gz",
+      "dissection_probability": 0.6992544531822205,
+      "binary_prediction_threshold_0_5": 1,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        120
+      ],
+      "output_shape": [
+        512,
+        512,
+        120
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 5.536533832550049
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202310181377",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202310181377_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202310181377_synthetic_cta.nii.gz",
+      "dissection_probability": 0.00017952796770259738,
+      "binary_prediction_threshold_0_5": 0,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        359
+      ],
+      "output_shape": [
+        512,
+        512,
+        359
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 14.927462577819824
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202311200032",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202311200032_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202311200032_synthetic_cta.nii.gz",
+      "dissection_probability": 0.999996542930603,
+      "binary_prediction_threshold_0_5": 1,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        871
+      ],
+      "output_shape": [
+        512,
+        512,
+        871
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 29.701576232910156
+    },
+    {
+      "status": "COMPLETE",
+      "case_id": "CT202311220665",
+      "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu1/CT202311220665_plain_0000.nii.gz",
+      "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu1/CT202311220665_synthetic_cta.nii.gz",
+      "dissection_probability": 1.2098656725356705e-06,
+      "binary_prediction_threshold_0_5": 0,
+      "cta_finite": true,
+      "input_shape": [
+        512,
+        512,
+        466
+      ],
+      "output_shape": [
+        512,
+        512,
+        466
+      ],
+      "affine_equal": true,
+      "orientation_codes": [
+        "L",
+        "A",
+        "S"
+      ],
+      "inference_seconds": 19.29809331893921
+    }
+  ],
+  "mean_inference_seconds": 23.484982132911682,
+  "total_seconds": 469.71280431747437,
+  "device": "cuda:0",
+  "cuda_visible_devices": "1",
+  "generator_checkpoint": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G2_ctagan_refine/G2-B/checkpoints/best_slice.pt",
+  "generator_checkpoint_sha256": "0002ae3baed21740e198a6c914ad7ac43fff56f6e586aa8e34b0b14d3858976a",
+  "classifier_checkpoint": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G4_ncct_scta_fusion/final.pt",
+  "classifier_checkpoint_sha256": "e068bf8cb819c42490ff57bcce4f19eb613ef65fd654cfe8f3e28089edf7fadf",
+  "config_sha256": {
+    "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G2_ctagan_refine/G2-B/config.json": "8b95cc199028459804b6a216956a308c5592075df8d36e106b44a427bee383dd",
+    "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G4_ncct_scta_fusion/config.json": "a8a723af1280bef884d90380b95087dfc7ce2293b5f32c59db29d2ed3a9ad4a3"
+  }
+}

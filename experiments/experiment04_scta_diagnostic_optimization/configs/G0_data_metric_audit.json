@@ -1,0 +1,22 @@
+{
+  "group": "G0_DATA_AND_METRIC_AUDIT",
+  "status": "COMPLETE",
+  "scopes": ["train160", "val40"],
+  "external_test_policy": "No test image, label, or test summary was read for model training, tuning, calibration, model selection, or evaluation.",
+  "geometry_check": "paired NCCT/CTA NIfTI headers, affine, orientation, spacing, scaling, finite values, and intensity sampling",
+  "flexict_preprocessing": {
+    "spacing_mm": 1.5,
+    "shape_dhw": [224, 160, 160],
+    "physical_z_capacity_mm": 336.0,
+    "intensity_normalization": "NCCT clip [-1000,1000] then per-volume z-score; CTA clip [-1000,3000] then per-volume z-score"
+  },
+  "generation_metrics": {
+    "clip_hu": [-1000, 3000],
+    "psnr_data_range_hu": 4000,
+    "ssim": "7x7x7 local 3D SSIM",
+    "aggregation": "per-case metrics averaged across cases"
+  },
+  "preprocessing_equivalence_cases": 2,
+  "preprocess_ncct_vs_preprocess_canonical_array_max_abs_diff": 0.0,
+  "reports": "runs/G0_audit/report.md"
+}

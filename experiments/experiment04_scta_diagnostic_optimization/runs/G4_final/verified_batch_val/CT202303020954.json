@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE",
+  "case_id": "CT202303020954",
+  "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_input_ppu0/CT202303020954_plain_0000.nii.gz",
+  "synthetic_cta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_ppu0/CT202303020954_synthetic_cta.nii.gz",
+  "dissection_probability": 6.962256520637311e-06,
+  "binary_prediction_threshold_0_5": 0,
+  "cta_finite": true,
+  "input_shape": [
+    512,
+    512,
+    921
+  ],
+  "output_shape": [
+    512,
+    512,
+    921
+  ],
+  "affine_equal": true,
+  "orientation_codes": [
+    "L",
+    "A",
+    "S"
+  ],
+  "inference_seconds": 34.09740161895752
+}

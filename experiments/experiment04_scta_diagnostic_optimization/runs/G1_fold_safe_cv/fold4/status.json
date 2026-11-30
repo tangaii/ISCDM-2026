@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETE",
+  "fold": 4,
+  "elapsed_sec": 3329.6274247169495,
+  "generator_checkpoint": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G1_fold_safe_cv/fold4/checkpoints/generator_final.pt",
+  "cache": {
+    "ncct": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G1_fold_safe_cv/fold4/cache/ncct.npy",
+    "scta": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G1_fold_safe_cv/fold4/cache/scta.npy"
+  },
+  "device": {
+    "pid": 2706786,
+    "logical_device": "cuda:0",
+    "cuda_visible_devices": "0",
+    "device_name": "PPU-ZW810E",
+    "device_index_visible": 0,
+    "bf16_supported": true
+  },
+  "source_contract": "strict fold-safe generator train and NCCT-only sCTA inference"
+}

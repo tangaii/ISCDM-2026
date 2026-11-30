@@ -1,0 +1,12 @@
+{
+  "group": "G3_CTAGAN_EDGE_REFINEMENT",
+  "candidate": "G2-C",
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "initialization": "E03 G2-B best_slice.pt, SHA256 0002ae3baed21740e198a6c914ad7ac43fff56f6e586aa8e34b0b14d3858976a",
+  "base_config": "E03 G2-B identical data, seed=103, batch=8, image_size=256, 8 refinement epochs, generator/discriminator/registration/spatial transformer, direct L1 and enhancement-change weighted L1",
+  "only_registered_change": "2D finite-difference edge consistency term, lambda_edge=0.10",
+  "validation": "same 40-case internal validation set and E03 generation protocol",
+  "selection_rule": "Replace G2-B only for clear, stable full-image improvement without key structural degradation.",
+  "roi_status": "No reliable aorta mask was available. No ROI metric is reported as a true aortic ROI metric.",
+  "status_detail": "G2-C completed. Mean full-image gains are tiny and no reliable aortic ROI mask exists. G2-B retained for final system."
+}

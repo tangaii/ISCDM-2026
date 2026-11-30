@@ -1,0 +1,69 @@
+{
+  "status": "COMPLETE",
+  "ppu_model": "2 x PPU-ZW810E",
+  "records": [
+    {
+      "group": "G1",
+      "task": "fold1/fold2/fold3/fold5 fold-safe generator and classifier",
+      "physical_ppu": "PPU1",
+      "cuda_visible_devices": "1",
+      "elapsed_sec": [
+        2709.98,
+        3301.0,
+        3319.66,
+        3307.44
+      ],
+      "status": "COMPLETE_WITH_LIMITATIONS"
+    },
+    {
+      "group": "G1",
+      "task": "fold4 fold-safe generator and classifier",
+      "physical_ppu": "PPU0",
+      "cuda_visible_devices": "0",
+      "elapsed_sec": 3329.63,
+      "status": "COMPLETE_WITH_LIMITATIONS"
+    },
+    {
+      "group": "G3",
+      "task": "G2-C training and full validation",
+      "physical_ppu": "PPU0",
+      "cuda_visible_devices": "0",
+      "status": "COMPLETE_WITH_LIMITATIONS"
+    },
+    {
+      "group": "G4",
+      "task": "verified single-case dependency probe",
+      "physical_ppu": "PPU0",
+      "cuda_visible_devices": "0",
+      "elapsed_sec": 199.73,
+      "status": "COMPLETE"
+    },
+    {
+      "group": "G4",
+      "task": "verified single-case dependency probe",
+      "physical_ppu": "PPU1",
+      "cuda_visible_devices": "1",
+      "elapsed_sec": 200.13,
+      "status": "COMPLETE"
+    },
+    {
+      "group": "G4",
+      "task": "verified val shard 20 cases",
+      "physical_ppu": "PPU0",
+      "cuda_visible_devices": "0",
+      "elapsed_sec": 523.62,
+      "mean_case_sec": 26.18,
+      "status": "COMPLETE"
+    },
+    {
+      "group": "G4",
+      "task": "verified val shard 20 cases",
+      "physical_ppu": "PPU1",
+      "cuda_visible_devices": "1",
+      "elapsed_sec": 469.71,
+      "mean_case_sec": 23.48,
+      "status": "COMPLETE"
+    }
+  ],
+  "telemetry_note": "PPU-SMI observed both cards at 100% utilization and about 3.25 GiB process memory during concurrent single-case verification. Historical training manifests record the physical mapping. Peak memory and per-epoch utilization were not sampled for every job."
+}

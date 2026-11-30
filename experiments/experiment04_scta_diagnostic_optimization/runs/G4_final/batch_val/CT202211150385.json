@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE",
+  "case_id": "CT202211150385",
+  "ncct": "训练验证/val/plain/CT202211150385_plain_0000.nii.gz",
+  "synthetic_cta": "experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/batch_val/CT202211150385_synthetic_cta.nii.gz",
+  "dissection_probability": 1.0,
+  "binary_prediction_threshold_0_5": 1,
+  "cta_finite": true,
+  "input_shape": [
+    512,
+    512,
+    499
+  ],
+  "output_shape": [
+    512,
+    512,
+    499
+  ],
+  "affine_equal": true,
+  "orientation_codes": [
+    "L",
+    "A",
+    "S"
+  ],
+  "inference_seconds": 19.087761878967285
+}

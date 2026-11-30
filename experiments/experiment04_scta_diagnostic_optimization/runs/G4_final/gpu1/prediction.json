@@ -1,0 +1,123 @@
+{
+  "status": "COMPLETE",
+  "input_contract": "NCCT NIfTI only. No CTA, label, or split table is read at inference time.",
+  "ncct": "训练验证/val/plain/CT201707310619_plain_0000.nii.gz",
+  "synthetic_cta": "experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/gpu1/CT201707310619_synthetic_cta.nii.gz",
+  "dissection_probability": 0.50390625,
+  "binary_prediction_threshold_0_5": 1,
+  "logit": 0.0113525390625,
+  "scta_dependency_probe": {
+    "status": "PASS",
+    "ncct_input_gradient_l2": 5.581568717956543,
+    "scta_input_gradient_l2": 6.728445529937744,
+    "controlled_scta_plus_0_25_logit_delta": 0.0047607421875
+  },
+  "cta_finite": true,
+  "cta_hu_min_max": [
+    -1024.0,
+    2368.67138671875
+  ],
+  "input_shape": [
+    512,
+    512,
+    761
+  ],
+  "output_shape": [
+    512,
+    512,
+    761
+  ],
+  "affine_equal": true,
+  "orientation_codes": [
+    "L",
+    "A",
+    "S"
+  ],
+  "generator_checkpoint": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G2_ctagan_refine/G2-B/checkpoints/best_slice.pt",
+  "generator_checkpoint_sha256": "0002ae3baed21740e198a6c914ad7ac43fff56f6e586aa8e34b0b14d3858976a",
+  "classifier_checkpoint": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G4_ncct_scta_fusion/final.pt",
+  "classifier_checkpoint_sha256": "e068bf8cb819c42490ff57bcce4f19eb613ef65fd654cfe8f3e28089edf7fadf",
+  "config_sha256": {
+    "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G2_ctagan_refine/G2-B/config.json": "8b95cc199028459804b6a216956a308c5592075df8d36e106b44a427bee383dd",
+    "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G4_ncct_scta_fusion/config.json": "a8a723af1280bef884d90380b95087dfc7ce2293b5f32c59db29d2ed3a9ad4a3"
+  },
+  "official_flexict_checkpoint_sha256": "640aa0a33c006d89bfdfbd0150b13e37f298b83b938ca02985fae6a06e8ef1c1",
+  "device": "cuda:0",
+  "inference_seconds": 202.74132919311523,
+  "classifier_preprocess": {
+    "source_shape_xyz": [
+      512,
+      512,
+      761
+    ],
+    "canonical_spacing_xyz_mm": [
+      0.732421875,
+      0.732421875,
+      0.5
+    ],
+    "target_shape_dhw": [
+      224,
+      160,
+      160
+    ],
+    "target_spacing_mm": 1.5,
+    "normalization": "clip HU [-1000,1000], then per-volume z-score before center crop/pad",
+    "source_affine": [
+      [
+        -0.732421875,
+        -0.0,
+        0.0,
+        185.5
+      ],
+      [
+        -0.0,
+        0.732421875,
+        -0.0,
+        -356.767578125
+      ],
+      [
+        0.0,
+        0.0,
+        0.5,
+        -786.2999267578125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "canonical_affine": [
+      [
+        0.732421875,
+        0.0,
+        0.0,
+        -188.767578125
+      ],
+      [
+        0.0,
+        0.732421875,
+        0.0,
+        -356.767578125
+      ],
+      [
+        0.0,
+        0.0,
+        0.5,
+        -786.2999267578125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "orientation_codes": [
+      "R",
+      "A",
+      "S"
+    ]
+  }
+}

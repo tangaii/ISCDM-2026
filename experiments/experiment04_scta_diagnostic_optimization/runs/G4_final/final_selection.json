@@ -1,0 +1,42 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "best_generator": {
+    "name": "E03 G2-B CTA-GAN",
+    "checkpoint": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G2_ctagan_refine/G2-B/checkpoints/best_slice.pt",
+    "sha256": "0002ae3baed21740e198a6c914ad7ac43fff56f6e586aa8e34b0b14d3858976a",
+    "val_generation": {
+      "mae_hu": 68.37396369810635,
+      "psnr_db": 27.52454851722486,
+      "ssim": 0.8157055213392486
+    }
+  },
+  "rejected_generator": {
+    "name": "E04 G2-C",
+    "reason": "tiny full-image gains without stable all-case improvement or reliable aortic ROI evidence",
+    "checkpoint": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G3_ctagan_refine/G2-C/checkpoints/fixed_epoch2.pt",
+    "sha256": "e276ceb0f9497b7df468f713f2cbcea5da0a2d747268d5c1578103532bb3f53e",
+    "val_generation": {
+      "mae_hu": 68.3531467175853,
+      "psnr_db": 27.52758547416521,
+      "ssim": 0.8157517028755816
+    }
+  },
+  "best_diagnosis": {
+    "name": "E03 G4 NCCT+sCTA FusionClassifier",
+    "checkpoint": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G4_ncct_scta_fusion/final.pt",
+    "sha256": "e068bf8cb819c42490ff57bcce4f19eb613ef65fd654cfe8f3e28089edf7fadf",
+    "uses_scta": true,
+    "val_evaluation": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G4_final/verified_batch_val/val_evaluation.json"
+  },
+  "best_complete_system": "NCCT -> E03 G2-B synthetic CTA -> E03 G4 NCCT+sCTA FusionClassifier",
+  "g2_status": "NO_GO_AFTER_PILOT",
+  "official_schema": "UNVERIFIED",
+  "selection_basis": [
+    "fold-isolated OOF evidence with lineage limitation",
+    "complete 40-case NCCT-only entry evaluation",
+    "generation metrics",
+    "fixed threshold sensitivity/specificity balance",
+    "device strata",
+    "runtime"
+  ]
+}

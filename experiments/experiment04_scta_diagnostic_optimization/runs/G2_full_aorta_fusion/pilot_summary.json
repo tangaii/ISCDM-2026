@@ -1,0 +1,127 @@
+{
+  "status": "NO_GO_AFTER_PILOT",
+  "pre_registered_rule": "stop after two folds if no consistent positive diagnostic signal or if performance materially degrades",
+  "folds": [
+    {
+      "fold": 1,
+      "g2_full_aorta": {
+        "n": 32,
+        "positive_n": 16,
+        "threshold": 0.5,
+        "auroc": 0.796875,
+        "auprc": 0.814115225052725,
+        "accuracy": 0.71875,
+        "sensitivity": 0.6875,
+        "specificity": 0.75,
+        "f1": 0.7096774193548386,
+        "balanced_accuracy": 0.71875,
+        "brier_score": 0.22854522134766245,
+        "log_loss": 0.90126947388969,
+        "ece_10bin": 0.23231807782872238,
+        "confusion_matrix_tn_fp_fn_tp": [
+          12,
+          4,
+          5,
+          11
+        ]
+      },
+      "r2_center_crop": {
+        "n": 32,
+        "positive_n": 16,
+        "threshold": 0.5,
+        "auroc": 0.8671875,
+        "auprc": 0.8620761897416309,
+        "accuracy": 0.8125,
+        "sensitivity": 0.75,
+        "specificity": 0.875,
+        "f1": 0.7999999999999999,
+        "balanced_accuracy": 0.8125,
+        "brier_score": 0.1932620249900085,
+        "log_loss": 1.2432880183052273,
+        "ece_10bin": 0.20558761740808523,
+        "confusion_matrix_tn_fp_fn_tp": [
+          14,
+          2,
+          4,
+          12
+        ]
+      },
+      "auroc_delta_g2_minus_r2": -0.0703125,
+      "brier_delta_g2_minus_r2": 0.03528319635765395,
+      "g2_only_error_ids": [
+        "CT202111301384",
+        "CT202311100873",
+        "CT201604050519"
+      ],
+      "r2_only_error_ids": [],
+      "both_error_ids": [
+        "CT202011300941",
+        "CT202302171021",
+        "CT202205240723",
+        "CT202303151041",
+        "CT202308011649",
+        "CT202312170622"
+      ]
+    },
+    {
+      "fold": 2,
+      "g2_full_aorta": {
+        "n": 32,
+        "positive_n": 16,
+        "threshold": 0.5,
+        "auroc": 0.90625,
+        "auprc": 0.9119661927769513,
+        "accuracy": 0.84375,
+        "sensitivity": 0.9375,
+        "specificity": 0.75,
+        "f1": 0.8571428571428572,
+        "balanced_accuracy": 0.84375,
+        "brier_score": 0.13403992984906885,
+        "log_loss": 0.4751906207556656,
+        "ece_10bin": 0.13383725900121135,
+        "confusion_matrix_tn_fp_fn_tp": [
+          12,
+          4,
+          1,
+          15
+        ]
+      },
+      "r2_center_crop": {
+        "n": 32,
+        "positive_n": 16,
+        "threshold": 0.5,
+        "auroc": 0.9609375,
+        "auprc": 0.9615000808015515,
+        "accuracy": 0.875,
+        "sensitivity": 0.9375,
+        "specificity": 0.8125,
+        "f1": 0.8823529411764706,
+        "balanced_accuracy": 0.875,
+        "brier_score": 0.09924977805349687,
+        "log_loss": 0.4993367072941994,
+        "ece_10bin": 0.10930770055439254,
+        "confusion_matrix_tn_fp_fn_tp": [
+          13,
+          3,
+          1,
+          15
+        ]
+      },
+      "auroc_delta_g2_minus_r2": -0.0546875,
+      "brier_delta_g2_minus_r2": 0.034790151795571975,
+      "g2_only_error_ids": [
+        "CT202203230089",
+        "CT202210250834"
+      ],
+      "r2_only_error_ids": [
+        "CT202212130668"
+      ],
+      "both_error_ids": [
+        "CT201801120477",
+        "CT202309111256",
+        "CT202309111209"
+      ]
+    }
+  ],
+  "decision": "The full-aorta pilot did not show a consistent improvement over matched center-crop R2. Do not spend the remaining folds on this pilot architecture."
+}

@@ -1,0 +1,41 @@
+{
+  "group": "G1_FOLD_SAFE_SCTA_DIAGNOSTIC_CV",
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "fold_manifest_source": "../experiment03_aorta_generalization/configs/g1_folds_seed0.json",
+  "seed": 0,
+  "folds": 5,
+  "outer_train_n": 128,
+  "outer_test_n": 32,
+  "models": {
+    "R0": "Reuse E03 G1 NCCT-only strict OOF per-case probabilities verbatim",
+    "R1": "sCTA-only official FlexiCT-3D",
+    "R2": "NCCT+sCTA official FlexiCT-3D fusion"
+  },
+  "fold_generator": {
+    "initialization": "external CTA-GAN Generator weights only, SHA256 e50e461f2b73d347dd22a0a93e6e416f5d629d0d2879fa7ffcf1c93171232059",
+    "upstream": "https://github.com/ying-fu/CTA-GAN",
+    "upstream_commit": "a4e58a6da90c4d28a3434c9ff63e3c4f63612a5c",
+    "training_cases": "only current fold's 128 outer-train paired NCCT/CTA cases",
+    "fixed_epochs": 2,
+    "outer_test_cta_read": false,
+    "note": "Fold-safe minimal adaptation initializes the official Generator and trains Generator, Discriminator, and registration modules for 2 epochs with E03 G2-B loss terms. It does not replay the historical E02-to-E03 checkpoint chain."
+  },
+  "classifier": {
+    "initialization": "official FlexiCT-3D weights, SHA256 640aa0a33c006d89bfdfbd0150b13e37f298b83b938ca02985fae6a06e8ef1c1",
+    "epochs": 20,
+    "batch_size": 4,
+    "learning_rates": {
+      "backbone": 8e-06,
+      "head": 0.0002
+    },
+    "seed": 0,
+    "threshold": 0.5
+  },
+  "outputs": [
+    "runs/G1_fold_safe_cv/fold_manifest.json",
+    "runs/G1_fold_safe_cv/per_fold_metrics.json",
+    "runs/G1_fold_safe_cv/oof_predictions.csv",
+    "runs/G1_fold_safe_cv/summary.json"
+  ],
+  "status_detail": "Five folds completed as fold-isolated one-stage adaptation OOF. External initialization checkpoint lacks patient-level provenance, and the contaminated E02-to-E03 chain was not replayed."
+}

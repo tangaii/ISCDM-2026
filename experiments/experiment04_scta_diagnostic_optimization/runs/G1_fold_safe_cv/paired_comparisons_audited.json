@@ -1,0 +1,59 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "n": 160,
+  "threshold": 0.5,
+  "point_definition": "raw AUROC and Brier differences recomputed from oof_predictions.csv; bootstrap CIs retained from the preregistered 2000-resample paired calculation",
+  "comparisons": {
+    "R1-R0": {
+      "auroc_point_raw": -0.021015624999999982,
+      "auroc_bootstrap_ci95": [
+        -0.055626914876572967,
+        0.010331221502551599
+      ],
+      "brier_point_raw": 0.021126690008309662,
+      "brier_bootstrap_ci95": [
+        -0.006901081858331343,
+        0.05178374698394631
+      ]
+    },
+    "R2-R0": {
+      "auroc_point_raw": -0.0013281249999999023,
+      "auroc_bootstrap_ci95": [
+        -0.026979432285532484,
+        0.023741681002137405
+      ],
+      "brier_point_raw": -0.004635142854622243,
+      "brier_bootstrap_ci95": [
+        -0.02970850792962615,
+        0.020555102706362054
+      ]
+    },
+    "R2-R1": {
+      "auroc_point_raw": 0.01968750000000008,
+      "auroc_bootstrap_ci95": [
+        -0.002356627414209808,
+        0.0441229452307239
+      ],
+      "brier_point_raw": -0.025761832862931905,
+      "brier_bootstrap_ci95": [
+        -0.05619157007073701,
+        0.0005673465162133245
+      ]
+    },
+    "R0_vs_R1_errors": {
+      "left_only_n": 6,
+      "right_only_n": 8,
+      "both_n": 25
+    },
+    "R0_vs_R2_errors": {
+      "left_only_n": 8,
+      "right_only_n": 5,
+      "both_n": 23
+    },
+    "R1_vs_R2_errors": {
+      "left_only_n": 10,
+      "right_only_n": 5,
+      "both_n": 23
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "interpretation": "fold-isolated one-stage adaptation OOF. Do not call this a fully provenance-certified leakage-free reproduction of the historical E02-to-E03 two-stage generator chain.",
+  "local_outer_fold_isolation": {
+    "fixed_manifest_sha256": "4754da1451b4c039c7eb45129a82617c5c763616abd8abcb966cf49adf8a51fe",
+    "folds": [
+      {
+        "fold": 1,
+        "train_n": 128,
+        "test_n": 32,
+        "train_test_intersection_n": 0,
+        "cache_ids_n": 160,
+        "cache_train_ids_n": 128,
+        "cache_test_ids_n": 32,
+        "generator_checkpoint_sha256": "7af9c50d59a12d624521a565d032b83f8dcc193351d5cfc7ae756500597e2e01",
+        "source_contract": "generator reads NCCT only; no CTA files opened during cache generation",
+        "cuda_visible_devices": "1",
+        "elapsed_sec": 2709.984342813492
+      },
+      {
+        "fold": 2,
+        "train_n": 128,
+        "test_n": 32,
+        "train_test_intersection_n": 0,
+        "cache_ids_n": 160,
+        "cache_train_ids_n": 128,
+        "cache_test_ids_n": 32,
+        "generator_checkpoint_sha256": "a9cf454a5d2c6eb63530251d0f507b889d1aa820f2479015ca06b5852307f57f",
+        "source_contract": "generator reads NCCT only; no CTA files opened during cache generation",
+        "cuda_visible_devices": "1",
+        "elapsed_sec": 3301.006883621216
+      },
+      {
+        "fold": 3,
+        "train_n": 128,
+        "test_n": 32,
+        "train_test_intersection_n": 0,
+        "cache_ids_n": 160,
+        "cache_train_ids_n": 128,
+        "cache_test_ids_n": 32,
+        "generator_checkpoint_sha256": "273809858a994664a5d2ce325537f7d7daa79713599ddc27bcff793db39d4db9",
+        "source_contract": "generator reads NCCT only; no CTA files opened during cache generation",
+        "cuda_visible_devices": "1",
+        "elapsed_sec": 3319.664051055908
+      },
+      {
+        "fold": 4,
+        "train_n": 128,
+        "test_n": 32,
+        "train_test_intersection_n": 0,
+        "cache_ids_n": 160,
+        "cache_train_ids_n": 128,
+        "cache_test_ids_n": 32,
+        "generator_checkpoint_sha256": "02c4477f94ffb7fad9d5c34a1178d02d0414e4664e0c5676e8d31e48a5158811",
+        "source_contract": "generator reads NCCT only; no CTA files opened during cache generation",
+        "cuda_visible_devices": "0",
+        "elapsed_sec": 3329.6274247169495
+      },
+      {
+        "fold": 5,
+        "train_n": 128,
+        "test_n": 32,
+        "train_test_intersection_n": 0,
+        "cache_ids_n": 160,
+        "cache_train_ids_n": 128,
+        "cache_test_ids_n": 32,
+        "generator_checkpoint_sha256": "b95c4a358971063423639e0204a860f9621c52a9db132608f52e910c3e918c57",
+        "source_contract": "generator reads NCCT only; no CTA files opened during cache generation",
+        "cuda_visible_devices": "1",
+        "elapsed_sec": 3307.437870502472
+      }
+    ],
+    "all_train_test_intersections_zero": true,
+    "outer_test_cta_opened": false,
+    "outer_test_used_for_training_selection": false,
+    "generator_reads_ncct_only_during_cache_generation": true
+  },
+  "initialization": {
+    "used_checkpoint": "experiments/experiment02_paper_backbones/G1_CTA_GAN/source/output/Hd/model/netG_A2B_45_32.6358_0.939.pth",
+    "sha256": "e50e461f2b73d347dd22a0a93e6e416f5d629d0d2879fa7ffcf1c93171232059",
+    "official_repo": "https://github.com/ying-fu/CTA-GAN",
+    "official_commit": "a4e58a6da90c4d28a3434c9ff63e3c4f63612a5c",
+    "e02_full_train_checkpoint_used_in_folds": false,
+    "e03_g2b_full_train_checkpoint_used_in_folds": false
+  },
+  "historical_chain": {
+    "e02_checkpoint_trained_on_all_project_train160": true,
+    "exact_e02_to_e03_replay_completed": false,
+    "reason": "The available E02 checkpoint is contaminated by all 160 project train cases. The public initialization checkpoint has no patient-level training manifest, so exact external non-overlap cannot be proven."
+  },
+  "classification": {
+    "official_flexict_sha256": "640aa0a33c006d89bfdfbd0150b13e37f298b83b938ca02985fae6a06e8ef1c1",
+    "r1_r2_same_folds_seed_epochs_and_threshold": true,
+    "outer_test_labels_used_for_training_or_selection": false
+  },
+  "decision": "Retain the real five-fold results as fold-isolated adaptation evidence. Report them with this limitation and do not promote them to a fully certified full-pipeline OOF claim."
+}

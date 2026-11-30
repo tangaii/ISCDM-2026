@@ -1,0 +1,1939 @@
+{
+  "status": "COMPLETE",
+  "created_utc": "2026-11-29T10:54:04.558555+00:00",
+  "scope": {
+    "train_cases": 160,
+    "val_cases": 40,
+    "test_rows_seen_for_schema_only": 200,
+    "test_labels_used": false
+  },
+  "id_checks": {
+    "unique_train_val": true,
+    "patient_group_unique": true,
+    "duplicate_ids": []
+  },
+  "paired_geometry": {
+    "checked": 200,
+    "mismatches": []
+  },
+  "nifti_audit": [
+    {
+      "split": "train",
+      "id": "CT201709070314",
+      "plain": {
+        "shape": [
+          512,
+          512,
+          756
+        ],
+        "zooms": [
+          0.904296875,
+          0.904296875,
+          0.44999998807907104
+        ],
+        "affine": [
+          [
+            -0.904297,
+            -0.0,
+            0.0,
+            201.5
+          ],
+          [
+            -0.0,
+            0.904297,
+            -0.0,
+            -376.595703
+          ],
+          [
+            0.0,
+            0.0,
+            0.45,
+            -715.950073
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 12,
+        "min": -1024.0,
+        "max": 329.0,
+        "mean": -653.171875,
+        "std": 458.12408447265625
+      },
+      "cta": {
+        "shape": [
+          512,
+          512,
+          756
+        ],
+        "zooms": [
+          0.904296875,
+          0.904296875,
+          0.44999998807907104
+        ],
+        "affine": [
+          [
+            -0.904297,
+            -0.0,
+            0.0,
+            201.5
+          ],
+          [
+            -0.0,
+            0.904297,
+            -0.0,
+            -376.595703
+          ],
+          [
+            0.0,
+            0.0,
+            0.45,
+            -715.950073
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 12,
+        "min": -1024.0,
+        "max": 375.0,
+        "mean": -504.62109375,
+        "std": 482.03350830078125
+      }
+    },
+    {
+      "split": "train",
+      "id": "CT201710140427",
+      "plain": {
+        "shape": [
+          512,
+          512,
+          752
+        ],
+        "zooms": [
+          0.68359375,
+          0.68359375,
+          0.44999998807907104
+        ],
+        "affine": [
+          [
+            -0.683594,
+            -0.0,
+            0.0,
+            187.0
+          ],
+          [
+            -0.0,
+            0.683594,
+            -0.0,
+            -353.316406
+          ],
+          [
+            0.0,
+            0.0,
+            0.45,
+            -1238.400024
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 12,
+        "min": -1024.0,
+        "max": 495.0,
+        "mean": -572.0637817382812,
+        "std": 455.3533935546875
+      },
+      "cta": {
+        "shape": [
+          512,
+          512,
+          752
+        ],
+        "zooms": [
+          0.68359375,
+          0.68359375,
+          0.44999998807907104
+        ],
+        "affine": [
+          [
+            -0.683594,
+            -0.0,
+            0.0,
+            187.0
+          ],
+          [
+            -0.0,
+            0.683594,
+            -0.0,
+            -353.316406
+          ],
+          [
+            0.0,
+            0.0,
+            0.45,
+            -1238.400024
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 12,
+        "min": -1024.0,
+        "max": 518.0,
+        "mean": -411.5325622558594,
+        "std": 473.212158203125
+      }
+    },
+    {
+      "split": "train",
+      "id": "CT201801120477",
+      "plain": {
+        "shape": [
+          512,
+          512,
+          822
+        ],
+        "zooms": [
+          0.771484375,
+          0.771484375,
+          0.44999998807907104
+        ],
+        "affine": [
+          [
+            -0.771484,
+            -0.0,
+            0.0,
+            179.5
+          ],
+          [
+            -0.0,
+            0.771484,
+            -0.0,
+            -366.728516
+          ],
+          [
+            0.0,
+            0.0,
+            0.45,
+            -792.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 13,
+        "min": -1024.0,
+        "max": 584.0,
+        "mean": -676.420654296875,
+        "std": 472.7646789550781
+      },
+      "cta": {
+        "shape": [
+          512,
+          512,
+          822
+        ],
+        "zooms": [
+          0.771484375,
+          0.771484375,
+          0.44999998807907104
+        ],
+        "affine": [
+          [
+            -0.771484,
+            -0.0,
+            0.0,
+            179.5
+          ],
+          [
+            -0.0,
+            0.771484,
+            -0.0,
+            -366.728516
+          ],
+          [
+            0.0,
+            0.0,
+            0.45,
+            -792.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 13,
+        "min": -1024.0,
+        "max": 813.0,
+        "mean": -578.280029296875,
+        "std": 504.6011657714844
+      }
+    },
+    {
+      "split": "train",
+      "id": "CT201808080910",
+      "plain": {
+        "shape": [
+          512,
+          512,
+          824
+        ],
+        "zooms": [
+          0.830078125,
+          0.830078125,
+          0.44999992847442627
+        ],
+        "affine": [
+          [
+            -0.830078,
+            -0.0,
+            0.0,
+            212.5
+          ],
+          [
+            -0.0,
+            0.830078,
+            -0.0,
+            -357.669922
+          ],
+          [
+            0.0,
+            0.0,
+            0.45,
+            -986.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 13,
+        "min": -1032.0,
+        "max": 1090.0,
+        "mean": -707.173095703125,
+        "std": 446.073974609375
+      },
+      "cta": {
+        "shape": [
+          512,
+          512,
+          824
+        ],
+        "zooms": [
+          0.830078125,
+          0.830078125,
+          0.44999992847442627
+        ],
+        "affine": [
+          [
+            -0.830078,
+            -0.0,
+            0.0,
+            212.5
+          ],
+          [
+            -0.0,
+            0.830078,
+            -0.0,
+            -357.669922
+          ],
+          [
+            0.0,
+            0.0,
+            0.45,
+            -986.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 13,
+        "min": -1024.0,
+        "max": 923.0,
+        "mean": -553.3557739257812,
+        "std": 491.2615966796875
+      }
+    },
+    {
+      "split": "train",
+      "id": "CT201903030013",
+      "plain": {
+        "shape": [
+          512,
+          512,
+          672
+        ],
+        "zooms": [
+          0.966796875,
+          0.966796875,
+          0.5
+        ],
+        "affine": [
+          [
+            -0.966797,
+            -0.0,
+            0.0,
+            270.5
+          ],
+          [
+            -0.0,
+            0.966797,
+            -0.0,
+            -375.533203
+          ],
+          [
+            0.0,
+            0.0,
+            0.5,
+            -1249.299927
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 11,
+        "min": -1028.0,
+        "max": 775.0,
+        "mean": -792.4232788085938,
+        "std": 394.2711181640625
+      },
+      "cta": {
+        "shape": [
+          512,
+          512,
+          672
+        ],
+        "zooms": [
+          0.966796875,
+          0.966796875,
+          0.5
+        ],
+        "affine": [
+          [
+            -0.966797,
+            -0.0,
+            0.0,
+            270.5
+          ],
+          [
+            -0.0,
+            0.966797,
+            -0.0,
+            -375.533203
+          ],
+          [
+            0.0,
+            0.0,
+            0.5,
+            -1249.299927
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 11,
+        "min": -1024.0,
+        "max": 635.0,
+        "mean": -759.2088012695312,
+        "std": 415.51824951171875
+      }
+    },
+    {
+      "split": "train",
+      "id": "CT201903110206",
+      "plain": {
+        "shape": [
+          512,
+          512,
+          754
+        ],
+        "zooms": [
+          0.79296875,
+          0.79296875,
+          0.44999998807907104
+        ],
+        "affine": [
+          [
+            -0.792969,
+            -0.0,
+            0.0,
+            195.0
+          ],
+          [
+            -0.0,
+            0.792969,
+            -0.0,
+            -363.207031
+          ],
+          [
+            0.0,
+            0.0,
+            0.45,
+            -1219.100098
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 12,
+        "min": -1027.0,
+        "max": 678.0,
+        "mean": -728.0494995117188,
+        "std": 427.5635986328125
+      },
+      "cta": {
+        "shape": [
+          512,
+          512,
+          754
+        ],
+        "zooms": [
+          0.79296875,
+          0.79296875,
+          0.44999998807907104
+        ],
+        "affine": [
+          [
+            -0.792969,
+            -0.0,
+            0.0,
+            195.0
+          ],
+          [
+            -0.0,
+            0.792969,
+            -0.0,
+            -363.207031
+          ],
+          [
+            0.0,
+            0.0,
+            0.45,
+            -1219.100098
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 12,
+        "min": -1024.0,
+        "max": 411.0,
+        "mean": -612.3659057617188,
+        "std": 477.6371765136719
+      }
+    },
+    {
+      "split": "train",
+      "id": "CT201904260244",
+      "plain": {
+        "shape": [
+          512,
+          512,
+          736
+        ],
+        "zooms": [
+          0.849609375,
+          0.849609375,
+          0.5
+        ],
+        "affine": [
+          [
+            -0.849609,
+            -0.0,
+            0.0,
+            190.5
+          ],
+          [
+            -0.0,
+            0.849609,
+            -0.0,
+            -352.650391
+          ],
+          [
+            0.0,
+            0.0,
+            0.5,
+            -503.699951
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 12,
+        "min": -1033.0,
+        "max": 656.0,
+        "mean": -705.359375,
+        "std": 446.1233825683594
+      },
+      "cta": {
+        "shape": [
+          512,
+          512,
+          736
+        ],
+        "zooms": [
+          0.849609375,
+          0.849609375,
+          0.5
+        ],
+        "affine": [
+          [
+            -0.849609,
+            -0.0,
+            0.0,
+            190.5
+          ],
+          [
+            -0.0,
+            0.849609,
+            -0.0,
+            -352.650391
+          ],
+          [
+            0.0,
+            0.0,
+            0.5,
+            -503.699951
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 12,
+        "min": -1024.0,
+        "max": 441.0,
+        "mean": -597.7278442382812,
+        "std": 473.63970947265625
+      }
+    },
+    {
+      "split": "train",
+      "id": "CT201909080216",
+      "plain": {
+        "shape": [
+          512,
+          512,
+          770
+        ],
+        "zooms": [
+          0.802734375,
+          0.802734375,
+          0.44999998807907104
+        ],
+        "affine": [
+          [
+            -0.802734,
+            -0.0,
+            0.0,
+            197.5
+          ],
+          [
+            -0.0,
+            0.802734,
+            -0.0,
+            -361.697266
+          ],
+          [
+            0.0,
+            0.0,
+            0.45,
+            -1178.400024
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 13,
+        "min": -1028.0,
+        "max": 658.0,
+        "mean": -584.9110717773438,
+        "std": 471.9634704589844
+      },
+      "cta": {
+        "shape": [
+          512,
+          512,
+          770
+        ],
+        "zooms": [
+          0.802734375,
+          0.802734375,
+          0.44999998807907104
+        ],
+        "affine": [
+          [
+            -0.802734,
+            -0.0,
+            0.0,
+            197.5
+          ],
+          [
+            -0.0,
+            0.802734,
+            -0.0,
+            -361.697266
+          ],
+          [
+            0.0,
+            0.0,
+            0.45,
+            -1178.400024
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 13,
+        "min": -1024.0,
+        "max": 507.0,
+        "mean": -468.79327392578125,
+        "std": 486.4122009277344
+      }
+    },
+    {
+      "split": "train",
+      "id": "CT201911070042",
+      "plain": {
+        "shape": [
+          512,
+          512,
+          669
+        ],
+        "zooms": [
+          0.68359375,
+          0.68359375,
+          0.5
+        ],
+        "affine": [
+          [
+            -0.683594,
+            -0.0,
+            0.0,
+            184.0
+          ],
+          [
+            -0.0,
+            0.683594,
+            -0.0,
+            -315.316406
+          ],
+          [
+            0.0,
+            0.0,
+            0.5,
+            -1354.299927
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 11,
+        "min": -1039.0,
+        "max": 476.0,
+        "mean": -613.0767211914062,
+        "std": 473.29705810546875
+      },
+      "cta": {
+        "shape": [
+          512,
+          512,
+          669
+        ],
+        "zooms": [
+          0.68359375,
+          0.68359375,
+          0.5
+        ],
+        "affine": [
+          [
+            -0.683594,
+            -0.0,
+            0.0,
+            184.0
+          ],
+          [
+            -0.0,
+            0.683594,
+            -0.0,
+            -315.316406
+          ],
+          [
+            0.0,
+            0.0,
+            0.5,
+            -1354.299927
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 11,
+        "min": -1024.0,
+        "max": 787.0,
+        "mean": -595.5213012695312,
+        "std": 493.0482177734375
+      }
+    },
+    {
+      "split": "train",
+      "id": "CT202001080344",
+      "plain": {
+        "shape": [
+          512,
+          512,
+          326
+        ],
+        "zooms": [
+          0.68359375,
+          0.68359375,
+          0.8000000715255737
+        ],
+        "affine": [
+          [
+            -0.683594,
+            -0.0,
+            0.0,
+            169.0
+          ],
+          [
+            -0.0,
+            0.683594,
+            -0.0,
+            -344.316406
+          ],
+          [
+            0.0,
+            0.0,
+            0.8,
+            -1091.599976
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 6,
+        "min": -1024.0,
+        "max": 808.0,
+        "mean": -645.96875,
+        "std": 461.3738098144531
+      },
+      "cta": {
+        "shape": [
+          512,
+          512,
+          326
+        ],
+        "zooms": [
+          0.68359375,
+          0.68359375,
+          0.8000000715255737
+        ],
+        "affine": [
+          [
+            -0.683594,
+            -0.0,
+            0.0,
+            169.0
+          ],
+          [
+            -0.0,
+            0.683594,
+            -0.0,
+            -344.316406
+          ],
+          [
+            0.0,
+            0.0,
+            0.8,
+            -1091.599976
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 6,
+        "min": -1013.0,
+        "max": 861.0,
+        "mean": -634.1354370117188,
+        "std": 468.5104064941406
+      }
+    },
+    {
+      "split": "train",
+      "id": "CT202004171089",
+      "plain": {
+        "shape": [
+          512,
+          512,
+          735
+        ],
+        "zooms": [
+          0.71875,
+          0.71875,
+          0.5
+        ],
+        "affine": [
+          [
+            -0.71875,
+            -0.0,
+            0.0,
+            236.0
+          ],
+          [
+            -0.0,
+            0.71875,
+            -0.0,
+            -353.28125
+          ],
+          [
+            0.0,
+            0.0,
+            0.5,
+            -580.300049
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 12,
+        "min": -1024.0,
+        "max": 752.0,
+        "mean": -607.2369995117188,
+        "std": 480.8353271484375
+      },
+      "cta": {
+        "shape": [
+          512,
+          512,
+          735
+        ],
+        "zooms": [
+          0.71875,
+          0.71875,
+          0.5
+        ],
+        "affine": [
+          [
+            -0.71875,
+            -0.0,
+            0.0,
+            236.0
+          ],
+          [
+            -0.0,
+            0.71875,
+            -0.0,
+            -353.28125
+          ],
+          [
+            0.0,
+            0.0,
+            0.5,
+            -580.300049
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 12,
+        "min": -1024.0,
+        "max": 672.0,
+        "mean": -504.4895935058594,
+        "std": 494.46246337890625
+      }
+    },
+    {
+      "split": "train",
+      "id": "CT202007150127",
+      "plain": {
+        "shape": [
+          512,
+          512,
+          704
+        ],
+        "zooms": [
+          0.720703125,
+          0.720703125,
+          0.44999998807907104
+        ],
+        "affine": [
+          [
+            -0.720703,
+            -0.0,
+            0.0,
+            173.5
+          ],
+          [
+            -0.0,
+            0.720703,
+            -0.0,
+            -348.779297
+          ],
+          [
+            0.0,
+            0.0,
+            0.45,
+            -766.099976
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 11,
+        "min": -1024.0,
+        "max": 634.0,
+        "mean": -619.2130737304688,
+        "std": 461.3978271484375
+      },
+      "cta": {
+        "shape": [
+          512,
+          512,
+          704
+        ],
+        "zooms": [
+          0.720703125,
+          0.720703125,
+          0.44999998807907104
+        ],
+        "affine": [
+          [
+            -0.720703,
+            -0.0,
+            0.0,
+            173.5
+          ],
+          [
+            -0.0,
+            0.720703,
+            -0.0,
+            -348.779297
+          ],
+          [
+            0.0,
+            0.0,
+            0.45,
+            -766.099976
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "orientation": "LAS",
+        "scl_slope": null,
+        "scl_inter": null,
+        "dtype": "int16",
+        "finite_fraction_sampled": 1.0,
+        "intensity_sample_slices": 11,
+        "min": -1023.0,
+        "max": 564.0,
+        "mean": -514.836669921875,
+        "std": 486.2315368652344
+      }
+    }
+  ],
+  "coverage": {
+    "crop_capacity_mm": 336.0,
+    "train": {
+      "cases": 160,
+      "source_coverage_mm": {
+        "n": 160,
+        "min": 250.5,
+        "median": 357.65,
+        "max": 443.7,
+        "values": [
+          339.75,
+          337.95,
+          369.45,
+          370.35,
+          335.5,
+          338.85,
+          367.5,
+          346.05,
+          334.0,
+          260.0,
+          367.0,
+          316.35,
+          366.3,
+          431.55,
+          253.5,
+          254.5,
+          265.5,
+          366.75,
+          425.7,
+          333.9,
+          404.0,
+          288.0,
+          378.45,
+          373.1,
+          386.55,
+          443.7,
+          256.0,
+          250.5,
+          251.2,
+          337.95,
+          367.2,
+          328.3,
+          360.0,
+          336.6,
+          255.3,
+          327.2,
+          331.2,
+          284.0,
+          368.9,
+          374.4,
+          295.8,
+          271.5,
+          352.35,
+          296.0,
+          341.6,
+          346.05,
+          361.0,
+          263.1,
+          269.6,
+          304.65,
+          304.0,
+          270.4,
+          395.2,
+          321.6,
+          313.2,
+          252.0,
+          250.5,
+          377.3,
+          323.0,
+          290.25,
+          335.5,
+          359.8,
+          382.0,
+          363.0,
+          376.5,
+          352.8,
+          251.1,
+          351.6,
+          399.2,
+          319.2,
+          322.0,
+          357.6,
+          252.0,
+          357.3,
+          352.0,
+          368.9,
+          348.0,
+          343.7,
+          284.9,
+          289.0,
+          413.1,
+          364.8,
+          357.5,
+          362.7,
+          363.15,
+          336.15,
+          387.0,
+          354.6,
+          389.25,
+          378.9,
+          349.65,
+          354.6,
+          372.15,
+          382.05,
+          378.0,
+          367.65,
+          396.2,
+          333.0,
+          360.0,
+          397.35,
+          358.2,
+          383.4,
+          377.55,
+          380.25,
+          385.65,
+          348.3,
+          370.5,
+          358.65,
+          274.5,
+          374.85,
+          267.0,
+          269.55,
+          394.2,
+          370.8,
+          397.35,
+          365.85,
+          351.9,
+          349.65,
+          364.05,
+          338.4,
+          364.05,
+          390.15,
+          389.2,
+          350.55,
+          277.0,
+          375.0,
+          359.1,
+          400.95,
+          364.05,
+          378.45,
+          412.0,
+          400.5,
+          363.15,
+          341.0,
+          388.8,
+          352.35,
+          354.15,
+          396.0,
+          305.55,
+          263.5,
+          370.8,
+          383.85,
+          335.25,
+          376.2,
+          332.1,
+          394.2,
+          376.65,
+          355.95,
+          421.5,
+          257.0,
+          371.5,
+          373.6,
+          366.0,
+          279.0,
+          332.5,
+          398.5,
+          371.2,
+          357.7,
+          372.5,
+          379.8
+        ]
+      },
+      "aorta_z_span_mm": {
+        "n": 160,
+        "min": 250.8,
+        "median": 358.4,
+        "max": 444.15,
+        "values": [
+          340.2,
+          338.4,
+          369.9,
+          370.8,
+          336.0,
+          339.3,
+          368.0,
+          346.5,
+          334.5,
+          260.8,
+          367.5,
+          316.8,
+          366.75,
+          432.0,
+          254.0,
+          255.0,
+          265.95,
+          367.2,
+          426.15,
+          334.6,
+          405.0,
+          288.8,
+          378.9,
+          373.8,
+          387.0,
+          444.15,
+          256.8,
+          251.0,
+          252.0,
+          338.4,
+          367.65,
+          329.0,
+          361.0,
+          337.05,
+          255.6,
+          328.0,
+          331.65,
+          284.8,
+          369.6,
+          375.2,
+          296.1,
+          271.8,
+          352.8,
+          296.8,
+          342.4,
+          346.5,
+          362.0,
+          263.4,
+          270.4,
+          305.1,
+          304.8,
+          271.2,
+          396.0,
+          322.4,
+          313.65,
+          252.8,
+          250.8,
+          378.0,
+          324.0,
+          290.7,
+          336.0,
+          360.5,
+          383.0,
+          363.5,
+          377.0,
+          353.6,
+          251.4,
+          351.9,
+          400.0,
+          320.0,
+          322.7,
+          358.4,
+          252.5,
+          357.6,
+          352.8,
+          369.75,
+          348.8,
+          344.4,
+          285.6,
+          289.5,
+          413.55,
+          365.6,
+          358.0,
+          363.15,
+          363.6,
+          336.6,
+          387.45,
+          355.05,
+          389.7,
+          379.35,
+          350.1,
+          355.05,
+          372.6,
+          382.5,
+          378.5,
+          368.1,
+          396.9,
+          333.5,
+          360.45,
+          397.8,
+          358.65,
+          383.85,
+          378.0,
+          380.7,
+          386.1,
+          348.75,
+          371.0,
+          359.1,
+          275.0,
+          375.3,
+          267.5,
+          270.0,
+          394.65,
+          371.25,
+          397.8,
+          366.3,
+          352.35,
+          350.1,
+          364.5,
+          339.2,
+          364.5,
+          390.6,
+          389.9,
+          351.0,
+          277.5,
+          375.3,
+          359.55,
+          401.4,
+          364.5,
+          378.9,
+          413.0,
+          400.95,
+          363.6,
+          342.0,
+          389.25,
+          352.8,
+          354.6,
+          396.45,
+          306.0,
+          264.0,
+          371.25,
+          384.3,
+          335.7,
+          376.65,
+          332.4,
+          394.65,
+          377.1,
+          356.4,
+          422.0,
+          258.0,
+          372.0,
+          374.4,
+          366.5,
+          279.5,
+          333.0,
+          399.0,
+          372.0,
+          358.4,
+          373.0,
+          380.25
+        ]
+      },
+      "aorta_span_over_crop_n": 110,
+      "source_span_over_crop_n": 110,
+      "retained_ratio_mean": 0.9359057032276968
+    },
+    "val": {
+      "cases": 40,
+      "source_coverage_mm": {
+        "n": 40,
+        "min": 251.0,
+        "median": 356.6,
+        "max": 417.0,
+        "values": [
+          380.0,
+          331.5,
+          385.65,
+          361.6,
+          351.45,
+          356.8,
+          329.85,
+          334.6,
+          343.2,
+          351.0,
+          280.7,
+          257.6,
+          276.0,
+          358.8,
+          370.8,
+          306.3,
+          313.0,
+          358.0,
+          355.6,
+          372.0,
+          374.4,
+          370.8,
+          368.1,
+          382.5,
+          359.1,
+          344.5,
+          370.8,
+          356.4,
+          251.0,
+          400.0,
+          263.25,
+          417.0,
+          329.6,
+          328.05,
+          398.4,
+          328.3,
+          333.9,
+          357.0,
+          360.0,
+          391.5
+        ]
+      },
+      "aorta_z_span_mm": {
+        "n": 40,
+        "min": 251.5,
+        "median": 357.225,
+        "max": 418.0,
+        "values": [
+          380.5,
+          332.0,
+          386.1,
+          362.4,
+          351.9,
+          357.6,
+          330.3,
+          335.3,
+          344.0,
+          352.0,
+          281.4,
+          258.3,
+          276.3,
+          359.1,
+          371.1,
+          306.6,
+          313.5,
+          359.0,
+          356.3,
+          372.8,
+          374.85,
+          371.25,
+          368.55,
+          382.95,
+          359.55,
+          345.0,
+          371.25,
+          356.85,
+          251.5,
+          400.8,
+          263.7,
+          418.0,
+          330.4,
+          328.5,
+          399.2,
+          329.0,
+          334.35,
+          360.0,
+          360.45,
+          391.95
+        ]
+      },
+      "aorta_span_over_crop_n": 26,
+      "source_span_over_crop_n": 26,
+      "retained_ratio_mean": 0.9419898721043438
+    }
+  },
+  "preprocess_equivalence": {
+    "train:CT201709070314": {
+      "shape": [
+        224,
+        160,
+        160
+      ],
+      "max_abs": 0.0,
+      "mean_abs": 0.0
+    },
+    "train:CT201710140427": {
+      "shape": [
+        224,
+        160,
+        160
+      ],
+      "max_abs": 0.0,
+      "mean_abs": 0.0
+    }
+  },
+  "checkpoints": [
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G1_CTA_GAN/formal_run/checkpoints/best.pt",
+      "exists": true,
+      "role": "E02 CTA-GAN full-train generator",
+      "leakage_risk": "HIGH: trained with all 160 train CTAs",
+      "bytes": 194388965,
+      "sha256": "70225f7ae3b5b774d692d9d8c57b7526ea7593a0c8e6836aa5fad80d1ba5b571",
+      "keys": [
+        "best_val_l1",
+        "discriminator",
+        "epoch",
+        "generator",
+        "optimizer_d",
+        "optimizer_g",
+        "registration"
+      ],
+      "epoch": 2,
+      "config": {
+        "model": "official CTA-GAN HdGan Generator + Discriminator + Reg",
+        "source_commit": "a4e58a6da90c4d28a3434c9ff63e3c4f63612a5c",
+        "init_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G1_CTA_GAN/source/output/Hd/model/netG_A2B_45_32.6358_0.939.pth",
+        "device": "cuda:0",
+        "epochs_requested": 45,
+        "epochs_completed": 6,
+        "best_epoch": 2,
+        "best_validation_metric": {
+          "name": "slice_subset_mae_norm",
+          "value": 0.03525731870904565,
+          "direction": "min"
+        },
+        "stop_reason": "manual early stop after epoch 6 because the validation slice subset metric degraded for four consecutive epochs after best epoch 2; best.pt is retained from epoch 2",
+        "elapsed_wall_sec": 2680.0,
+        "image_size_train": 256,
+        "slice_step": 32,
+        "batch_size": 2,
+        "normalization": {
+          "low_hu": -1024.0,
+          "high_hu": 3071.0
+        },
+        "train_cases": 160,
+        "val_cases": 40,
+        "train_slices": 3652,
+        "seed": 0,
+        "loss": {
+          "registration_l1": 20.0,
+          "smoothness": 10.0,
+          "generator_adversarial": 1.0,
+          "discriminator_lsgan": 1.0
+        }
+      }
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/runs/G2_ctagan_refine/G2-B/checkpoints/best_slice.pt",
+      "exists": true,
+      "role": "E03 G2-B full-train refinement",
+      "leakage_risk": "HIGH: initialized from E02 all-train generator",
+      "bytes": 194433275,
+      "sha256": "0002ae3baed21740e198a6c914ad7ac43fff56f6e586aa8e34b0b14d3858976a",
+      "keys": [
+        "best_val_l1",
+        "config",
+        "discriminator",
+        "epoch",
+        "generator",
+        "optimizer_d",
+        "optimizer_g",
+        "registration",
+        "rng_cuda",
+        "rng_numpy",
+        "rng_python",
+        "rng_torch",
+        "variant"
+      ],
+      "epoch": 2,
+      "variant": "G2-B",
+      "config": {
+        "status": "COMPLETE",
+        "variant": "G2-B",
+        "base_model": "official CTA-GAN HdGan Generator + Discriminator + Reg + Transformer_2D",
+        "official_source_commit": "a4e58a6da90c4d28a3434c9ff63e3c4f63612a5c",
+        "init_checkpoint": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G1_CTA_GAN/formal_run/checkpoints/best.pt",
+        "init_checkpoint_sha256": "70225f7ae3b5b774d692d9d8c57b7526ea7593a0c8e6836aa5fad80d1ba5b571",
+        "device": {
+          "pid": 2018364,
+          "logical_device": "cuda:0",
+          "cuda_visible_devices": "1",
+          "device_name": "PPU-ZW810E",
+          "device_index_visible": 0,
+          "bf16_supported": true
+        },
+        "amp": {
+          "requested": "auto",
+          "enabled": true,
+          "dtype": "bfloat16"
+        },
+        "epochs_requested": 8,
+        "batch_size": 8,
+        "image_size": 256,
+        "slice_step": 32,
+        "workers": 0,
+        "learning_rate": 5e-06,
+        "seed": 103,
+        "train_cases": 160,
+        "val_cases": 40,
+        "train_slices": 3652,
+        "loss": {
+          "registration_l1": 20.0,
+          "smoothness": 10.0,
+          "generator_adversarial": 1.0,
+          "discriminator_lsgan": 1.0,
+          "direct_l1": 10.0,
+          "focus_weighted_l1": 10.0,
+          "focus_proxy_formula": "w=1+2*clip((abs(CTA-NCCT)_HU-40)/160,0,1) on non-air proxy voxels, delta clipped at 320 HU"
+        },
+        "fair_initialization": "G2-A and G2-B both load the identical E02 best.pt; G2-B never loads G2-A output",
+        "completed_epoch": 8,
+        "best_slice_subset_mae_norm": 0.034660965311923066,
+        "elapsed_wall_sec": 2309.1792278289795
+      }
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G1_CTA_GAN/source/output/Hd/model/netG_A2B_45_32.6358_0.939.pth",
+      "exists": true,
+      "role": "official external CTA-GAN generator initialization",
+      "leakage_risk": "LOW: external source checkpoint, no project case provenance",
+      "bytes": 45483615,
+      "sha256": "e50e461f2b73d347dd22a0a93e6e416f5d629d0d2879fa7ffcf1c93171232059",
+      "keys": [
+        "model_body.0.conv_block.1.bias",
+        "model_body.0.conv_block.1.weight",
+        "model_body.0.conv_block.5.bias",
+        "model_body.0.conv_block.5.weight",
+        "model_body.1.conv_block.1.bias",
+        "model_body.1.conv_block.1.weight",
+        "model_body.1.conv_block.5.bias",
+        "model_body.1.conv_block.5.weight",
+        "model_body.2.conv_block.1.bias",
+        "model_body.2.conv_block.1.weight",
+        "model_body.2.conv_block.5.bias",
+        "model_body.2.conv_block.5.weight",
+        "model_body.3.conv_block.1.bias",
+        "model_body.3.conv_block.1.weight",
+        "model_body.3.conv_block.5.bias",
+        "model_body.3.conv_block.5.weight",
+        "model_body.4.conv_block.1.bias",
+        "model_body.4.conv_block.1.weight",
+        "model_body.4.conv_block.5.bias",
+        "model_body.4.conv_block.5.weight",
+        "model_body.5.conv_block.1.bias",
+        "model_body.5.conv_block.1.weight",
+        "model_body.5.conv_block.5.bias",
+        "model_body.5.conv_block.5.weight",
+        "model_body.6.conv_block.1.bias",
+        "model_body.6.conv_block.1.weight",
+        "model_body.6.conv_block.5.bias",
+        "model_body.6.conv_block.5.weight",
+        "model_body.7.conv_block.1.bias",
+        "model_body.7.conv_block.1.weight",
+        "model_body.7.conv_block.5.bias",
+        "model_body.7.conv_block.5.weight",
+        "model_body.8.conv_block.1.bias",
+        "model_body.8.conv_block.1.weight",
+        "model_body.8.conv_block.5.bias",
+        "model_body.8.conv_block.5.weight",
+        "model_head.1.bias",
+        "model_head.1.weight",
+        "model_head.4.bias",
+        "model_head.4.weight",
+        "model_head.7.bias",
+        "model_head.7.weight",
+        "model_tail.0.bias",
+        "model_tail.0.weight",
+        "model_tail.3.bias",
+        "model_tail.3.weight",
+        "model_tail.7.bias",
+        "model_tail.7.weight"
+      ]
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT/weights/FlexiCT-3D.pth",
+      "exists": true,
+      "role": "official external FlexiCT backbone",
+      "leakage_risk": "LOW: pretrained source provenance recorded",
+      "bytes": 762211343,
+      "sha256": "640aa0a33c006d89bfdfbd0150b13e37f298b83b938ca02985fae6a06e8ef1c1",
+      "keys": [
+        "teacher"
+      ]
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment02_paper_backbones/G2_FlexiCT/checkpoints/G2_FlexiCT3D_seed0_best.pt",
+      "exists": true,
+      "role": "E02 NCCT classifier",
+      "leakage_risk": "MEDIUM: trained on project train cases, valid only as reference",
+      "bytes": 576984557,
+      "sha256": "ca1c85f809f0f95c79890156b25dc809c31423352ec6ca72409a7e03e6df88c8",
+      "keys": [
+        "epoch",
+        "model",
+        "seed",
+        "val_auroc",
+        "val_bce"
+      ],
+      "epoch": 20
+    }
+  ],
+  "xlsx": {
+    "path": "/model/ISCDM-2026/主动脉配准数据400例_标签.xlsx",
+    "sha256": "99c7d18b6ea2317c983dce61da74cdcf014a105c5fc54be4696110a7e144b300",
+    "sheets": [
+      {
+        "name": "汇总",
+        "dimension": null
+      },
+      {
+        "name": "病例标签",
+        "dimension": null
+      }
+    ]
+  },
+  "source_contract": {
+    "e03_scta_classifier_has_scta_branch": true,
+    "e03_final_entry_uses_scta_classifier": false,
+    "e03_final_entry_factual_note": "E03 entry loads E02 NCCT-only",
+    "e04_required_contract": "NCCT -> generator -> sCTA -> classifier"
+  },
+  "protocol": {
+    "generation_clip_hu": [
+      -1000.0,
+      3000.0
+    ],
+    "generation_psnr_data_range_hu": 4000.0,
+    "generation_ssim_window": [
+      7,
+      7,
+      7
+    ],
+    "case_weighting": "case mean of per-volume metrics",
+    "classification_threshold": 0.5
+  },
+  "cache_policy": "E04 cache metadata must include source IDs, source/checkpoint SHA256, preprocessing configuration, and code hash",
+  "fold_manifest": {
+    "path": "/model/ISCDM-2026/experiments/experiment03_aorta_generalization/configs/g1_folds_seed0.json",
+    "exists": true,
+    "sha256": "4754da1451b4c039c7eb45129a82617c5c763616abd8abcb966cf49adf8a51fe",
+    "folds": 5,
+    "test_union_n": 160,
+    "test_duplicate_n": 0,
+    "covers_train160": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "status": "RUNNING",
+  "mode": "R2",
+  "fold": 4,
+  "epochs": 20,
+  "batch_size": 4,
+  "seed": 0,
+  "device": {
+    "pid": 2706786,
+    "logical_device": "cuda:0",
+    "cuda_visible_devices": "0",
+    "device_name": "PPU-ZW810E",
+    "device_index_visible": 0,
+    "bf16_supported": true
+  },
+  "outer_test_not_used_for_training_or_selection": true,
+  "official_flexict_sha256": "640aa0a33c006d89bfdfbd0150b13e37f298b83b938ca02985fae6a06e8ef1c1",
+  "source_scta_cache": "/model/ISCDM-2026/experiments/experiment04_scta_diagnostic_optimization/runs/G1_fold_safe_cv/fold4/cache/scta.npy"
+}

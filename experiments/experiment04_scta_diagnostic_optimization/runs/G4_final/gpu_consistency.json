@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "gpu0": "cuda:0",
+  "gpu1": "cuda:0",
+  "probability_abs_diff": 0.0,
+  "max_abs_cta_diff": 0.0,
+  "mean_abs_cta_diff": 0.0,
+  "shape_equal": true,
+  "affine_equal": true
+}

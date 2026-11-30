@@ -1,0 +1,19 @@
+{
+  "group": "G4_FINAL_SELECTION_AND_INFERENCE",
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "selection_priority": [
+    "strict leakage-safe OOF",
+    "complete 40-case internal validation",
+    "generation quality",
+    "sensitivity/specificity balance",
+    "device strata",
+    "runtime"
+  ],
+  "selected_generator_candidate": "E03 G2-B unless G2-C passes its preregistered replacement rule",
+  "selected_classifier_candidate": "E03 G4 NCCT+sCTA fusion, evaluated as a complete sCTA-using pathway",
+  "threshold": 0.5,
+  "final_training_data": "160 train cases only; 40 val cases not used for training",
+  "inference_contract": "NCCT NIfTI only; generate and save sCTA NIfTI; pass sCTA and original NCCT to fusion classifier; output case probability, binary threshold, hashes, timing, and status.",
+  "official_submission_schema": "UNVERIFIED",
+  "status_detail": "G2-B plus E03 NCCT+sCTA fusion selected. Single-case and 40-case NCCT-only disk entry verified on both PPU cards. Official submission schema remains unverified."
+}

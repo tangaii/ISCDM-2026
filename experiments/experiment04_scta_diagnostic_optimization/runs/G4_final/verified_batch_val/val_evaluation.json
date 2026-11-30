@@ -1,0 +1,55 @@
+{
+  "status": "COMPLETE",
+  "data_split": "40-case fixed val evaluation after NCCT-only batch inference",
+  "n": 40,
+  "metrics_threshold_0_5": {
+    "n": 40,
+    "positive_n": 20,
+    "threshold": 0.5,
+    "auroc": 0.9974999999999999,
+    "auprc": 0.9976190476190477,
+    "accuracy": 0.95,
+    "sensitivity": 0.95,
+    "specificity": 0.95,
+    "f1": 0.9500000000000001,
+    "balanced_accuracy": 0.95,
+    "brier_score": 0.020503262489388423,
+    "log_loss": 0.0631853677388767,
+    "ece_10bin": 0.04626424257110687,
+    "confusion_matrix_tn_fp_fn_tp": [
+      19,
+      1,
+      1,
+      19
+    ],
+    "bootstrap_auroc_95ci": {
+      "n_boot": 2000,
+      "valid_bootstrap": 2000,
+      "ci95": [
+        0.985,
+        1.0
+      ]
+    }
+  },
+  "mean_inference_seconds": 24.832691287994386,
+  "total_inference_seconds": 993.3076515197754,
+  "source_contract": "labels joined only after inference for evaluation",
+  "equipment": {
+    "[2] Philips": {
+      "n": 21,
+      "positive_n": 15,
+      "negative_n": 6
+    },
+    "[3] SIEMENS": {
+      "n": 10,
+      "positive_n": 2,
+      "negative_n": 8
+    },
+    "[4] TOSHIBA": {
+      "n": 9,
+      "positive_n": 3,
+      "negative_n": 6
+    }
+  },
+  "predictions_csv": "runs/G4_final/verified_batch_val/val_predictions_with_labels_for_evaluation.csv"
+}

@@ -1,0 +1,26 @@
+{
+  "group": "G2_FULL_AORTA_FUSION",
+  "status": "NO_GO_AFTER_PILOT",
+  "coverage_gate": "trigger if at least 10% of train cases have aorta_z_span_mm > 336 mm",
+  "audit_counts": {
+    "train_n": 160,
+    "train_over_336mm": 110,
+    "val_n": 40,
+    "val_over_336mm": 26
+  },
+  "design": {
+    "windows": "full Z at 1.5 mm with 224-slice windows and 112-slice stride, fixed XY=160",
+    "encoder": "official FlexiCT-3D frozen feature extractor",
+    "aggregation": "case-level masked attention pooling",
+    "supervision": "one label per case; no window-level labels",
+    "pilot_folds": [
+      1,
+      2
+    ],
+    "epochs": 20,
+    "threshold": 0.5
+  },
+  "stop_rule": "After two folds, stop if there is no consistent positive diagnostic signal versus matched center-crop R2 or if performance materially degrades.",
+  "status_file": "runs/G2_full_aorta_fusion/pilot_summary.json",
+  "status_detail": "Two pre-registered pilot folds degraded AUROC by -0.0703 and -0.0547 versus matched R2, with positive Brier deltas. Remaining folds stopped."
+}
