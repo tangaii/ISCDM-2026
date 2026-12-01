@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-02 UTC",
+  "hardware": {
+    "accelerators": "2 x PPU-ZW810E",
+    "memory_per_accelerator_mib": 98304,
+    "cpu_cores_reported": 64,
+    "system_memory_reported_gib": 512
+  },
+  "shared_runtime": {
+    "python": "3.12.3",
+    "pytorch": "2.9.0+ppu2.0.0",
+    "numpy": "1.26.0",
+    "scipy": "1.11.3",
+    "nibabel": "5.3.2",
+    "torchvision": "0.24.0",
+    "bf16_supported": true,
+    "cuda_device_count": 2
+  },
+  "madunet_environment": {
+    "path": ".envs/madunet",
+    "monai": "1.6.1",
+    "pytorch": "2.9.0+ppu2.0.0",
+    "source": "system PPU runtime inherited by isolated Python environment"
+  },
+  "nnunet_translation_environment": {
+    "path": ".envs/nnunet",
+    "pytorch": "2.9.0+ppu2.0.0",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "scikit_learn": "1.4.2",
+    "scikit_image": "0.22.0",
+    "source_commit": "f329264466eff8dc359bb4fd360a6fc5f3e7409e"
+  },
+  "source_hashes": {
+    "train_g1_madunet.py": "6e565df5a37acdce5525a0f8cfab734e95fef049c387309a5211c337decdf2a9",
+    "evaluate_g1_madunet.py": "f954ca3bd10be6658362208c12fb32a5f19d8afb278b58175111fef4d15f632d",
+    "prepare_g2_nnunet.py": "67836de6e5d41ffaec9bf66eecdefcbd62dfba80779e89c5cb2dec21808e4876",
+    "run_g2_nnunet.py": "cd739ae4a59a38bb7aad4696e12340e5f0e7227f83efa5187ab11994427fbb0f"
+  }
+}

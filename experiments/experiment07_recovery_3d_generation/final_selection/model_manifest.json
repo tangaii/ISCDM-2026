@@ -1,0 +1,60 @@
+{
+  "status": "FROZEN",
+  "model_id": "E07_G1_MADUNET_DELTAFUSION_TRAIN158_VAL40_FREEZE_20261202",
+  "freeze_time_utc": "2026-12-01T19:01:01.290874+00:00",
+  "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED",
+  "test_used_for_model_selection": false,
+  "generator": {
+    "architecture": "3D-mADUNet WACV2025 AttentionDenseUNet",
+    "training_checkpoint_sha256": "c3d16258dc8b69fb9667157bffbba31ef83eefc8b7d596dd52fa8c30c8b048c5",
+    "inference_weights_sha256": "62a808e2310803d3bef5e42f009b77bbccc38f300fd02fa7f36f00b53183f298",
+    "selected_epoch": 12,
+    "source_commit": "7990f4039a6c6a16260d1b8ed6168d89cc8dfd5a",
+    "metrics_val40": {
+      "mae_hu": 66.19139274991892,
+      "psnr_db": 27.825551973216612,
+      "ssim_local_3d": 0.8237575450317832,
+      "z_gradient_mae_hu_per_mm": 17.657549766162482,
+      "n": 40
+    }
+  },
+  "classifier": {
+    "architecture": "FlexiCT-3D DeltaFusion",
+    "training_checkpoint_sha256": "10ea459cf90b80856af80dbf13aad32add459b3adb727b4d9e415ac57d68bbc8",
+    "inference_weights_sha256": "212e2166c91682d1e09ef60e12a7c2a4eff9060ac9292999386d790642a6d04a",
+    "selected_epoch": 17,
+    "metrics_val40": {
+      "status": "COMPLETE",
+      "split": "fixed val40; train158 development protocol",
+      "n": 40,
+      "threshold": 0.5,
+      "auroc": 1.0,
+      "auprc": 1.0,
+      "accuracy": 0.975,
+      "sensitivity": 0.95,
+      "specificity": 1.0,
+      "f1": 0.9743589743589743,
+      "brier_score": 0.019021217176800494,
+      "log_loss": 0.05718258645253527,
+      "ece_10bin": 0.03744191200864388,
+      "confusion_matrix_tn_fp_fn_tp": [
+        20,
+        0,
+        1,
+        19
+      ],
+      "prediction_csv_sha256": "e3d841925dce1f71cf4497e9a5aeebfda7c13c5547107af580cc148b1da04454",
+      "generator_sha256": "62a808e2310803d3bef5e42f009b77bbccc38f300fd02fa7f36f00b53183f298",
+      "classifier_sha256": "212e2166c91682d1e09ef60e12a7c2a4eff9060ac9292999386d790642a6d04a",
+      "test_used": false
+    }
+  },
+  "validation_end_to_end": {
+    "prediction_csv_sha256": "e3d841925dce1f71cf4497e9a5aeebfda7c13c5547107af580cc148b1da04454",
+    "case_n": 40,
+    "cross_ppu_scta_exact_match": true,
+    "cross_ppu_probability_max_abs_difference": 0.0
+  },
+  "source_config_sha256": "5907ec1db09f9883daeb6635a27a2939544b56bd445ef10afe89cb493959f460",
+  "training_cohort": "train158; fixed val40; test excluded"
+}
