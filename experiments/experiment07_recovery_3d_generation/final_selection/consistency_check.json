@@ -1,0 +1,20 @@
+{
+  "status": "COMPLETE",
+  "case_id": "10308867",
+  "input": "/model/ISCDM-2026/\u8bad\u7ec3\u9a8c\u8bc1/test/plain/10308867_plain_0000.nii.gz",
+  "input_sha256": "8d3b4d11c5c085ceffe342b5514dc3da7acc6e2fe9eca334ed2b5ba62327099d",
+  "generator_checkpoint_sha256": "c2fb7b13eb6efbe6cd3680f583b2ef7cc94e368ca93b12f3249cd8b0134dda7b",
+  "classifier_checkpoint_sha256": "1f227866b2018ec5b6cbb4903aa54bbc0e37673cd9d9e58f67c43ee2f7081ece",
+  "ppu0_vs_ppu1_scta_max_abs_hu": 0.0,
+  "ppu0_vs_ppu1_scta_mean_abs_hu": 0.0,
+  "ppu0_vs_single_slice_batch_scta_max_abs_hu": 0.0,
+  "probability_ppu0": 0.9991169571876526,
+  "probability_ppu1": 0.9991169571876526,
+  "probability_single_slice_batch": 0.9991169571876526,
+  "probability_ppu_max_abs_delta": 0.0,
+  "probability_batch_max_abs_delta": 0.0,
+  "generator_slice_batch_sizes": [
+    1,
+    1
+  ]
+}

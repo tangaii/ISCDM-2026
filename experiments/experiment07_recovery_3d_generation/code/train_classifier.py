@@ -140,7 +140,7 @@ def predict(model, loader, mode, device):
     values = []
     with torch.inference_mode():
         for batch in loader:
-            if mode == "scta":
+            if mode in {"ncct", "scta"}:
                 scta, _ = batch
                 logits = model(scta.to(device, non_blocking=True))
             else:
@@ -151,17 +151,19 @@ def predict(model, loader, mode, device):
 
 
 def train_one(mode, fold_number, train_ids, held_ids, cases, device, epochs=20, seed=503, cache_name="G2_domain_flexict", out_root=None):
-    cache = CACHE / cache_name / f"fold{fold_number}"
-    scta = cache / "classifier"
+    cache = CACHE / "classifier_ncct" if mode == "ncct" else CACHE / cache_name / f"fold{fold_number}"
+    scta = cache if mode == "ncct" else cache / "classifier"
     ncct = CACHE / "classifier_ncct"
-    out = (out_root or RUNS / cache_name) / f"fold{fold_number}" / ("scta_only" if mode == "scta" else "fusion")
+    mode_directory = {"ncct": "ncct_only", "scta": "scta_only", "fusion": "fusion"}[mode]
+    out = (out_root or RUNS / cache_name) / f"fold{fold_number}" / mode_directory
     out.mkdir(parents=True, exist_ok=True)
-    train_dataset = ArrayDataset(scta, train_ids, cases, True, seed)
-    held_dataset = ArrayDataset(scta, held_ids, cases, False, seed + 10000) if mode == "scta" else FusionDataset(ncct, scta, held_ids, cases, False, seed + 10000)
-    train_dataset = train_dataset if mode == "scta" else FusionDataset(ncct, scta, train_ids, cases, True, seed)
+    unimodal = mode in {"ncct", "scta"}
+    train_dataset = ArrayDataset(scta, train_ids, cases, True, seed) if unimodal else FusionDataset(ncct, scta, train_ids, cases, True, seed)
+    held_dataset = ArrayDataset(scta, held_ids, cases, False, seed + 10000) if unimodal else FusionDataset(ncct, scta, held_ids, cases, False, seed + 10000)
     loader = DataLoader(train_dataset, batch_size=4, shuffle=True, num_workers=2, pin_memory=True, generator=torch.Generator().manual_seed(seed))
     held_loader = DataLoader(held_dataset, batch_size=8, shuffle=False, num_workers=2, pin_memory=True)
-    model = model_for(mode).to(device)
+    torch.manual_seed(seed)
+    model = SctaClassifier(build_recovery_backbone()).to(device) if unimodal else model_for(mode).to(device)
     backbone_lr, head_lr = 8e-6, 2e-4
     extra_parameters = []
     if mode == "fusion":
@@ -181,7 +183,7 @@ def train_one(mode, fold_number, train_ids, held_ids, cases, device, epochs=20, 
         losses = []
         for batch in loader:
             optimizer.zero_grad(set_to_none=True)
-            if mode == "scta":
+            if unimodal:
                 x, y = batch
                 x, y = x.to(device, non_blocking=True), y.to(device, non_blocking=True)
                 with autocast_context(device):
@@ -204,7 +206,8 @@ def train_one(mode, fold_number, train_ids, held_ids, cases, device, epochs=20, 
             stream.write(json.dumps(row) + "\n")
         print(f"{cache_name} fold={fold_number} mode={mode} epoch={epoch}/{epochs} loss={row['loss']:.6f}", flush=True)
     checkpoint = out / "final.pt"
-    save_checkpoint(checkpoint, {"epoch": epochs, "model": model.state_dict(), "cache_metadata_sha256": sha256(cache / "classifier/metadata.json"), "train_ids": train_ids, "held_ids": held_ids, "mode": mode})
+    cache_metadata = cache / "metadata.json" if mode == "ncct" else cache / "classifier/metadata.json"
+    save_checkpoint(checkpoint, {"epoch": epochs, "model": model.state_dict(), "cache_metadata_sha256": sha256(cache_metadata), "train_ids": train_ids, "held_ids": held_ids, "mode": mode})
     probability = predict(model, held_loader, mode, device)
     labels = np.asarray([cases[i]["label"] for i in held_ids], dtype=np.int64)
     records = [{"id": i, "patient_group": cases[i]["patient_group"], "label": int(cases[i]["label"]), "equipment": cases[i]["equipment"], "spacing_z_nifti": cases[i]["plain"]["canonical_spacing_mm"][2], "probability": float(p)} for i, p in zip(held_ids, probability)]
@@ -220,7 +223,7 @@ def train_one(mode, fold_number, train_ids, held_ids, cases, device, epochs=20, 
 def run_fold(fold, mode, device, cache_name="G2_domain_flexict", out_root=None):
     cases = dev_cases()
     _, train_ids, held_ids = folds(cases)[fold - 1]
-    cache = CACHE / cache_name / f"fold{fold}" / "classifier"
+    cache = CACHE / "classifier_ncct" if mode == "ncct" else CACHE / cache_name / f"fold{fold}" / "classifier"
     if not (cache / "metadata.json").exists():
         raise RuntimeError(f"missing cache {cache}")
     return train_one(mode, fold, train_ids, held_ids, cases, device, cache_name=cache_name, out_root=out_root)
@@ -229,7 +232,7 @@ def run_fold(fold, mode, device, cache_name="G2_domain_flexict", out_root=None):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--fold", type=int, required=True, choices=range(1, 6))
-    p.add_argument("--mode", choices=("scta", "fusion"), required=True)
+    p.add_argument("--mode", choices=("ncct", "scta", "fusion"), required=True)
     p.add_argument("--device", default="cuda:0")
     p.add_argument("--cache-name", default="G2_domain_flexict")
     p.add_argument("--out-root", type=Path)

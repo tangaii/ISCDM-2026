@@ -195,7 +195,7 @@ def train(args):
     device = torch.device(args.device)
     torch.cuda.set_device(device)
     seed_everything(args.seed)
-    output = RUNS / "G1_3d_madunet"
+    output = RUNS / args.output_name
     output.mkdir(parents=True, exist_ok=True)
     generator, discriminator = make_networks(device)
     perception_loss = make_perception_loss(device)
@@ -210,6 +210,7 @@ def train(args):
            "epochs": args.epochs, "seed": args.seed, "device": args.device, "amp": "bf16" if amp else "off",
            "perception_loss": "WACV2025 official 3-plane VGG19 feature loss" if perception_loss else
                               "not used because official ImageNet VGG19 weights were unavailable; pixel+relativistic GAN losses retained",
+           "trainer_script_sha256": sha256(Path(__file__).resolve()),
            "history": []}
     write_json(output / "training.json", log)
     latest_path = output / "latest.pt"
@@ -295,6 +296,7 @@ def main():
     parser.add_argument("--patches-per-case", type=int, default=2)
     parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--seed", type=int, default=707)
+    parser.add_argument("--output-name", default="G1_3d_madunet")
     args = parser.parse_args()
     train(args)
 

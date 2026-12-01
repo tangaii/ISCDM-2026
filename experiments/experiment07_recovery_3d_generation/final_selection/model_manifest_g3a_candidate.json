@@ -2,7 +2,7 @@
   "status": "FROZEN",
   "model_id": "E07_G3A_MADUNET_REFINEMENT_DELTAFUSION_TRAIN158_VAL40_20261202",
   "config": "frozen_config_g3a.json",
-  "config_sha256": "7031be08ac0ceb65dbccc05b9062d7b05ab6b34608300016ce1123c9e8f5fb3a",
+  "config_sha256": "c1c99f2abc83c8811ff0b7925e1c0a35d55aa0c6d466ceb21c8626c1036519f8",
   "generator_sha256": "62a808e2310803d3bef5e42f009b77bbccc38f300fd02fa7f36f00b53183f298",
   "generator_training_checkpoint_sha256": "c3d16258dc8b69fb9667157bffbba31ef83eefc8b7d596dd52fa8c30c8b048c5",
   "refiner_sha256": "62b2d21ae51916ad0ab48421e82cd014163c7452589b140542f808034c6ecec0",
@@ -15,6 +15,6 @@
   "val40_prediction_csv_sha256": "f2c2d7a07d374da175a9ff74d2e680787c7846ea7058a44589913d31bb15afb1",
   "val40_metrics_sha256": "fafd477b839d9eb0aa5e72258d70afcdddb1708adda61269c03498a95ed3947d",
   "end_to_end_validation": "40/40 unique val/plain inputs produced one geometry-verified sCTA and one valid probability each",
-  "external_evaluation_status": "TEST_PREDICTIONS_IN_PROGRESS",
+  "external_evaluation_status": "MODEL_FROZEN",
   "test_prediction_output": "final_selection/submission/e07_g3a_frozen"
 }

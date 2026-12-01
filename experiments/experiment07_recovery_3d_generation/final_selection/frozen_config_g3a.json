@@ -2,7 +2,7 @@
   "status": "FROZEN",
   "model_id": "E07_G3A_MADUNET_REFINEMENT_DELTAFUSION_TRAIN158_VAL40_20261202",
   "freeze_time_utc": "2026-12-01T21:04:46.810413+00:00",
-  "external_evaluation_status": "TEST_PREDICTIONS_IN_PROGRESS",
+  "external_evaluation_status": "MODEL_FROZEN",
   "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED",
   "generator": {
     "mode": "3D-mADUNet direct with G3-A 3D residual refinement",
@@ -101,6 +101,10 @@
       -1000,
       3000
     ],
+    "scta_output_hu_range": [
+      -1024,
+      3000
+    ],
     "classifier_target_spacing_mm": 1.5,
     "classifier_input_shape_dhw": [
       224,
@@ -159,6 +163,8 @@
     "planned_output": "submission/e07_g3a_frozen",
     "expected_count": 200,
     "input_split": "test/plain only",
-    "status": "IN_PROGRESS"
+    "status": "INTEGRITY_VALIDATION_COMPLETE",
+    "predictions_sha256": "cca7cb12d607a5aab9bd25e18857fb211eeb4c1ede577b087404c35d05b8af89",
+    "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED"
   }
 }

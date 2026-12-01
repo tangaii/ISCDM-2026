@@ -154,9 +154,9 @@ def run(args: argparse.Namespace) -> dict:
     actual_names = {path.name for path in input_npz.glob("*.npz")}
     if actual_names != expected_names:
         raise RuntimeError("G2 input preprocessing output is incomplete")
+    target_preprocessor.run(dataset_id + 1, "3d_fullres", plans_identifier, num_processes=args.processes)
     for case_id in sorted(cases):
         _store_target_as_seg(case_id, str(input_npz), str(target_pre / target_configuration.data_identifier))
-    target_preprocessor.run(dataset_id + 1, "3d_fullres", plans_identifier, num_processes=args.processes)
     target_data.mkdir(exist_ok=True)
     target_names = {f"{case_id}.npz" for case_id in cases}
     if {path.name for path in input_data.glob("*.npz")} != target_names:

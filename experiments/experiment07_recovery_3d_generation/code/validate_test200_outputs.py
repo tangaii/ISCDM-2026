@@ -50,9 +50,18 @@ def validate(output_dir: Path, model_id: str, expected_count: int) -> dict:
     if any(set(hashes) != set(inputs) for hashes in history):
         raise RuntimeError("historical prediction IDs differ from test/plain")
 
-    generated_count = len(list(output_dir.glob("*_scta.nii.gz")))
+    generated_paths = list(output_dir.glob("*_scta.nii.gz"))
+    generated_count = len(generated_paths)
     if generated_count != expected_count:
         raise RuntimeError(f"expected {expected_count} generated NIfTI files, got {generated_count}")
+    expected_files = {f"{case_id}_scta.nii.gz" for case_id in inputs}
+    if {path.name for path in generated_paths} != expected_files:
+        raise RuntimeError("generated NIfTI filenames do not match the test/plain case IDs")
+    config_path = EXP / "final_selection/frozen_config_g3a.json"
+    config = json.loads(config_path.read_text(encoding="utf-8"))
+    output_min, output_max = config["inference"]["scta_output_hu_range"]
+    expected_generator_sha = config["generator"]["sha256"]
+    expected_classifier_sha = config["classifier"]["sha256"]
     historical_matches = [0, 0]
     geometry_checked = 0
     for row in rows:
@@ -74,6 +83,12 @@ def validate(output_dir: Path, model_id: str, expected_count: int) -> dict:
             if row["plain_sha256"] == hashes[case_id]:
                 historical_matches[index] += 1
 
+        if row["scta_file"] != f"{case_id}_scta.nii.gz":
+            raise RuntimeError(f"prediction filename does not match case ID for {case_id}")
+        if row["generator_sha256"] != expected_generator_sha or row["classifier_sha256"] != expected_classifier_sha:
+            raise RuntimeError(f"mixed or unexpected checkpoint SHA256 for {case_id}")
+        if row["refiner_sha256"] != config["generator"]["refiner_sha256"]:
+            raise RuntimeError(f"unexpected refiner SHA256 for {case_id}")
         generated = output_dir / row["scta_file"]
         if not generated.is_file():
             raise RuntimeError(f"missing generated volume for {case_id}")
@@ -84,8 +99,8 @@ def validate(output_dir: Path, model_id: str, expected_count: int) -> dict:
         output_values = np.asarray(output_image.dataobj, dtype=np.float32)
         if not np.isfinite(output_values).all():
             raise RuntimeError(f"non-finite sCTA values for {case_id}")
-        if output_values.min() < -1000.01 or output_values.max() > 3000.01:
-            raise RuntimeError(f"sCTA HU range is outside [-1000, 3000] for {case_id}")
+        if output_values.min() < output_min - 0.01 or output_values.max() > output_max + 0.01:
+            raise RuntimeError(f"sCTA HU range is outside the model output range for {case_id}")
         for get_form in ("get_qform", "get_sform"):
             source_form = getattr(source_image, get_form)()
             output_form = getattr(output_image, get_form)()
@@ -93,6 +108,10 @@ def validate(output_dir: Path, model_id: str, expected_count: int) -> dict:
                 raise RuntimeError(f"{get_form} mismatch for {case_id}")
             if source_form is not None and not np.allclose(source_form, output_form, atol=1e-5):
                 raise RuntimeError(f"{get_form} mismatch for {case_id}")
+            source_code = getattr(source_image, get_form)(coded=True)[1]
+            output_code = getattr(output_image, get_form)(coded=True)[1]
+            if source_code != output_code:
+                raise RuntimeError(f"{get_form} code mismatch for {case_id}")
         geometry_checked += 1
 
     if historical_matches != [expected_count, expected_count]:
@@ -112,10 +131,12 @@ def validate(output_dir: Path, model_id: str, expected_count: int) -> dict:
         "historical_plain_sha256_match_e06": historical_matches[1],
         "shape_affine_qform_sform_checked": geometry_checked,
         "finite_and_hu_range_checked_after_reload": geometry_checked,
+        "scta_hu_valid_range": [output_min, output_max],
         "probability_and_label_rows_checked": len(rows),
         "predictions_sha256": sha256(output_dir / "predictions.csv"),
         "generator_sha256": rows[0]["generator_sha256"],
         "classifier_sha256": rows[0]["classifier_sha256"],
+        "refiner_sha256": rows[0]["refiner_sha256"],
         "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED",
     }
     result_path = EXP / "recovery" / f"{model_id.lower()}_test200_validation.json"

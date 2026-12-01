@@ -1,7 +1,15 @@
 .envs/
 __pycache__/
-vendor/
 runs/
 recovery/
+.cache/
 final_selection/submission/
 final_selection/weights/*.pt
+vendor/**/.git/
+vendor/FlexiCT-3D.pth
+vendor/CTA-GAN/output/
+vendor/CTA-GAN/data/
+vendor/3D-mADUNet/data/
+vendor/3D-mADUNet/example/
+vendor/3D-mADUNet/results/
+vendor/3D-mADUNet/checkpoint/

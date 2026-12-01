@@ -138,7 +138,9 @@ def infer_case(case_id, source, model, generator, classifier_mode, output_dir, d
         if (expected is None) != (actual is None) or (expected is not None and not np.allclose(expected, actual, atol=1e-5)):
             raise ValueError(f"saved CTA {form_name} mismatch for {case_id}")
     saved = np.asarray(reloaded.dataobj, dtype=np.float32)
-    if not np.isfinite(saved).all() or float(saved.min()) < -1024.1 or float(saved.max()) > 3071.1:
+    output_min, output_max = ((-1024.0, 3000.0) if generator_architecture == "3d_madunet"
+                              else (-1024.0, 3071.0))
+    if not np.isfinite(saved).all() or float(saved.min()) < output_min - 0.01 or float(saved.max()) > output_max + 0.01:
         raise ValueError(f"saved CTA value range invalid for {case_id}")
     probability = predict_probability(model, classifier_mode, ncct_xyz, scta_xyz, spacing, device)
     if not np.isfinite(probability) or not 0 <= probability <= 1:
@@ -183,7 +185,7 @@ def merge_predictions(output_dir: Path, expected_count: int):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--config", type=Path, default=HERE / "frozen_config.json")
+    parser.add_argument("--config", type=Path, default=HERE / "frozen_config_g3a.json")
     parser.add_argument("--plain-dir", type=Path, required=False)
     parser.add_argument("--plain-file", type=Path, required=False)
     parser.add_argument("--case-id", required=False)
