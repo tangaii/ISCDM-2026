@@ -1,0 +1,30 @@
+/usr/local/lib/python3.12/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at ../aten/src/ATen/native/TensorShape.cpp:4317.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+generator G1_dense_ctagan epoch=3 slices=800/7584
+generator G1_dense_ctagan epoch=3 slices=1600/7584
+generator G1_dense_ctagan epoch=3 slices=2400/7584
+generator G1_dense_ctagan epoch=3 slices=3200/7584
+generator G1_dense_ctagan epoch=3 slices=4000/7584
+generator G1_dense_ctagan epoch=3 slices=4800/7584
+generator G1_dense_ctagan epoch=3 slices=5600/7584
+generator G1_dense_ctagan epoch=3 slices=6400/7584
+generator G1_dense_ctagan epoch=3 slices=7200/7584
+{'epoch': 3, 'seconds': 88.35768057405949, 'loader_wait_seconds': 0.2737356014549732, 'slices': 7584, 'train_cases': 158, 'peak_gib': 2.6637840270996094, 'loss': {'g': 1.7796543836593628, 'd': 0.14515088498592377, 'reg': 0.01956549473106861, 'smooth': 0.002269105752930045, 'adv': 0.46786007285118103, 'direct': 0.031650640070438385, 'focus': 0.05812877044081688}}
+generator G1_dense_ctagan epoch=4 slices=800/7584
+generator G1_dense_ctagan epoch=4 slices=1600/7584
+generator G1_dense_ctagan epoch=4 slices=2400/7584
+generator G1_dense_ctagan epoch=4 slices=3200/7584
+generator G1_dense_ctagan epoch=4 slices=4000/7584
+generator G1_dense_ctagan epoch=4 slices=4800/7584
+generator G1_dense_ctagan epoch=4 slices=5600/7584
+generator G1_dense_ctagan epoch=4 slices=6400/7584
+generator G1_dense_ctagan epoch=4 slices=7200/7584
+{'epoch': 4, 'seconds': 85.81758858263493, 'loader_wait_seconds': 0.2877495251595974, 'slices': 7584, 'train_cases': 158, 'peak_gib': 2.662609100341797, 'loss': {'g': 1.8061591386795044, 'd': 0.13345229625701904, 'reg': 0.019460614770650864, 'smooth': 0.002243786584585905, 'adv': 0.4987318217754364, 'direct': 0.03156556561589241, 'focus': 0.05801210179924965}}
+check_epoch4: full-volume inference 5/40
+check_epoch4: full-volume inference 10/40
+check_epoch4: full-volume inference 15/40
+check_epoch4: full-volume inference 20/40
+check_epoch4: full-volume inference 25/40
+check_epoch4: full-volume inference 30/40
+check_epoch4: full-volume inference 35/40
+check_epoch4: full-volume inference 40/40

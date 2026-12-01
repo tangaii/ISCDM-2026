@@ -1,0 +1,18 @@
+{
+  "group": "G5_final_selection",
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "input": "NCCT only",
+  "generator": "final_selection/weights/generator_final.pt",
+  "classifier": "final_selection/weights/classifier_fusion_final.pt",
+  "generator_batch_size": 1,
+  "expected_test_cases": 200,
+  "test_used_for_fit_or_selection": false,
+  "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED",
+  "single_case_entrypoint": "final_selection/infer_ncct_only.py",
+  "submission_dir": "final_selection/submission/scta",
+  "candidate_output_status": "COMPLETE",
+  "candidate_output_n": 200,
+  "candidate_output_path": "final_selection/submission/scta",
+  "candidate_predictions": "final_selection/submission/scta/predictions.csv",
+  "test_enhance_or_label_read": false
+}

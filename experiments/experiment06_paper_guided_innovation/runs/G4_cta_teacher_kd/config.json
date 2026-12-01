@@ -1,0 +1,21 @@
+{
+  "group": "G4_cta_teacher_kd",
+  "status": "NO_GO",
+  "paper_base": "FlexiCT-3D with teacher-KD innovation adaptation",
+  "flexict_commit": "fd74ac06a31813fe02805674e96f811e9b2a5c43",
+  "folds": [
+    1,
+    2
+  ],
+  "held_n": 63,
+  "teacher_epochs": 4,
+  "student_epochs": 4,
+  "student_input": "NCCT+sCTA",
+  "teacher_input": "real CTA only during outer-train",
+  "physical_ppu": [
+    "1",
+    "0"
+  ],
+  "main_metrics": "runs/G1_fold_safe_cv_kd/pooled_two_fold_metrics.json",
+  "secondary_metrics": "runs/G4_cta_teacher_kd/pooled_two_fold_metrics.json"
+}

@@ -1,0 +1,61 @@
+{
+  "metric_protocol": {
+    "orientation": "RAS",
+    "hu_clip": [-1000, 3000],
+    "psnr_range": 4000,
+    "ssim_window": [7, 7, 7],
+    "equal_case_weight": true,
+    "classification_fixed_threshold": 0.5,
+    "generation_inference_batch": 1,
+    "raw_hu_metrics": true
+  },
+  "selection": {
+    "generation_min_mae_gain_hu": 0.20,
+    "generation_min_paired_ci_lower_hu": 0.0,
+    "psnr_allowed_loss_db": 0.02,
+    "ssim_allowed_loss": 0.0003,
+    "proxy_roi_allowed_mae_loss_hu": 0.5,
+    "check_epochs": [2, 4, 8, 12],
+    "stop_after_consecutive_below_baseline_checks": 2,
+    "classifier_pilot_folds": [1, 2],
+    "pilot_auroc_drop": 0.03,
+    "pilot_requires_brier_worsening_on_both": true,
+    "classifier_epochs": 20,
+    "classifier_min_oof_auc_gain": 0.005,
+    "max_oof_brier_loss": 0.005
+  },
+  "dense_generator": {
+    "epochs": 4,
+    "slice_step": 16,
+    "slices_per_patient": 48,
+    "lr": 0.000005,
+    "seed": 106,
+    "image_size": 256,
+    "weights": {
+      "registration": 20.0,
+      "smoothness": 10.0,
+      "adversarial": 1.0,
+      "direct_l1": 10.0,
+      "focus_l1": 10.0
+    },
+    "synchronous_augmentation": "paired LR flip, small paired translations and gain with reflection boundary",
+    "innovation": "enhancement-change weighted loss, optional reliable aorta ROI loss"
+  },
+  "data_boundary": {
+    "development_splits": ["train", "val"],
+    "eligible_train_cases": 158,
+    "val_cases": 40,
+    "excluded_duplicate_ids": ["CT202202080242", "CT202208040959"],
+    "fixed_fold_manifest": "experiments/experiment03_aorta_generalization/configs/g1_folds_seed0.json",
+    "test_training_or_tuning": false,
+    "formal_inference_reads": "NCCT only"
+  },
+  "external": {
+    "expected_cases": 200,
+    "schema": "OFFICIAL_SCHEMA_UNVERIFIED",
+    "official_page": "https://www.imagecomputing.org/isicdm2026/#/Challenge/Four",
+    "verified_date_utc": "2026-12-01",
+    "use": "NCCT-only prediction generation after model freeze; no local test label tuning",
+    "unverified": ["submission schema", "metric implementation", "combined score weighting", "independent blind reference identity"]
+  }
+}

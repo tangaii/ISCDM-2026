@@ -1,0 +1,11 @@
+{
+  "case_id": "CT201604050519",
+  "probability": 0.9999966621398926,
+  "predicted_label": 1,
+  "threshold": 0.5,
+  "status": "COMPLETE",
+  "plain_sha256": "6d7622c1ed95fa943137229d05d597d2d4b14add862fad79263c385ecb8b0a84",
+  "scta_file": "single_case_ppu1_scta.nii.gz",
+  "scta_path": "/model/ISCDM-2026/experiments/experiment06_paper_guided_innovation/runs/G5_final_selection/single_case_ppu1_scta.nii.gz",
+  "physical_ppu": "1"
+}

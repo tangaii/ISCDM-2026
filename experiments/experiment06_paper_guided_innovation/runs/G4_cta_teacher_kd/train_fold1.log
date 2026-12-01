@@ -1,0 +1,8 @@
+G4 fold=1 teacher epoch=1/4 loss=0.711349
+G4 fold=1 teacher epoch=2/4 loss=0.704536
+G4 fold=1 teacher epoch=3/4 loss=0.692647
+G4 fold=1 teacher epoch=4/4 loss=0.688283
+G4 fold=1 student epoch=1/4 loss=0.839547 bce=0.703783 kd=0.078931 feat=0.962986
+G4 fold=1 student epoch=2/4 loss=0.793148 bce=0.681251 kd=0.048337 feat=0.877280
+G4 fold=1 student epoch=3/4 loss=0.785860 bce=0.686201 kd=0.040454 feat=0.794320
+G4 fold=1 student epoch=4/4 loss=0.760557 bce=0.670089 kd=0.038139 feat=0.713979

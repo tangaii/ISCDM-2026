@@ -1,0 +1,18 @@
+{
+  "status": "PILOT_COMPLETE",
+  "adaptation": "AortaDiff-ADAPTED conditional score UNet, real CTA reconstruction pilot",
+  "upstream_multitask_masks": "DISABLED: no fabricated lumen/thrombus labels",
+  "case": "CT201604050519",
+  "slice": 459,
+  "input_shape": [
+    1,
+    1,
+    256,
+    256
+  ],
+  "diffusion_steps": 1000,
+  "loss": 1.3128679990768433,
+  "elapsed_seconds": 2.2385467402637005,
+  "physical_ppu": "1",
+  "checkpoint": "experiments/experiment06_paper_guided_innovation/runs/G2_aortadiff/aortadiff_adapted_pilot.pt"
+}

@@ -1,0 +1,13 @@
+{
+  "group": "G2_aortadiff",
+  "status": "PILOT_COMPLETE",
+  "paper_base": "AortaDiff WACV 2026",
+  "upstream_commit": "3ef89ac1d2aaee6c2035f4bf0a2fa5e1b224bf4a",
+  "adaptation": "AortaDiff-ADAPTED",
+  "case_n": 1,
+  "slice_n": 1,
+  "diffusion_steps": 1000,
+  "physical_ppu": "1",
+  "mask_head": "disabled due absent lumen/thrombus labels",
+  "checkpoint": "runs/G2_aortadiff/aortadiff_adapted_pilot.pt"
+}

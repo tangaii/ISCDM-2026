@@ -1,0 +1,18 @@
+{
+  "group": "G1_contrast_aware_ctagan",
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "paper_base": "CTA-GAN Radiology 2023",
+  "innovation_reference": "DiffCTA mechanism, adapted without claiming official source",
+  "upstream_commit": "a4e58a6da90c4d28a3434c9ff63e3c4f63612a5c",
+  "train_n": 158,
+  "val_n": 40,
+  "epochs": 4,
+  "batch_size": 8,
+  "inference_batch_size": 1,
+  "physical_ppu": "0",
+  "amp": "BF16",
+  "roi_weight": 0.0,
+  "enhancement_change_weighted_loss": true,
+  "checkpoint": "runs/G1_dense_ctagan/best.pt",
+  "paired_val_metrics": "runs/G1_dense_ctagan/check_epoch4/metrics.json"
+}

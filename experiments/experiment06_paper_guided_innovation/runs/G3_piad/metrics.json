@@ -1,0 +1,22 @@
+{
+  "status": "PILOT_COMPLETE",
+  "adaptation": "PIAD-ADAPTED",
+  "physical_supervision": "DISABLED: CFD and true/false lumen labels are absent",
+  "case": "CT201604050519",
+  "label": 1,
+  "slice": 459,
+  "updates": 1,
+  "input_shape": [
+    1,
+    1,
+    32,
+    128,
+    128
+  ],
+  "loss": 0.4330003261566162,
+  "model": "vendor/PIAD/model/net.py::UNetClassifier",
+  "checkpoint": "experiments/experiment06_paper_guided_innovation/runs/G3_piad/piad_adapted_pilot.pt",
+  "checkpoint_sha256": "597d47a3a63c09b6588230aa72f13c737b25cf8718ed03b5a504e0f4c824826a",
+  "elapsed_seconds": 11.561057440936565,
+  "physical_ppu": "0"
+}

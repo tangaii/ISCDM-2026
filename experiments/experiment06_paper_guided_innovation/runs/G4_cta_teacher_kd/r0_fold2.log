@@ -1,0 +1,4 @@
+G4_fold_safe_cv fold=2 mode=ncct epoch=1/4 loss=0.720906
+G4_fold_safe_cv fold=2 mode=ncct epoch=2/4 loss=0.677431
+G4_fold_safe_cv fold=2 mode=ncct epoch=3/4 loss=0.680527
+G4_fold_safe_cv fold=2 mode=ncct epoch=4/4 loss=0.646227

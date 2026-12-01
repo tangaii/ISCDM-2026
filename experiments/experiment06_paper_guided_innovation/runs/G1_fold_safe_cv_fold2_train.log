@@ -1,0 +1,34 @@
+/usr/local/lib/python3.12/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at ../aten/src/ATen/native/TensorShape.cpp:4317.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+generator generator epoch=1 slices=800/6048
+generator generator epoch=1 slices=1600/6048
+generator generator epoch=1 slices=2400/6048
+generator generator epoch=1 slices=3200/6048
+generator generator epoch=1 slices=4000/6048
+generator generator epoch=1 slices=4800/6048
+generator generator epoch=1 slices=5600/6048
+{'epoch': 1, 'seconds': 70.96454710140824, 'loader_wait_seconds': 0.26646241545677185, 'slices': 6048, 'train_cases': 126, 'peak_gib': 2.660797119140625, 'loss': {'g': 1.8750442266464233, 'd': 0.18450787663459778, 'reg': 0.026996862143278122, 'smooth': 0.0009418671252205968, 'adv': 0.40806955099105835, 'direct': 0.032244544476270676, 'focus': 0.05951719731092453}}
+generator generator epoch=2 slices=800/6048
+generator generator epoch=2 slices=1600/6048
+generator generator epoch=2 slices=2400/6048
+generator generator epoch=2 slices=3200/6048
+generator generator epoch=2 slices=4000/6048
+generator generator epoch=2 slices=4800/6048
+generator generator epoch=2 slices=5600/6048
+{'epoch': 2, 'seconds': 68.44782911986113, 'loader_wait_seconds': 0.2726302295923233, 'slices': 6048, 'train_cases': 126, 'peak_gib': 2.659698486328125, 'loss': {'g': 1.7883615493774414, 'd': 0.19895578920841217, 'reg': 0.02454688958823681, 'smooth': 0.0017191017977893353, 'adv': 0.35557618737220764, 'direct': 0.03293123468756676, 'focus': 0.05953443795442581}}
+generator generator epoch=3 slices=800/6048
+generator generator epoch=3 slices=1600/6048
+generator generator epoch=3 slices=2400/6048
+generator generator epoch=3 slices=3200/6048
+generator generator epoch=3 slices=4000/6048
+generator generator epoch=3 slices=4800/6048
+generator generator epoch=3 slices=5600/6048
+{'epoch': 3, 'seconds': 68.42522159591317, 'loader_wait_seconds': 0.23193752765655518, 'slices': 6048, 'train_cases': 126, 'peak_gib': 2.659698486328125, 'loss': {'g': 1.7635732889175415, 'd': 0.1825033277273178, 'reg': 0.023139331489801407, 'smooth': 0.0020649870857596397, 'adv': 0.35597652196884155, 'direct': 0.03293180465698242, 'focus': 0.05948419123888016}}
+generator generator epoch=4 slices=800/6048
+generator generator epoch=4 slices=1600/6048
+generator generator epoch=4 slices=2400/6048
+generator generator epoch=4 slices=3200/6048
+generator generator epoch=4 slices=4000/6048
+generator generator epoch=4 slices=4800/6048
+generator generator epoch=4 slices=5600/6048
+{'epoch': 4, 'seconds': 68.43971675261855, 'loader_wait_seconds': 0.2115212120115757, 'slices': 6048, 'train_cases': 126, 'peak_gib': 2.659698486328125, 'loss': {'g': 1.804616093635559, 'd': 0.1535361409187317, 'reg': 0.022315697744488716, 'smooth': 0.001984913367778063, 'adv': 0.422955185174942, 'direct': 0.03242381662130356, 'focus': 0.05912626162171364}}

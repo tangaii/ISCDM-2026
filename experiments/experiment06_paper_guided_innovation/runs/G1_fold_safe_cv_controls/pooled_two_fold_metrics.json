@@ -1,0 +1,66 @@
+{
+  "R0_ncct_only": {
+    "n": 63,
+    "positive_n": 31,
+    "threshold": 0.5,
+    "auroc": 0.7056451612903226,
+    "auprc": 0.7401264827018124,
+    "accuracy": 0.6349206349206349,
+    "sensitivity": 0.5806451612903226,
+    "specificity": 0.6875,
+    "f1": 0.6101694915254238,
+    "balanced_accuracy": 0.6340725806451613,
+    "brier_score": 0.22974779377875187,
+    "log_loss": 0.6617058239776284,
+    "ece_10bin": 0.12408849874895714,
+    "confusion_matrix_tn_fp_fn_tp": [
+      22,
+      10,
+      13,
+      18
+    ]
+  },
+  "R1_scta_only": {
+    "n": 63,
+    "positive_n": 31,
+    "threshold": 0.5,
+    "auroc": 0.7147177419354839,
+    "auprc": 0.729738953617814,
+    "accuracy": 0.6349206349206349,
+    "sensitivity": 0.7096774193548387,
+    "specificity": 0.5625,
+    "f1": 0.6567164179104478,
+    "balanced_accuracy": 0.6360887096774194,
+    "brier_score": 0.2436483757769929,
+    "log_loss": 0.7043016496795123,
+    "ece_10bin": 0.16726001647729727,
+    "confusion_matrix_tn_fp_fn_tp": [
+      18,
+      14,
+      9,
+      22
+    ]
+  },
+  "R2_fusion": {
+    "n": 63,
+    "positive_n": 31,
+    "threshold": 0.5,
+    "auroc": 0.7127016129032258,
+    "auprc": 0.739284288597987,
+    "accuracy": 0.6190476190476191,
+    "sensitivity": 0.6774193548387096,
+    "specificity": 0.5625,
+    "f1": 0.6363636363636364,
+    "balanced_accuracy": 0.6199596774193548,
+    "brier_score": 0.27433286100709164,
+    "log_loss": 0.9155449312951647,
+    "ece_10bin": 0.26656998118888287,
+    "confusion_matrix_tn_fp_fn_tp": [
+      18,
+      14,
+      10,
+      21
+    ]
+  },
+  "n": 63
+}

@@ -1,0 +1,21 @@
+G1_fold_safe_cv fold=2 mode=scta epoch=1/4 loss=0.717336
+G1_fold_safe_cv fold=2 mode=scta epoch=2/4 loss=0.662621
+G1_fold_safe_cv fold=2 mode=scta epoch=3/4 loss=0.699459
+G1_fold_safe_cv fold=2 mode=scta epoch=4/4 loss=0.660963
+/train_classifier.py", line 257, in <module>
+    main()
+  File "/model/ISCDM-2026/experiments/experiment06_paper_guided_innovation/code/train_classifier.py", line 253, in main
+    run_fold(args.fold, args.mode, torch.device(args.device), args.cache_name, args.out_root, args.epochs, args.batch_size, args.workers)
+  File "/model/ISCDM-2026/experiments/experiment06_paper_guided_innovation/code/train_classifier.py", line 239, in run_fold
+    return train_one(mode, fold, train_ids, held_ids, cases, device, epochs=epochs, cache_name=cache_name, out_root=out_root, batch_size=batch_size, workers=workers)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/model/ISCDM-2026/experiments/experiment06_paper_guided_innovation/code/train_classifier.py", line 207, in train_one
+    loss.backward()
+  File "/usr/local/lib/python3.12/site-packages/torch/_tensor.py", line 625, in backward
+    torch.autograd.backward(
+  File "/usr/local/lib/python3.12/site-packages/torch/autograd/__init__.py", line 354, in backward
+    _engine_run_backward(
+  File "/usr/local/lib/python3.12/site-packages/torch/autograd/graph.py", line 841, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

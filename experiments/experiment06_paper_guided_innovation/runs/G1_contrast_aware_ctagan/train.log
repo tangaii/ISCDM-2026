@@ -1,0 +1,36 @@
+baseline40: full-volume inference 5/40
+baseline40: full-volume inference 10/40
+baseline40: full-volume inference 15/40
+baseline40: full-volume inference 20/40
+baseline40: full-volume inference 25/40
+baseline40: full-volume inference 30/40
+baseline40: full-volume inference 35/40
+baseline40: full-volume inference 40/40
+/usr/local/lib/python3.12/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at ../aten/src/ATen/native/TensorShape.cpp:4317.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+generator G1_dense_ctagan epoch=1 slices=800/7584
+generator G1_dense_ctagan epoch=1 slices=1600/7584
+generator G1_dense_ctagan epoch=1 slices=2400/7584
+generator G1_dense_ctagan epoch=1 slices=3200/7584
+generator G1_dense_ctagan epoch=1 slices=4000/7584
+generator G1_dense_ctagan epoch=1 slices=4800/7584
+generator G1_dense_ctagan epoch=1 slices=5600/7584
+generator G1_dense_ctagan epoch=1 slices=6400/7584
+generator G1_dense_ctagan epoch=1 slices=7200/7584
+{'epoch': 1, 'seconds': 86.87526643276215, 'loader_wait_seconds': 0.3437443636357784, 'slices': 7584, 'train_cases': 158, 'peak_gib': 2.6626148223876953, 'loss': {'g': 1.745324969291687, 'd': 0.1754278689622879, 'reg': 0.019953524693846703, 'smooth': 0.0023211801890283823, 'adv': 0.4238923490047455, 'direct': 0.03170279413461685, 'focus': 0.05821220576763153}}
+generator G1_dense_ctagan epoch=2 slices=800/7584
+generator G1_dense_ctagan epoch=2 slices=1600/7584
+generator G1_dense_ctagan epoch=2 slices=2400/7584
+generator G1_dense_ctagan epoch=2 slices=3200/7584
+generator G1_dense_ctagan epoch=2 slices=4000/7584
+generator G1_dense_ctagan epoch=2 slices=4800/7584
+generator G1_dense_ctagan epoch=2 slices=5600/7584
+generator G1_dense_ctagan epoch=2 slices=6400/7584
+generator G1_dense_ctagan epoch=2 slices=7200/7584
+{'epoch': 2, 'seconds': 86.18025774136186, 'loader_wait_seconds': 0.26449402049183846, 'slices': 7584, 'train_cases': 158, 'peak_gib': 2.6626148223876953, 'loss': {'g': 1.7528672218322754, 'd': 0.1619393676519394, 'reg': 0.019736696034669876, 'smooth': 0.002309684408828616, 'adv': 0.43612387776374817, 'direct': 0.03171694651246071, 'focus': 0.05817428603768349}}
+check_epoch2: full-volume inference 5/40
+check_epoch2: full-volume inference 10/40
+check_epoch2: full-volume inference 15/40
+check_epoch2: full-volume inference 20/40
+check_epoch2: full-volume inference 25/40
+check_epoch2: full-volume inference 30/40

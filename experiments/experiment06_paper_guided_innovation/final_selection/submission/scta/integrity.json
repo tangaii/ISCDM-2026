@@ -1,0 +1,15 @@
+{
+  "n_predictions": 200,
+  "n_scta_files": 200,
+  "unique_ids": 200,
+  "shape_mismatch_n": 0,
+  "affine_mismatch_n": 0,
+  "nonfinite_voxels": 0,
+  "probability_min": 1.0060393273655932e-12,
+  "probability_max": 1.0,
+  "scta_min_across_cases": -1024.0,
+  "scta_max_across_cases": 3071.0,
+  "predictions_sha256": "38e1666621c6e8fec5658bbe203f7acaad98666a51b91174a42136780b5b9e92",
+  "test_enhance_or_label_read": false,
+  "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED"
+}

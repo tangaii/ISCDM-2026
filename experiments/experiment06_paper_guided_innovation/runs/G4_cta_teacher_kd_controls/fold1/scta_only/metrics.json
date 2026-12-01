@@ -1,0 +1,28 @@
+{
+  "status": "COMPLETE",
+  "elapsed_seconds": 47.934888869524,
+  "peak_gib": 3.0552821159362793,
+  "physical_ppu": "1",
+  "metrics": {
+    "n": 31,
+    "positive_n": 15,
+    "threshold": 0.5,
+    "auroc": 0.7,
+    "auprc": 0.7181884250591344,
+    "accuracy": 0.6129032258064516,
+    "sensitivity": 0.5333333333333333,
+    "specificity": 0.6875,
+    "f1": 0.5714285714285715,
+    "balanced_accuracy": 0.6104166666666666,
+    "brier_score": 0.22445999244097178,
+    "log_loss": 0.6295349584170872,
+    "ece_10bin": 0.17268380282386656,
+    "confusion_matrix_tn_fp_fn_tp": [
+      11,
+      5,
+      7,
+      8
+    ]
+  },
+  "checkpoint_sha256": "f457f0c0ede7118259df2a6865d467392714657897e4a0e7aa8fd24e056c2c74"
+}

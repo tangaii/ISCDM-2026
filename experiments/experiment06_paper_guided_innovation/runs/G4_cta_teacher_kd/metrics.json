@@ -1,0 +1,120 @@
+{
+  "R0_ncct_only": {
+    "n": 63,
+    "positive_n": 31,
+    "threshold": 0.5,
+    "auroc": 0.7056451612903226,
+    "auprc": 0.7401264827018124,
+    "accuracy": 0.6349206349206349,
+    "sensitivity": 0.5806451612903226,
+    "specificity": 0.6875,
+    "f1": 0.6101694915254238,
+    "brier_score": 0.22974779377875187,
+    "log_loss": 0.6617058239776284,
+    "ece_10bin": 0.12408849874895714,
+    "confusion_matrix_tn_fp_fn_tp": [
+      22,
+      10,
+      13,
+      18
+    ]
+  },
+  "R1_scta_only": {
+    "n": 63,
+    "positive_n": 31,
+    "threshold": 0.5,
+    "auroc": 0.7147177419354839,
+    "auprc": 0.729738953617814,
+    "accuracy": 0.6349206349206349,
+    "sensitivity": 0.7096774193548387,
+    "specificity": 0.5625,
+    "f1": 0.6567164179104478,
+    "brier_score": 0.2436483757769929,
+    "log_loss": 0.7043016496795123,
+    "ece_10bin": 0.16726001647729727,
+    "confusion_matrix_tn_fp_fn_tp": [
+      18,
+      14,
+      9,
+      22
+    ]
+  },
+  "R2_fusion": {
+    "n": 63,
+    "positive_n": 31,
+    "threshold": 0.5,
+    "auroc": 0.7127016129032258,
+    "auprc": 0.739284288597987,
+    "accuracy": 0.6190476190476191,
+    "sensitivity": 0.6774193548387096,
+    "specificity": 0.5625,
+    "f1": 0.6363636363636364,
+    "brier_score": 0.27433286100709164,
+    "log_loss": 0.9155449312951647,
+    "ece_10bin": 0.26656998118888287,
+    "confusion_matrix_tn_fp_fn_tp": [
+      18,
+      14,
+      10,
+      21
+    ]
+  },
+  "R3_teacher_kd": {
+    "n": 63,
+    "positive_n": 31,
+    "threshold": 0.5,
+    "auroc": 0.6527217741935484,
+    "auprc": 0.6193970792834049,
+    "accuracy": 0.5873015873015873,
+    "sensitivity": 0.5483870967741935,
+    "specificity": 0.625,
+    "f1": 0.5666666666666665,
+    "brier_score": 0.23558718148616725,
+    "log_loss": 0.6640553065362883,
+    "ece_10bin": 0.05342494637247116,
+    "confusion_matrix_tn_fp_fn_tp": [
+      20,
+      12,
+      14,
+      17
+    ]
+  },
+  "n": 63,
+  "folds": [
+    1,
+    2
+  ],
+  "generator_source": "G1 fold-safe outer-train-only CTA-GAN checkpoints",
+  "paired_auc_differences": {
+    "R1_scta_only-R0_ncct_only": {
+      "delta_left_minus_right": 0.009072580645161255,
+      "ci95": [
+        -0.09459868134263287,
+        0.1105476673427992
+      ],
+      "n_boot": 5000,
+      "valid_bootstrap": 5000,
+      "seed": 2061201
+    },
+    "R2_fusion-R0_ncct_only": {
+      "delta_left_minus_right": 0.007056451612903136,
+      "ci95": [
+        -0.02842481203007525,
+        0.04646464646464643
+      ],
+      "n_boot": 5000,
+      "valid_bootstrap": 5000,
+      "seed": 2061202
+    },
+    "R3_teacher_kd-R2_fusion": {
+      "delta_left_minus_right": -0.05997983870967738,
+      "ci95": [
+        -0.19081864564007428,
+        0.06754100370531818
+      ],
+      "n_boot": 5000,
+      "valid_bootstrap": 5000,
+      "seed": 2061203
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "COMPLETE",
+  "fold": 1,
+  "train_n": 127,
+  "held_n": 31,
+  "teacher_history": [
+    {
+      "epoch": 1,
+      "loss": 0.7114967042580247
+    },
+    {
+      "epoch": 2,
+      "loss": 0.6876921718940139
+    },
+    {
+      "epoch": 3,
+      "loss": 0.6764612663537264
+    },
+    {
+      "epoch": 4,
+      "loss": 0.6652169981971383
+    }
+  ],
+  "student_history": [
+    {
+      "epoch": 1,
+      "loss": 0.830248168669641,
+      "bce": 0.6993389995768666,
+      "kd": 0.06758173881098628,
+      "feature": 0.971183049492538
+    },
+    {
+      "epoch": 2,
+      "loss": 0.8487893249839544,
+      "bce": 0.708670481108129,
+      "kd": 0.1001892383210361,
+      "feature": 0.9002423165366054
+    },
+    {
+      "epoch": 3,
+      "loss": 0.792706198990345,
+      "bce": 0.6803057007491589,
+      "kd": 0.060197402723133564,
+      "feature": 0.8230179669335485
+    },
+    {
+      "epoch": 4,
+      "loss": 0.8021735502406955,
+      "bce": 0.6875896891579032,
+      "kd": 0.07561411894857883,
+      "feature": 0.7677680058404803
+    }
+  ],
+  "metrics": {
+    "n": 31,
+    "positive_n": 15,
+    "threshold": 0.5,
+    "auroc": 0.5729166666666667,
+    "auprc": 0.5710489982201061,
+    "accuracy": 0.4838709677419355,
+    "sensitivity": 0.6,
+    "specificity": 0.375,
+    "f1": 0.5294117647058824,
+    "balanced_accuracy": 0.4875,
+    "brier_score": 0.24954759988503988,
+    "log_loss": 0.6923963877795071,
+    "ece_10bin": 0.14411100745201114,
+    "confusion_matrix_tn_fp_fn_tp": [
+      6,
+      10,
+      6,
+      9
+    ]
+  },
+  "bootstrap_auc": {
+    "n_boot": 1000,
+    "valid_bootstrap": 1000,
+    "ci95": [
+      0.35470085470085466,
+      0.7857295482295482
+    ]
+  },
+  "checkpoint_sha256": "bfd79fbd68965e8e7c2a37745ddd5860f1d4f19ec59493da3554f59db485471e",
+  "cache_metadata_sha256": "e9436d29ecb4b3845d37b8b4f3017d5d8eb2eafa856a32adf81849dc366a0955",
+  "real_cta_cache_metadata_sha256": "e7614805ecac3593931072c3defc542c14a24c680a4b494a37dbf6d4d1c07dfc",
+  "elapsed_seconds": 287.41934726014733,
+  "physical_ppu": "0",
+  "amp": true
+}

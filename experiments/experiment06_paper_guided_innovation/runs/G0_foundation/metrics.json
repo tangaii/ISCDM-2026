@@ -1,0 +1,29 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "train_n": 158,
+  "val_n": 40,
+  "mask_qc_n": 20,
+  "mask_geometry_mismatch_n": 0,
+  "z_gap_n": 2,
+  "mask_qc": "runs/G0_foundation/mask_geometry_qc.json",
+  "hu_aggregate_train_val": {
+    "plain": {
+      "n_voxels": 35134373888,
+      "min_hu": -2537.0,
+      "max_hu": 4860.0,
+      "mean_hu": -668.2466827696041,
+      "at_or_below_minus1000_fraction": 0.25255981530471266,
+      "above3000_fraction": 9.815003423692148e-06,
+      "nonfinite_voxels": 0
+    },
+    "enhance": {
+      "n_voxels": 35134373888,
+      "min_hu": -3106.0,
+      "max_hu": 8380.0,
+      "mean_hu": -643.008289250434,
+      "at_or_below_minus1000_fraction": 0.2514545415883291,
+      "above3000_fraction": 1.6825716088878663e-05,
+      "nonfinite_voxels": 0
+    }
+  }
+}

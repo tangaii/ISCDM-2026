@@ -1,0 +1,21 @@
+n_masks=20
+{'id': 'CT201604030139', 'shape': [512, 512, 833], 'voxels': 1557342, 'fraction': 0.007131798642308486, 'z_start': 0, 'z_end': 832, 'z_slices': 833, 'z_gaps': 0}
+{'id': 'CT201604050519', 'shape': [512, 512, 919], 'voxels': 1693348, 'fraction': 0.007028955370349905, 'z_start': 17, 'z_end': 918, 'z_slices': 902, 'z_gaps': 0}
+{'id': 'CT201604190002', 'shape': [512, 512, 457], 'voxels': 1072254, 'fraction': 0.008950381623316125, 'z_start': 0, 'z_end': 456, 'z_slices': 457, 'z_gaps': 0}
+{'id': 'CT201605170104', 'shape': [512, 512, 716], 'voxels': 1442949, 'fraction': 0.007687728498235095, 'z_start': 0, 'z_end': 713, 'z_slices': 714, 'z_gaps': 0}
+{'id': 'CT201611040684', 'shape': [512, 512, 807], 'voxels': 1755681, 'fraction': 0.008299122069404915, 'z_start': 12, 'z_end': 806, 'z_slices': 795, 'z_gaps': 0}
+{'id': 'CT201611080420', 'shape': [512, 512, 825], 'voxels': 1425344, 'fraction': 0.006590613162878788, 'z_start': 17, 'z_end': 824, 'z_slices': 808, 'z_gaps': 0}
+{'id': 'CT201611180350', 'shape': [512, 512, 808], 'voxels': 1306440, 'fraction': 0.006167912247157333, 'z_start': 12, 'z_end': 807, 'z_slices': 796, 'z_gaps': 0}
+{'id': 'CT201702230531', 'shape': [512, 512, 748], 'voxels': 1924136, 'fraction': 0.009812829328730783, 'z_start': 0, 'z_end': 745, 'z_slices': 746, 'z_gaps': 0}
+{'id': 'CT201704080783', 'shape': [512, 512, 861], 'voxels': 1250837, 'fraction': 0.005541886740583714, 'z_start': 0, 'z_end': 860, 'z_slices': 861, 'z_gaps': 0}
+{'id': 'CT201705110698', 'shape': [512, 512, 789], 'voxels': 2493712, 'fraction': 0.012056725408943283, 'z_start': 0, 'z_end': 788, 'z_slices': 779, 'z_gaps': 1}
+{'id': 'CT201707310619', 'shape': [512, 512, 761], 'voxels': 2047960, 'fraction': 0.010265896730761333, 'z_start': 11, 'z_end': 760, 'z_slices': 750, 'z_gaps': 0}
+{'id': 'CT201709070314', 'shape': [512, 512, 756], 'voxels': 696578, 'fraction': 0.0035148600421885333, 'z_start': 0, 'z_end': 753, 'z_slices': 754, 'z_gaps': 0}
+{'id': 'CT201710140427', 'shape': [512, 512, 752], 'voxels': 1114573, 'fraction': 0.005653934275850337, 'z_start': 6, 'z_end': 751, 'z_slices': 746, 'z_gaps': 0}
+{'id': 'CT201712190543', 'shape': [512, 512, 819], 'voxels': 1651637, 'fraction': 0.007692912268260169, 'z_start': 0, 'z_end': 818, 'z_slices': 819, 'z_gaps': 0}
+{'id': 'CT201805060194', 'shape': [512, 512, 851], 'voxels': 1228426, 'fraction': 0.005506549122470806, 'z_start': 0, 'z_end': 850, 'z_slices': 848, 'z_gaps': 1}
+{'id': 'CT201810250483', 'shape': [512, 512, 799], 'voxels': 2072448, 'fraction': 0.009894570361389236, 'z_start': 0, 'z_end': 798, 'z_slices': 799, 'z_gaps': 0}
+{'id': 'CT201812191037', 'shape': [512, 512, 690], 'voxels': 1544508, 'fraction': 0.008538884701936141, 'z_start': 0, 'z_end': 689, 'z_slices': 690, 'z_gaps': 0}
+{'id': 'CT201901210756', 'shape': [512, 512, 664], 'voxels': 823373, 'fraction': 0.004730299294713032, 'z_start': 0, 'z_end': 663, 'z_slices': 664, 'z_gaps': 0}
+{'id': 'CT201910110551', 'shape': [512, 512, 858], 'voxels': 1564719, 'fraction': 0.0069567940451882105, 'z_start': 111, 'z_end': 857, 'z_slices': 747, 'z_gaps': 0}
+{'id': 'CT201912231078', 'shape': [512, 512, 825], 'voxels': 1459335, 'fraction': 0.006747783314098012, 'z_start': 0, 'z_end': 822, 'z_slices': 823, 'z_gaps': 0}

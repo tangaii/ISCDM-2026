@@ -1,0 +1,4 @@
+G1_fold_safe_cv fold=2 mode=fusion epoch=1/4 loss=0.710414
+G1_fold_safe_cv fold=2 mode=fusion epoch=2/4 loss=0.696941
+G1_fold_safe_cv fold=2 mode=fusion epoch=3/4 loss=0.692020
+G1_fold_safe_cv fold=2 mode=fusion epoch=4/4 loss=0.691136

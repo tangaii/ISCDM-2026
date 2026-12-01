@@ -1,0 +1,12 @@
+{
+  "status": "ABORTED_BEFORE_USE_AND_REMOVED",
+  "issue": "A preliminary cache run used the full-train G1 checkpoint for held fold patients, which would violate outer-fold isolation.",
+  "used_for_metrics_training_or_selection": false,
+  "partial_cache_removed": true,
+  "corrected_runs": [
+    "runs/G1_fold_safe_cv/fold1/generator",
+    "runs/G1_fold_safe_cv/fold2/generator"
+  ],
+  "corrected_training_scope": "Each generator was trained only on that fold outer-train paired NCCT/CTA patients. Held cases were excluded from generator fitting.",
+  "corrected_cache_metadata": "Each fold cache has a SHA256 metadata fingerprint under .cache/G1_fold_safe_cv."
+}

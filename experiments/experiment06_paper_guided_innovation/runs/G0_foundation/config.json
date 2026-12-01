@@ -1,0 +1,31 @@
+{
+  "group": "G0_foundation",
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "data_splits": [
+    "train",
+    "val"
+  ],
+  "train_n": 158,
+  "val_n": 40,
+  "test_read_for_fit_or_selection": false,
+  "excluded_duplicate_ids": [
+    "CT202202080242",
+    "CT202208040959"
+  ],
+  "generation_batch_size": 1,
+  "orientation": "RAS",
+  "hu_clip": [
+    -1000,
+    3000
+  ],
+  "mask_source": "TotalSegmentator Task291 aorta",
+  "mask_cases_qc": 20,
+  "mask_geometry_mismatch_n": 0,
+  "z_gap_n": 2,
+  "mask_is_not_lumen_or_dissection_label": true,
+  "artifacts": [
+    "runs/G0_foundation/audit.json",
+    "runs/G0_foundation/hu_range_clipping_audit.json",
+    "runs/G0_foundation/mask_geometry_qc.json"
+  ]
+}

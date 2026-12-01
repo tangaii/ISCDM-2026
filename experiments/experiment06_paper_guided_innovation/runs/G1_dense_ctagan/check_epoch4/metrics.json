@@ -1,0 +1,60 @@
+{
+  "n": 40,
+  "case_seconds_inference_sum": 198.02828542888165,
+  "wall_seconds": 1852.280887261033,
+  "peak_gib": 0.3168916702270508,
+  "physical_ppu": "0",
+  "inference_batch": 1,
+  "proxy": "central 120 mm XY box, full Z; geometric proxy ROI",
+  "raw_metric": "unclipped prediction and target HU, PSNR uses fixed 4000 HU range",
+  "means": {
+    "direct": {
+      "mae_hu": 67.26105874282496,
+      "psnr_db": 27.661478268154507,
+      "ssim_local_3d": 0.8214832523643605,
+      "proxy_mae_hu": 94.05820513776304,
+      "proxy_psnr_db": 27.97198089957301,
+      "proxy_ssim_local_3d": 0.6731753913900667,
+      "enhancement_error_hu": 67.26105874282534,
+      "mean_scta_minus_ncct_hu": 14.45468050056898
+    },
+    "residual": {
+      "mae_hu": 68.86231083243547,
+      "psnr_db": 27.388781842375995,
+      "ssim_local_3d": 0.815179296604865,
+      "proxy_mae_hu": 96.25378968047649,
+      "proxy_psnr_db": 27.727381434195543,
+      "proxy_ssim_local_3d": 0.6640904395160068,
+      "enhancement_error_hu": 68.86231083243545,
+      "mean_scta_minus_ncct_hu": 14.290281086098792
+    }
+  },
+  "means_raw_and_clip_sensitivity": {
+    "direct": {
+      "unclipped_mae_hu_equal_case": 116.49010102875013,
+      "unclipped_psnr_db_range4000_equal_case": 25.472114333454684,
+      "raw_minus_clipped_mae_hu_equal_case": 49.22904228592517,
+      "target_hu_min": -2379.0,
+      "target_hu_max": 7723.0,
+      "target_fraction_le_minus1000_volume_weighted": 0.2748588654757904,
+      "target_fraction_gt3000_volume_weighted": 2.3127048769066097e-05,
+      "output_fraction_ge3000_equal_case": 3.207165675517352e-08,
+      "output_fraction_le_minus1000_equal_case": 0.25306539506796627,
+      "output_hu_min_across_cases": -1024.0,
+      "output_hu_max_across_cases": 3061.00244140625
+    },
+    "residual": {
+      "unclipped_mae_hu_equal_case": 118.15517950598728,
+      "unclipped_psnr_db_range4000_equal_case": 25.234720780399588,
+      "raw_minus_clipped_mae_hu_equal_case": 49.29286867355182,
+      "target_hu_min": -2379.0,
+      "target_hu_max": 7723.0,
+      "target_fraction_le_minus1000_volume_weighted": 0.2748588654757904,
+      "target_fraction_gt3000_volume_weighted": 2.3127048769066097e-05,
+      "output_fraction_ge3000_equal_case": 4.126875484598605e-06,
+      "output_fraction_le_minus1000_equal_case": 0.23080497121998517,
+      "output_hu_min_across_cases": -1024.0,
+      "output_hu_max_across_cases": 3071.0
+    }
+  }
+}

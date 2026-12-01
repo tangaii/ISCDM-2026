@@ -1,0 +1,41 @@
+{
+  "status": "FROZEN",
+  "freeze_time_utc": "2026-12-01",
+  "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED",
+  "external_evaluation_status": "FROZEN_PREDICTIONS_ONLY",
+  "generator": {
+    "mode": "E05_G1-B_dense_direct_fallback",
+    "checkpoint": "weights/generator_final.pt",
+    "source": "E05 selected generator retained because E06 G1 enhancement pilot is still under development",
+    "sha256": "c2fb7b13eb6efbe6cd3680f583b2ef7cc94e368ca93b12f3249cd8b0134dda7b"
+  },
+  "classifier": {
+    "mode": "fusion",
+    "checkpoint": "weights/classifier_fusion_final.pt",
+    "source": "E05 G2-B domain robust DeltaFusionClassifier retained as E06 matched-control fallback",
+    "sha256": "1f227866b2018ec5b6cbb4903aa54bbc0e37673cd9d9e58f67c43ee2f7081ece"
+  },
+  "inference": {
+    "generator_batch_size": 1,
+    "canonical_orientation": "RAS",
+    "generation_hu_clip": [-1000, 3000],
+    "classifier_target_spacing_mm": 1.5,
+    "classifier_input_shape_dhw": [224, 160, 160],
+    "classifier_threshold_fixed": 0.5,
+    "restoration": "direct",
+    "input_contract": "NCCT only",
+    "batch_consistency_revision": "E06 uses slice batch 1 for generation cache, validation and formal inference"
+  },
+  "training": {
+    "development_case_n": 198,
+    "train_case_n": 158,
+    "val_case_n": 40,
+    "excluded_duplicate_ids": ["CT202202080242", "CT202208040959"],
+    "test_used_for_fit_or_selection": false
+  },
+  "submission": {
+    "input_dir": "训练验证/test/plain",
+    "expected_cases": 200,
+    "predictions_csv": "submission/scta/predictions.csv"
+  }
+}

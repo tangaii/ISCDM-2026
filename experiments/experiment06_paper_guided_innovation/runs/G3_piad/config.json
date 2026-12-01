@@ -1,0 +1,13 @@
+{
+  "group": "G3_piad",
+  "status": "PILOT_COMPLETE",
+  "paper_base": "PIAD MICCAI 2024",
+  "upstream_commit": "9bef9eb789ec7c63b7631ced351c5bce2e73701f",
+  "adaptation": "PIAD-ADAPTED",
+  "case_n": 1,
+  "updates": 1,
+  "physical_ppu": "0",
+  "cfd_supervision": "disabled",
+  "lumen_supervision": "disabled",
+  "checkpoint": "runs/G3_piad/piad_adapted_pilot.pt"
+}

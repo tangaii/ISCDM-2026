@@ -1,0 +1,62 @@
+{
+  "comparisons": {
+    "mae_hu": {
+      "candidate_minus_reference": 1.4854668279673968,
+      "paired_ci95": [
+        0.5111799532313793,
+        2.2995173247112803
+      ]
+    },
+    "psnr_db": {
+      "candidate_minus_reference": -0.26277277164390733,
+      "paired_ci95": [
+        -0.34422779148720717,
+        -0.15113897872065646
+      ]
+    },
+    "ssim_local_3d": {
+      "candidate_minus_reference": -0.005735587938278272,
+      "paired_ci95": [
+        -0.007755949652765431,
+        -0.0038125870042843174
+      ]
+    },
+    "proxy_mae_hu": {
+      "candidate_minus_reference": 1.9807219495292092,
+      "paired_ci95": [
+        1.3037233831145236,
+        2.708832915171372
+      ]
+    },
+    "proxy_psnr_db": {
+      "candidate_minus_reference": -0.20720779344948195,
+      "paired_ci95": [
+        -0.2600530531521448,
+        -0.15561886988267207
+      ]
+    },
+    "proxy_ssim_local_3d": {
+      "candidate_minus_reference": -0.007422357735487559,
+      "paired_ci95": [
+        -0.010761491395055736,
+        -0.004256779958975337
+      ]
+    },
+    "enhancement_error_hu": {
+      "candidate_minus_reference": 1.485466827965187,
+      "paired_ci95": [
+        0.511179953229514,
+        2.2995173247082716
+      ]
+    },
+    "mean_scta_minus_ncct_hu": {
+      "candidate_minus_reference": -0.5961361539605887,
+      "paired_ci95": [
+        -1.5459444266081181,
+        0.13192833745341287
+      ]
+    }
+  },
+  "quantitative_status": "NO_GO",
+  "baseline_checkpoint_sha256": "0002ae3baed21740e198a6c914ad7ac43fff56f6e586aa8e34b0b14d3858976a"
+}
