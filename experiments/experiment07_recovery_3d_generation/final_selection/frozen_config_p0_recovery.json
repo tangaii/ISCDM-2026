@@ -1,0 +1,96 @@
+{
+  "status": "FROZEN",
+  "freeze_time_utc": "2026-12-01T13:35:01+00:00",
+  "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED",
+  "external_evaluation_status": "MODEL_FROZEN",
+  "generator": {
+    "mode": "CTA-GAN direct",
+    "checkpoint": "weights/generator_best.pt",
+    "sha256": "eb6e7b931d22692557668341b0a9519b1e978a827b12b50e83832039926b63e8",
+    "source": "E07 retraining from official CTA-GAN generator/discriminator/registration initialization",
+    "training": "../runs/G1_dense_ctagan/training.json",
+    "initial_checkpoint_sha256": "65517c917bcd1a6cc42c3040cdebf3fe59993e4302b4ccf682588b081277e7cb",
+    "metrics_val40": {
+      "mae_hu": 69.50091873565036,
+      "psnr_db": 27.45026255148262,
+      "ssim_local_3d": 0.814026652964408,
+      "proxy_mae_hu": 98.12323617237755,
+      "proxy_psnr_db": 27.675523451978883,
+      "proxy_ssim_local_3d": 0.6593871448968545,
+      "enhancement_error_hu": 69.50091873564875,
+      "mean_scta_minus_ncct_hu": 15.069740644986974
+    },
+    "checkpoint_bytes": 45487397
+  },
+  "classifier": {
+    "mode": "fusion",
+    "checkpoint": "weights/classifier_best.pt",
+    "sha256": "7928ae9fdbd543ce65f8ea74405346104bb15858932e353212122b9f4d3ad0b0",
+    "source": "E07 matched FlexiCT-3D DeltaFusion trained on NCCT plus sCTA from the exact E07 generator checkpoint",
+    "training": "../runs/G0_restore/delta_fusion/training.json",
+    "best_epoch": 6,
+    "metrics_val40": {
+      "n": 40,
+      "positive_n": 20,
+      "threshold": 0.5,
+      "auroc": 0.9775,
+      "auprc": 0.9810680547522654,
+      "accuracy": 0.925,
+      "sensitivity": 0.95,
+      "specificity": 0.9,
+      "f1": 0.9268292682926829,
+      "balanced_accuracy": 0.925,
+      "brier_score": 0.06648976166624301,
+      "log_loss": 0.2178220202538752,
+      "ece_10bin": 0.08278860291793536,
+      "confusion_matrix_tn_fp_fn_tp": [
+        18,
+        2,
+        1,
+        19
+      ]
+    },
+    "cache_metadata_sha256": "94350c36c00e3e280e7e80d9d2d90f36fdd9286edeb6cf8ae878d5f02fc3343a",
+    "checkpoint_bytes": 578384569
+  },
+  "inference": {
+    "generator_batch_size": 24,
+    "canonical_orientation": "RAS",
+    "generation_hu_clip": [
+      -1000,
+      3000
+    ],
+    "classifier_target_spacing_mm": 1.5,
+    "classifier_input_shape_dhw": [
+      224,
+      160,
+      160
+    ],
+    "classifier_threshold_fixed": 0.5,
+    "restoration": "direct",
+    "input_contract": "NCCT only",
+    "generator_source_case_n": 158,
+    "classifier_train_case_n": 158,
+    "classifier_validation_case_n": 40
+  },
+  "training": {
+    "development_case_n": 198,
+    "train_case_n": 158,
+    "val_case_n": 40,
+    "test_used_for_fit_or_selection": false,
+    "generator_epochs": 12,
+    "classifier_epochs": 20,
+    "classifier_selection_epoch": 6,
+    "excluded_duplicate_case_count": 2,
+    "excluded_duplicate_case_reason": "duplicate plain/enhance pair confirmed during G0 audit"
+  },
+  "sources": {
+    "cta_gan_commit": "a4e58a6da90c4d28a3434c9ff63e3c4f63612a5c",
+    "flexict_commit": "fd74ac06a31813fe02805674e96f811e9b2a5c43",
+    "flexict_official_checkpoint_sha256": "640aa0a33c006d89bfdfbd0150b13e37f298b83b938ca02985fae6a06e8ef1c1"
+  },
+  "protocol": {
+    "generation": "canonical RAS; HU clipped to [-1000,3000]; PSNR range 4000; local 7x7x7 3D SSIM; equal case weighting",
+    "classification": "patient level; threshold 0.5; delta=clip((sCTA_raw_HU-NCCT_raw_HU)/2000,-2,2); val selection uses train158/val40"
+  }
+}

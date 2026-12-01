@@ -44,32 +44,25 @@ def atomic_save(payload: dict, path: Path) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--generator-checkpoint", type=Path, required=True)
+    parser.add_argument("--generator-checkpoint", type=Path)
     parser.add_argument("--classifier-checkpoint", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
-    parser.add_argument("--generator-epoch", type=int, required=True)
+    parser.add_argument("--generator-epoch", type=int)
     parser.add_argument("--classifier-epoch", type=int, required=True)
+    parser.add_argument("--prefix", default="g1")
     args = parser.parse_args()
 
+    if not args.prefix or any(character not in "abcdefghijklmnopqrstuvwxyz0123456789_" for character in args.prefix):
+        raise ValueError("--prefix must contain only lowercase letters, digits, and underscores")
+
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    generator_state = tensor_state(args.generator_checkpoint, "generator")
     classifier_state = tensor_state(args.classifier_checkpoint, "model")
-    generator_output = args.output_dir / "g1_madunet_generator.pt"
-    classifier_output = args.output_dir / "g1_deltafusion_classifier.pt"
-    atomic_save({"generator": generator_state}, generator_output)
+    classifier_output = args.output_dir / f"{args.prefix}_deltafusion_classifier.pt"
     atomic_save({"model": classifier_state}, classifier_output)
 
     manifest = {
         "status": "COMPLETE",
         "weights_only": True,
-        "generator": {
-            "training_checkpoint": str(args.generator_checkpoint),
-            "training_checkpoint_sha256": sha256(args.generator_checkpoint),
-            "selected_epoch": args.generator_epoch,
-            "inference_checkpoint": str(generator_output),
-            "inference_checkpoint_sha256": sha256(generator_output),
-            "tensor_count": len(generator_state),
-        },
         "classifier": {
             "training_checkpoint": str(args.classifier_checkpoint),
             "training_checkpoint_sha256": sha256(args.classifier_checkpoint),
@@ -78,9 +71,23 @@ def main() -> None:
             "inference_checkpoint_sha256": sha256(classifier_output),
             "tensor_count": len(classifier_state),
         },
-        "safe_load": "Both exported checkpoints contain only string-keyed tensor states and load with torch.load(weights_only=True).",
+        "safe_load": "Exported checkpoints contain only string-keyed tensor states and load with torch.load(weights_only=True).",
     }
-    manifest_path = args.output_dir / "g1_inference_weights_manifest.json"
+    if args.generator_checkpoint is not None:
+        if args.generator_epoch is None:
+            raise ValueError("--generator-epoch is required with --generator-checkpoint")
+        generator_state = tensor_state(args.generator_checkpoint, "generator")
+        generator_output = args.output_dir / f"{args.prefix}_madunet_generator.pt"
+        atomic_save({"generator": generator_state}, generator_output)
+        manifest["generator"] = {
+            "training_checkpoint": str(args.generator_checkpoint),
+            "training_checkpoint_sha256": sha256(args.generator_checkpoint),
+            "selected_epoch": args.generator_epoch,
+            "inference_checkpoint": str(generator_output),
+            "inference_checkpoint_sha256": sha256(generator_output),
+            "tensor_count": len(generator_state),
+        }
+    manifest_path = args.output_dir / f"{args.prefix}_inference_weights_manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(manifest, indent=2), flush=True)
 

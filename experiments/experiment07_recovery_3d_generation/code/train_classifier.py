@@ -13,9 +13,10 @@ from torch import nn
 from torch.nn import functional as F
 from torch.utils.data import DataLoader, Dataset
 
-from experiment import CACHE, E03, PROTOCOL, RUNS, dev_cases, folds, read_json, save_checkpoint, sha256, write_json
+from experiment import CACHE, E03, OFFICIAL_FLEXICT, PROTOCOL, RUNS, dev_cases, folds, read_json, save_checkpoint, sha256, write_json
 from flexict_cv import autocast_context, classification_metrics
-from scta_classify import SctaClassifier, build_backbone
+from scta_classify import SctaClassifier
+from flexi_ct import Flexi_CT_3D
 
 
 class DeltaFusionClassifier(torch.nn.Module):
@@ -123,8 +124,15 @@ class FusionDataset(Dataset):
 
 
 def model_for(mode):
-    backbone = build_backbone()
+    backbone = build_recovery_backbone()
     return SctaClassifier(backbone) if mode == "scta" else DeltaFusionClassifier(backbone)
+
+
+def build_recovery_backbone():
+    backbone = Flexi_CT_3D(checkpoint_path=str(OFFICIAL_FLEXICT), device="cpu")
+    backbone.backbone.patch_embed_3D.set_patch_size(16)
+    backbone.backbone.patch_size = 16
+    return backbone
 
 
 def predict(model, loader, mode, device):

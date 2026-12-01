@@ -1,14 +1,16 @@
-# Frozen NCCT-only system
+# Frozen NCCT-only systems
 
-The current complete candidate combines the train158 3D-mADUNet generator with the FlexiCT-3D DeltaFusion classifier trained on sCTA from that exact generator. The selected generator checkpoint is epoch 12 from a 20-epoch training run. The matched classifier selected epoch 17 from a 20-epoch run. Both models were selected using the fixed val40 cohort, with test data excluded from model selection.
+The current complete candidate combines the epoch-12 train158 3D-mADUNet generator, a train158 3D residual refiner, and a FlexiCT-3D DeltaFusion classifier trained on sCTA from that exact refined generator. Its immutable model identity and protocol are recorded in `frozen_config_g3a.json` and `model_manifest_g3a_candidate.json`.
 
-The generator reached MAE 66.1914 HU, PSNR 27.8256 dB, and SSIM 0.823758 on val40. The end-to-end classifier reached AUROC 1.0000, AUPRC 1.0000, accuracy 0.9750, sensitivity 0.9500, and specificity 1.0000 on val40. These are internal fixed-split results, not five-fold OOF or external test estimates. Checkpoint SHAs and protocol are recorded in `frozen_config.json` and `model_manifest.json`.
+On fixed val40, the refined generator reached MAE 65.3957 HU, PSNR 27.8965 dB, and SSIM 0.827022. The matched classifier reached AUROC, AUPRC, accuracy, sensitivity, and specificity of 1.0000. These are internal fixed-split results, not five-fold OOF or external test estimates. The model is frozen and a test/plain-only inference run is in progress. Its predictions are not yet marked complete.
+
+Two runnable fallback candidates remain available. `frozen_config.json` selects G1 3D-mADUNet + matched DeltaFusion. `frozen_config_p0_recovery.json` selects the rebuilt CTA-GAN system. All configs require an NCCT-only input and record the matching generator and classifier SHAs.
 
 Run one NCCT file from the project root with the PPU environment.
 
 ```bash
 .envs/madunet/bin/python experiments/experiment07_recovery_3d_generation/final_selection/infer_ncct_only.py \
-  --config experiments/experiment07_recovery_3d_generation/final_selection/frozen_config.json \
+  --config experiments/experiment07_recovery_3d_generation/final_selection/frozen_config_g3a.json \
   --plain-file '训练验证/val/plain/<case-id>_plain_0000.nii.gz' \
   --output-dir experiments/experiment07_recovery_3d_generation/final_selection/single_case \
   --device cuda:0

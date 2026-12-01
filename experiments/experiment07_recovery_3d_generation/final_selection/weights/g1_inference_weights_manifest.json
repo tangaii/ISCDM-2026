@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "weights_only": true,
+  "generator": {
+    "training_checkpoint": "experiments/experiment07_recovery_3d_generation/runs/G1_3d_madunet/generator_epoch12_candidate.pt",
+    "training_checkpoint_sha256": "c3d16258dc8b69fb9667157bffbba31ef83eefc8b7d596dd52fa8c30c8b048c5",
+    "selected_epoch": 12,
+    "inference_checkpoint": "experiments/experiment07_recovery_3d_generation/final_selection/weights/g1_madunet_generator.pt",
+    "inference_checkpoint_sha256": "62a808e2310803d3bef5e42f009b77bbccc38f300fd02fa7f36f00b53183f298",
+    "tensor_count": 197
+  },
+  "classifier": {
+    "training_checkpoint": "experiments/experiment07_recovery_3d_generation/runs/G5_final_selection/G1_DeltaFusion/classifier_best.pt",
+    "training_checkpoint_sha256": "10ea459cf90b80856af80dbf13aad32add459b3adb727b4d9e415ac57d68bbc8",
+    "selected_epoch": 17,
+    "inference_checkpoint": "experiments/experiment07_recovery_3d_generation/final_selection/weights/g1_deltafusion_classifier.pt",
+    "inference_checkpoint_sha256": "212e2166c91682d1e09ef60e12a7c2a4eff9060ac9292999386d790642a6d04a",
+    "tensor_count": 229
+  },
+  "safe_load": "Both exported checkpoints contain only string-keyed tensor states and load with torch.load(weights_only=True)."
+}

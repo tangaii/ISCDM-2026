@@ -12,10 +12,10 @@ import torch
 from torch.nn import functional as F
 from torch.utils.data import DataLoader
 
-from experiment import CACHE, RUNS, dev_cases, save_checkpoint, sha256, write_json
+from experiment import CACHE, OFFICIAL_FLEXICT, RUNS, dev_cases, save_checkpoint, sha256, write_json
 from flexict_cv import autocast_context, classification_metrics
-from scta_classify import SctaClassifier, build_backbone
-from train_classifier import ArrayDataset
+from scta_classify import SctaClassifier
+from train_classifier import ArrayDataset, build_recovery_backbone
 
 
 def run(device: torch.device, epochs: int, batch_size: int, workers: int, seed: int) -> Path:
@@ -40,7 +40,7 @@ def run(device: torch.device, epochs: int, batch_size: int, workers: int, seed: 
     if device.type == "cuda":
         torch.cuda.set_device(device)
     torch.manual_seed(seed)
-    model = SctaClassifier(build_backbone()).to(device)
+    model = SctaClassifier(build_recovery_backbone()).to(device)
     optimizer = torch.optim.AdamW(
         [{"params": model.backbone.parameters(), "lr": 8e-6},
          {"params": model.head.parameters(), "lr": 2e-4}],
@@ -53,8 +53,8 @@ def run(device: torch.device, epochs: int, batch_size: int, workers: int, seed: 
         "val_n": len(val_ids), "epochs": epochs, "batch_size": batch_size,
         "workers": workers, "seed": seed, "device": str(device),
         "physical_ppu": os.environ.get("CUDA_VISIBLE_DEVICES"),
-        "pretrained_checkpoint": str(build_backbone.__globals__["OFFICIAL_CHECKPOINT"]),
-        "pretrained_sha256": sha256(build_backbone.__globals__["OFFICIAL_CHECKPOINT"]),
+        "pretrained_checkpoint": str(OFFICIAL_FLEXICT),
+        "pretrained_sha256": sha256(OFFICIAL_FLEXICT),
         "cache_metadata_sha256": sha256(cache / "metadata.json"),
         "selection": "minimum validation BCE, validation split fixed at 40 cases",
     }

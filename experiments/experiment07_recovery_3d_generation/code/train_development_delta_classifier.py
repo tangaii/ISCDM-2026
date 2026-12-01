@@ -13,7 +13,7 @@ from sklearn.metrics import roc_auc_score, average_precision_score
 from torch.nn import functional as F
 from torch.utils.data import DataLoader
 
-from experiment import CACHE, RUNS, dev_cases, save_checkpoint, sha256, write_json
+from experiment import CACHE, OFFICIAL_FLEXICT, RUNS, dev_cases, save_checkpoint, sha256, write_json
 from flexict_cv import autocast_context, classification_metrics
 from train_classifier import FusionDataset, model_for
 
@@ -58,6 +58,8 @@ def run(device: torch.device, epochs: int, batch_size: int, workers: int, seed: 
         "train_n": len(train_ids), "val_n": len(val_ids), "epochs": epochs,
         "batch_size": batch_size, "workers": workers, "seed": seed,
         "device": str(device), "physical_ppu": os.environ.get("CUDA_VISIBLE_DEVICES"),
+        "pretrained_checkpoint": str(OFFICIAL_FLEXICT),
+        "pretrained_sha256": sha256(OFFICIAL_FLEXICT),
         "generator_cache": str(scta), "generator_cache_metadata_sha256": sha256(metadata_path),
         "ncct_cache_metadata_sha256": sha256(ncct_cache / "metadata.json"),
         "delta_definition": "clip((scta_raw_hu - ncct_raw_hu) / 2000, -2, 2)",

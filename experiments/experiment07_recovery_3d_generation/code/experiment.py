@@ -29,7 +29,7 @@ PROTOCOL = EXP / "configs/protocol.json"
 BASE_GEN = E03 / "runs/G2_ctagan_refine/G2-B/checkpoints/best_slice.pt"
 BASE_CLS = E03 / "runs/G4_ncct_scta_fusion/final.pt"
 OFFICIAL_GEN = EXP / "vendor/CTA-GAN/output/Hd/model/netG_A2B_45_32.6358_0.939.pth"
-OFFICIAL_FLEXICT = EXP / "vendor/FlexiCT/weights/FlexiCT-3D.pth"
+OFFICIAL_FLEXICT = EXP / "vendor/FlexiCT-3D.pth"
 
 sys.path.extend([str(FINAL), str(E03 / "code")])
 

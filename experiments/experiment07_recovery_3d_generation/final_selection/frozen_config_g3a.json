@@ -1,0 +1,164 @@
+{
+  "status": "FROZEN",
+  "model_id": "E07_G3A_MADUNET_REFINEMENT_DELTAFUSION_TRAIN158_VAL40_20261202",
+  "freeze_time_utc": "2026-12-01T21:04:46.810413+00:00",
+  "external_evaluation_status": "TEST_PREDICTIONS_IN_PROGRESS",
+  "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED",
+  "generator": {
+    "mode": "3D-mADUNet direct with G3-A 3D residual refinement",
+    "architecture": "3d_madunet",
+    "checkpoint": "weights/g1_madunet_generator.pt",
+    "sha256": "62a808e2310803d3bef5e42f009b77bbccc38f300fd02fa7f36f00b53183f298",
+    "training_checkpoint_sha256": "c3d16258dc8b69fb9667157bffbba31ef83eefc8b7d596dd52fa8c30c8b048c5",
+    "source": "E07 retraining with the official 3D-mADUNet WACV2025 architecture from random initialization; official pre-trained weights were not loaded because the README-linked Drive folder could not be enumerated",
+    "source_commit": "7990f4039a6c6a16260d1b8ed6168d89cc8dfd5a",
+    "training": "../runs/G1_3d_madunet/training.json",
+    "selected_epoch": 12,
+    "metrics_val40": {
+      "mae_hu": 65.3957183790432,
+      "psnr_db": 27.896489487258854,
+      "ssim_local_3d": 0.8270217616503779,
+      "z_gradient_mae_hu_per_mm": 16.9312699233631,
+      "n": 40,
+      "split": "fixed val40; train158 development protocol",
+      "test_used": false
+    },
+    "initialization": "random parameter initialization from the configured seed",
+    "official_pretrained_checkpoint_loaded": false,
+    "official_weight_retrieval": "gdown with and without cookies returned Cannot retrieve the public link of the file",
+    "refiner_checkpoint": "../runs/G3_aorta_3d_refinement/G3-A/refiner_best.pt",
+    "refiner_sha256": "62b2d21ae51916ad0ab48421e82cd014163c7452589b140542f808034c6ecec0",
+    "refinement_training": {
+      "training": "../runs/G3_aorta_3d_refinement/G3-A/training.json",
+      "selected_epoch": 11,
+      "training_checkpoint_sha256": "62b2d21ae51916ad0ab48421e82cd014163c7452589b140542f808034c6ecec0",
+      "matched_cache_metadata_sha256": "55fe36463fc8de6dd0bc97f4f53c44eece8efd662a2f7aef771fead05145fc62",
+      "source_cache_generator_sha256": "c3d16258dc8b69fb9667157bffbba31ef83eefc8b7d596dd52fa8c30c8b048c5",
+      "mask": "none",
+      "test_used": false
+    }
+  },
+  "classifier": {
+    "mode": "fusion",
+    "checkpoint": "weights/g3a_deltafusion_classifier.pt",
+    "sha256": "6fdde85a9120ab22ea1a63048384916723145afc544957a96a61fecb116c2264",
+    "training_checkpoint_sha256": "10adacd027c899e76e969e0a5c006fb2b8147178311562cfeb0374ca84f4b704",
+    "source": "FlexiCT-3D DeltaFusion trained on the exact frozen G3-A refined sCTA cache",
+    "training": "../runs/G3_aorta_3d_refinement/G3A_DeltaFusion/training.json",
+    "best_epoch": 17,
+    "metrics_val40": {
+      "status": "COMPLETE",
+      "split": "fixed val40; train158 development protocol",
+      "n": 40,
+      "threshold": 0.5,
+      "auroc": 1.0,
+      "auprc": 1.0,
+      "accuracy": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "brier_score": 0.0014402842450168597,
+      "log_loss": 0.011240955303596053,
+      "ece_10bin": 0.01043022736246796,
+      "confusion_matrix_tn_fp_fn_tp": [
+        20,
+        0,
+        0,
+        20
+      ],
+      "prediction_csv_sha256": "f2c2d7a07d374da175a9ff74d2e680787c7846ea7058a44589913d31bb15afb1",
+      "generator_sha256": "62a808e2310803d3bef5e42f009b77bbccc38f300fd02fa7f36f00b53183f298",
+      "classifier_sha256": "6fdde85a9120ab22ea1a63048384916723145afc544957a96a61fecb116c2264",
+      "test_used": false
+    },
+    "training_metrics_val40": {
+      "n": 40,
+      "positive_n": 20,
+      "threshold": 0.5,
+      "auroc": 1.0,
+      "auprc": 1.0,
+      "accuracy": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "brier_score": 0.0016470971921608555,
+      "log_loss": 0.011922775506499395,
+      "ece_10bin": 0.010985842797418544,
+      "confusion_matrix_tn_fp_fn_tp": [
+        20,
+        0,
+        0,
+        20
+      ]
+    }
+  },
+  "inference": {
+    "generator_batch_size": 16,
+    "generator_stride": 64,
+    "canonical_orientation": "RAS",
+    "generation_hu_clip": [
+      -1000,
+      3000
+    ],
+    "classifier_target_spacing_mm": 1.5,
+    "classifier_input_shape_dhw": [
+      224,
+      160,
+      160
+    ],
+    "classifier_threshold_fixed": 0.5,
+    "restoration": "direct",
+    "input_contract": "NCCT only",
+    "generator_source_case_n": 158,
+    "classifier_train_case_n": 158,
+    "classifier_validation_case_n": 40
+  },
+  "training": {
+    "development_case_n": 198,
+    "train_case_n": 158,
+    "val_case_n": 40,
+    "test_used_for_fit_or_selection": false,
+    "generator_epochs": 20,
+    "generator_selected_epoch": 12,
+    "classifier_epochs": 20,
+    "classifier_selection_epoch": 17,
+    "seed_generator": 707,
+    "seed_classifier": 711,
+    "refinement_epochs": 12,
+    "refinement_selected_epoch": 11
+  },
+  "protocol": {
+    "generation": "canonical RAS; HU clipped to [-1000,3000]; PSNR range 4000; local 7x7x7 3D SSIM; equal case weighting",
+    "classification": "patient level; threshold 0.5; delta=clip((sCTA_raw_HU-NCCT_raw_HU)/2000,-2,2); val selection uses train158/val40"
+  },
+  "selection": {
+    "basis": "G3-A achieved lower val40 generation MAE and higher PSNR/SSIM than G1, with a complete matched end-to-end train158/val40 classifier evaluation",
+    "comparison": {
+      "G1_generation": {
+        "mae_hu": 66.19139274991892,
+        "psnr_db": 27.825551973216612,
+        "ssim_local_3d": 0.8237575450317832
+      },
+      "G3A_generation": {
+        "mae_hu": 65.3957183790432,
+        "psnr_db": 27.896489487258854,
+        "ssim_local_3d": 0.8270217616503779,
+        "z_gradient_mae_hu_per_mm": 16.9312699233631,
+        "n": 40,
+        "split": "fixed val40; train158 development protocol",
+        "test_used": false
+      },
+      "G1_classification_accuracy_val40": 0.975,
+      "G3A_classification_accuracy_val40": 1.0
+    },
+    "test_used_for_selection": false,
+    "classifier_validation_is_internal_not_five_fold_OOF": true
+  },
+  "submission": {
+    "planned_output": "submission/e07_g3a_frozen",
+    "expected_count": 200,
+    "input_split": "test/plain only",
+    "status": "IN_PROGRESS"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "weights_only": true,
+  "classifier": {
+    "training_checkpoint": "runs/G3_aorta_3d_refinement/G3A_DeltaFusion/classifier_best.pt",
+    "training_checkpoint_sha256": "10adacd027c899e76e969e0a5c006fb2b8147178311562cfeb0374ca84f4b704",
+    "selected_epoch": 17,
+    "inference_checkpoint": "final_selection/weights/g3a_deltafusion_classifier.pt",
+    "inference_checkpoint_sha256": "6fdde85a9120ab22ea1a63048384916723145afc544957a96a61fecb116c2264",
+    "tensor_count": 229
+  },
+  "safe_load": "Exported checkpoints contain only string-keyed tensor states and load with torch.load(weights_only=True)."
+}

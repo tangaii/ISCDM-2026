@@ -1,0 +1,7 @@
+.envs/
+__pycache__/
+vendor/
+runs/
+recovery/
+final_selection/submission/
+final_selection/weights/*.pt
