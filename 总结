@@ -522,7 +522,7 @@ E05 `predictions.csv` SHA256 为 `5dfa4232dc3bbb884ca0b587063ce576241f85b7c62b9f
 | P0-G | CTA-GAN官方模块及官方初始化，train158训练12轮 | val40 | 69.5009 | 27.4503 | 0.814027 | — | — | — | — | — | COMPLETE |
 | P0-R0 | FlexiCT-3D NCCT-only，train158训练20轮 | val40 | — | — | — | 1.0000 | 1.0000 | 0.9500 | 0.9000 | 1.0000 | COMPLETE，内部验证 |
 | P0-R2 | 同一P0生成器sCTA缓存的DeltaFusion，train158训练20轮 | val40 | — | — | — | 0.9775 | 0.9811 | 0.9250 | 0.9500 | 0.9000 | COMPLETE，内部验证 |
-| G1-G | 官方3D-mADUNet结构，96³真实3D patch，train158训练20轮，选epoch12 | val40 | 66.1914 | 27.8256 | 0.823758 | — | — | — | — | — | 生成评价COMPLETE |
+| G1-G | 官方3D-mADUNet结构，从头训练，96³真实3D patch，train158训练20轮，选epoch12 | val40 | 66.1914 | 27.8256 | 0.823758 | — | — | — | — | — | 生成评价COMPLETE |
 | G1-R2 | 与G1 epoch12生成器严格匹配的FlexiCT-3D DeltaFusion，train158训练20轮，best epoch17 | val40端到端 | — | — | — | 1.0000 | 1.0000 | 0.9750 | 0.9500 | 1.0000 | COMPLETE，固定内部验证 |
 | G2-G | nnU-Net Translation 3d_fullres残差U-Net，train158，独立nnU-Net环境 | val40 | — | — | — | — | — | — | — | — | 配对预处理进行中，未开始GPU训练 |
 | G3-A-G | G1 epoch12 sCTA + NCCT的3D残差精修，无mask，96³ patch，train158训练12轮，best epoch11 | val40全体积 | 65.3957 | 27.8965 | 0.827022 | — | — | — | — | — | COMPLETE，分类器待训练 |
@@ -541,7 +541,7 @@ E05历史val40为 MAE/PSNR/SSIM `67.5910/27.6266/0.820050`，E06为 `67.2611/27.
 
 ### G1 val40端到端复核
 
-两张PPU各推理20例，输出40份完整sCTA NIfTI和40行唯一病例预测。每份输出在保存后重读并核对shape、affine、qform/sform、有限HU值和范围。PPU0 shard用时963.1秒、PPU1 shard用时852.9秒，峰值分配显存各11.27 GiB。将同一val NCCT分别放到两张PPU推理，float32 sCTA数组SHA256相同，患者概率完全一致。合并CSV SHA256为 `e3d841925dce1f71cf4497e9a5aeebfda7c13c5547107af580cc148b1da04454`，完整val分类指标写入 `runs/G5_final_selection/G1_val40/metrics.json`。
+两张PPU各推理20例，输出40份完整sCTA NIfTI和40行唯一病例预测。每份输出在保存后重读并核对shape、affine、qform/sform、有限HU值和范围。PPU0 shard用时963.1秒、PPU1 shard用时852.9秒，峰值分配显存各11.27 GiB。将同一val NCCT分别放到两张PPU推理，float32 sCTA数组SHA256相同，患者概率完全一致。合并CSV SHA256为 `e3d841925dce1f71cf4497e9a5aeebfda7c13c5547107af580cc148b1da04454`，完整val分类指标写入 `runs/G5_final_selection/G1_val40/metrics.json`。推理入口另以单份val/plain NIfTI验证 `--plain-file` 模式，输出1份sCTA和1行概率记录，用时58.6秒。代码同时提供未分片目录批量模式和可配置数量的PPU分片模式。
 
 ### 冻结G1候选test/plain推理
 
@@ -555,13 +555,13 @@ E05历史val40为 MAE/PSNR/SSIM `67.5910/27.6266/0.820050`，E06为 `67.2611/27.
 
 - CTA-GAN官方源码固定在 `a4e58a6da90c4d28a3434c9ff63e3c4f63612a5c`，官方初始化权重严格加载，SHA256 `65517c917bcd1a6cc42c3040cdebf3fe59993e4302b4ccf682588b081277e7cb`。
 - FlexiCT官方源码固定在 `fd74ac06a31813fe02805674e96f811e9b2a5c43`，FlexiCT-3D初始化权重严格加载，SHA256 `640aa0a33c006d89bfdfbd0150b13e37f298b83b938ca02985fae6a06e8ef1c1`。
-- 3D-mADUNet官方源码固定在 `7990f4039a6c6a16260d1b8ed6168d89cc8dfd5a`，保留AttentionDenseUNet、多分辨率输入、深监督、3D判别器和原论文GAN训练机制，适配NCCT到CTA配对翻译。没有宣称恢复或加载历史比赛权重。
+- 3D-mADUNet官方源码固定在 `7990f4039a6c6a16260d1b8ed6168d89cc8dfd5a`，保留AttentionDenseUNet、多分辨率输入、深监督、3D判别器和原论文GAN训练机制，适配NCCT到CTA配对翻译。官方README中的Google Drive权重文件夹已分别用cookies和无cookies尝试清单读取，`gdown`均返回“Cannot retrieve the public link of the file”，提示文件可能未开放链接权限或访问受限。Git克隆内仅有空checkpoint目录，没有权重文件。G1因此从随机初始化训练，不声称使用官方预训练权重，也没有恢复历史比赛权重。
 - nnU-Net Translation官方源码固定在 `f329264466eff8dc359bb4fd360a6fc5f3e7409e`，当前按其3d_fullres残差U-Net规划训练。
 - G3-A借鉴2S-CEDiff两阶段生成和3D一致性思路。2S-CEDiff论文没有核实到可直接复现的完整官方代码。本轮G3-A属于3D残差精修创新适配，不称为官方复现。没有可靠主动脉mask，因此不训练G3-B。
 
 ## 回退系统和推理入口
 
-当前冻结候选为G1 epoch12 3D-mADUNet + best epoch17匹配DeltaFusion，模型身份记录在`final_selection/frozen_config.json`和`model_manifest.json`。P0回退配置另存为`final_selection/frozen_config_p0_recovery.json`，两套checkpoint均保留。推理入口`final_selection/infer_ncct_only.py`只读取plain NCCT，生成整份sCTA NIfTI、概率、0/1标签、推理时间、两模型SHA256和输入NCCT SHA256。
+当前冻结候选为G1 epoch12 3D-mADUNet + best epoch17匹配DeltaFusion，模型身份记录在`final_selection/frozen_config.json`和`model_manifest.json`。配置明确记录G1未加载官方预训练权重，尝试获取的README官方Drive文件夹未能列出文件。P0回退配置另存为`final_selection/frozen_config_p0_recovery.json`，两套checkpoint均保留。推理入口`final_selection/infer_ncct_only.py`支持单NCCT、目录批量和多卡分片，只读取plain NCCT，输出整份sCTA NIfTI、概率、0/1标签、推理时间、模型SHA256和输入NCCT SHA256。
 
 ## checkpoint外部备份
 

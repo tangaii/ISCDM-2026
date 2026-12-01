@@ -16,7 +16,10 @@
       "ssim_local_3d": 0.8237575450317832,
       "z_gradient_mae_hu_per_mm": 17.657549766162482,
       "n": 40
-    }
+    },
+    "initialization": "random parameter initialization from the configured seed; no official pre-trained checkpoint was loaded",
+    "official_pretrained_checkpoint_loaded": false,
+    "official_weight_retrieval": "README-linked Drive folder queried with and without cookies; gdown returned Cannot retrieve the public link of the file"
   },
   "classifier": {
     "architecture": "FlexiCT-3D DeltaFusion",
@@ -55,6 +58,6 @@
     "cross_ppu_scta_exact_match": true,
     "cross_ppu_probability_max_abs_difference": 0.0
   },
-  "source_config_sha256": "5907ec1db09f9883daeb6635a27a2939544b56bd445ef10afe89cb493959f460",
+  "source_config_sha256": "ab84f6248c6b039f654b70f05ec518f1479d8bbe85b1f1db37943515ff36cccc",
   "training_cohort": "train158; fixed val40; test excluded"
 }

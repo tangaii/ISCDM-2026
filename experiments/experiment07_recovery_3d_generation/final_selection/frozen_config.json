@@ -1,0 +1,109 @@
+{
+  "status": "FROZEN",
+  "model_id": "E07_G1_MADUNET_DELTAFUSION_TRAIN158_VAL40_FREEZE_20261202",
+  "freeze_time_utc": "2026-12-01T19:01:01.290874+00:00",
+  "external_evaluation_status": "FROZEN_PREDICTIONS_ONLY",
+  "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED",
+  "generator": {
+    "mode": "3D-mADUNet direct",
+    "architecture": "3d_madunet",
+    "checkpoint": "weights/g1_madunet_generator.pt",
+    "sha256": "62a808e2310803d3bef5e42f009b77bbccc38f300fd02fa7f36f00b53183f298",
+    "training_checkpoint_sha256": "c3d16258dc8b69fb9667157bffbba31ef83eefc8b7d596dd52fa8c30c8b048c5",
+    "source": "E07 retraining with the official 3D-mADUNet WACV2025 architecture from random initialization; official pre-trained weights were not loaded because the README-linked Drive folder could not be enumerated",
+    "source_commit": "7990f4039a6c6a16260d1b8ed6168d89cc8dfd5a",
+    "training": "../runs/G1_3d_madunet/training.json",
+    "selected_epoch": 12,
+    "metrics_val40": {
+      "mae_hu": 66.19139274991892,
+      "psnr_db": 27.825551973216612,
+      "ssim_local_3d": 0.8237575450317832,
+      "z_gradient_mae_hu_per_mm": 17.657549766162482,
+      "n": 40
+    },
+    "initialization": "random parameter initialization from the configured seed",
+    "official_pretrained_checkpoint_loaded": false,
+    "official_weight_retrieval": "gdown with and without cookies returned Cannot retrieve the public link of the file"
+  },
+  "classifier": {
+    "mode": "fusion",
+    "checkpoint": "weights/g1_deltafusion_classifier.pt",
+    "sha256": "212e2166c91682d1e09ef60e12a7c2a4eff9060ac9292999386d790642a6d04a",
+    "training_checkpoint_sha256": "10ea459cf90b80856af80dbf13aad32add459b3adb727b4d9e415ac57d68bbc8",
+    "source": "FlexiCT-3D DeltaFusion trained against the exact frozen G1 generator cache",
+    "training": "../runs/G5_final_selection/G1_DeltaFusion/training.json",
+    "best_epoch": 17,
+    "metrics_val40": {
+      "status": "COMPLETE",
+      "split": "fixed val40; train158 development protocol",
+      "n": 40,
+      "threshold": 0.5,
+      "auroc": 1.0,
+      "auprc": 1.0,
+      "accuracy": 0.975,
+      "sensitivity": 0.95,
+      "specificity": 1.0,
+      "f1": 0.9743589743589743,
+      "brier_score": 0.019021217176800494,
+      "log_loss": 0.05718258645253527,
+      "ece_10bin": 0.03744191200864388,
+      "confusion_matrix_tn_fp_fn_tp": [
+        20,
+        0,
+        1,
+        19
+      ],
+      "prediction_csv_sha256": "e3d841925dce1f71cf4497e9a5aeebfda7c13c5547107af580cc148b1da04454",
+      "generator_sha256": "62a808e2310803d3bef5e42f009b77bbccc38f300fd02fa7f36f00b53183f298",
+      "classifier_sha256": "212e2166c91682d1e09ef60e12a7c2a4eff9060ac9292999386d790642a6d04a",
+      "test_used": false
+    }
+  },
+  "inference": {
+    "generator_batch_size": 16,
+    "generator_stride": 64,
+    "canonical_orientation": "RAS",
+    "generation_hu_clip": [
+      -1000,
+      3000
+    ],
+    "classifier_target_spacing_mm": 1.5,
+    "classifier_input_shape_dhw": [
+      224,
+      160,
+      160
+    ],
+    "classifier_threshold_fixed": 0.5,
+    "restoration": "direct",
+    "input_contract": "NCCT only",
+    "generator_source_case_n": 158,
+    "classifier_train_case_n": 158,
+    "classifier_validation_case_n": 40
+  },
+  "training": {
+    "development_case_n": 198,
+    "train_case_n": 158,
+    "val_case_n": 40,
+    "test_used_for_fit_or_selection": false,
+    "generator_epochs": 20,
+    "generator_selected_epoch": 12,
+    "classifier_epochs": 20,
+    "classifier_selection_epoch": 17,
+    "seed_generator": 707,
+    "seed_classifier": 711
+  },
+  "protocol": {
+    "generation": "canonical RAS; HU clipped to [-1000,3000]; PSNR range 4000; local 7x7x7 3D SSIM; equal case weighting",
+    "classification": "patient level; threshold 0.5; delta=clip((sCTA_raw_HU-NCCT_raw_HU)/2000,-2,2); val selection uses train158/val40"
+  },
+  "selection": {
+    "basis": "best available complete train158/val40 evidence at freeze time; generation metrics improved all three measures over E05/E06 references and matched end-to-end validation passed",
+    "test_used_for_selection": false,
+    "classifier_validation_is_internal_not_five_fold_OOF": true
+  },
+  "submission": {
+    "planned_output": "submission/e07_g1_frozen",
+    "expected_count": 200,
+    "input_split": "test/plain only"
+  }
+}
