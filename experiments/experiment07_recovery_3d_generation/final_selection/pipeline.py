@@ -73,6 +73,15 @@ def load_generator(path, device, channels_last=False, architecture="cta_gan"):
     return model.eval()
 
 
+def load_refiner(path, device):
+    from g3_refinement import ResidualRefiner
+
+    model = ResidualRefiner()
+    state = checkpoint_state(path)
+    model.load_state_dict(state.get("model", state.get("state_dict", state)), strict=True)
+    return model.to(device).eval()
+
+
 def normalized_planes(native_xyz):
     planes = torch.from_numpy(np.array(native_xyz.transpose(2, 0, 1), dtype=np.float32, order="C", copy=True))[:, None]
     return (planes - LOW_HU).clamp_(0.0, HIGH_HU - LOW_HU).mul_(2.0 / (HIGH_HU - LOW_HU)).sub_(1.0)
@@ -125,7 +134,8 @@ def generate_cta(model, native_xyz, device, batch_size, modes=("direct",), amp=T
 
 
 @torch.inference_mode()
-def generate_madunet_cta(model, native_xyz, spacing_xyz, device, batch_size, stride=64):
+def generate_madunet_cta(model, native_xyz, spacing_xyz, device, batch_size, stride=64,
+                         refiner=None):
     """Run the 3D-mADUNet on a 1.5 mm DHW grid and restore the source XYZ grid."""
     from scipy.ndimage import zoom
     from evaluate_g1_madunet import predict_resampled, resize_to_shape
@@ -137,6 +147,10 @@ def generate_madunet_cta(model, native_xyz, spacing_xyz, device, batch_size, str
     resampled = zoom(source_dhw, factors_dhw, order=1, mode="nearest", prefilter=False)
     normalized = (np.clip(resampled, LOW, HIGH) - LOW) / (HIGH - LOW)
     prediction = predict_resampled(model, normalized, device, batch_size, stride)
+    if refiner is not None:
+        from g3_refinement import predict_refined
+
+        prediction = predict_refined(refiner, normalized, prediction, device, batch_size, stride)
     prediction_hu = prediction * (HIGH - LOW) + LOW
     prediction_native_dhw = resize_to_shape(prediction_hu, source_dhw.shape)
     return prediction_native_dhw.transpose(2, 1, 0)

@@ -1,0 +1,20 @@
+{
+  "status": "COMPLETE",
+  "model_id": "E07_G1_MADUNET_DELTAFUSION_TRAIN158_VAL40_FREEZE_20261202",
+  "input_split": "test/plain only",
+  "test_enhance_or_labels_accessed": false,
+  "input_n": 200,
+  "prediction_rows": 200,
+  "unique_prediction_ids": 200,
+  "generated_scta_nifti": 200,
+  "input_id_coverage_exact": true,
+  "historical_plain_sha256_match_e05": 200,
+  "historical_plain_sha256_match_e06": 200,
+  "shape_affine_qform_sform_checked": 200,
+  "inference_value_finiteness_checked_during_generation": true,
+  "probability_and_label_rows_checked": 200,
+  "predictions_sha256": "4632af234736a405d76e638f05fdd0dc648ef271a3e235d463a86f5aa12cee85",
+  "generator_sha256": "62a808e2310803d3bef5e42f009b77bbccc38f300fd02fa7f36f00b53183f298",
+  "classifier_sha256": "212e2166c91682d1e09ef60e12a7c2a4eff9060ac9292999386d790642a6d04a",
+  "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED"
+}

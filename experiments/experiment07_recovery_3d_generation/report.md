@@ -4,7 +4,7 @@
 
 ## STATUS
 
-灾后数据审计、历史代码和历史test预测恢复完成。P0 CTA-GAN + 匹配 DeltaFusion 已完成 train158/val40 训练并通过双 PPU 完整体积验证，形成可运行的 NCCT-only 回退系统。G1 3D-mADUNet 已完成20轮训练、完整 val40 生成评价和双 PPU val40 端到端推理。G1 epoch12 + 匹配 DeltaFusion 已冻结为当前候选。G2 nnU-Net Translation 正在严格 train158/val40 目标数组合并。G3-A 已完成12轮训练并已备份best/latest checkpoint，完整val40评价待执行。G1冻结候选test/plain双卡推理正在进行，两张PPU各运行一个100例分片。G4五折诊断对照尚未开始。
+灾后数据审计、历史代码和历史test预测恢复完成。P0 CTA-GAN + 匹配 DeltaFusion 已完成 train158/val40 训练并通过双 PPU 完整体积验证，形成可运行的 NCCT-only 回退系统。G1 3D-mADUNet 已完成20轮训练、完整 val40 生成评价和双 PPU val40 端到端推理。G1 epoch12 + 匹配 DeltaFusion 已冻结为当前完整候选，200例 test/plain 推理和输出完整性核验已完成。G2 nnU-Net Translation 正在完成严格 train158/val40 配对预处理。G3-A 已完成12轮训练、best/latest checkpoint外部备份和val40全体积评价，正在生成与G3-A严格匹配的分类缓存，尚无匹配分类器结果。G4五折诊断对照尚未开始。
 
 ## 灾后恢复范围
 
@@ -28,8 +28,9 @@ E05 `predictions.csv` SHA256 为 `5dfa4232dc3bbb884ca0b587063ce576241f85b7c62b9f
 | P0-R2 | 同一P0生成器sCTA缓存的DeltaFusion，train158训练20轮 | val40 | — | — | — | 0.9775 | 0.9811 | 0.9250 | 0.9500 | 0.9000 | COMPLETE，内部验证 |
 | G1-G | 官方3D-mADUNet结构，96³真实3D patch，train158训练20轮，选epoch12 | val40 | 66.1914 | 27.8256 | 0.823758 | — | — | — | — | — | 生成评价COMPLETE |
 | G1-R2 | 与G1 epoch12生成器严格匹配的FlexiCT-3D DeltaFusion，train158训练20轮，best epoch17 | val40端到端 | — | — | — | 1.0000 | 1.0000 | 0.9750 | 0.9500 | 1.0000 | COMPLETE，固定内部验证 |
-| G2-G | nnU-Net Translation 3d_fullres残差U-Net，train158，独立nnU-Net环境 | val40 | — | — | — | — | — | — | — | — | 严格目标数组合并中，未开始GPU训练 |
-| G3-A | G1 epoch12 sCTA + NCCT的3D残差精修，无mask，96³ patch，train158训练12轮 | val40待全体积评价 | — | — | — | — | — | — | — | — | TRAINING_COMPLETE_EVALUATION_PENDING，best epoch11 |
+| G2-G | nnU-Net Translation 3d_fullres残差U-Net，train158，独立nnU-Net环境 | val40 | — | — | — | — | — | — | — | — | 配对预处理进行中，未开始GPU训练 |
+| G3-A-G | G1 epoch12 sCTA + NCCT的3D残差精修，无mask，96³ patch，train158训练12轮，best epoch11 | val40全体积 | 65.3957 | 27.8965 | 0.827022 | — | — | — | — | — | COMPLETE，分类器待训练 |
+| G3-A-R2 | 与G3-A严格匹配的FlexiCT-3D DeltaFusion，train158训练待开始 | val40 | — | — | — | — | — | — | — | — | 分类缓存构建中 |
 | G4 | 固定五折R0/R1/R2/R3诊断对照 | 固定158例OOF | — | — | — | — | — | — | — | — | NOT_STARTED |
 | G5-P0 | 新训练CTA-GAN + 匹配DeltaFusion，双卡输出完整sCTA和概率 | val40 | 69.5009 | 27.4503 | 0.814027 | 0.9775 | 0.9811 | 0.9250 | 0.9500 | 0.9000 | 可运行回退系统COMPLETE |
 | G5-G1 | 新训练3D-mADUNet + 匹配DeltaFusion，双卡输出完整sCTA和概率 | val40 | 66.1914 | 27.8256 | 0.823758 | 1.0000 | 1.0000 | 0.9750 | 0.9500 | 1.0000 | COMPLETE，固定内部验证 |
@@ -40,15 +41,19 @@ G1 generator训练完整 checkpoint SHA256 为 `f0251ede513e711e941af197f42eef01
 
 ## 历史结果对照与本轮变化
 
-E05历史val40为 MAE/PSNR/SSIM `67.5910/27.6266/0.820050`，E06为 `67.2611/27.6615/0.821483`。本轮P0 CTA-GAN为`69.5009/27.4503/0.814027`，生成质量低于两组历史结果。G1 epoch12相对E05改善1.3996 HU、0.1990 dB、0.003708 SSIM；相对E06改善1.0697 HU、0.1641 dB、0.002275 SSIM，评价协议相同。G1-R2 val40 AUROC 1.0是train158/val40内部结果，尚无五折OOF证据，不能与E05五折OOF AUROC 0.9085直接比较。
+E05历史val40为 MAE/PSNR/SSIM `67.5910/27.6266/0.820050`，E06为 `67.2611/27.6615/0.821483`。本轮P0 CTA-GAN为`69.5009/27.4503/0.814027`，生成质量低于两组历史结果。G1 epoch12相对E05改善1.3996 HU、0.1990 dB、0.003708 SSIM；相对E06改善1.0697 HU、0.1641 dB、0.002275 SSIM，评价协议相同。G3-A相对G1改善0.7957 HU、0.0709 dB、0.003264 SSIM，仍需匹配分类器的端到端val40评价后才能判断是否成为完整候选。G1-R2 val40 AUROC 1.0是train158/val40内部结果，尚无五折OOF证据，不能与E05五折OOF AUROC 0.9085直接比较。
 
 ### G1 val40端到端复核
 
 两张PPU各推理20例，输出40份完整sCTA NIfTI和40行唯一病例预测。每份输出在保存后重读并核对shape、affine、qform/sform、有限HU值和范围。PPU0 shard用时963.1秒、PPU1 shard用时852.9秒，峰值分配显存各11.27 GiB。将同一val NCCT分别放到两张PPU推理，float32 sCTA数组SHA256相同，患者概率完全一致。合并CSV SHA256为 `e3d841925dce1f71cf4497e9a5aeebfda7c13c5547107af580cc148b1da04454`，完整val分类指标写入 `runs/G5_final_selection/G1_val40/metrics.json`。
 
+### 冻结G1候选test/plain推理
+
+模型冻结后仅读取`训练验证/test/plain`完成200例NCCT-only推理，PPU0和PPU1各处理100例，分别用时2593.2秒和2392.9秒，峰值分配显存约11.27 GiB。输出200份完整sCTA NIfTI及200行预测，病例ID与输入完全一一对应；逐例核验概率、标签、状态、耗时、shape、affine、qform/sform，推理时检查的有限值和HU范围均通过。新test/plain与历史E05、E06预测记录中的plain SHA256各200/200匹配。另以同一test/plain病例执行双卡复算，sCTA最大绝对差0 HU，概率差0。合并预测CSV SHA256为`4632af234736a405d76e638f05fdd0dc648ef271a3e235d463a86f5aa12cee85`，完整性摘要保存在`recovery/test200_inference_validation.json`。没有读取test/enhance或test标签。该预测尚未核验官方提交schema。
+
 ## 双PPU真实运行记录
 
-服务器识别两张 PPU-ZW810E，每张98,304 MiB显存。环境为Python3.12、`torch 2.9.0+ppu2.0.0`。已在PPU执行真实3D卷积前向/反向和BF16训练。G1训练使用PPU0、96³ patch、每病例2个训练patch、seed707，完成20轮。G1-R2在PPU1完成20轮训练。G3-A在PPU0完成12轮训练，当前等待其完整val40评价；G1候选test/plain推理在PPU0/PPU1各执行100例分片。G3首版缓存形状审计发现重复spacing重采样，训练在生成checkpoint前被检查中止，旧缓存保留。修正后`E07_G1_madunet_full_v2`缓存198例已完成，并逐例核验源缓存SHA、生成器SHA和缓存SHA。G2在隔离的`.envs/nnunet`环境准备正式3d_fullres训练数据，未替换主实验依赖。
+服务器识别两张 PPU-ZW810E，每张98,304 MiB显存。环境为Python3.12、`torch 2.9.0+ppu2.0.0`。已在PPU执行真实3D卷积前向/反向和BF16训练。G1训练使用PPU0、96³ patch、每病例2个训练patch、seed707，完成20轮。G1-R2在PPU1完成20轮训练。G3-A在PPU0完成12轮训练和PPU1完整val40全体积评价。G3-A匹配分类缓存在PPU1构建，输入为固定G1缓存和已冻结G3 refiner，范围严格为train158/val40。冻结G1候选test/plain推理曾在PPU0/PPU1分片并行完成，单例双卡输出一致。G3首版缓存形状审计发现重复spacing重采样，训练在生成checkpoint前被检查中止，旧缓存保留。修正后`E07_G1_madunet_full_v2`缓存198例已完成，并逐例核验源缓存SHA、生成器SHA和缓存SHA。G2在隔离的`.envs/nnunet`环境构建严格train158/val40配对全分辨率数据，未替换主实验依赖。
 
 ## 代码、权重和模型来源
 
@@ -70,14 +75,14 @@ GitHub只保存源码、配置、报告、轻量结果和`总结`，不保存NIf
 
 ## 官方提交schema与test隔离
 
-官方公开页面目前不足以核验Challenge 4提交schema，因此`official_schema`保持`OFFICIAL_SCHEMA_UNVERIFIED`。本报告不声称本地输出已通过官方格式验收。历史CSV与test plain SHA核验仅用于灾后资产恢复。新模型选择和val指标不读取test增强CTA或标签。G1候选冻结后已启动200例推理，只读取`训练验证/test/plain`。当前PPU0和PPU1各执行100例，已完成的PPU1分片生成100份sCTA和100行预测。全程不读取test增强CTA或标签。
+官方公开页面目前不足以核验Challenge 4提交schema，因此`official_schema`保持`OFFICIAL_SCHEMA_UNVERIFIED`。本报告不声称本地输出已通过官方格式验收。历史CSV与test plain SHA核验仅用于灾后资产恢复。新模型选择和val指标不读取test增强CTA或标签。冻结G1候选的200例推理只读取`训练验证/test/plain`，已完成生成和完整性验证。全程不读取test增强CTA或标签。
 
 ## 后续执行状态
 
 - 完成G1候选200例双卡推理、合并与输出数量和geometry检查。
-- 完成G3-A val40全体积评价并决定是否保留为完整系统候选。
+- 完成G3-A匹配DeltaFusion训练和val40端到端评价，再决定是否保留为完整系统候选。
 - 等G2严格预处理完成后，在PPU1启动nnU-Net Translation正式训练并评价全部40例。
 - 根据生成质量和匹配分类器证据选择一个完整系统，冻结config、manifest和权重SHA。
-- 冻结后以两张PPU对test/plain分片推理200例，验证输出数量、病例唯一性、shape、affine、qform/sform、概率和跨卡一致性。
+- G1冻结候选200例推理已完成。若G3-A成为最终候选，使用其匹配分类器重新冻结并对test/plain重新推理。
 - 按剩余时间推进固定五折诊断对照。没有完成全部外折时只报告真实完成的范围，不外推为正式OOF结果。
 - 更新本报告、《总结》和GitHub分支状态。官方提交schema若仍不可访问，持续保留`OFFICIAL_SCHEMA_UNVERIFIED`。

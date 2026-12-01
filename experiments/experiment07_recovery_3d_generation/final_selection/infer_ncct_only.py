@@ -22,7 +22,7 @@ sys.path.insert(0, str(HERE))
 
 from pipeline import (  # noqa: E402
     WINDOW_NCCT, WINDOW_SCTA, canonical_ncct, classifier_views,
-    generate_cta, generate_madunet_cta, load_generator, restore_nifti,
+    generate_cta, generate_madunet_cta, load_generator, load_refiner, restore_nifti,
 )
 
 sys.path.insert(0, str(HERE / "vendor/flexict"))
@@ -116,12 +116,13 @@ def predict_probability(model, mode: str, ncct_xyz: np.ndarray, scta_xyz: np.nda
 
 def infer_case(case_id, source, model, generator, classifier_mode, output_dir, device, generator_batch,
                threshold, generator_sha256, classifier_sha256,
-               generator_architecture="cta_gan", generator_stride=64):
+               generator_architecture="cta_gan", generator_stride=64,
+               refiner=None, refiner_sha256=""):
     started = time.monotonic()
     original, ncct_xyz, spacing = canonical_ncct(source)
     if generator_architecture == "3d_madunet":
         scta_xyz = generate_madunet_cta(generator, ncct_xyz, spacing, device,
-                                       generator_batch, generator_stride)
+                                       generator_batch, generator_stride, refiner)
     else:
         scta_xyz = generate_cta(generator, ncct_xyz, device, generator_batch, ("direct",), amp=True)["direct"]
     if scta_xyz.shape != ncct_xyz.shape or not np.isfinite(scta_xyz).all():
@@ -145,6 +146,7 @@ def infer_case(case_id, source, model, generator, classifier_mode, output_dir, d
     return {"case_id": case_id, "probability": probability, "predicted_label": int(probability >= threshold),
             "threshold": threshold, "status": "COMPLETE", "inference_seconds": time.monotonic() - started,
             "generator_sha256": generator_sha256, "classifier_sha256": classifier_sha256,
+            "refiner_sha256": refiner_sha256,
             "plain_sha256": sha256(source), "scta_file": output_path.name}
 
 
@@ -173,7 +175,7 @@ def merge_predictions(output_dir: Path, expected_count: int):
     with path.open("w", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=["case_id", "probability", "predicted_label", "threshold", "status",
                                                      "inference_seconds", "generator_sha256", "classifier_sha256",
-                                                     "plain_sha256", "scta_file"])
+                                                     "refiner_sha256", "plain_sha256", "scta_file"])
         writer.writeheader()
         writer.writerows(rows)
     return path
@@ -211,6 +213,14 @@ def main():
         torch.cuda.set_device(device)
     generator_architecture = config["generator"].get("architecture", "cta_gan")
     generator = load_generator(generator_path, device, architecture=generator_architecture)
+    refiner = None
+    refiner_sha256 = ""
+    if config["generator"].get("refiner_checkpoint"):
+        refiner_path = (args.config.parent / config["generator"]["refiner_checkpoint"]).resolve()
+        refiner_sha256 = sha256(refiner_path)
+        if refiner_sha256 != config["generator"].get("refiner_sha256"):
+            raise RuntimeError(f"frozen refiner checkpoint hash mismatch for {refiner_path}")
+        refiner = load_refiner(refiner_path, device)
     classifier_mode = config["classifier"]["mode"]
     classifier = build_classifier(classifier_path, classifier_mode, device)
     threshold = float(config["inference"]["classifier_threshold_fixed"])
@@ -233,7 +243,8 @@ def main():
                                   output_dir, device, config["inference"]["generator_batch_size"],
                                   threshold, generator_sha256, classifier_sha256,
                                   generator_architecture,
-                                  config["inference"].get("generator_stride", 64)))
+                                  config["inference"].get("generator_stride", 64),
+                                  refiner, refiner_sha256))
         if index % 10 == 0 or index == len(shard_ids):
             print(f"shard={args.shard_index} {index}/{len(shard_ids)} elapsed={time.monotonic()-started:.1f}s", flush=True)
     path = output_dir / f"shard_{args.shard_index}_predictions.csv"
