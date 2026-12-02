@@ -408,6 +408,16 @@ def train(args: argparse.Namespace) -> int:
                           "best_validation_roi_mae_hu": (best_roi_mae if np.isfinite(best_roi_mae) else None)},
                          ensure_ascii=False), flush=True)
 
+    atomic_json(output / "progress.json", {
+        "status": "STARTING",
+        "epoch_or_step": f"starting_epoch={start_epoch}_step={global_step}",
+        "epoch": start_epoch,
+        "epochs_requested": args.epochs,
+        "global_step": global_step,
+        "best_epoch": best_epoch,
+        "best_roi_mae_hu": best_roi_mae if np.isfinite(best_roi_mae) else None,
+    })
+
     amp_context = lambda: torch.autocast(device.type, dtype=torch.bfloat16, enabled=use_bf16)
     started = time.monotonic()
     epoch_history = []
@@ -473,6 +483,7 @@ def train(args: argparse.Namespace) -> int:
                                              rng, latest_path)
                 atomic_json(output / "progress.json", {
                     "status": "RUNNING", "epoch": epoch, "epochs_requested": args.epochs,
+                    "epoch_or_step": f"epoch={epoch}_step={global_step}",
                     "patient_position": next_position, "patients_per_epoch": len(order),
                     "global_step": global_step, "latest_checkpoint_sha256": checkpoint_hash,
                     "best_epoch": best_epoch,
@@ -492,6 +503,7 @@ def train(args: argparse.Namespace) -> int:
                                     rng, latest_path)
         atomic_json(output / "progress.json", {
             "status": "VALIDATING" if not args.defer_roi_validation else "TRAINED_AWAITING_FIXED_VAL40_ROI",
+            "epoch_or_step": f"epoch={epoch}_val40_roi",
             "epoch": epoch, "epochs_requested": args.epochs,
             "global_step": global_step, "latest_checkpoint_sha256": end_epoch_hash,
             "best_epoch": best_epoch,
@@ -536,6 +548,7 @@ def train(args: argparse.Namespace) -> int:
             os.fsync(stream.fileno())
         atomic_json(output / "progress.json", {
             "status": "RUNNING" if not args.defer_roi_validation else "TRAINED_AWAITING_FIXED_VAL40_ROI",
+            "epoch_or_step": f"epoch={epoch}_step={global_step}",
             "epoch": epoch, "epochs_requested": args.epochs,
             "global_step": global_step, "best_epoch": best_epoch,
             "best_validation_roi_mae_hu": best_roi_mae if np.isfinite(best_roi_mae) else None,
@@ -563,6 +576,16 @@ def train(args: argparse.Namespace) -> int:
         if device.type == "cuda" else None,
     }
     atomic_json(output / "training.json", summary)
+    atomic_json(output / "progress.json", {
+        "status": status,
+        "epoch_or_step": f"finished_step={global_step}",
+        "epoch": epoch_history[-1]["epoch"] if epoch_history else start_epoch - 1,
+        "epochs_requested": args.epochs,
+        "global_step": global_step,
+        "best_epoch": best_epoch,
+        "best_checkpoint": str(best_path),
+        "best_checkpoint_sha256": sha256(best_path) if best_path.is_file() else None,
+    })
     print(json.dumps(summary, ensure_ascii=False), flush=True)
     return 75 if STOP_REQUESTED else 0
 

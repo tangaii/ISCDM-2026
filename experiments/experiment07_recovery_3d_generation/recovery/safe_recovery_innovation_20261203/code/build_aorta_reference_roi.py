@@ -261,6 +261,7 @@ def main() -> int:
     for index, case_id in enumerate(case_ids, 1):
         atomic_json(progress_path, {
             "status": "IN_PROGRESS", "split": args.split, "role": args.role,
+            "epoch_or_step": f"aorta_mask_case={index - 1}/{len(case_ids)}",
             "completed_cases": index - 1, "expected_cases": len(case_ids),
             "current_case": case_id,
         })
@@ -295,6 +296,7 @@ def main() -> int:
     atomic_json(progress_path, {
         **summary,
         "status": summary["status"],
+        "epoch_or_step": f"aorta_mask_case={complete}/{len(case_ids)}",
         "current_case": None,
     })
     print(json.dumps(summary, ensure_ascii=False), flush=True)

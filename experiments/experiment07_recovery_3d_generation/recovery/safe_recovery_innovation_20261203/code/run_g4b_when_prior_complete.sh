@@ -23,7 +23,9 @@ if [[ "$status" != "COMPLETE" ]]; then
   exit 2
 fi
 
-PYTHONPATH=code envs/madunet/bin/python code/prepare_g4_aorta_prior_cache.py --split train
+PYTHONPATH=code envs/madunet/bin/python code/prepare_g4_aorta_prior_cache.py \
+  --split train \
+  --progress-path runs/G4_aorta_refinement/refiner_ctagan_aorta_prior/progress.json
 PYTHONPATH=code envs/madunet/bin/python code/train_g4_refinement.py \
   --device cuda:0 \
   --epochs 5 \

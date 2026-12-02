@@ -123,15 +123,32 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--split", choices=("train",), default="train")
     parser.add_argument("--output-dir", type=Path, default=OUTPUT)
+    parser.add_argument("--progress-path", type=Path)
     args = parser.parse_args()
     OUTPUT = args.output_dir
     signal.signal(signal.SIGTERM, request_safe_stop)
     signal.signal(signal.SIGINT, request_safe_stop)
     identifiers = selected_ids(args.split)
+    progress_path = args.progress_path or (
+        EXP / "runs/G4_aorta_refinement/refiner_ctagan_aorta_prior/progress.json")
+    atomic_json(progress_path, {
+        "status": "PREPROCESSING",
+        "split": args.split,
+        "epoch_or_step": f"prior_cache=0/{len(identifiers)}",
+        "completed_cases": 0,
+        "expected_cases": len(identifiers),
+    })
     rows = []
     for index, identifier in enumerate(identifiers, start=1):
         result = prepare_case(args.split, identifier)
         rows.append(result)
+        atomic_json(progress_path, {
+            "status": "PREPROCESSING",
+            "split": args.split,
+            "epoch_or_step": f"prior_cache={index}/{len(identifiers)}",
+            "completed_cases": index,
+            "expected_cases": len(identifiers),
+        })
         if index % 10 == 0 or index == len(identifiers):
             print(json.dumps({"split": args.split, "progress": f"{index}/{len(identifiers)}",
                               "case_id": identifier, "case_status": result["status"]},
@@ -150,6 +167,13 @@ def main() -> int:
         "preprocessing_code_sha256": sha256(Path(__file__)),
     }
     atomic_json(OUTPUT / args.split / "complete.json", manifest)
+    atomic_json(progress_path, {
+        "status": manifest["status"],
+        "split": args.split,
+        "epoch_or_step": f"prior_cache={len(rows)}/{len(identifiers)}",
+        "completed_cases": len(rows),
+        "expected_cases": len(identifiers),
+    })
     return 0 if complete else 75 if STOP_REQUESTED else 1
 
 
