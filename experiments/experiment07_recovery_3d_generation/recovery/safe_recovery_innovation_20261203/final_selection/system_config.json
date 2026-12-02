@@ -1,0 +1,28 @@
+{
+  "status": "CURRENT_FALLBACK_PRE_G4B",
+  "selection": "G4-only matched classifier selected by maximum Val40 AUROC in the prespecified five-weight G1/G4 blend grid; threshold fixed at 0.5",
+  "generation": {
+    "generator_checkpoint": "final_selection/generator_best.pt",
+    "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+    "refiner_checkpoint": "final_selection/refiner_best.pt",
+    "refiner_sha256": "20b85bda62f8117595b6d4b8e8cff18ca72220ec18ee7d39d21417e766ad3379"
+  },
+  "classification": {
+    "classifier_checkpoint": "final_selection/classifier_best.pt",
+    "classifier_sha256": "65ce2486a6c1d8037d3d3508c1a1276cfbbd63572663865826faa92ea13fffa4",
+    "mode": "G4 matched NCCT+sCTA DeltaFusion full-scan MIL",
+    "threshold": 0.5,
+    "aggregation": "primary_only"
+  },
+  "fallback_classifier": {
+    "checkpoint": "final_selection/classifier_g1_best.pt",
+    "sha256": "c7377ea4103caf2c7ddfc1b71d6fd374a72c5ae9890162fc9e2d99a6c01e89b1",
+    "role": "preserved G1 fallback and optional comparator"
+  },
+  "local_validation": {
+    "val40_roi": "G4-A generation candidate selected; G4 matched classifier AUROC 0.985, threshold 0.5",
+    "old_test200": "authorized development set, G4 ROI MAE 119.414273 HU, PSNR 29.382197 dB, SSIM 0.722298; G4 classifier AUROC 0.8494, ACC 0.750, SEN 0.570, SPE 0.930, F1 0.6951"
+  },
+  "official_submission_schema": "OFFICIAL_SCHEMA_UNVERIFIED",
+  "test80": "NOT_UPLOADED_NOT_PROCESSED"
+}

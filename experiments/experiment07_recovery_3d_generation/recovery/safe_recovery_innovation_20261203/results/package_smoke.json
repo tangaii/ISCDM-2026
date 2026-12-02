@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "scope": "one-case default final-selection smoke only",
+  "nifti_geometry_verified": true,
+  "source_hu_values_preserved": true,
+  "zip_integrity_verified": true,
+  "prediction_csv_columns": [
+    "Case ID",
+    "Prediction",
+    "Probability"
+  ],
+  "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED"
+}

@@ -1,0 +1,140 @@
+{
+  "status": "IN_PROGRESS",
+  "protocol": "fixed 2 mm RAS grid, HU clip [-1000,3000], PSNR range 4000 HU, 7x7x7 ROI-centred valid SSIM with halo, patient-equal mean; explicitly not official-equivalent",
+  "test200_roi": {
+    "G1": {
+      "cases": 200,
+      "roi_mae_hu": 124.80292300397676,
+      "roi_psnr_db": 28.761008872214706,
+      "roi_ssim_local_3d": 0.7014830768491155
+    },
+    "G4_A": {
+      "cases": 200,
+      "roi_mae_hu": 119.4142731984876,
+      "roi_psnr_db": 29.382196628296178,
+      "roi_ssim_local_3d": 0.7222983024539286
+    },
+    "paired_candidate_minus_G1": {
+      "roi_mae_hu": {
+        "baseline_mean": 124.80292300397676,
+        "candidate_mean": 119.4142731984876,
+        "paired_delta_candidate_minus_baseline": -5.38864980548911,
+        "paired_bootstrap_ci95": [
+          -8.338904768004182,
+          -2.243181043016341
+        ]
+      },
+      "roi_psnr_db": {
+        "baseline_mean": 28.761008872214706,
+        "candidate_mean": 29.382196628296178,
+        "paired_delta_candidate_minus_baseline": 0.6211877560814729,
+        "paired_bootstrap_ci95": [
+          0.43577282197523726,
+          0.8013387068247836
+        ]
+      },
+      "roi_ssim_local_3d": {
+        "baseline_mean": 0.7014830768491155,
+        "candidate_mean": 0.7222983024539286,
+        "paired_delta_candidate_minus_baseline": 0.02081522560481306,
+        "paired_bootstrap_ci95": [
+          0.014915108665260225,
+          0.026536167621425688
+        ]
+      }
+    }
+  },
+  "classification_test200_threshold_0_5": {
+    "G1": {
+      "n": 200,
+      "auroc": 0.8391,
+      "auprc": 0.8585302102357497,
+      "acc": 0.74,
+      "sen": 0.71,
+      "spe": 0.77,
+      "f1": 0.731958762886598,
+      "brier": 0.23265526426979694,
+      "logloss": 1.5119440421918626,
+      "ece": 0.2347287438461535,
+      "auroc_bootstrap_ci95": [
+        0.7802153149472029,
+        0.8884559717767119
+      ],
+      "threshold": 0.5,
+      "tn": 77,
+      "fp": 23,
+      "fn": 29,
+      "tp": 71
+    },
+    "G4_A": {
+      "n": 200,
+      "auroc": 0.8493999999999999,
+      "auprc": 0.8703303613383772,
+      "acc": 0.75,
+      "sen": 0.57,
+      "spe": 0.93,
+      "f1": 0.6951219512195121,
+      "brier": 0.2261179572255915,
+      "logloss": 1.9624950653482325,
+      "ece": 0.2299512064379996,
+      "auroc_bootstrap_ci95": [
+        0.7904765476547655,
+        0.8981542958995317
+      ],
+      "threshold": 0.5,
+      "tn": 93,
+      "fp": 7,
+      "fn": 43,
+      "tp": 57
+    },
+    "fixed_equal_average": {
+      "auroc": 0.8516999999999999,
+      "auprc": 0.8770048126022696,
+      "acc": 0.78,
+      "sen": 0.69,
+      "spe": 0.87,
+      "f1": 0.7582417582417583,
+      "brier": 0.20256731329260966,
+      "logloss": 1.2981455195348268,
+      "confusion_matrix_tn_fp_fn_tp": [
+        87,
+        13,
+        31,
+        69
+      ]
+    },
+    "paired_auroc": {
+      "average_minus_G1": {
+        "delta_auroc": 0.012599999999999945,
+        "paired_bootstrap_ci95": [
+          -0.00010277656702137857,
+          0.026696203331995152
+        ],
+        "seed": 1707,
+        "draws": 2000
+      },
+      "average_minus_G4": {
+        "delta_auroc": 0.0022999999999999687,
+        "paired_bootstrap_ci95": [
+          -0.01811812522537503,
+          0.023804547171996183
+        ],
+        "seed": 1707,
+        "draws": 2000
+      }
+    }
+  },
+  "reference_masks": {
+    "status": "COMPLETE",
+    "cases": 200,
+    "qc_pass": 200,
+    "model_input": false,
+    "true_false_lumen_labels": false
+  },
+  "not_started_or_unavailable": {
+    "G4_B": "Train158 NCCT prior queue active; weighted-refiner stage queued",
+    "newTest80": "not uploaded, not processed",
+    "G3": "deferred low priority"
+  },
+  "private_checkpoint_backups": "four core model files verified by remote byte size and SHA256 in a private Drive folder; folder/file identifiers omitted"
+}

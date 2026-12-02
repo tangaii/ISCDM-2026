@@ -1,0 +1,31 @@
+{
+  "status": "NO_GO",
+  "model": "official 3D-mADUNet adaptation, NCCT to CTA",
+  "source_commit": "7990f4039a6c6a16260d1b8ed6168d89cc8dfd5a",
+  "train_split": "Train158",
+  "validation_split": "Val40 fixed aortic reference ROI",
+  "completed_full_epochs": 4,
+  "partial_epoch": null,
+  "partial_validation_cases_at_stop": "21/40 for the fourth epoch",
+  "global_step_at_stop": 632,
+  "best_checkpoint": "runs/G2_madunet/training/best.pt",
+  "best_checkpoint_sha256": "8cd375c2fed8c44301b3039ce264f2d69ea29dc3c12399d52228575d5c39e839",
+  "fixed_val40_roi_metrics": {
+    "mae_hu": 1269.0993658957389,
+    "psnr_db": 9.986708927472149,
+    "ssim_local_3d": -0.24826174786623217,
+    "unchanged_across_completed_validation_nodes": true
+  },
+  "numerical_diagnostics": {
+    "checkpoint_probe_generator_output_normalized_min_max": [-0.0463, -0.021],
+    "checkpoint_probe_after_output_clamp": "all zero",
+    "observed_discriminator_logit_absolute_max_approx": 2.57e15,
+    "observed_loss_scale": "generator and discriminator losses rose to approximately 1e11 and 1e13",
+    "training_log_step632_saved": true
+  },
+  "stop_reason": "noncompetitive fixed-ROI quality with numerical collapse; continuing was unlikely to produce a valid candidate",
+  "termination": "graceful SIGTERM after the fourth full training epoch and a partial Val40 pass",
+  "resource_guard_triggered": false,
+  "old_test200_evaluation": "not run",
+  "weights_and_logs_retained": true
+}

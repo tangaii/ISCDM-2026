@@ -1,0 +1,115 @@
+{
+  "protocol_status": "OFFICIAL_ROI_REGION_PRIMARY_HU_PARAMETERS_UNPUBLISHED",
+  "received_date": "2026-12-02",
+  "official": {
+    "generation_primary_region": "organizer_aortic_region_including_true_and_false_lumen",
+    "generation_full_volume": "supplementary_only",
+    "generation_metrics": [
+      "MAE",
+      "PSNR",
+      "SSIM"
+    ],
+    "classification_metrics": [
+      "AUROC",
+      "ACC",
+      "SEN",
+      "SPE",
+      "F1"
+    ],
+    "hu_clipping": "UNPUBLISHED",
+    "normalization": "UNPUBLISHED",
+    "psnr_dynamic_range": "UNPUBLISHED",
+    "evaluation_code": "UNPUBLISHED",
+    "live_score_feedback": false,
+    "blind_test80_available": false
+  },
+  "local_development_protocol": {
+    "purpose": "fixed_comparable_proxy_evaluation_only",
+    "orientation": "RAS",
+    "evaluation_grid": "case-specific NCCT-derived RAS grid at 2 mm isotropic; CTA and reference mask resampled to the same affine",
+    "reference_mask_resampling": "nearest_neighbor",
+    "hu_clip": [
+      -1000.0,
+      3000.0
+    ],
+    "normalization": "(HU - (-1000)) / 4000",
+    "psnr_dynamic_range_hu": 4000.0,
+    "ssim": {
+      "window": [
+        7,
+        7,
+        7
+      ],
+      "aggregation": "valid_windows_inside_reference_roi_with_halo",
+      "outside_roi_handling": "excluded",
+      "zero_background_substitution": false
+    },
+    "case_weighting": "equal",
+    "reference_roi": {
+      "status": "VAL40_REFERENCE_MASK_QC_IN_PROGRESS_30_OF_40_PASS",
+      "source": "development_true_CTA_only",
+      "model_input_path": false,
+      "official_true_false_lumen_label": false,
+      "requires_same_case_mask_for_all_candidates": true,
+      "quality_review": [
+        "coverage",
+        "continuity",
+        "outlier_volume",
+        "registration",
+        "z_span"
+      ],
+      "quality_review_status": "All available completed masks passed the current QC; remaining Val40 cases are still running; Task298 lookup initialization recovered"
+    },
+    "inference_prior": {
+      "source": "NCCT_only",
+      "may_read_true_CTA": false,
+      "may_read_labels": false
+    },
+    "whole_image_metrics": "reuse_existing_protocol_for_baseline_and_final_candidate_only"
+  },
+  "selection": {
+    "monitor": "reference_roi_mae",
+    "checkpoint_metrics": [
+      "reference_roi_mae",
+      "reference_roi_psnr",
+      "reference_roi_ssim"
+    ],
+    "val40_metrics": [
+      "reference_roi_mae",
+      "reference_roi_psnr",
+      "reference_roi_ssim"
+    ],
+    "old_test200_metrics": [
+      "reference_roi_mae",
+      "reference_roi_psnr",
+      "reference_roi_ssim",
+      "AUROC",
+      "ACC",
+      "SEN",
+      "SPE",
+      "F1"
+    ],
+    "full_image_supplementary_runs": [
+      "reconstructed_baseline",
+      "final_best_complete_system"
+    ]
+  },
+  "schedule": {
+    "internal_freeze_date": "2026-12-07",
+    "internal_freeze_time": "end_of_day",
+    "official_deadline": "2026-12-09 12:00",
+    "timezone": "UNSPECIFIED_BY_USER",
+    "dec8_reserved_for": [
+      "newTest80_inference",
+      "submission_zip",
+      "reproduction_materials",
+      "defense_slides"
+    ],
+    "newTest80": "NOT_UPLOADED_NOT_PROCESSED"
+  },
+  "submission_preparation": {
+    "synthetic_cta": "NIFTI_GZ_ORIGINAL_SHAPE_AFFINE_CASE_ID_ACTUAL_HU_NO_EXTRA_SUBMISSION_NORMALIZATION",
+    "classification": "CSV_OR_XLSX_CASE_ID_PREDICTED_CLASS_0_OR_1_PROBABILITY_0_TO_1",
+    "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED"
+  }
+}
