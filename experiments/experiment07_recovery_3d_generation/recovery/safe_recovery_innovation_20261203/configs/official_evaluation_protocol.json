@@ -46,7 +46,7 @@
     },
     "case_weighting": "equal",
     "reference_roi": {
-      "status": "VAL40_REFERENCE_MASK_QC_IN_PROGRESS_30_OF_40_PASS",
+      "status": "VAL40_REFERENCE_MASK_QC_PASS_40_OF_40",
       "source": "development_true_CTA_only",
       "model_input_path": false,
       "official_true_false_lumen_label": false,
@@ -58,7 +58,7 @@
         "registration",
         "z_span"
       ],
-      "quality_review_status": "All available completed masks passed the current QC; remaining Val40 cases are still running; Task298 lookup initialization recovered"
+      "quality_review_status": "All 40 Val40 masks passed the fixed local QC; Task298 lookup initialization recovered"
     },
     "inference_prior": {
       "source": "NCCT_only",
