@@ -115,6 +115,9 @@ def build_models(device: torch.device, generator_path: Path, classifier_path: Pa
         refiner_checkpoint = torch.load(refiner_path, map_location="cpu", weights_only=False)
         if refiner_checkpoint["signature"]["generator_checkpoint_sha256"] != sha256(generator_path):
             raise ValueError("G4 refiner and CTA-GAN checkpoints do not match")
+        expected_refiner = classifier_checkpoint.get("signature", {}).get("train_feature_refiner_sha256")
+        if expected_refiner is not None and expected_refiner != sha256(refiner_path):
+            raise ValueError("classifier feature cache and G4 refiner checkpoints do not match")
         refiner = AortaResidualRefiner().to(device)
         refiner.load_state_dict(refiner_checkpoint["model"], strict=True)
         refiner.eval()

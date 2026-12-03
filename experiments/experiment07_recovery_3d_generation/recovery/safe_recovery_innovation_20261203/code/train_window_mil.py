@@ -199,13 +199,20 @@ def main() -> int:
     best_path, latest_path = output / "best.pt", output / "latest.pt"
     train_metadata = json.loads((feature_root / "train/ncct/complete.json").read_text(encoding="utf-8"))
     val_metadata = json.loads((feature_root / "val/ncct/complete.json").read_text(encoding="utf-8"))
+    train_refiner_sha256 = train_metadata.get("refiner_sha256")
+    validation_refiner_sha256 = val_metadata.get("refiner_sha256")
+    if train_refiner_sha256 != validation_refiner_sha256:
+        raise ValueError("train and validation feature caches use different refiner checkpoints")
     signature = {"mode": args.mode, "pooling": args.pooling, "robust_domain_variant_sampling": args.robust,
                  "input_width": input_width, "frozen_encoder": True,
                  "train_feature_manifest_sha256": sha256(feature_root / "train/ncct/complete.json"),
                  "validation_feature_manifest_sha256": sha256(feature_root / "val/ncct/complete.json"),
                  "train_feature_generator_sha256": train_metadata["generator_sha256"],
                  "validation_feature_generator_sha256": val_metadata["generator_sha256"],
-                 "encoder_sha256": train_metadata["encoder_sha256"], "seed": SEED,
+                 "encoder_sha256": train_metadata["encoder_sha256"],
+                 "train_feature_refiner_sha256": train_refiner_sha256,
+                 "validation_feature_refiner_sha256": validation_refiner_sha256,
+                 "seed": SEED,
                  "epochs_requested": args.epochs, "patience": args.patience}
     started = time.monotonic()
     best_auroc, best_logloss, best_epoch, stale, start_epoch = -1.0, float("inf"), 0, 0, 1
