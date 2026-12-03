@@ -167,6 +167,7 @@ def main() -> int:
     parser.add_argument("--patience", type=int, default=12)
     parser.add_argument("--feature-root", type=Path, default=FEATURES)
     parser.add_argument("--output-root", type=Path, default=OUTPUT)
+    parser.add_argument("--progress-path", type=Path)
     args = parser.parse_args()
     signal.signal(signal.SIGTERM, request_safe_stop)
     signal.signal(signal.SIGINT, request_safe_stop)
@@ -194,6 +195,7 @@ def main() -> int:
     name = f"{args.mode}_{args.pooling}" + ("_robust" if args.robust else "")
     output = output_root / name
     output.mkdir(parents=True, exist_ok=True)
+    progress_path = args.progress_path or output / "progress.json"
     best_path, latest_path = output / "best.pt", output / "latest.pt"
     train_metadata = json.loads((feature_root / "train/ncct/complete.json").read_text(encoding="utf-8"))
     val_metadata = json.loads((feature_root / "val/ncct/complete.json").read_text(encoding="utf-8"))
@@ -228,7 +230,6 @@ def main() -> int:
             print(json.dumps(saved_metrics, ensure_ascii=False), flush=True)
             return 0
     log = output / "epochs.jsonl"
-    progress = output / "progress.json"
     for epoch in range(start_epoch, args.epochs + 1):
         torch.manual_seed(SEED + epoch)
         model.train()
@@ -283,7 +284,8 @@ def main() -> int:
         atomic_save(latest_path, checkpoint)
         if improved:
             atomic_save(best_path, checkpoint)
-        atomic_json(progress, {"epoch_or_step": f"epoch={epoch}/{args.epochs}",
+        atomic_json(progress_path, {"status": "RUNNING",
+                               "epoch_or_step": f"epoch={epoch}/{args.epochs}",
                                "checkpoint_path": str(latest_path), "best_epoch": best_epoch,
                                "best_validation_auroc": best_auroc, "stale_epochs": stale})
         print(f"{name} epoch={epoch}/{args.epochs} val_AUROC={val_metrics['auroc']:.4f} "
@@ -307,7 +309,8 @@ def main() -> int:
                                             "signature": signature, "val40": final_metrics,
                                             "elapsed_seconds": time.monotonic() - started,
                                             "val_predictions": final_predictions})
-    atomic_json(progress, {"epoch_or_step": "complete", "checkpoint_path": str(best_path),
+    atomic_json(progress_path, {"status": run_status, "epoch_or_step": "complete",
+                           "checkpoint_path": str(best_path),
                            "best_epoch": best_epoch, "best_validation_auroc": best_auroc})
     print(json.dumps({"status": run_status, "name": name, "selected_epoch": best_epoch,
                       "val40": final_metrics, "best_checkpoint_sha256": sha256(best_path)},

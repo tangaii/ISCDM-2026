@@ -270,6 +270,7 @@ def main() -> int:
     parser.add_argument("--feature-root", type=Path, default=FEATURE_ROOT)
     parser.add_argument("--refiner-checkpoint", type=Path, default=G4_CHECKPOINT)
     parser.add_argument("--coarse-cache-root", type=Path, default=G4_CACHE)
+    parser.add_argument("--progress-path", type=Path)
     args = parser.parse_args()
     signal.signal(signal.SIGTERM, request_safe_stop)
     signal.signal(signal.SIGINT, request_safe_stop)
@@ -288,12 +289,22 @@ def main() -> int:
     case_ids = selected_ids(args.split)
     output_dir = args.feature_root.resolve() / args.split / "ncct"
     output_dir.mkdir(parents=True, exist_ok=True)
+    progress_path = args.progress_path or output_dir / "progress.json"
     started = time.monotonic()
+    atomic_json(progress_path, {
+        "status": "FEATURES_IN_PROGRESS",
+        "split": args.split,
+        "epoch_or_step": f"features_{args.split}=0/{len(case_ids)}",
+        "completed_cases": 0,
+        "expected_cases": len(case_ids),
+        "g4_refiner_checkpoint_sha256": refiner_hash,
+    })
     for index, case_id in enumerate(case_ids, 1):
         if STOP_REQUESTED:
-            atomic_json(output_dir / "stopped.json", {
+            atomic_json(progress_path, {
                 "status": "RESOURCE_GUARD_STOPPED", "completed_cases": index - 1,
                 "expected_cases": len(case_ids), "last_case": case_id,
+                "epoch_or_step": f"features_{args.split}={index - 1}/{len(case_ids)}",
             })
             return 75
         result = process_case(encoder, refiner, device, args.split, case_id,
@@ -303,8 +314,11 @@ def main() -> int:
             print(json.dumps({"split": args.split, "progress": f"{index}/{len(case_ids)}",
                               **result, "elapsed_seconds": time.monotonic() - started},
                              ensure_ascii=False), flush=True)
-        atomic_json(output_dir / "progress.json", {
+        atomic_json(progress_path, {
+            "status": "FEATURES_IN_PROGRESS",
             "epoch_or_step": f"case={index}/{len(case_ids)}:{case_id}",
+            "completed_cases": index,
+            "expected_cases": len(case_ids),
             "g4_refiner_checkpoint_sha256": refiner_hash,
         })
 
@@ -318,6 +332,13 @@ def main() -> int:
         "feature_cache": str(output_dir),
     }
     atomic_json(output_dir / "complete.json", manifest)
+    atomic_json(progress_path, {
+        "status": "COMPLETE",
+        "epoch_or_step": f"features_{args.split}={len(case_ids)}/{len(case_ids)}",
+        "completed_cases": len(case_ids),
+        "expected_cases": len(case_ids),
+        "g4_refiner_checkpoint_sha256": refiner_hash,
+    })
     print(json.dumps(manifest, ensure_ascii=False), flush=True)
     return 0
 
