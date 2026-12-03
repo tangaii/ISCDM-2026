@@ -1,0 +1,646 @@
+{
+  "experiment": "ISICDM 2026 Challenge 4 experiment07_safe_recovery_innovation",
+  "updated_at_utc": "2026-12-03T03:30:00Z",
+  "recovery_commit": "88a90c00497d83898e4d301ead0cb2c19711e1ea",
+  "github_experiment07_recovery_head": "PENDING_FINAL_INCREMENT",
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "official_evaluation_protocol": {
+    "config": "configs/official_evaluation_protocol.json",
+    "primary_generation_region": "aorta proxy ROI representing aorta region for local development evaluation",
+    "whole_image_metrics": "supplementary once for final G4-A candidate",
+    "official_hu_parameters": "UNPUBLISHED",
+    "official_evaluation_code": "UNPUBLISHED",
+    "local_reference_roi": "VAL40_QC_PASS_40_OF_40; OLD_TEST200_QC_PASS_200_OF_200; REFERENCE_ONLY",
+    "reference_roi_enters_model": false,
+    "newTest80": "NOT_UPLOADED_NOT_PROCESSED",
+    "official_evaluator": "UNPUBLISHED",
+    "local_protocol_official_equivalent": false,
+    "reference_roi": "fixed CTA-derived TotalSegmentator aorta proxy, evaluation-only, not true/false lumen labels"
+  },
+  "schedule": {
+    "internal_freeze_date": "2026-12-07",
+    "internal_freeze_time": "end_of_day",
+    "official_deadline": "2026-12-09 12:00",
+    "timezone": "UNSPECIFIED_BY_USER",
+    "dec8_reserved_for": [
+      "newTest80_inference",
+      "submission_zip",
+      "reproduction_materials",
+      "defense_slides"
+    ],
+    "next_stage": "Complete the one Train158 NCCT prior queue, then its already-queued PPU1 task prepares the fingerprinted prior cache and trains five G4-B warm-start epochs. Screen on fixed Val40 ROI. Train a matched classifier and use old Test200 only if Val40 improves. Freeze by 2026-12-07."
+  },
+  "resource_guard": {
+    "status": "ACTIVE",
+    "cgroup": "v1",
+    "effective_memory_limit_bytes": 180388626432,
+    "memory_events_oom_kill": 0,
+    "latest_monitor_sample_count": 64486,
+    "latest_monitor_time": "2026-12-02T23:29:58Z",
+    "latest_memory_ratio": 0.33996,
+    "peak_observed_memory_ratio": 0.6464024271283831,
+    "latest_disk_used_ratio": 0.667049,
+    "latest_disk_free_bytes": 1238341808128,
+    "self_test": "COMPLETE",
+    "memory_events_failcnt": 0,
+    "monitor_csv": "runs/G0_recovery/resource_monitor.csv",
+    "dual_ppu_and_preprocess_schedule": "ENABLED_WITH_AGGREGATE_CPU_BUDGET_64_GIB",
+    "latest_memory_current_bytes": 61324967936,
+    "peak_observed_memory_bytes": 116603645952,
+    "peak_observed_memory_gb_decimal": 116.603645952,
+    "peak_observed_memory_gib": 108.59560775756836,
+    "latest_shared_memory_bytes": 2027520,
+    "memory_events_latest": {
+      "failcnt": 0,
+      "oom_kill": 0,
+      "under_oom": 0
+    },
+    "current_guard_action": "none",
+    "current_guard_status": "normal",
+    "current_ppu_snapshot_json": {},
+    "reported_cgroup_max_usage_bytes": 180388630528,
+    "cgroup_failcnt_now": 0,
+    "cgroup_oom_control_now": "oom_kill_disable 0\nunder_oom 0\noom_kill 0",
+    "peak_interpretation": "cgroup max_usage reports the configured limit plus 4096 bytes while failcnt and oom counters are zero; retained as an ambiguous cgroup high-water reading, not evidence of a confirmed OOM",
+    "latest_anonymous_bytes": 7347535872,
+    "latest_file_cache_bytes": 53745094656,
+    "disk_used_ratio": 0.666193,
+    "disk_free_bytes": 1241524117504,
+    "latest_task_pss_rss": {
+      "G4B_roi_weighted_residual_train_queue": {
+        "private_bytes": 5500928,
+        "process_count": 2,
+        "pss_bytes": 6129664,
+        "rss_bytes": 15224832
+      },
+      "G4B_train_ncct_aorta_prior_masks": {
+        "private_bytes": 6060216320,
+        "process_count": 2,
+        "pss_bytes": 6063661056,
+        "rss_bytes": 6118682624
+      }
+    },
+    "peak_anonymous_bytes": 21733974016,
+    "peak_file_cache_bytes": 111154188288,
+    "peak_shared_memory_bytes": 1050120192,
+    "minimum_disk_free_bytes": 1429586612224,
+    "peak_disk_used_bytes": 2477766762496,
+    "peak_ppu_snapshot": {
+      "ppu0_memory_used_bytes": 52702478336,
+      "ppu0_util_percent": 100,
+      "ppu1_memory_used_bytes": 3888119808,
+      "ppu1_util_percent": 100
+    },
+    "guard_actions_observed": {
+      "sustained_growth_stop": 14,
+      "growth_warning": 42
+    },
+    "latest_guard_status": "normal",
+    "latest_guard_action": "none",
+    "latest_memory_events": {
+      "failcnt": 0,
+      "oom_kill": 0,
+      "under_oom": 0
+    },
+    "peak_cpu_percent": 46.219,
+    "guard_event_counts": {
+      "guard_state": 133,
+      "launch": 128,
+      "finish": 124,
+      "launch_blocked": 4,
+      "guard_exit": 1,
+      "stop": 14
+    },
+    "dual_ppu_schedule": "PPU0/PPU1 queueing active; one whole-volume preprocessing task; 64 GiB aggregate registered budget cap; original memory thresholds unchanged",
+    "memory_peak_field_bytes": 180388630528
+  },
+  "tasks": {
+    "G0_recovery": "COMPLETE_WITH_LIMITATIONS",
+    "G1_ctagan_training": {
+      "status": "COMPLETE",
+      "checkpoint": "runs/G1_baseline/ctagan_official_continuation/best.pt",
+      "checkpoint_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+      "epochs": 12,
+      "global_step": 30336,
+      "ppu": 0
+    },
+    "G1_val40_generation_evaluation": {
+      "status": "COMPLETE",
+      "metrics": "runs/G1_baseline/val40_evaluation/val_metrics.json",
+      "mae_hu": 68.38338283730673,
+      "psnr_db": 27.623714117271266,
+      "ssim_3d": 0.8163146340204938,
+      "roi_metrics": {
+        "mae_hu": 145.48413381798468,
+        "psnr_db": 27.762568887090765,
+        "ssim_local_3d": 0.6512654903439647
+      }
+    },
+    "G1_oldTest200_generation_evaluation": {
+      "status": "COMPLETE",
+      "metrics_shards": [
+        "runs/G1_baseline/test_evaluation_shard0/test_metrics.json",
+        "runs/G1_baseline/test_evaluation_shard1/test_metrics.json"
+      ],
+      "mae_hu": 69.86408858,
+      "psnr_db": 27.29267474,
+      "ssim_3d": 0.8187969742,
+      "roi_metrics": {
+        "mae_hu": 124.80292300397676,
+        "psnr_db": 28.761008872214706,
+        "ssim_local_3d": 0.7014830768491155
+      }
+    },
+    "G1_flexict_feature_cache_train": "COMPLETE",
+    "G5_classifiers": {
+      "status": "COMPLETE_VAL40",
+      "R0_auroc": 0.9475,
+      "R1_auroc": 0.975,
+      "R2_auroc": 0.9475,
+      "R3_auroc": 0.9625,
+      "R4_auroc": 0.9775,
+      "R4_checkpoint": "runs/G5_diagnosis/classifiers/fusion_mil_robust/best.pt",
+      "R4_checkpoint_sha256": "c7377ea4103caf2c7ddfc1b71d6fd374a72c5ae9890162fc9e2d99a6c01e89b1"
+    },
+    "G2_madunet": {
+      "status": "NO_GO",
+      "trained_epochs": 1,
+      "global_step": 158,
+      "checkpoint": "runs/G2_madunet/training/best.pt",
+      "checkpoint_sha256": "8cd375c2fed8c44301b3039ce264f2d69ea29dc3c12399d52228575d5c39e839",
+      "val40_roi_mae_hu": 1269.0993658957389,
+      "val40_roi_psnr_db": 9.986708927472149,
+      "val40_roi_ssim_local_3d": -0.24826174786623217,
+      "decision": "Stopped after a meaningful Train158 budget because fixed Val40 ROI metrics numerically collapsed and were noncompetitive. Checkpoint and logs retained.",
+      "trained_full_epochs": 3,
+      "partial_epoch": 4,
+      "global_step_at_stop": 632,
+      "decision_file": "runs/G2_madunet/training/decision.json",
+      "stop_reason": "numerical collapse and noncompetitive fixed-Val40 ROI, not memory guard"
+    },
+    "G3_nnunet_translation": {
+      "status": "DEFERRED_LOW_PRIORITY_NOT_STARTED",
+      "reason": "Time budget redirected to the complete matched G4-A system and G4-B ROI candidate."
+    },
+    "G4_aorta_refinement": {
+      "status": "COMPLETE",
+      "base_generator": "G1 CTA-GAN",
+      "best_epoch": 4,
+      "best_global_step": 632,
+      "global_step": 948,
+      "best_checkpoint": "runs/G4_aorta_refinement/refiner_ctagan/best.pt",
+      "best_checkpoint_sha256": "20b85bda62f8117595b6d4b8e8cff18ca72220ec18ee7d39d21417e766ad3379",
+      "val40_roi_mae_hu": 134.99615927124904,
+      "val40_roi_psnr_db": 28.582223181258207,
+      "val40_roi_ssim_local_3d": 0.6792845694548808,
+      "training_epochs": 6,
+      "training_elapsed_seconds": 341.47232619673014,
+      "test200_roi": {
+        "cases": 200,
+        "roi_mae_hu": 119.4142731984876,
+        "roi_psnr_db": 29.382196628296178,
+        "roi_ssim_local_3d": 0.7222983024539286
+      },
+      "test200_whole_image_supplementary": {
+        "mae_hu": 68.14106638529034,
+        "psnr_db": 27.74968672173205,
+        "ssim_local_3d": 0.8248059389354391
+      }
+    },
+    "G6_final_selection": {
+      "status": "FINAL_FROZEN_COMPLETE_WITH_LIMITATIONS",
+      "generator": "G1 CTA-GAN",
+      "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+      "refiner": "G4-A 3D residual refiner",
+      "refiner_sha256": "20b85bda62f8117595b6d4b8e8cff18ca72220ec18ee7d39d21417e766ad3379",
+      "classifier": "matched G4 full-scan DeltaFusion MIL",
+      "classifier_sha256": "65ce2486a6c1d8037d3d3508c1a1276cfbbd63572663865826faa92ea13fffa4",
+      "threshold": 0.5,
+      "config": "final_selection/system_config.json",
+      "entrypoint": "final_selection/infer_ncct_only.py",
+      "val40_classifier": {
+        "auroc": 0.985,
+        "acc": 0.925,
+        "sen": 0.95,
+        "spe": 0.9,
+        "f1": 0.9268292682926829
+      },
+      "test200_generation_roi": {
+        "mae_hu": 119.4142731984876,
+        "psnr_db": 29.382196628296178,
+        "ssim_local_3d": 0.7222983024539286
+      },
+      "test200_generation_whole_image_supplementary": {
+        "mae_hu": 68.14106638529034,
+        "psnr_db": 27.74968672173205,
+        "ssim_local_3d": 0.8248059389354391
+      },
+      "test200_classifier": {
+        "auroc": 0.8494,
+        "acc": 0.75,
+        "sen": 0.57,
+        "spe": 0.93,
+        "f1": 0.6951219512195121
+      },
+      "geometry_probe": "COMPLETE",
+      "package_probe": "COMPLETE",
+      "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED"
+    },
+    "final_inference_entrypoint": "COMPLETE_FROZEN_G4A_DEFAULTS_GEOMETRY_AND_PACKAGE_PROBE_PASS",
+    "G5_oldTest200_feature_shards": "COMPLETE_200_OF_200_NCCT_ONLY",
+    "G5_oldTest200_finite_candidate_evaluation": "COMPLETE_R0_TO_R4",
+    "G5_val_selected_threshold_analysis": "COMPLETE_R2_AND_R4_YOUDEN_THRESHOLDS",
+    "official_roi_proxy": {
+      "status": "COMPLETE",
+      "val40_qc_pass": 40,
+      "test200_qc_pass": 200,
+      "train158_ncct_prior_progress": "COMPLETE_158_OF_158_QC_PASS",
+      "reference_roi_enters_model": false,
+      "official_true_false_lumen_labels": false,
+      "official_hu_evaluator": "UNPUBLISHED",
+      "updated_at_utc": "2026-12-03T03:17:27Z"
+    },
+    "g2_roi_checkpoint_selection": "IMPLEMENTED_FULL_VOLUME_INFERENCE_WAITING_FOR_VAL40_REFERENCE_ROI",
+    "G0_test200_reference_roi": "COMPLETE_200_OF_200_QC_PASS",
+    "G4_flexict_features_train158": {
+      "status": "COMPLETE",
+      "cases": 158,
+      "feature_root": "runs/G5_diagnosis/features_g4/train/ncct",
+      "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+      "refiner_sha256": "20b85bda62f8117595b6d4b8e8cff18ca72220ec18ee7d39d21417e766ad3379",
+      "elapsed_seconds": 302.38685746863484,
+      "class_labels_read": false,
+      "reference_roi_read": false
+    },
+    "G4_flexict_features_val40": {
+      "status": "COMPLETE",
+      "cases": 40,
+      "feature_root": "runs/G5_diagnosis/features_g4/val/ncct",
+      "elapsed_seconds": 66.32344199344516,
+      "class_labels_read": false,
+      "reference_roi_read": false
+    },
+    "G5_G4_R4_domain_robust_mil": {
+      "status": "COMPLETE_WITH_LIMITATIONS",
+      "classifier": "FlexiCT frozen whole-scan encoder plus DeltaFusion attention MIL with domain-variant sampling",
+      "train_cases": 158,
+      "selected_epoch": 13,
+      "epochs_run": 25,
+      "elapsed_seconds": 21.237127870321274,
+      "checkpoint": "runs/G5_diagnosis/classifiers_g4/fusion_mil_robust/best.pt",
+      "checkpoint_sha256": "65ce2486a6c1d8037d3d3508c1a1276cfbbd63572663865826faa92ea13fffa4",
+      "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+      "refiner_sha256": "20b85bda62f8117595b6d4b8e8cff18ca72220ec18ee7d39d21417e766ad3379",
+      "val40": {
+        "n": 40,
+        "auroc": 0.9850000000000001,
+        "auprc": 0.9869047619047618,
+        "acc": 0.925,
+        "sen": 0.95,
+        "spe": 0.9,
+        "f1": 0.9268292682926829,
+        "brier": 0.07668137778960853,
+        "logloss": 0.3198878164968417,
+        "ece": 0.08295410741217213,
+        "tn": 18,
+        "fp": 2,
+        "fn": 1,
+        "tp": 19,
+        "auroc_bootstrap_ci95": [
+          0.9473684210526316,
+          1.0
+        ],
+        "threshold": 0.5
+      },
+      "test200": {
+        "auroc": 0.8494,
+        "acc": 0.75,
+        "sen": 0.57,
+        "spe": 0.93,
+        "f1": 0.6951219512195121
+      }
+    },
+    "G6_g4_inference_probe_val": {
+      "status": "COMPLETE_WITH_LIMITATIONS",
+      "case_id": "[redacted]",
+      "checkpoint_sha256": "65ce2486a6c1d8037d3d3508c1a1276cfbbd63572663865826faa92ea13fffa4",
+      "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+      "refiner_sha256": "20b85bda62f8117595b6d4b8e8cff18ca72220ec18ee7d39d21417e766ad3379",
+      "probability": 0.9948495030403137,
+      "probability_absolute_difference_from_cached_feature_path": 0.00037157535552978516,
+      "inference_seconds": 46.241635512560606,
+      "input_shape": [
+        512,
+        512,
+        761
+      ],
+      "output_shape": [
+        512,
+        512,
+        761
+      ],
+      "affine_match": true,
+      "official_schema": "OFFICIAL_SCHEMA_UNVERIFIED"
+    },
+    "G6_G4_test200_end_to_end": "COMPLETE_200_OF_200_NCCT_ONLY",
+    "G1_test200_roi": "COMPLETE_200_OF_200",
+    "G4B_aorta_prior": {
+      "status": "PRIOR_MASKS_IN_PROGRESS",
+      "role": "NCCT model-input prior",
+      "completed_cases_progress": 91,
+      "expected_cases": 158,
+      "current_case_in_progress": "case_index_92",
+      "complete_qc_files": 91,
+      "mean_elapsed_seconds_per_case": 71.30703414734452,
+      "remaining_mask_eta_hours": 1.3271031355200231,
+      "cache": "fingerprinted disk cache starts automatically after Train158 mask QC completes",
+      "warm_start_training": "five epochs queued on PPU1",
+      "planned_epochs": 5,
+      "progress_path": "runs/G4_aorta_refinement/ncct_prior_masks/train_progress.json"
+    },
+    "G6_classifier_average": {
+      "status": "COMPLETE_TEST200_DEVELOPMENT_COMPARISON",
+      "summary": "runs/G6_final/G1_G4_equal_average_test200.json",
+      "metrics": {
+        "auroc": 0.8516999999999999,
+        "auprc": 0.8770048126022696,
+        "acc": 0.78,
+        "sen": 0.69,
+        "spe": 0.87,
+        "f1": 0.7582417582417583,
+        "brier": 0.20256731329260966,
+        "logloss": 1.2981455195348268,
+        "confusion_matrix_tn_fp_fn_tp": [
+          87,
+          13,
+          31,
+          69
+        ]
+      },
+      "paired_auroc": {
+        "average_minus_G1": {
+          "delta_auroc": 0.012599999999999945,
+          "paired_bootstrap_ci95": [
+            -0.00010277656702137857,
+            0.026696203331995152
+          ],
+          "seed": 1707,
+          "draws": 2000
+        },
+        "average_minus_G4": {
+          "delta_auroc": 0.0022999999999999687,
+          "paired_bootstrap_ci95": [
+            -0.01811812522537503,
+            0.023804547171996183
+          ],
+          "seed": 1707,
+          "draws": 2000
+        }
+      }
+    },
+    "G6_classifier_blend_grid": {
+      "status": "COMPLETE",
+      "weights_g4": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "selection_rule": "maximize Val40 AUROC; fixed threshold 0.5",
+      "selected_g4_weight": 1.0,
+      "result_path": "runs/G6_final/classifier_blend_weight_grid.json"
+    },
+    "submission_packaging": "COMPLETE_DEFAULT_ONE_CASE_ZIP_CSV_GEOMETRY_HU_AND_ARCHIVE_CHECK_SCHEMA_UNVERIFIED",
+    "G4B_aorta_prior_refinement": {
+      "status": "COMPLETE_WITH_LIMITATIONS",
+      "prior_mask_task": "G4B_train_ncct_aorta_prior_masks",
+      "prior_masks": "Train158 158/158 QC PASS, NCCT-derived, inference prior only",
+      "prior_cache": "runs/G4_aorta_refinement/aorta_prior_cache/train/complete.json",
+      "refiner_checkpoint": "runs/G4_aorta_refinement/refiner_ctagan_aorta_prior/best.pt",
+      "refiner_sha256": "7d0636f87185c3ada67a55e674a5eca537ea6f60d17e07ebcc6b156c7356a672",
+      "refiner_best_epoch": 5,
+      "refiner_global_step": 790,
+      "val40_roi": {
+        "mae_hu": 130.13364053278937,
+        "psnr_db": 29.067762126031948,
+        "ssim_local_3d": 0.6951854804101825
+      },
+      "test200_roi": {
+        "mae_hu": 117.81680288427441,
+        "psnr_db": 29.693147527597585,
+        "ssim_local_3d": 0.730784650737923
+      },
+      "matched_classifier_checkpoint": "runs/G5_diagnosis/classifiers_g4b/fusion_mil_robust/best.pt",
+      "matched_classifier_sha256": "c03b152d8c59a4c159892a06bb881281379a217a98e7365b1501a5e33626f6a2",
+      "matched_classifier_val40": {
+        "auroc": 0.995,
+        "acc": 0.925,
+        "sen": 0.9,
+        "spe": 0.95,
+        "f1": 0.9230769230769231
+      },
+      "matched_classifier_test200": {
+        "auroc": 0.8393,
+        "acc": 0.72,
+        "sen": 0.53,
+        "spe": 0.91,
+        "f1": 0.6543209876543211
+      },
+      "decision": "Retained as generation candidate. Not frozen because matched Test200 classification was weaker than G4-A."
+    },
+    "G6_val40_full_endpoint_verification_after_acceleration": {
+      "status": "RESOURCE_RELEASED_PARTIAL",
+      "reason": "stopped after approximately 9 minutes with no completed case file and low PPU utilization; existing single-case and Test200 geometry checks retained",
+      "task_id": "G4A_val40_full_endpoint_verification",
+      "return_code": -15
+    },
+    "G4B_test200_inference": "COMPLETE_200_OF_200_NCCT_ONLY",
+    "G4B_test200_roi_evaluation": "COMPLETE_200_OF_200",
+    "G4_final_whole_image_evaluation": "COMPLETE_200_OF_200",
+    "G5_G4B_features": "COMPLETE_TRAIN158_VAL40_FINGERPRINTED"
+  },
+  "backup": {
+    "local_checkpoints_present": true,
+    "durable_external_weight_backup_verified": true,
+    "private_drive_backup_folder_verified_private": true,
+    "backup_location": "Private Google Drive folder, verified not shared",
+    "drive_folder_id": "1lzaMvZaFOgX28_vApGwSse2L-ou3zgct",
+    "checkpoint_count": 6,
+    "drive_remote_sha256_verified": true,
+    "drive_restore_bytes_verified": true,
+    "drive_model_load_restore_tested": true,
+    "drive_model_load_details": "G4-A and G4-B classifiers strict state_dict load and finite forward smoke verified; refiner remote bytes/SHA verified",
+    "container_restart_restore_tested": false,
+    "data_ossfs_mounted": true,
+    "data_ossfs_write_test": "FAILED_EIO",
+    "manifest": "recovery/current_drive_backup_manifest.json",
+    "github_increment": {
+      "status": "DISABLED_BY_USER",
+      "branch": "experiment07-recovery"
+    },
+    "active_policy": "USER_MANAGED_BACKUP_NO_AUTOMATION",
+    "automatic_external_backup": false,
+    "automatic_github_push": false,
+    "historical_external_records": "preserved without further backup activity",
+    "manual_backup_required": true
+  },
+  "current_progress_estimate_percent": 94,
+  "acceleration_update": {
+    "as_of_utc": "2026-12-03T03:17:27Z",
+    "status": "COMPLETE",
+    "actions": [
+      "reused_G1_G4A_caches",
+      "removed_repeated_whole_image_intermediate_metrics",
+      "ran_G4B_prior_masks_Train158_once",
+      "warm_started_G4B_from_checkpoint",
+      "scheduled_G4B_Test200_on_two_PPU_shards",
+      "streamed_G4B_ROI_evaluation",
+      "ran_one_final_G4A_whole_image_supplementary_evaluation",
+      "deferred_G3_OOF_multiseed_broad_search"
+    ],
+    "no_duplicate_generation_or_evaluation": true,
+    "major_bottlenecks": [
+      "single-threaded gzip/NIfTI write",
+      "TotalSegmentator per-case preprocessing",
+      "streaming 3D ROI metrics"
+    ],
+    "estimated_remaining_hours_for_E07_core": 0,
+    "low_value_tasks_deferred": [
+      "G3_nnunet_translation",
+      "full_five_fold_oof",
+      "multiseed",
+      "broad_search"
+    ],
+    "final_selection_basis": "G4-A selected as complete system by Val40 classifier AUROC and stronger matched old Test200 classification. G4-B retained for better generation ROI but weaker matched classification.",
+    "resource_guard_events_during_finalization": 0
+  },
+  "dual_ppu_schedule": {
+    "ppu0": "G1/G4A and G4B Test200 inference shard execution completed",
+    "ppu1": "G4B refiner training and Test200 inference shard execution completed",
+    "aggregate_cpu_budget_gib": 64,
+    "active_preprocessing_tasks": 0,
+    "parallel_full_volume_preprocessing_limit": 1,
+    "final_stage": "COMPLETE_BOTH_PPU_SHARDS_AND_SINGLE_STREAM_EVALUATION",
+    "ppu0_util_percent": "historical sampled training/inference utilization; idle after completion",
+    "ppu1_util_percent": "historical sampled training/inference utilization; idle after completion",
+    "guard_action": "none during final evaluation"
+  },
+  "current_candidates": {
+    "generator": "G1 CTA-GAN SHA256 74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+    "current_best_generator": "G4-B aorta-prior residual refiner by local Test200 proxy ROI: MAE 117.8168 HU, PSNR 29.6931 dB, SSIM 0.730785",
+    "current_best_classifier": "G4-A matched DeltaFusion full-scan MIL: Val40 AUROC 0.985, Test200 AUROC 0.8494",
+    "current_best_complete_system": "G1 CTA-GAN + G4-A residual refiner + matched G4-A DeltaFusion full-scan MIL, fixed threshold 0.5",
+    "g4b_candidate": "G1 CTA-GAN + G4-B NCCT aorta-prior residual refiner + matched G4-B classifier. Better local generation ROI, weaker Test200 classification.",
+    "g4_test200_fixed_roi_summary": "runs/G6_final/G4_test200_roi_eval/summary.json",
+    "g4_final_full_summary": "runs/G6_final/G4_final_full_eval/summary.json",
+    "g4b_test200_fixed_roi_summary": "runs/G6_final/g4b_test200_roi_eval/summary.json",
+    "classifier_blend_grid": "runs/G6_final/classifier_blend_weight_grid.json",
+    "final_config": "final_selection/system_config.json"
+  },
+  "acceleration": {
+    "status": "ACTIVE",
+    "reused_completed_g1_and_g4_caches": true,
+    "skipped_duplicate_g1_model_retraining": true,
+    "staged_g4_classifier_training": {
+      "selected_epoch": 13,
+      "epochs_run": 25,
+      "elapsed_seconds": 21.237127870321274
+    },
+    "roi_parallelism": "Two disjoint case shards are scheduled on separate PPUs. PPU0 shard is paused after a completed case while the higher-value G4 oldTest200 system inference runs on PPU0. PPU1 shard continues.",
+    "case_cache_reuse": "G4 train and Val features are generated once, fingerprinted to G1/G4/FlexiCT checkpoint hashes, and reused for matched classifier training.",
+    "whole_volume_metric_reduction": "Only the baseline and the current G4 candidate are receiving whole-volume supplementary metrics; intermediate full-volume SSIM was not repeated.",
+    "resampling_threads": 1,
+    "low_value_groups_not_started": {
+      "G3_nnunet_translation": "Deprioritized until the matched G4 system completes oldTest200 evaluation; no running task was stopped."
+    },
+    "measured_old_test_inference": {
+      "completed_cases": 11,
+      "mean_seconds_per_case": 18.21102313934402,
+      "estimated_hours_remaining": 0.9560787148155612
+    },
+    "measured_bottleneck": "Single-thread gzip compression of large NIfTI outputs and disk-backed reads; sampled G1 inference was in gzip write. Reference ROI generation takes about 40-56 seconds per case.",
+    "measured_g1_test200_entrypoint_cases": 158,
+    "measured_g4_test200_fixed_roi_cases": 126,
+    "fixed_reference_roi_masks_qc_pass": 126,
+    "active_tasks": [
+      {
+        "task_id": "G6_G1_test200_baseline_end_to_end_v2",
+        "pid": 1612732,
+        "ppu": "0",
+        "task_type": "inference",
+        "priority": 30,
+        "cpu_budget_gib": 16.0,
+        "output_dir": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G6_final/G1_test200_inference_run"
+      },
+      {
+        "task_id": "G0_G1_completed_case_pagecache_release",
+        "pid": 1617649,
+        "ppu": null,
+        "task_type": "maintenance",
+        "priority": 1,
+        "cpu_budget_gib": 0.5,
+        "output_dir": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G0_recovery/pagecache_release_g1"
+      },
+      {
+        "task_id": "G6_G4_roi_eval_test200_resume_v2",
+        "pid": 1625552,
+        "ppu": null,
+        "task_type": "evaluation",
+        "priority": 20,
+        "cpu_budget_gib": 8.0,
+        "output_dir": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G6_final/G4_test200_roi_eval_runner_v2"
+      },
+      {
+        "task_id": "G0_reference_roi_test200_resume_shard0_v2",
+        "pid": 1653610,
+        "ppu": "1",
+        "task_type": "preprocess",
+        "priority": 80,
+        "cpu_budget_gib": 12.0,
+        "output_dir": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G0_recovery/roi_test200_shard0_v2_run"
+      }
+    ],
+    "next_inference_saves_use_two_thread_pigz_level1_when_available": true,
+    "current_running_inference_preserved_without_restart": true,
+    "completed_outputs_get_posix_fadvise_dontneed": true,
+    "g3_nnunet_translation": "DEFERRED until core system and G2 are resolved",
+    "updated_at_utc": "2026-12-02T20:19:05Z"
+  },
+  "active_tasks": [],
+  "progress_basis": {
+    "method": "Weighted priority-deliverable estimate, not elapsed-time progress",
+    "estimated_progress_percent": 94,
+    "type": "weighted_priority_deliverables_estimate",
+    "percentage_is_not_elapsed_time": true,
+    "p0_core_fallback": "COMPLETE",
+    "p1_roi_generation_and_diagnosis": "COMPLETE_WITH_LIMITATIONS",
+    "g1_ctagan_and_matched_g4a_classifier": "COMPLETE",
+    "g4b_candidate": "COMPLETE_WITH_LIMITATIONS",
+    "final_entrypoint": "FROZEN_AND_PROBED",
+    "report_and_summary": "COMPLETE",
+    "github_increment": "DISABLED_BY_USER",
+    "deferred": [
+      "G3 nnU-Net Translation",
+      "five-fold OOF",
+      "additional seeds",
+      "broad hyperparameter search"
+    ],
+    "as_of_utc": "2026-12-03T03:17:27Z"
+  },
+  "current_stage": "FINAL_FREEZE_COMPLETE",
+  "backup_policy": {
+    "status": "USER_MANAGED_BACKUP_NO_AUTOMATION",
+    "automatic_external_backup": false,
+    "automatic_github_push": false,
+    "frequent_sha256_audits": false,
+    "restore_drill": false,
+    "manual_backup_paths": [
+      "runs/G1_baseline/ctagan_official_continuation/best.pt",
+      "runs/G4_aorta_refinement/refiner_ctagan/best.pt",
+      "runs/G5_diagnosis/classifiers_g4/fusion_mil_robust/best.pt",
+      "runs/G4_aorta_refinement/refiner_ctagan_aorta_prior/best.pt",
+      "runs/G5_diagnosis/classifiers_g4b/fusion_mil_robust/best.pt"
+    ]
+  }
+}
