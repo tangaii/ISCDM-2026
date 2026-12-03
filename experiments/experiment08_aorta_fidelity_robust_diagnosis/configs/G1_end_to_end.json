@@ -1,0 +1,42 @@
+{
+  "name": "E08 full-volume gated DeltaFusion",
+  "encoder": "official FlexiCT-3D-safetensors initialized; every FlexiCT parameter trainable",
+  "input": {
+    "physical_spacing_mm": 1.5,
+    "volume_dhw": [224, 160, 160],
+    "ncct_hu_window": [-1000, 1000],
+    "scta_hu_window": [-1000, 3000],
+    "delta": "clip((augmented sCTA HU - augmented NCCT HU) / 2000, -2, 2)",
+    "cache": "float32 NIfTI HU crops, one shared NCCT input and one sCTA per version"
+  },
+  "architecture": {
+    "shared_flexict_encoder": true,
+    "delta_projection": "Linear(64,64), GELU, Dropout(0.15)",
+    "delta_gate": "Sigmoid(Linear(1728,64))",
+    "head": "LayerNorm(1792), Linear(1792,256), GELU, Dropout(0.35), Linear(256,1)"
+  },
+  "optimization": {
+    "epochs": 20,
+    "initialization_seed": 503,
+    "backbone_lr": 0.000008,
+    "head_lr": 0.0002,
+    "optimizer": "AdamW",
+    "weight_decay": 0.05,
+    "effective_batch": 4,
+    "microbatch": 4,
+    "precision": "BF16 AMP when supported",
+    "checkpoint_selection": [5, 10, 15, 20],
+    "best_checkpoint_score": "0.60 AUROC + 0.15 ACC + 0.15 F1 + 0.10 min(SEN,SPE)"
+  },
+  "paired_augmentation": {
+    "spatial": "shared axis reflections",
+    "thickness": "shared physical axial slab blur/resample/reconstruction",
+    "anti_alias": "shared 3D averaging blend",
+    "intensity": "shared HU gain and offset",
+    "noise": "shared correlated plus independent modality noise",
+    "delta_order": "recomputed in HU after paired transforms",
+    "workers": 0,
+    "persistent_workers": false,
+    "pin_memory": false
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "status": "COMPLETE",
+  "evaluation_role": "permitted old-Test200 development tuning",
+  "variant": "G3-A",
+  "checkpoint": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/classifier_G3A/best.pt",
+  "lineage": {
+    "protocol": "e08-native-1p5mm-center-hu-f32-v1",
+    "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+    "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+    "inference_batch_size": 1,
+    "restoration": "full"
+  },
+  "seconds": 16.160815596580505,
+  "metrics": {
+    "n": 200,
+    "auroc": 0.9217,
+    "acc": 0.85,
+    "sen": 0.85,
+    "spe": 0.85,
+    "f1": 0.85,
+    "auprc": 0.9179431344946388,
+    "brier": 0.1366659405430651,
+    "logloss": 0.9184380482672837,
+    "ece": 0.12809176108855297,
+    "tn": 85,
+    "fp": 15,
+    "fn": 15,
+    "tp": 85,
+    "threshold": 0.5,
+    "probability_quantiles": {
+      "0": [
+        1.1121284586579351e-07,
+        2.449023122608196e-05,
+        0.9882017314434052
+      ],
+      "1": [
+        0.08232193626463415,
+        0.9999378323554993,
+        1.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE",
+  "n": 40,
+  "seconds": 501.1878239624202,
+  "roi_mae_hu": 137.24953153975582,
+  "roi_psnr_db": 28.43211381198168,
+  "roi_ssim_local_3d": 0.6687676275372396,
+  "edge_mae_hu_per_mm": 19.41808940427285,
+  "nonroi_sample_mae_hu": 70.16761121749877
+}

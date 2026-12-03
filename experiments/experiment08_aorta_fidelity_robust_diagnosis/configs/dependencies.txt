@@ -1,0 +1,22 @@
+Runtime used for the E08 runs
+
+Python=3.12.3
+PyTorch=2.9.0 with the installed PPU-ZW810E backend; BF16 supported
+NumPy=1.26.0
+SciPy=1.11.3
+nibabel=5.5.0
+MONAI=1.6.1
+safetensors=0.7.0
+scikit-learn=1.3.2
+
+Read-only E07 dependencies
+
+E07 code=../experiment07_safe_recovery_innovation/code
+FlexiCT vendor=../experiment07_safe_recovery_innovation/vendor/flexict
+E07 auxiliary packages=../experiment07_safe_recovery_innovation/envs/madunet_pkgs
+CTA-GAN checkpoint=../experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt
+G4-A refiner=../experiment07_safe_recovery_innovation/runs/G4_aorta_refinement/refiner_ctagan/best.pt
+G4-B refiner=../experiment07_safe_recovery_innovation/runs/G4_aorta_refinement/refiner_ctagan_aorta_prior/best.pt
+FlexiCT-3D weights=../experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors
+
+The installed PyTorch package supplies the PPU backend. Replacing it with a generic pip wheel will not provide the tested device runtime.

@@ -1,0 +1,28 @@
+{
+  "system_name": "E08-G4B-native-G1C-logit-calibrated",
+  "generator": "../experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+  "refiner": "../experiment07_safe_recovery_innovation/runs/G4_aorta_refinement/refiner_ctagan_aorta_prior/best.pt",
+  "restoration": "full",
+  "lineage": {
+    "protocol": "e08-native-1p5mm-center-hu-f32-v1",
+    "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+    "refiner_sha256": "7d0636f87185c3ada67a55e674a5eca537ea6f60d17e07ebcc6b156c7356a672",
+    "inference_batch_size": 1,
+    "restoration": "full"
+  },
+  "branches": [
+    {
+      "kind": "local",
+      "checkpoint": "runs/G1_end_to_end/C_G4B/best.pt",
+      "weight": 1.0
+    }
+  ],
+  "calibration": {
+    "slope": 0.7106772659054785,
+    "intercept": -0.04850338779903138,
+    "input_kind": "raw_model_logit",
+    "fit_split": "Val40"
+  },
+  "threshold": 0.6382523927052367,
+  "threshold_selection_split": "Val40"
+}

@@ -1,0 +1,43 @@
+{
+  "status": "COMPLETE",
+  "evaluation_role": "permitted old-Test200 development tuning",
+  "variant": "C",
+  "checkpoint": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G6_final/Dev198_G4B/best.pt",
+  "lineage": {
+    "protocol": "e08-native-1p5mm-center-hu-f32-v1",
+    "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+    "refiner_sha256": "7d0636f87185c3ada67a55e674a5eca537ea6f60d17e07ebcc6b156c7356a672",
+    "inference_batch_size": 1,
+    "restoration": "full"
+  },
+  "seconds": 15.06892379373312,
+  "metrics": {
+    "n": 200,
+    "auroc": 0.9227499999999998,
+    "acc": 0.825,
+    "sen": 0.79,
+    "spe": 0.86,
+    "f1": 0.8186528497409327,
+    "auprc": 0.91109308686074,
+    "brier": 0.16143569631510124,
+    "logloss": 1.363824049994147,
+    "ece": 0.1654540752542077,
+    "tn": 86,
+    "fp": 14,
+    "fn": 21,
+    "tp": 79,
+    "threshold": 0.5,
+    "probability_quantiles": {
+      "0": [
+        2.020683967374204e-11,
+        2.530641918241372e-08,
+        0.9053034245967866
+      ],
+      "1": [
+        0.0004315920334192925,
+        0.99998939037323,
+        1.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "memory": {
+    "platform_nominal_gib": 168,
+    "conservative_unknown_limit_gib": 128,
+    "normal_gib": 110,
+    "warning_gib": 125,
+    "block_new_gib": 130,
+    "stop_high_gib": 135,
+    "emergency_gib": 140,
+    "recovery_gib": 110,
+    "normal_ratio": 0.6547619047619048,
+    "warning_ratio": 0.7440476190476191,
+    "block_new_ratio": 0.7738095238095238,
+    "stop_high_ratio": 0.8035714285714286,
+    "emergency_ratio": 0.8333333333333334,
+    "recovery_ratio": 0.6547619047619048,
+    "recovery_stable_seconds": 30,
+    "growth_window_seconds": 20,
+    "growth_bytes": 2147483648,
+    "growth_projection_seconds": 20,
+    "fast_growth_projection_seconds": 5,
+    "ppu_interval_seconds": 5
+  },
+  "tasks": {
+    "aggregate_cpu_budget_gib": 64,
+    "max_active_formal_tasks": 4,
+    "max_concurrent_ppu_tasks": 4,
+    "max_tasks_per_ppu": 2,
+    "max_full_volume_preprocess_tasks": 1,
+    "max_retries_after_guard_stop": 2,
+    "ppu_capacity_fraction": 0.82
+  },
+  "storage": {
+    "warning_ratio": 0.70,
+    "stop_cache_ratio": 0.75,
+    "block_new_output_ratio": 0.80,
+    "minimum_free_gib": 50
+  },
+  "sampling": {
+    "monitor_interval_seconds": 1,
+    "ppu_interval_seconds": 5,
+    "default_num_workers": 0,
+    "max_num_workers": 4,
+    "prefetch_factor": 1,
+    "pin_memory": false,
+    "persistent_workers": false,
+    "omp_num_threads": 2,
+    "mkl_num_threads": 2,
+    "openblas_num_threads": 2,
+    "numexpr_num_threads": 2,
+    "itk_threads": 2,
+    "torch_threads": 2,
+    "torch_interop_threads": 1
+  }
+}
