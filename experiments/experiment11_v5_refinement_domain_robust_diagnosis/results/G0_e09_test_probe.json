@@ -1,0 +1,83 @@
+{
+  "status": "COMPLETE",
+  "inference_record": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/probe_e09_final_1087979-369/inference_record.json",
+  "config": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/final_selection/historical_e09.json",
+  "config_sha256": "d1bceb2cfab8143de8d919c9a88375ad3a339d9bc6274341b701d708582b9b05",
+  "calibration": {
+    "kind": "platt",
+    "slope": 0.9512453331353672,
+    "intercept": -0.8458554209008654,
+    "threshold": 0.6514916076843313,
+    "fit_split": "Val40",
+    "threshold_selection_split": "Val40"
+  },
+  "cases": {
+    "1087979-369": {
+      "split": "test",
+      "spacing_z": 3.0,
+      "source_sha256": "a5f332bb45724912870b8c1361cf4e97f5dd4e5763cb6038994a8961fac47eea",
+      "ncct_view_equal": true,
+      "domains": {
+        "G3-A": {
+          "view_bitwise_equal": true,
+          "native_hu_bitwise_equal": null,
+          "legacy_view_difference": null,
+          "output_sha256": "9f527bff56ea8ca615fe48f25e55ab49cf4f16fa75939fa32a3cb3e917a8ee6e",
+          "native_hu_sha256": "c6e6dbacb2fdce40a77d54e61f9f8b358d16f61b2178ca3835cf67dc7275c922",
+          "native_shape": [
+            512,
+            512,
+            90
+          ],
+          "native_affine": [
+            [
+              -0.7820000052452087,
+              -0.0,
+              0.0,
+              202.73390197753906
+            ],
+            [
+              -0.0,
+              0.7820000052452087,
+              -0.0,
+              -199.79769897460938
+            ],
+            [
+              0.0,
+              0.0,
+              3.0,
+              1693.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "qform_code": 1,
+          "sform_code": 1,
+          "dtype": "float32",
+          "hu_min": -1000.0,
+          "hu_max": 2139.80908203125,
+          "image_seconds": 22.373426485806704
+        }
+      },
+      "members": {
+        "E09-503": {
+          "logit": -15.9375,
+          "evaluated_logit": -15.9375,
+          "abs_error": 0.0
+        }
+      },
+      "raw_logit": -15.9375,
+      "raw_probability": 1.1979305557162662e-07,
+      "final_probability": 1.1182529723755387e-07,
+      "threshold": 0.6514916076843313,
+      "prediction": 0,
+      "seconds": 25.639789301902056
+    }
+  },
+  "n": 1,
+  "shards": 1
+}

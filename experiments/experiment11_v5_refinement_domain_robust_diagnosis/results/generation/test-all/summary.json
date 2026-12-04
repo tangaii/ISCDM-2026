@@ -1,0 +1,146 @@
+{
+  "status": "COMPLETE",
+  "n": 200,
+  "expected": 200,
+  "wall_seconds": 7195.0378553159535,
+  "case_seconds": 7190.619215067476,
+  "metrics": {
+    "base": {
+      "roi_mae_hu": 107.74241362416745,
+      "roi_psnr_db": 30.83658231388013,
+      "roi_ssim_local_3d": 0.7673098926355542,
+      "roi_4mm_mae_hu": 97.13813909452179,
+      "roi_4mm_psnr_db": 30.94238957401555,
+      "roi_4mm_ssim_local_3d": 0.7526754457946145,
+      "full_mae_hu": 63.58807405410263,
+      "full_psnr_db": 27.86509457772698,
+      "full_ssim_local_3d": 0.8320237007073424
+    },
+    "G1-B": {
+      "roi_mae_hu": 107.5524149293043,
+      "roi_psnr_db": 30.873873309095398,
+      "roi_ssim_local_3d": 0.7668125081973483,
+      "roi_4mm_mae_hu": 97.23975699809496,
+      "roi_4mm_psnr_db": 30.955598612267877,
+      "roi_4mm_ssim_local_3d": 0.7524461369289372,
+      "full_mae_hu": 63.58739837362395,
+      "full_psnr_db": 27.86537283204317,
+      "full_ssim_local_3d": 0.8320289582091541
+    },
+    "g3a": {
+      "roi_mae_hu": 116.29821863715343,
+      "roi_psnr_db": 29.829143975765373,
+      "roi_ssim_local_3d": 0.7341641049300843,
+      "roi_4mm_mae_hu": 103.00798527066375,
+      "roi_4mm_psnr_db": 30.221157367460815,
+      "roi_4mm_ssim_local_3d": 0.7212658588918256,
+      "full_mae_hu": 66.87789519841725,
+      "full_psnr_db": 27.82008878776746,
+      "full_ssim_local_3d": 0.8280477430367061
+    },
+    "G4-D": {
+      "roi_mae_hu": 106.2245794578995,
+      "roi_psnr_db": 30.979285212358306,
+      "roi_ssim_local_3d": 0.7734564974491462,
+      "roi_4mm_mae_hu": 95.24486902644828,
+      "roi_4mm_psnr_db": 31.131810267014274,
+      "roi_4mm_ssim_local_3d": 0.7588038241600964,
+      "full_mae_hu": 62.7314397994132,
+      "full_psnr_db": 28.00835229751212,
+      "full_ssim_local_3d": 0.8361022799611927
+    }
+  },
+  "paired": {
+    "G1-B": {
+      "direction": "candidate minus frozen V5",
+      "samples": 2000,
+      "metrics": {
+        "roi_mae_hu": {
+          "delta": -0.18999869486315293,
+          "ci95": [
+            -0.5082112294863038,
+            0.11627712229375729
+          ]
+        },
+        "roi_psnr_db": {
+          "delta": 0.03729099521527264,
+          "ci95": [
+            0.016381585663075886,
+            0.05984679654665929
+          ]
+        },
+        "roi_ssim_local_3d": {
+          "delta": -0.0004973844382059147,
+          "ci95": [
+            -0.0009739735868990419,
+            -1.8210026370357985e-05
+          ]
+        }
+      }
+    },
+    "G4-D": {
+      "direction": "candidate minus frozen V5",
+      "samples": 2000,
+      "metrics": {
+        "roi_mae_hu": {
+          "delta": -1.5178341662679555,
+          "ci95": [
+            -2.594943367375125,
+            -0.5734235979971092
+          ]
+        },
+        "roi_psnr_db": {
+          "delta": 0.14270289847817352,
+          "ci95": [
+            0.07289989010896128,
+            0.21591399338060074
+          ]
+        },
+        "roi_ssim_local_3d": {
+          "delta": 0.0061466048135919845,
+          "ci95": [
+            0.004361662986074149,
+            0.008036141881816403
+          ]
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/code/evaluate_g4_test200.py": "e692b7f1a7f6315218dd308c01111e005dc715dcef9562fb0300d1a027757f38",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/code/metrics_chunked.py": "61aab6973b243a091eb7d39436830a84c00c2fcad3d559790a57a0a5ddc9a09a",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/evaluate_generation_e11.py": "3e863b40066abedc2f37f9978c2dcac3f14c84ba4687d740daf48f23f5afa9ef",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/local_cache.py": "eae4ca3e0d220ee9024264d77dd207e00bc8dadbe5381e7fd667d7c42e1326bf"
+  },
+  "generation_weights": {
+    "v2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+      "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+    },
+    "v4": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+      "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+    },
+    "v5_refiner": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+      "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+    },
+    "totalseg_fast": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+    },
+    "totalseg_crop": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+    },
+    "g1": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+      "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+    },
+    "g3a_refiner": {
+      "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+      "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+    }
+  },
+  "evaluation_sha256": "3a8bf4b97107027cc590e24ad54a7db2fee501ef4e192ec947b4b67ba6cc46c8"
+}

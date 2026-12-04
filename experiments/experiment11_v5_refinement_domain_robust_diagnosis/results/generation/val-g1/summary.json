@@ -1,0 +1,165 @@
+{
+  "status": "COMPLETE",
+  "n": 40,
+  "expected": 40,
+  "wall_seconds": 1550.4175999499857,
+  "case_seconds": 1548.3778003118932,
+  "metrics": {
+    "base": {
+      "roi_mae_hu": 125.47386615930941,
+      "roi_psnr_db": 29.604369109772296,
+      "roi_ssim_local_3d": 0.7148093028498128,
+      "roi_4mm_mae_hu": 110.74245107323873,
+      "roi_4mm_psnr_db": 29.985637915750793,
+      "roi_4mm_ssim_local_3d": 0.7084761207861974,
+      "full_mae_hu": 64.66180098147149,
+      "full_psnr_db": 27.70993396071784,
+      "full_ssim_local_3d": 0.821596151133287
+    },
+    "G1-B": {
+      "roi_mae_hu": 125.16340350202385,
+      "roi_psnr_db": 29.637993684864874,
+      "roi_ssim_local_3d": 0.713998701538297,
+      "roi_4mm_mae_hu": 110.89431479973648,
+      "roi_4mm_psnr_db": 29.992991833801945,
+      "roi_4mm_ssim_local_3d": 0.7077931611839064,
+      "full_mae_hu": 64.66169417598016,
+      "full_psnr_db": 27.710125528427447,
+      "full_ssim_local_3d": 0.8215941726155037
+    },
+    "G1-D": {
+      "roi_mae_hu": 125.796979744244,
+      "roi_psnr_db": 29.527554154954487,
+      "roi_ssim_local_3d": 0.7141601101579628,
+      "roi_4mm_mae_hu": 111.8574361694837,
+      "roi_4mm_psnr_db": 29.882955064656336,
+      "roi_4mm_ssim_local_3d": 0.7078311050227739,
+      "full_mae_hu": 64.68209577422849,
+      "full_psnr_db": 27.708917821930548,
+      "full_ssim_local_3d": 0.8215452115991446
+    },
+    "G1-C": {
+      "roi_mae_hu": 125.81061902461113,
+      "roi_psnr_db": 29.52587144685284,
+      "roi_ssim_local_3d": 0.714129718653006,
+      "roi_4mm_mae_hu": 111.86459684880046,
+      "roi_4mm_psnr_db": 29.881697111101555,
+      "roi_4mm_ssim_local_3d": 0.7078072816119346,
+      "full_mae_hu": 64.68224416384103,
+      "full_psnr_db": 27.708906522210736,
+      "full_ssim_local_3d": 0.821544743679423
+    }
+  },
+  "paired": {
+    "G1-B": {
+      "direction": "candidate minus frozen V5",
+      "samples": 2000,
+      "metrics": {
+        "roi_mae_hu": {
+          "delta": -0.310462657285527,
+          "ci95": [
+            -0.9398993471383127,
+            0.22139641034090768
+          ]
+        },
+        "roi_psnr_db": {
+          "delta": 0.03362457509257322,
+          "ci95": [
+            -0.0033225945556341814,
+            0.08188793484257975
+          ]
+        },
+        "roi_ssim_local_3d": {
+          "delta": -0.0008106013115158073,
+          "ci95": [
+            -0.001673060511975693,
+            0.00010589127746292588
+          ]
+        }
+      }
+    },
+    "G1-D": {
+      "direction": "candidate minus frozen V5",
+      "samples": 2000,
+      "metrics": {
+        "roi_mae_hu": {
+          "delta": 0.3231135849346014,
+          "ci95": [
+            -2.879681990173251,
+            3.445075479126349
+          ]
+        },
+        "roi_psnr_db": {
+          "delta": -0.0768149548178096,
+          "ci95": [
+            -0.2826796945828197,
+            0.12736629221152224
+          ]
+        },
+        "roi_ssim_local_3d": {
+          "delta": -0.0006491926918500521,
+          "ci95": [
+            -0.0063494802609973845,
+            0.005264573131890656
+          ]
+        }
+      }
+    },
+    "G1-C": {
+      "direction": "candidate minus frozen V5",
+      "samples": 2000,
+      "metrics": {
+        "roi_mae_hu": {
+          "delta": 0.33675286530172277,
+          "ci95": [
+            -2.8847408568998603,
+            3.4769292920024277
+          ]
+        },
+        "roi_psnr_db": {
+          "delta": -0.07849766291945759,
+          "ci95": [
+            -0.28572927272154564,
+            0.12656748304381157
+          ]
+        },
+        "roi_ssim_local_3d": {
+          "delta": -0.0006795841968067803,
+          "ci95": [
+            -0.006409764760511925,
+            0.005246516179706504
+          ]
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/code/evaluate_g4_test200.py": "e692b7f1a7f6315218dd308c01111e005dc715dcef9562fb0300d1a027757f38",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/code/metrics_chunked.py": "61aab6973b243a091eb7d39436830a84c00c2fcad3d559790a57a0a5ddc9a09a",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/evaluate_generation_e11.py": "3e863b40066abedc2f37f9978c2dcac3f14c84ba4687d740daf48f23f5afa9ef",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/local_cache.py": "eae4ca3e0d220ee9024264d77dd207e00bc8dadbe5381e7fd667d7c42e1326bf"
+  },
+  "generation_weights": {
+    "v2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+      "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+    },
+    "v4": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+      "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+    },
+    "v5_refiner": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+      "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+    },
+    "totalseg_fast": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+    },
+    "totalseg_crop": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+    }
+  },
+  "evaluation_sha256": "bf81ddf7b599ff0b498661e555090a9c96268a0cc3ff7d8c069acecbc5fcda16"
+}

@@ -1,0 +1,363 @@
+{
+  "best_generator": {
+    "domain": "V5-G3A-fusion",
+    "v5_share": 0.75,
+    "arm": "G4-D"
+  },
+  "best_group": "G4-D",
+  "groups": {
+    "G1-A": {
+      "val": {
+        "roi_mae_hu": 125.47386615930941,
+        "roi_psnr_db": 29.604369109772296,
+        "roi_ssim_local_3d": 0.7148093028498128,
+        "full_mae_hu": 64.66180098147149,
+        "full_psnr_db": 27.70993396071784,
+        "full_ssim_local_3d": 0.821596151133287,
+        "seconds": 288.7525727674365,
+        "roi_4mm_mae_hu": 110.74245107323873,
+        "roi_4mm_psnr_db": 29.985637915750793,
+        "roi_4mm_ssim_local_3d": 0.7084761207861974
+      },
+      "test": {
+        "roi_mae_hu": 107.74241362416745,
+        "roi_psnr_db": 30.83658231388013,
+        "roi_ssim_local_3d": 0.7673098926355542,
+        "full_mae_hu": 63.58807405410263,
+        "full_psnr_db": 27.86509457772698,
+        "full_ssim_local_3d": 0.8320237007073424,
+        "seconds": 855.4295517839491,
+        "roi_4mm_mae_hu": 97.13813909452179,
+        "roi_4mm_psnr_db": 30.94238957401555,
+        "roi_4mm_ssim_local_3d": 0.7526754457946145
+      },
+      "state": "COMPLETE",
+      "gate": "GO",
+      "generator": {
+        "domain": "V5"
+      },
+      "historical_locked_val": {
+        "roi_mae_hu": 125.47386615930941,
+        "roi_psnr_db": 29.604369109772296,
+        "roi_ssim_local_3d": 0.7148093028498128
+      },
+      "val_full_seconds": 1548.3778003118932,
+      "historical_locked_test": {
+        "roi_mae_hu": 107.74241362416745,
+        "roi_psnr_db": 30.83658231388013,
+        "roi_ssim_local_3d": 0.7673098926355542
+      },
+      "test_seconds": 7190.619215067476
+    },
+    "Historical-G3-A": {
+      "val": {
+        "roi_mae_hu": 131.83883757509392,
+        "roi_psnr_db": 28.964713628778554,
+        "roi_ssim_local_3d": 0.6825891336723562
+      },
+      "test": {
+        "roi_mae_hu": 116.29821863715343,
+        "roi_psnr_db": 29.829143975765373,
+        "roi_ssim_local_3d": 0.7341641049300843,
+        "roi_4mm_mae_hu": 103.00798527066375,
+        "roi_4mm_psnr_db": 30.221157367460815,
+        "roi_4mm_ssim_local_3d": 0.7212658588918256,
+        "full_mae_hu": 66.87789519841725,
+        "full_psnr_db": 27.82008878776746,
+        "full_ssim_local_3d": 0.8280477430367061
+      },
+      "state": "COMPLETE",
+      "gate": "baseline",
+      "generator": {
+        "domain": "G3-A"
+      }
+    },
+    "G1-B": {
+      "arm": "G1-B",
+      "weight": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G1-B/best.pt",
+      "sha256": "431250f8580015c88253d3023ef365988f1e4e388fdafe7d3616dfd77aacba1f",
+      "gain": 0.75,
+      "val": {
+        "roi_mae_hu": 125.16340350202385,
+        "roi_psnr_db": 29.637993684864874,
+        "roi_ssim_local_3d": 0.713998701538297,
+        "roi_4mm_mae_hu": 110.89431479973648,
+        "roi_4mm_psnr_db": 29.992991833801945,
+        "roi_4mm_ssim_local_3d": 0.7077931611839064,
+        "full_mae_hu": 64.66169417598016,
+        "full_psnr_db": 27.710125528427447,
+        "full_ssim_local_3d": 0.8215941726155037
+      },
+      "val_pass": true,
+      "best_epoch": 1,
+      "epochs": 12,
+      "steps": 360,
+      "train_seconds": 1344.152218721807,
+      "validation_seconds": 1201.749189592898,
+      "state": "COMPLETE",
+      "gate": "GO",
+      "generator": {
+        "domain": "V5-refined",
+        "refiner_weight": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G1-B/best.pt",
+        "refined_gain": 0.75,
+        "arm": "G1-B"
+      },
+      "val_full_seconds": 1548.3778003118932,
+      "test": {
+        "roi_mae_hu": 107.5524149293043,
+        "roi_psnr_db": 30.873873309095398,
+        "roi_ssim_local_3d": 0.7668125081973483,
+        "roi_4mm_mae_hu": 97.23975699809496,
+        "roi_4mm_psnr_db": 30.955598612267877,
+        "roi_4mm_ssim_local_3d": 0.7524461369289372,
+        "full_mae_hu": 63.58739837362395,
+        "full_psnr_db": 27.86537283204317,
+        "full_ssim_local_3d": 0.8320289582091541
+      },
+      "test_seconds": 7190.619215067476,
+      "paired": {
+        "direction": "candidate minus frozen V5",
+        "samples": 2000,
+        "metrics": {
+          "roi_mae_hu": {
+            "delta": -0.18999869486315293,
+            "ci95": [
+              -0.5082112294863038,
+              0.11627712229375729
+            ]
+          },
+          "roi_psnr_db": {
+            "delta": 0.03729099521527264,
+            "ci95": [
+              0.016381585663075886,
+              0.05984679654665929
+            ]
+          },
+          "roi_ssim_local_3d": {
+            "delta": -0.0004973844382059147,
+            "ci95": [
+              -0.0009739735868990419,
+              -1.8210026370357985e-05
+            ]
+          }
+        }
+      },
+      "test_baseline": {
+        "roi_mae_hu": 107.74241362416745,
+        "roi_psnr_db": 30.83658231388013,
+        "roi_ssim_local_3d": 0.7673098926355542,
+        "roi_4mm_mae_hu": 97.13813909452179,
+        "roi_4mm_psnr_db": 30.94238957401555,
+        "roi_4mm_ssim_local_3d": 0.7526754457946145,
+        "full_mae_hu": 63.58807405410263,
+        "full_psnr_db": 27.86509457772698,
+        "full_ssim_local_3d": 0.8320237007073424
+      }
+    },
+    "G1-D": {
+      "arm": "G1-D",
+      "weight": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G1-D/best.pt",
+      "sha256": "71c8f0d3865905319fa1bd3daa35b391bd3df9b01fe2ffab320eb5c444d827e8",
+      "gain": 1.0,
+      "val": {
+        "roi_mae_hu": 125.796979744244,
+        "roi_psnr_db": 29.527554154954487,
+        "roi_ssim_local_3d": 0.7141601101579628,
+        "roi_4mm_mae_hu": 111.8574361694837,
+        "roi_4mm_psnr_db": 29.882955064656336,
+        "roi_4mm_ssim_local_3d": 0.7078311050227739,
+        "full_mae_hu": 64.68209577422849,
+        "full_psnr_db": 27.708917821930548,
+        "full_ssim_local_3d": 0.8215452115991446
+      },
+      "val_pass": false,
+      "best_epoch": 1,
+      "epochs": 12,
+      "steps": 360,
+      "train_seconds": 1331.72760149464,
+      "validation_seconds": 1193.6417693644762,
+      "state": "COMPLETE",
+      "gate": "NO_GO_PERFORMANCE",
+      "generator": {
+        "domain": "V5-refined",
+        "refiner_weight": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G1-D/best.pt",
+        "refined_gain": 1.0,
+        "arm": "G1-D"
+      },
+      "val_full_seconds": 1548.3778003118932
+    },
+    "G1-C": {
+      "arm": "G1-C",
+      "weight": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G1-C/best.pt",
+      "sha256": "ea265cbb0281cc0bab721786fc3212fe4dfd5e2b6d865a801a905575e1c198a0",
+      "gain": 1.0,
+      "val": {
+        "roi_mae_hu": 125.81061902461113,
+        "roi_psnr_db": 29.52587144685284,
+        "roi_ssim_local_3d": 0.714129718653006,
+        "roi_4mm_mae_hu": 111.86459684880046,
+        "roi_4mm_psnr_db": 29.881697111101555,
+        "roi_4mm_ssim_local_3d": 0.7078072816119346,
+        "full_mae_hu": 64.68224416384103,
+        "full_psnr_db": 27.708906522210736,
+        "full_ssim_local_3d": 0.821544743679423
+      },
+      "val_pass": false,
+      "best_epoch": 1,
+      "epochs": 12,
+      "steps": 360,
+      "train_seconds": 1345.2035794705153,
+      "validation_seconds": 1200.723701581359,
+      "state": "COMPLETE",
+      "gate": "NO_GO_PERFORMANCE",
+      "generator": {
+        "domain": "V5-refined",
+        "refiner_weight": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G1-C/best.pt",
+        "refined_gain": 1.0,
+        "arm": "G1-C"
+      },
+      "val_full_seconds": 1548.3778003118932
+    },
+    "G4-C": {
+      "v5_share": 0.9,
+      "val": {
+        "roi_mae_hu": 124.96371230526589,
+        "roi_psnr_db": 29.65801252490213,
+        "roi_ssim_local_3d": 0.717405177070803,
+        "roi_4mm_mae_hu": 110.13036846235272,
+        "roi_4mm_psnr_db": 30.04974158363957,
+        "roi_4mm_ssim_local_3d": 0.7110432087883108,
+        "full_mae_hu": 64.0709086538301,
+        "full_psnr_db": 27.79065421686919,
+        "full_ssim_local_3d": 0.8237675062169469
+      },
+      "val_pass": true,
+      "state": "COMPLETE",
+      "gate": "VAL_ONLY",
+      "generator": {
+        "domain": "V5-G3A-fusion",
+        "v5_share": 0.9,
+        "arm": "G4-C"
+      },
+      "val_full_seconds": 1165.117236033082
+    },
+    "G4-D": {
+      "v5_share": 0.75,
+      "val": {
+        "roi_mae_hu": 124.61999700295374,
+        "roi_psnr_db": 29.68719576236615,
+        "roi_ssim_local_3d": 0.7189576095062137,
+        "roi_4mm_mae_hu": 109.6921145336532,
+        "roi_4mm_psnr_db": 30.08927798253051,
+        "roi_4mm_ssim_local_3d": 0.7126532095270048,
+        "full_mae_hu": 63.51161411995581,
+        "full_psnr_db": 27.898415362606563,
+        "full_ssim_local_3d": 0.8261515955125345
+      },
+      "val_pass": true,
+      "state": "COMPLETE",
+      "gate": "GO",
+      "generator": {
+        "domain": "V5-G3A-fusion",
+        "v5_share": 0.75,
+        "arm": "G4-D"
+      },
+      "val_full_seconds": 1165.117236033082,
+      "test": {
+        "roi_mae_hu": 106.2245794578995,
+        "roi_psnr_db": 30.979285212358306,
+        "roi_ssim_local_3d": 0.7734564974491462,
+        "roi_4mm_mae_hu": 95.24486902644828,
+        "roi_4mm_psnr_db": 31.131810267014274,
+        "roi_4mm_ssim_local_3d": 0.7588038241600964,
+        "full_mae_hu": 62.7314397994132,
+        "full_psnr_db": 28.00835229751212,
+        "full_ssim_local_3d": 0.8361022799611927
+      },
+      "test_seconds": 7190.619215067476,
+      "paired": {
+        "direction": "candidate minus frozen V5",
+        "samples": 2000,
+        "metrics": {
+          "roi_mae_hu": {
+            "delta": -1.5178341662679555,
+            "ci95": [
+              -2.594943367375125,
+              -0.5734235979971092
+            ]
+          },
+          "roi_psnr_db": {
+            "delta": 0.14270289847817352,
+            "ci95": [
+              0.07289989010896128,
+              0.21591399338060074
+            ]
+          },
+          "roi_ssim_local_3d": {
+            "delta": 0.0061466048135919845,
+            "ci95": [
+              0.004361662986074149,
+              0.008036141881816403
+            ]
+          }
+        }
+      },
+      "test_baseline": {
+        "roi_mae_hu": 107.74241362416745,
+        "roi_psnr_db": 30.83658231388013,
+        "roi_ssim_local_3d": 0.7673098926355542,
+        "roi_4mm_mae_hu": 97.13813909452179,
+        "roi_4mm_psnr_db": 30.94238957401555,
+        "roi_4mm_ssim_local_3d": 0.7526754457946145,
+        "full_mae_hu": 63.58807405410263,
+        "full_psnr_db": 27.86509457772698,
+        "full_ssim_local_3d": 0.8320237007073424
+      }
+    }
+  },
+  "eligible_test_winners": [
+    "G1-A",
+    "G1-B",
+    "G4-D"
+  ],
+  "reconciliation": {
+    "tolerance_mae_psnr": 1e-06,
+    "historical_ssim_reference": {
+      "val": {
+        "historical": {
+          "roi_mae_hu": 125.47386615930941,
+          "roi_psnr_db": 29.604369109772296,
+          "roi_ssim_local_3d": 0.7148093028498128
+        },
+        "native_rerun": {
+          "roi_mae_hu": 125.47386615930941,
+          "roi_psnr_db": 29.604369109772296,
+          "roi_ssim_local_3d": 0.7148093028498128
+        },
+        "delta": {
+          "roi_mae_hu": 0.0,
+          "roi_psnr_db": 0.0,
+          "roi_ssim_local_3d": 0.0
+        }
+      },
+      "test": {
+        "historical": {
+          "roi_mae_hu": 107.74241362416745,
+          "roi_psnr_db": 30.83658231388013,
+          "roi_ssim_local_3d": 0.7673098926355542
+        },
+        "native_rerun": {
+          "roi_mae_hu": 107.74241362416745,
+          "roi_psnr_db": 30.83658231388013,
+          "roi_ssim_local_3d": 0.7673098926355542
+        },
+        "delta": {
+          "roi_mae_hu": 0.0,
+          "roi_psnr_db": 0.0,
+          "roi_ssim_local_3d": 0.0
+        }
+      }
+    }
+  },
+  "status": "COMPLETE"
+}

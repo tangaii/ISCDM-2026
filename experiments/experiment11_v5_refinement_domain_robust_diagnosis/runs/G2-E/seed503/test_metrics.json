@@ -1,0 +1,43 @@
+{
+  "status": "COMPLETE",
+  "checkpoint": {
+    "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-E/seed503/best.pt",
+    "size": 576977853,
+    "mtime_ns": 1796389887089490367,
+    "sha256": "549dd0528c3c5d108d7c5407ae7e689bc86c80495e53f4a651a78b6563054955"
+  },
+  "seconds": 9.449499394744635,
+  "n": 200,
+  "metrics": {
+    "NCCT": {
+      "n": 200,
+      "auroc": 0.9121,
+      "acc": 0.86,
+      "sen": 0.86,
+      "spe": 0.86,
+      "f1": 0.86,
+      "auprc": 0.9147209156737259,
+      "brier": 0.12390341200998142,
+      "logloss": 0.5278983903826235,
+      "ece": 0.11120891260777105,
+      "tn": 86,
+      "fp": 14,
+      "fn": 14,
+      "tp": 86,
+      "threshold": 0.5,
+      "probability_quantiles": {
+        "0": [
+          0.00013055607495736414,
+          0.005820657685617937,
+          0.8017735198385816
+        ],
+        "1": [
+          0.14511380418118824,
+          0.9849311324904841,
+          0.9998100533187755
+        ]
+      }
+    }
+  },
+  "disagreement": null
+}

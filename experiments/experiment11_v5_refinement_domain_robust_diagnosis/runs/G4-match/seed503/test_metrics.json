@@ -1,0 +1,43 @@
+{
+  "status": "COMPLETE",
+  "checkpoint": {
+    "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G4-match/seed503/best.pt",
+    "size": 578398965,
+    "mtime_ns": 1796411453514833104,
+    "sha256": "c8fd51d9b98f0c9d97ea83a863ca4df203bc259ddaa13c580c3a2a48eae0a1bc"
+  },
+  "seconds": 16.187573164701462,
+  "n": 200,
+  "metrics": {
+    "V5-G3A-fusion": {
+      "n": 200,
+      "auroc": 0.9220499999999999,
+      "acc": 0.845,
+      "sen": 0.82,
+      "spe": 0.87,
+      "f1": 0.841025641025641,
+      "auprc": 0.9127538491140675,
+      "brier": 0.14018708779877614,
+      "logloss": 0.8962509147617055,
+      "ece": 0.15459222493953678,
+      "tn": 87,
+      "fp": 13,
+      "fn": 18,
+      "tp": 82,
+      "threshold": 0.5,
+      "probability_quantiles": {
+        "0": [
+          1.725782769012759e-08,
+          7.016718594229876e-06,
+          0.9216666110200619
+        ],
+        "1": [
+          0.08242372456748634,
+          0.9998875918733935,
+          0.9999999349160917
+        ]
+      }
+    }
+  },
+  "disagreement": null
+}

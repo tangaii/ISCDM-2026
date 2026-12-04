@@ -1,0 +1,53 @@
+{
+  "status": "COMPLETE",
+  "seconds": 39.82478475943208,
+  "config_sha256": "ac20721f454135de8fd443cdaa1691aeb27286acc6af2423817989b9d30e85e8",
+  "cohorts": {
+    "val": {
+      "members": {
+        "E10-503": {
+          "patients": 40,
+          "exact_logits": 40,
+          "max_abs_logit": 0.0
+        },
+        "E10-1208": {
+          "patients": 40,
+          "exact_logits": 40,
+          "max_abs_logit": 0.0
+        },
+        "E10-2026": {
+          "patients": 40,
+          "exact_logits": 40,
+          "max_abs_logit": 0.0
+        }
+      },
+      "n": 40,
+      "ensemble_max_abs_probability": 0.0,
+      "ensemble_exact_to_1e_12": 40,
+      "historical_prediction_sha256": "9bb948bf037566219c7632fdfeed746e074927aa878d4694ad5a7f52dc15c41b"
+    },
+    "test": {
+      "members": {
+        "E10-503": {
+          "patients": 200,
+          "exact_logits": 200,
+          "max_abs_logit": 0.0
+        },
+        "E10-1208": {
+          "patients": 200,
+          "exact_logits": 200,
+          "max_abs_logit": 0.0
+        },
+        "E10-2026": {
+          "patients": 200,
+          "exact_logits": 200,
+          "max_abs_logit": 0.0
+        }
+      },
+      "n": 200,
+      "ensemble_max_abs_probability": 0.0,
+      "ensemble_exact_to_1e_12": 200,
+      "historical_prediction_sha256": "c828f5e2408cb8550bd9fadf4d9d400bff0ab45c9e1d20930b775aa61e9a88c8"
+    }
+  }
+}
