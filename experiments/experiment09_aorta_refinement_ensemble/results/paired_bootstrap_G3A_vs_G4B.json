@@ -1,0 +1,40 @@
+{
+  "status": "COMPLETE",
+  "kind": "generation",
+  "n": 200,
+  "bootstrap": 2000,
+  "seed": 9009,
+  "a": "G3-A",
+  "b": "G4B",
+  "difference_definition": "A minus B, patient paired bootstrap",
+  "roi_mae_hu": {
+    "paired_mean_difference": -1.5185842471209667,
+    "bootstrap_difference": {
+      "mean": -1.5229804025417875,
+      "ci95": [
+        -1.9688009038240106,
+        -1.0719778051706832
+      ]
+    }
+  },
+  "roi_psnr_db": {
+    "paired_mean_difference": 0.13599644816778775,
+    "bootstrap_difference": {
+      "mean": 0.13612691665056129,
+      "ci95": [
+        0.10285212834764192,
+        0.17109314157443545
+      ]
+    }
+  },
+  "roi_ssim_local_3d": {
+    "paired_mean_difference": 0.0033794541921612293,
+    "bootstrap_difference": {
+      "mean": 0.003386849382868552,
+      "ci95": [
+        0.0022366497609677266,
+        0.004517916765449332
+      ]
+    }
+  }
+}

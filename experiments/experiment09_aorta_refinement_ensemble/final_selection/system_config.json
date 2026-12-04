@@ -1,0 +1,36 @@
+{
+  "system_name": "E09-G3A-corrected-seed503-logit-calibrated",
+  "generator": "../experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+  "refiner": "../experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+  "restoration": "full",
+  "lineage": {
+    "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+    "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+    "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+    "inference_batch_size": 1,
+    "restoration": "full"
+  },
+  "branches": [
+    {
+      "kind": "local",
+      "checkpoint": "runs/G3_diagnosis_ensemble/seed503/best.pt",
+      "weight": 1.0,
+      "seed": 503,
+      "sha256": "8a29caeb070d4ca2cfcf78ac1ae912b9965608d6a56a1fd16cf4134ab379ccfa"
+    }
+  ],
+  "calibration": {
+    "slope": 0.9512453331353672,
+    "intercept": -0.8458554209008654,
+    "input_kind": "raw_model_logit",
+    "fit_split": "Val40",
+    "candidate": "E09 G3-A corrected seed503"
+  },
+  "threshold": 0.6514916076843313,
+  "threshold_selection_split": "Val40",
+  "preprocessing_version": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+  "generation_lineage": "E08 G3-A refiner with E09 corrected classifier protocol",
+  "classifier_seeds": [
+    503
+  ]
+}

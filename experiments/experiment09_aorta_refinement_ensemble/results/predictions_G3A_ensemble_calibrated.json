@@ -1,0 +1,101 @@
+{
+  "n": 200,
+  "raw_probability_metrics_0_5": {
+    "n": 200,
+    "auroc": 0.9138,
+    "acc": 0.865,
+    "sen": 0.86,
+    "spe": 0.87,
+    "f1": 0.864321608040201,
+    "auprc": 0.9160871396472988,
+    "brier": 0.12368143695723628,
+    "logloss": 0.45652524185452603,
+    "ece": 0.10680355141120983,
+    "tn": 87,
+    "fp": 13,
+    "fn": 14,
+    "tp": 86,
+    "threshold": 0.5,
+    "probability_quantiles": {
+      "0": [
+        0.001157602387120641,
+        0.021531307912591537,
+        0.8435033162434896
+      ],
+      "1": [
+        0.15614405524684116,
+        0.9754864275455475,
+        0.9988778789838155
+      ]
+    }
+  },
+  "raw_logit_auroc": 0.9138,
+  "calibrated_probability_metrics_0_5": {
+    "n": 200,
+    "auroc": 0.9138,
+    "acc": 0.865,
+    "sen": 0.86,
+    "spe": 0.87,
+    "f1": 0.864321608040201,
+    "auprc": 0.9160871396472988,
+    "brier": 0.130627167321867,
+    "logloss": 0.7233575975788784,
+    "ece": 0.13357953857985264,
+    "tn": 87,
+    "fp": 13,
+    "fn": 14,
+    "tp": 86,
+    "threshold": 0.5,
+    "probability_quantiles": {
+      "0": [
+        4.0382195378980825e-06,
+        0.000890133192140951,
+        0.9548296968622222
+      ],
+      "1": [
+        0.04267427852633644,
+        0.9987868180410213,
+        0.9999959109626645
+      ]
+    }
+  },
+  "calibrated_frozen_threshold_metrics": {
+    "n": 200,
+    "auroc": 0.9138,
+    "acc": 0.865,
+    "sen": 0.85,
+    "spe": 0.88,
+    "f1": 0.8629441624365483,
+    "auprc": 0.9160871396472988,
+    "brier": 0.130627167321867,
+    "logloss": 0.7233575975788784,
+    "ece": 0.13357953857985264,
+    "tn": 88,
+    "fp": 12,
+    "fn": 15,
+    "tp": 85,
+    "threshold": 0.6557518650021316,
+    "probability_quantiles": {
+      "0": [
+        4.0382195378980825e-06,
+        0.000890133192140951,
+        0.9548296968622222
+      ],
+      "1": [
+        0.04267427852633644,
+        0.9987868180410213,
+        0.9999959109626645
+      ]
+    }
+  },
+  "threshold": 0.6557518650021316,
+  "calibration": {
+    "slope": 1.8320289678698165,
+    "intercept": -0.03480101842540883,
+    "input_kind": "logit_of_blended_probability",
+    "fit_split": "Val40",
+    "candidate": "E09 corrected G3-A three-seed equal-probability ensemble"
+  },
+  "selection_data": "Val40",
+  "rows": "/model/ISCDM-2026/experiments/experiment09_aorta_refinement_ensemble/results/predictions_G3A_ensemble_calibrated.csv"
+}

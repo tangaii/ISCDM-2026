@@ -1,0 +1,90 @@
+{
+  "status": "COMPLETE",
+  "kind": "generation",
+  "n": 200,
+  "bootstrap": 2000,
+  "seed": 9012,
+  "a": "G2-C",
+  "b": "G3-A",
+  "difference_definition": "A minus B, patient paired bootstrap",
+  "roi_mae_hu": {
+    "paired_mean_difference": 1.695170479224581,
+    "bootstrap_difference": {
+      "mean": 1.6885648668733777,
+      "ci95": [
+        -0.4053374713330522,
+        3.8254721089333783
+      ]
+    }
+  },
+  "roi_psnr_db": {
+    "paired_mean_difference": 0.2401339464877599,
+    "bootstrap_difference": {
+      "mean": 0.24126399775568644,
+      "ci95": [
+        0.08412164852376869,
+        0.3901046988500826
+      ]
+    }
+  },
+  "roi_ssim_local_3d": {
+    "paired_mean_difference": 0.0035919370479645463,
+    "bootstrap_difference": {
+      "mean": 0.003610439478547058,
+      "ci95": [
+        -0.0006604049113642243,
+        0.007746528114713271
+      ]
+    }
+  },
+  "roi_4mm_mae_hu": {
+    "paired_mean_difference": -0.39925007738423074,
+    "bootstrap_difference": {
+      "mean": -0.4008043920155766,
+      "ci95": [
+        -1.8219351146909968,
+        1.0250828214862413
+      ]
+    }
+  },
+  "roi_4mm_psnr_db": {
+    "paired_mean_difference": 0.24774862614436155,
+    "bootstrap_difference": {
+      "mean": 0.24820804279531336,
+      "ci95": [
+        0.13773903245252897,
+        0.3598051395093235
+      ]
+    }
+  },
+  "roi_4mm_ssim_local_3d": {
+    "paired_mean_difference": 0.0013526874816291881,
+    "bootstrap_difference": {
+      "mean": 0.0013649512408749284,
+      "ci95": [
+        -0.0025972154902960958,
+        0.00521835676926944
+      ]
+    }
+  },
+  "roi_4mm_ssim_window_centres": {
+    "paired_mean_difference": 0.0,
+    "bootstrap_difference": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "roi_4mm_voxel_count": {
+    "paired_mean_difference": 0.0,
+    "bootstrap_difference": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

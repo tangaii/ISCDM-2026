@@ -1,0 +1,52 @@
+{
+  "system_name": "E09-G3A-corrected-three-seed-equal-probability-ensemble",
+  "generator": "../experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+  "refiner": "../experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+  "restoration": "full",
+  "lineage": {
+    "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+    "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+    "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+    "inference_batch_size": 1,
+    "restoration": "full"
+  },
+  "branches": [
+    {
+      "kind": "local",
+      "checkpoint": "runs/G3_diagnosis_ensemble/seed503/best.pt",
+      "weight": 0.3333333333333333,
+      "seed": 503,
+      "sha256": "8a29caeb070d4ca2cfcf78ac1ae912b9965608d6a56a1fd16cf4134ab379ccfa"
+    },
+    {
+      "kind": "local",
+      "checkpoint": "runs/G3_diagnosis_ensemble/seed1208/best.pt",
+      "weight": 0.3333333333333333,
+      "seed": 1208,
+      "sha256": "87db2255b897f137aa5b9e368fbe31e0a0ccca03b2481b9922560cb7699f149c"
+    },
+    {
+      "kind": "local",
+      "checkpoint": "runs/G3_diagnosis_ensemble/seed2026/best.pt",
+      "weight": 0.3333333333333333,
+      "seed": 2026,
+      "sha256": "ee202014bd74bf9f910edd629675f2459f75f5a6a3516f52ca5007b41028b85f"
+    }
+  ],
+  "calibration": {
+    "slope": 1.8320289678698165,
+    "intercept": -0.03480101842540883,
+    "input_kind": "logit_of_blended_probability",
+    "fit_split": "Val40",
+    "candidate": "E09 corrected G3-A three-seed equal-probability ensemble"
+  },
+  "threshold": 0.6557518650021316,
+  "threshold_selection_split": "Val40",
+  "preprocessing_version": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+  "generation_lineage": "E08 G3-A refiner with E09 corrected classifier protocol",
+  "classifier_seeds": [
+    503,
+    1208,
+    2026
+  ]
+}

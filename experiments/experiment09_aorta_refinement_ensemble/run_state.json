@@ -1,0 +1,139 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "started_at_utc": "2026-12-03T13:01:37Z",
+  "deadline_beijing": "2026-12-04T09:00:00+08:00",
+  "remaining_budget_at_start_hours": 11.97,
+  "groups": {
+    "G0": "COMPLETE",
+    "G1": "COMPLETE",
+    "G2-A": "COMPLETE_WITH_LIMITATIONS",
+    "G2-B": "COMPLETE_WITH_LIMITATIONS",
+    "G2-C": "COMPLETE",
+    "G3": "COMPLETE",
+    "G4": "COMPLETE_WITH_LIMITATIONS",
+    "G5": "COMPLETE_WITH_LIMITATIONS",
+    "G6": "COMPLETE_WITH_LIMITATIONS"
+  },
+  "resource_policy": {
+    "config": "configs/resource_limits.json",
+    "aggregate_cpu_budget_gib": 90,
+    "active_control_limit_gib": 120,
+    "effective_cgroup_limit_gib": 168,
+    "observed_cgroup_peak_gib": 92.9885139465332,
+    "ppu0_peak_gib": 57.0205078125,
+    "ppu1_peak_gib": 51.2587890625,
+    "max_registered_concurrent_tasks": 6,
+    "max_tasks_per_ppu": 3,
+    "oom": false,
+    "oom_kill": false,
+    "failcnt": false,
+    "guard_growth_warnings": 17,
+    "guard_sustained_growth_stop_episodes": 8,
+    "e09_guard_active_after_completion": false,
+    "e07_guard_pid_observed": 381872,
+    "e07_guard_scope": "E07 registry only, retained without intervention"
+  },
+  "code_repairs": {
+    "classifier_crop_order": "E09 v2 physical native crop before resampling for full-space refined sCTA",
+    "cache_alignment_test_cases": 12,
+    "cache_alignment_mean_abs_hu": 14.443102906032097,
+    "cache_alignment_fraction_over_1_hu_mean": 0.7649,
+    "ncct_cache": "shared read-only NCCT cache retained only when protocol metadata matches",
+    "refiner_random_streams": "stage-offset sampling and augmentation RNG streams",
+    "generation_eval_sharding": "isolated per-shard output, temp and checkpoint records",
+    "inference_verification": "single-seed and three-seed cache/live checks complete",
+    "multiwindow": "398-case physically spaced cache, patient-level attention training and evaluation complete; no-go"
+  },
+  "experiments": {
+    "G2-A": {
+      "status": "COMPLETE_WITH_LIMITATIONS",
+      "epochs": 15,
+      "steps": 4740,
+      "val40_fast_roi_mae_hu": 126.1489444412291,
+      "val40_native_roi_mae_hu": 129.19947014857894,
+      "seconds": 874.855,
+      "test200": "DEFERRED_AFTER_VAL_SCREEN"
+    },
+    "G2-B": {
+      "status": "COMPLETE_WITH_LIMITATIONS",
+      "epochs": 15,
+      "steps": 4740,
+      "val40_fast_roi_mae_hu": 126.01327709853649,
+      "val40_native_roi_mae_hu": 129.03380441808247,
+      "seconds": 874.741,
+      "test200": "DEFERRED_AFTER_VAL_SCREEN"
+    },
+    "G2-C": {
+      "status": "COMPLETE",
+      "epochs": 15,
+      "steps": 4740,
+      "val40_fast_roi_mae_hu": 125.08015464991331,
+      "val40_native_roi_mae_hu": 128.20564754710327,
+      "test200_roi_mae_hu": 117.993389116378,
+      "test200_roi_psnr_db": 30.069277922253132,
+      "test200_roi_ssim": 0.7377560419780488,
+      "seconds": 709.333
+    },
+    "G3-A-corrected-cache": {
+      "status": "COMPLETE",
+      "cases": 398,
+      "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+      "seconds": 1971.356
+    },
+    "G3-seeds": {
+      "status": "COMPLETE",
+      "seeds": [
+        503,
+        1208,
+        2026
+      ],
+      "epochs": 20,
+      "updates": 800,
+      "matched_generator": "E08 G3-A"
+    },
+    "G4": {
+      "status": "COMPLETE_WITH_LIMITATIONS",
+      "train158_steps": 600,
+      "dev198_steps": [
+        600,
+        750
+      ],
+      "crossfit_calibration": "COMPLETE_DEVELOPMENT_ONLY"
+    },
+    "G5": {
+      "status": "COMPLETE_WITH_LIMITATIONS",
+      "status_decision": "NO_GO",
+      "cache_cases": 398,
+      "window_counts": {"train": {"one": 119, "two": 39}, "val": {"one": 33, "two": 7}, "test": {"one": 152, "two": 48}},
+      "training_epochs": 10,
+      "training_updates": 400,
+      "training_seconds": 311.0346558056772,
+      "val40": {"auroc": 0.995, "acc": 0.95, "sen": 0.9, "spe": 1.0, "f1": 0.9473684210526315},
+      "test200_fixed_0_5": {"auroc": 0.91385, "acc": 0.795, "sen": 0.72, "spe": 0.87, "f1": 0.7783783783783784},
+      "test200_calibrated": {"auroc": 0.9155, "acc": 0.805, "sen": 0.75, "spe": 0.86, "f1": 0.7936507936507936},
+      "checkpoint": "runs/G5_multiwindow/G5-B/best.pt",
+      "predictions": "runs/G5_multiwindow/G5-B/test_predictions.csv",
+      "calibration": "runs/G6_final/calibration_G5B/selection.json"
+    },
+    "G6": {
+      "status": "COMPLETE_WITH_LIMITATIONS",
+      "primary_config": "final_selection/system_config.json",
+      "ensemble_config": "final_selection/system_config_3seed_ensemble.json",
+      "verification_cases": 11
+    }
+  },
+  "updated_at_utc": "2026-12-03T18:12:55Z",
+  "completed_at_utc": "2026-12-03T18:12:55Z",
+  "final_selection": {
+    "best_generator": "E08 G3-A",
+    "best_classifier": "E09 corrected G3-A seed503",
+    "primary_system": "E09-G3A-corrected-seed503-logit-calibrated",
+    "primary_threshold": 0.6514916076843313,
+    "ensemble_system": "E09-G3A-corrected-three-seed-equal-probability-ensemble",
+    "ensemble_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ]
+  }
+}

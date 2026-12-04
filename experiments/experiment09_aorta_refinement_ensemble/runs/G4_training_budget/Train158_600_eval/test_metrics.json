@@ -1,0 +1,41 @@
+{
+  "status": "COMPLETE",
+  "metrics": {
+    "n": 200,
+    "auroc": 0.9086,
+    "acc": 0.835,
+    "sen": 0.78,
+    "spe": 0.89,
+    "f1": 0.8253968253968254,
+    "auprc": 0.899100580237586,
+    "brier": 0.14159527457379,
+    "logloss": 0.954602169511151,
+    "ece": 0.13594644144061158,
+    "tn": 89,
+    "fp": 11,
+    "fn": 22,
+    "tp": 78,
+    "threshold": 0.5,
+    "probability_quantiles": {
+      "0": [
+        4.398551908479931e-07,
+        2.9092123440932482e-05,
+        0.7937491476535804
+      ],
+      "1": [
+        0.008423576643690468,
+        0.9989495873451233,
+        0.9999996542930603
+      ]
+    }
+  },
+  "seconds": 17.853436160832644,
+  "checkpoint": "runs/G4_training_budget/Train158_600/latest.pt",
+  "lineage": {
+    "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+    "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+    "refiner_sha256": "5acf9f7b9e449cf699b63f45ed4af06b8cd72c8cb882cf083409256291a29535",
+    "inference_batch_size": 1,
+    "restoration": "full"
+  }
+}

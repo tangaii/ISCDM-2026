@@ -1,0 +1,41 @@
+{
+  "status": "COMPLETE",
+  "metrics": {
+    "n": 200,
+    "auroc": 0.9225500000000001,
+    "acc": 0.81,
+    "sen": 0.75,
+    "spe": 0.87,
+    "f1": 0.7978723404255319,
+    "auprc": 0.9164705207228936,
+    "brier": 0.1626568065443358,
+    "logloss": 1.1267980676546017,
+    "ece": 0.16770136993975399,
+    "tn": 87,
+    "fp": 13,
+    "fn": 25,
+    "tp": 75,
+    "threshold": 0.5,
+    "probability_quantiles": {
+      "0": [
+        1.2354631873101595e-09,
+        2.0387433607993444e-07,
+        0.8474202990531925
+      ],
+      "1": [
+        0.0010223929741187024,
+        0.9994271993637085,
+        1.0
+      ]
+    }
+  },
+  "seconds": 20.164409570395947,
+  "checkpoint": "experiments/experiment09_aorta_refinement_ensemble/runs/G3_diagnosis_ensemble/seed1208/best.pt",
+  "lineage": {
+    "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+    "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+    "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+    "inference_batch_size": 1,
+    "restoration": "full"
+  }
+}

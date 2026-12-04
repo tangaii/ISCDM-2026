@@ -1,0 +1,17 @@
+{
+  "status": "COMPLETE",
+  "n": 200,
+  "evaluation_protocol": "fixed native-space proxy ROI, full image, edge, 4mm physical ROI dilation",
+  "seconds": 3768.7215797565877,
+  "roi_mae_hu": 117.993389116378,
+  "roi_psnr_db": 30.069277922253132,
+  "roi_ssim_local_3d": 0.7377560419780488,
+  "roi_4mm_mae_hu": 102.60873519327953,
+  "roi_4mm_psnr_db": 30.468905993605176,
+  "roi_4mm_ssim_local_3d": 0.7226185463734549,
+  "full_mae_hu": 65.43212489847585,
+  "full_psnr_db": 28.031063870640565,
+  "full_ssim_local_3d": 0.8313133367300338,
+  "edge_mae_hu_per_mm": 16.975224119654573,
+  "nonroi_sample_mae_hu": 67.80732738494874
+}

@@ -1,0 +1,36 @@
+{
+  "status": "COMPLETE",
+  "kind": "classification",
+  "n": 200,
+  "bootstrap": 2000,
+  "seed": 9259,
+  "difference_definition": "A minus B, patient paired bootstrap",
+  "fixed_0_5": {
+    "a": {
+      "auroc": 0.9138499999999999,
+      "accuracy": 0.795
+    },
+    "b": {
+      "auroc": 0.92625,
+      "accuracy": 0.84
+    },
+    "auroc_difference": {
+      "mean": -0.012336332384681873,
+      "ci95": [
+        -0.03356148162182639,
+        0.006562296856157675
+      ]
+    },
+    "accuracy_difference": {
+      "mean": -0.04529749999999997,
+      "ci95": [
+        -0.08999999999999997,
+        -0.0050000000000000044
+      ]
+    }
+  },
+  "error_complement": {
+    "a_correct_b_wrong": 6,
+    "a_wrong_b_correct": 15
+  }
+}

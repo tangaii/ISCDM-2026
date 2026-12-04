@@ -1,0 +1,55 @@
+{
+  "status": "COMPLETE",
+  "metrics": {
+    "n": 200,
+    "auroc": 0.9138499999999999,
+    "acc": 0.795,
+    "sen": 0.72,
+    "spe": 0.87,
+    "f1": 0.7783783783783784,
+    "auprc": 0.891382166029953,
+    "brier": 0.18319085913838845,
+    "logloss": 1.7309502753574713,
+    "ece": 0.18883058788204402,
+    "tn": 87,
+    "fp": 13,
+    "fn": 28,
+    "tp": 72,
+    "threshold": 0.5,
+    "probability_quantiles": {
+      "0": [
+        7.269248007354956e-12,
+        5.273623537860317e-09,
+        0.9065440654754643
+      ],
+      "1": [
+        5.113055958645419e-05,
+        0.9998313188552856,
+        1.0
+      ]
+    }
+  },
+  "checkpoint": "runs/G5_multiwindow/G5-B/best.pt",
+  "signature": {
+    "protocol": "e09-g5-patient-multiwindow-v1",
+    "window_root": "/model/ISCDM-2026/experiments/experiment09_aorta_refinement_ensemble/runs/G0_preparation/G5_multiwindow",
+    "seed_checkpoint": "runs/G3_diagnosis_ensemble/seed503/best.pt",
+    "seed_checkpoint_sha256": "8a29caeb070d4ca2cfcf78ac1ae912b9965608d6a56a1fd16cf4134ab379ccfa",
+    "base_lineage": {
+      "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+      "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+      "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+      "inference_batch_size": 1,
+      "restoration": "full"
+    },
+    "epochs": 10,
+    "microbatch": 1,
+    "effective_batch": 4,
+    "seed": 2509,
+    "backbone_lr": 8e-06,
+    "head_lr": 0.0002,
+    "weight_decay": 0.05,
+    "windows": "physical center or evenly spaced endpoints, patient-level attention",
+    "augmentation": "paired domain augmentation with a common random seed across windows"
+  }
+}
