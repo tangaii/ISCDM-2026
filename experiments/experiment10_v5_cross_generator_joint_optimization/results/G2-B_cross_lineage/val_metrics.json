@@ -1,0 +1,43 @@
+{
+  "status": "COMPLETE",
+  "group": "G2-B",
+  "split": "val",
+  "checkpoint": "/model/ISCDM-2026/experiments/experiment09_aorta_refinement_ensemble/runs/G3_diagnosis_ensemble/seed503/best.pt",
+  "checkpoint_lineage": {
+    "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+    "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+    "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+    "inference_batch_size": 1,
+    "restoration": "full"
+  },
+  "input_lineage": "V5",
+  "metrics": {
+    "n": 40,
+    "auroc": 0.9974999999999999,
+    "acc": 0.95,
+    "sen": 1.0,
+    "spe": 0.9,
+    "f1": 0.9523809523809523,
+    "auprc": 0.9976190476190476,
+    "brier": 0.03959003894166108,
+    "logloss": 0.121658167840125,
+    "ece": 0.04492489421570344,
+    "tn": 18,
+    "fp": 2,
+    "fn": 0,
+    "tp": 20,
+    "threshold": 0.5,
+    "probability_quantiles": {
+      "0": [
+        5.178507677783273e-07,
+        6.675088661722839e-05,
+        0.13291200660169233
+      ],
+      "1": [
+        0.9890904366970062,
+        0.9999993443489075,
+        1.0
+      ]
+    }
+  }
+}

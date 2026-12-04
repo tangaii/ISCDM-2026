@@ -1,0 +1,13 @@
+{
+  "train158": 158,
+  "val40": 40,
+  "dev198": 198,
+  "old_test200": 200,
+  "new_test80": "NOT_ACCESSED",
+  "excluded_duplicate_cases": [
+    "[redacted]",
+    "[redacted]"
+  ],
+  "v5_training_lineage": "existing Train160 checkpoint, frozen transfer only",
+  "new_classifier_training": "Train158 only unless explicitly Dev198"
+}

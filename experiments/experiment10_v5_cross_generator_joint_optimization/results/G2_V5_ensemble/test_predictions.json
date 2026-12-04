@@ -1,0 +1,77 @@
+{
+  "status": "COMPLETE",
+  "split": "test",
+  "n": 200,
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "threshold": 0.5,
+  "metrics": {
+    "n": 200,
+    "auroc": 0.9242,
+    "acc": 0.87,
+    "sen": 0.89,
+    "spe": 0.85,
+    "f1": 0.8725490196078431,
+    "auprc": 0.9222742448905477,
+    "brier": 0.11920399416632735,
+    "logloss": 0.614618165163839,
+    "ece": 0.11167802403342177,
+    "tn": 85,
+    "fp": 15,
+    "fn": 11,
+    "tp": 89,
+    "threshold": 0.5,
+    "probability_quantiles": {
+      "0": [
+        1.0556904637296887e-06,
+        0.0014921409370688551,
+        0.9781931502485872
+      ],
+      "1": [
+        0.46303678657117103,
+        0.9992424736467215,
+        0.9999957351877978
+      ]
+    }
+  },
+  "seed_logit_auroc": {
+    "503": 0.92815,
+    "1208": 0.9261499999999999,
+    "2026": 0.9202
+  },
+  "ensemble_probability_auroc": 0.9242,
+  "probability_correlation": [
+    [
+      1.0,
+      0.9004726593902043,
+      0.9324732740753405
+    ],
+    [
+      0.9004726593902043,
+      1.0,
+      0.8904014556743945
+    ],
+    [
+      0.9324732740753406,
+      0.8904014556743944,
+      1.0
+    ]
+  ],
+  "error_complementarity_at_0_5": {
+    "503": {
+      "ensemble_correct_seed_wrong": 5,
+      "ensemble_wrong_seed_correct": 1
+    },
+    "1208": {
+      "ensemble_correct_seed_wrong": 6,
+      "ensemble_wrong_seed_correct": 5
+    },
+    "2026": {
+      "ensemble_correct_seed_wrong": 7,
+      "ensemble_wrong_seed_correct": 1
+    }
+  }
+}

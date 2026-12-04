@@ -1,0 +1,39 @@
+{
+  "system": "C_historical_fallback",
+  "new_test80": "NOT_ACCESSED",
+  "generator": {
+    "kind": "e09_g3a"
+  },
+  "weights": {
+    "g1": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+      "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+    },
+    "g3a_refiner": {
+      "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+      "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+    }
+  },
+  "classifier": {
+    "combine": "single",
+    "preprocessing": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+    "checkpoints": [
+      {
+        "path": "/model/ISCDM-2026/experiments/experiment09_aorta_refinement_ensemble/runs/G3_diagnosis_ensemble/seed503/best.pt",
+        "sha256": "8a29caeb070d4ca2cfcf78ac1ae912b9965608d6a56a1fd16cf4134ab379ccfa",
+        "lineage": {
+          "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+          "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+          "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+          "inference_batch_size": 1,
+          "restoration": "full"
+        }
+      }
+    ],
+    "calibration": {
+      "slope": 0.9512453331353672,
+      "intercept": -0.8458554209008654,
+      "threshold": 0.6514916076843313
+    }
+  }
+}

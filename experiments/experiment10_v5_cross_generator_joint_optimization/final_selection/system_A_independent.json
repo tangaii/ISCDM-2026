@@ -1,0 +1,49 @@
+{
+  "system": "A_independent_selection",
+  "new_test80": "NOT_ACCESSED",
+  "generator": {
+    "kind": "v5"
+  },
+  "weights": {
+    "v2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+      "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+    },
+    "v4": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+      "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+    },
+    "v5_refiner": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+      "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+    }
+  },
+  "classifier": {
+    "combine": "single",
+    "preprocessing": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+    "checkpoints": [
+      {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed2026/best.pt",
+        "sha256": "a0f03ca61d466290fadb79602bf8e4c9ed04171e0ae06a8b4ce7bb7906b18597",
+        "lineage": {
+          "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+          "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+          "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+          "inference_batch_size": 96,
+          "restoration": "full"
+        }
+      }
+    ],
+    "calibration": {
+      "slope": 1.2124491688517567,
+      "intercept": -0.4214345483157172,
+      "threshold": 0.5
+    }
+  },
+  "selection_basis": "Val40 predefined local composite score among the three V5-matched single models",
+  "val40_prefreeze_alternative": {
+    "checkpoint": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed1208/best.pt",
+    "val_score": 0.984403846153846,
+    "old_test200_development_note": "seed1208 had better finite old-Test200 balanced results, retained as a secondary development candidate and not used for primary freeze"
+  }
+}

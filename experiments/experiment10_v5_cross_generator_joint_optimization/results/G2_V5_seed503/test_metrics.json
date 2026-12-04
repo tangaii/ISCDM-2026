@@ -1,0 +1,41 @@
+{
+  "status": "COMPLETE",
+  "metrics": {
+    "n": 200,
+    "auroc": 0.92815,
+    "acc": 0.85,
+    "sen": 0.86,
+    "spe": 0.84,
+    "f1": 0.8514851485148515,
+    "auprc": 0.9192608749018805,
+    "brier": 0.13017617663188924,
+    "logloss": 0.9113542589397858,
+    "ece": 0.1346028680614797,
+    "tn": 84,
+    "fp": 16,
+    "fn": 14,
+    "tp": 86,
+    "threshold": 0.5,
+    "probability_quantiles": {
+      "0": [
+        7.734421308928789e-08,
+        4.1517157941704395e-05,
+        0.9955240785414962
+      ],
+      "1": [
+        0.3603010920617684,
+        0.999988868959825,
+        0.9999999920283016
+      ]
+    }
+  },
+  "seconds": 16.98619394749403,
+  "checkpoint": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed503/best.pt",
+  "lineage": {
+    "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+    "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+    "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+    "inference_batch_size": 96,
+    "restoration": "full"
+  }
+}

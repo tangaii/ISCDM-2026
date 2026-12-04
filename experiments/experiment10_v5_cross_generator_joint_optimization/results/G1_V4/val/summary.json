@@ -1,0 +1,23 @@
+{
+  "stage": "V4 frozen native",
+  "cohort": "val",
+  "expected": 40,
+  "candidates": {
+    "G1-B": {
+      "n": 40,
+      "metrics": {
+        "roi_mae_hu": 129.57002543898278,
+        "roi_psnr_db": 29.489899079987246,
+        "roi_ssim_local_3d": 0.6892104673668864,
+        "roi_4mm_mae_hu": 113.88749941880845,
+        "roi_4mm_psnr_db": 29.809091117417694,
+        "roi_4mm_ssim_local_3d": 0.6862492857043545,
+        "full_mae_hu": 64.68646777984281,
+        "full_psnr_db": 27.7084071323042,
+        "full_ssim_local_3d": 0.8213856434856158
+      },
+      "sum_case_seconds": 566.3612644374371
+    }
+  },
+  "status": "COMPLETE"
+}

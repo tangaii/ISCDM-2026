@@ -1,0 +1,103 @@
+{
+  "experiment": "ISICDM-2026 Challenge 4 experiment 10",
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "started_at_utc": "2026-12-04T05:39:38Z",
+  "finished_at_beijing": "2026-12-04T20:01:46+08:00",
+  "deadline_beijing": "2026-12-04T21:00:00+08:00",
+  "vendor_commit": "f67509964336207797cf3bbd5a1b903d8751e50e",
+  "weight_hashes_verified": true,
+  "data_protocol": {
+    "train": 158,
+    "val": 40,
+    "dev198": 198,
+    "old_test200": 200,
+    "new_test80": "NOT_ACCESSED",
+    "duplicate_exclusions": [
+      "[redacted]",
+      "[redacted]"
+    ]
+  },
+  "groups": {
+    "G0": "COMPLETE",
+    "G1": "COMPLETE_WITH_LIMITATIONS",
+    "G2": "COMPLETE",
+    "G3": "COMPLETE",
+    "G4": "NOT_STARTED",
+    "G5": "COMPLETE_WITH_LIMITATIONS",
+    "G6": "COMPLETE_WITH_LIMITATIONS"
+  },
+  "completed_artifacts": {
+    "generation": [
+      "results/G1_V5_val/summary.json",
+      "results/G1_V5_test/summary.json",
+      "results/G1_V4/val/summary.json",
+      "results/G1_V4/test/summary.json"
+    ],
+    "classification": [
+      "results/G2_V5_seed503",
+      "results/G2_V5_seed1208",
+      "results/G2_V5_seed2026",
+      "results/G2_V5_ensemble",
+      "results/G3_heterogeneous_best_val",
+      "runs/G5_aorta_delta/train_seed503/candidate_0600.pt",
+      "runs/G5_aorta_delta/train_seed503/val_metrics_0600.json",
+      "runs/G5_Dev198_600/best.pt",
+      "runs/G5_Dev198_600/test_metrics.json"
+    ],
+    "final": [
+      "final_selection/system_A_independent.json",
+      "final_selection/system_B_shared.json",
+      "final_selection/system_C_historical.json",
+      "final_selection/probe_output/inference_record.json",
+      "report.md"
+    ]
+  },
+  "resources": {
+    "monitor_utc_start": "2026-12-04T10:12:06Z",
+    "monitor_utc_end": "2026-12-04T11:31:13Z",
+    "max_formal_tasks": 3,
+    "max_tasks_per_ppu": 1,
+    "ppu_peak_gib": {
+      "ppu0": 9.914,
+      "ppu1": 38.499
+    },
+    "cgroup_peak_file_cache_gib": 148.954,
+    "anonymous_peak_gib": 12.709,
+    "oom_kill": 0,
+    "failcnt": 0,
+    "guard_events": {
+      "emergency_stop": 536,
+      "stop_cache_expansion": 95,
+      "sustained_growth_stop": 93,
+      "block_large_outputs": 1129
+    },
+    "bottleneck": "native NIfTI and file-cache I/O",
+    "final_observed_gib": 153.9,
+    "memory_budget_gib": 120.0,
+    "memory_budget_exceeded": true,
+    "final_observation_note": "After the resource monitor stopped, a cgroup memory read at approximately 19:42 Beijing showed 165.2 GB, about 153.9 GiB. The excess was predominantly file cache. No additional heavy task was started.",
+    "cgroup_monitor_sampled_peak_gib": 151.529,
+    "cgroup_peak_gib": 153.9,
+    "cgroup_peak_is_lower_bound": true,
+    "cgroup_peak_exact": "UNKNOWN_AFTER_MONITOR_STOP"
+  },
+  "selection": {
+    "primary_system_A_B_classifier": "V5 DeltaFusion seed2026, Val40 composite score 0.9860914634146342",
+    "secondary_old_test_balanced_candidate": "V5 DeltaFusion seed1208",
+    "highest_old_test_auroc_candidate": "G3-E heterogeneous logit fusion, 0.92830",
+    "historical_fallback": "E09 G3-A seed503"
+  },
+  "limitations": [
+    "G1-D/E/F/G no formal fusion evaluation",
+    "G4-B/C/D/E not started",
+    "G5-B old Test200 evaluation not completed after 600-update checkpoint",
+    "G5-C Dev198 includes Val40 and is not independent validation",
+    "system A/B exact updated-seed2026 live probe not rerun after resource guard",
+    "final cgroup memory observation was approximately 153.9 GiB, exceeding the 120 GiB active budget despite zero OOM kills"
+  ],
+  "notes": [
+    "Frozen V5 checkpoint lineage is upstream Train160.",
+    "All new outputs are under experiment10.",
+    "Historical experiment directories and weights were not modified."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "status": "COMPLETE",
+  "cohort": "val",
+  "expected_cases": 40,
+  "evaluation": "E07 local aorta proxy",
+  "official_equivalent": false,
+  "reference_commit": "server-e07-pinned-evaluator",
+  "seconds": 4829.410231206566,
+  "compute_and_io_seconds": 288.7525727674365,
+  "peak_rss_gib": 5.034763336181641,
+  "phases": {
+    "whole_image": {
+      "seconds": 4829.410231206566,
+      "compute_and_io_seconds": 288.7525727674365,
+      "peak_rss_gib": 5.034763336181641
+    }
+  },
+  "whole_model": "candidate",
+  "qc_counts": {
+    "PASS": 40
+  },
+  "models": {
+    "candidate": {
+      "cases": 40,
+      "input_dir": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G1_generation/output_dev",
+      "metrics": {
+        "roi_mae_hu": 125.47386615930941,
+        "roi_psnr_db": 29.604369109772296,
+        "roi_ssim_local_3d": 0.7148093028498128,
+        "full_mae_hu": 64.66180098147149,
+        "full_psnr_db": 27.70993396071784,
+        "full_ssim_local_3d": 0.821596151133287
+      },
+      "partial_case_means": null
+    }
+  }
+}

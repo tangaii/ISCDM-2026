@@ -1,0 +1,8 @@
+{
+  "vendor_commit": "f67509964336207797cf3bbd5a1b903d8751e50e",
+  "v2_weight": "vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+  "v4_weight": "vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+  "v5_weight": "vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+  "totalseg_weights": "experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator",
+  "totalseg_pythonpath": "experiments/experiment07_safe_recovery_innovation/envs/totalsegmentator_pkgs"
+}
