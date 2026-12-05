@@ -1,0 +1,88 @@
+{
+  "status": "COMPLETE",
+  "created": "2026-12-05T14:54:54+08:00",
+  "best_retained": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/best.pt",
+    "size": 576977853,
+    "mtime_ns": 1796450470380720105,
+    "sha256": "37979c67af7f1db794f339fb8b0755c524b98beb0726be757ed38898791a3f02"
+  },
+  "files": [
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/latest.pt",
+      "size": 1730509387,
+      "mtime_ns": 1796450509995563093,
+      "sha256": "9d50ea1c15226d6a14a93aced2071624246fbf3ae5c31ecdd52414aa780dee58",
+      "device": 3145753,
+      "inode": 422639126,
+      "nlink": 1,
+      "allocated_bytes": 1730514944,
+      "reason": "800 updates complete, optimizer/scheduler/RNG restored, best and formal predictions retained",
+      "duplicate_of_best": false,
+      "open_mapped_or_symlink": false,
+      "status": "DELETED",
+      "removed_at": "2026-12-05T14:54:54+08:00"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/candidate_0200.pt",
+      "size": 576977853,
+      "mtime_ns": 1796450393315026374,
+      "sha256": "9cd631d083b5debce8f5f8fee0fa948c2f6653ca00ac8a8bf041b106390060a9",
+      "device": 3145753,
+      "inode": 422634181,
+      "nlink": 1,
+      "allocated_bytes": 576983040,
+      "reason": "fixed-step training candidate; complete best checkpoint and validation history retained",
+      "duplicate_of_best": false,
+      "open_mapped_or_symlink": false,
+      "status": "DELETED",
+      "removed_at": "2026-12-05T14:54:54+08:00"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/candidate_0400.pt",
+      "size": 576977853,
+      "mtime_ns": 1796450431860873188,
+      "sha256": "8baf4d46f17a26c05b1e9933ebc078aad013ccb3f7b79e7ccb337fc2346051b6",
+      "device": 3145753,
+      "inode": 422634184,
+      "nlink": 1,
+      "allocated_bytes": 576983040,
+      "reason": "fixed-step training candidate; complete best checkpoint and validation history retained",
+      "duplicate_of_best": false,
+      "open_mapped_or_symlink": false,
+      "status": "DELETED",
+      "removed_at": "2026-12-05T14:54:54+08:00"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/candidate_0600.pt",
+      "size": 576977853,
+      "mtime_ns": 1796450469385724060,
+      "sha256": "37979c67af7f1db794f339fb8b0755c524b98beb0726be757ed38898791a3f02",
+      "device": 3145753,
+      "inode": 422637390,
+      "nlink": 1,
+      "allocated_bytes": 576983040,
+      "reason": "fixed-step training candidate; complete best checkpoint and validation history retained",
+      "duplicate_of_best": true,
+      "open_mapped_or_symlink": false,
+      "status": "DELETED",
+      "removed_at": "2026-12-05T14:54:54+08:00"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/candidate_0800.pt",
+      "size": 576977853,
+      "mtime_ns": 1796450507866571298,
+      "sha256": "605a63deb4bbff6976ccd56545fe81b707a4703da923387fb971cc31dde942c5",
+      "device": 3145753,
+      "inode": 422637972,
+      "nlink": 1,
+      "allocated_bytes": 576983040,
+      "reason": "fixed-step training candidate; complete best checkpoint and validation history retained",
+      "duplicate_of_best": false,
+      "open_mapped_or_symlink": false,
+      "status": "DELETED",
+      "removed_at": "2026-12-05T14:54:54+08:00"
+    }
+  ],
+  "allocated_bytes": 4038447104
+}

@@ -1,0 +1,43 @@
+{
+  "arm": "G2-E",
+  "train_lineages": {},
+  "allowed_inference_domains": [
+    "NCCT"
+  ],
+  "lineage": {
+    "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+    "domain": "NCCT"
+  },
+  "cache_manifest_sha256": {
+    "train/NCCT": "5846aa8aaad8e0f8f492120e35c9ae8050fb8578da7d4ec7067f1d69f2036676",
+    "val/NCCT": "c74486130a4ad6d1dfd9443d187ab6a36bdeed533d6511f6f4fcbf6c2e9e8bef"
+  },
+  "input_dhw": [
+    224,
+    160,
+    160
+  ],
+  "patch_size": 16,
+  "precision": "bf16",
+  "pretrained": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+  "pretrained_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+  "training_cohort": "Train158",
+  "epochs": 20,
+  "updates": 800,
+  "validate_steps": [
+    200,
+    400,
+    600,
+    800
+  ],
+  "seed": 1208,
+  "backbone_lr": 8e-06,
+  "head_lr": 0.0002,
+  "weight_decay": 0.05,
+  "grad_clip": 1.0,
+  "scheduler": "constant (E10)",
+  "effective_batch": 4,
+  "microbatch": 4,
+  "js_weight": 0.0,
+  "pair_augmentation": "E10 geometry, layers and shared intensity, correlated + independent noise"
+}

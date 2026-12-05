@@ -1,0 +1,1332 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "experiment": "E12_matched_domain_branch_audit_ncct_complement",
+  "created": "2026-12-05T13:58:26.115695+08:00",
+  "completed_at": "2026-12-05T15:18:37+08:00",
+  "deadline": "2026-12-05T21:00:00+08:00",
+  "training_implementation": {
+    "diagnosis.py": {
+      "source": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/diagnosis.py",
+        "size": 18031,
+        "mtime_ns": 1796391450174754423,
+        "sha256": "126877495d4c3e0cef5457b05fe2b24ea1cc47d16cbdef347699deef6857705f"
+      },
+      "local": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/diagnosis.py",
+        "size": 18031,
+        "mtime_ns": 1796449919332910047,
+        "sha256": "126877495d4c3e0cef5457b05fe2b24ea1cc47d16cbdef347699deef6857705f"
+      },
+      "byte_identical": true
+    },
+    "runtime.py": {
+      "source": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/runtime.py",
+        "size": 5979,
+        "mtime_ns": 1796392128591254507,
+        "sha256": "6912a210f2c792699821e53187535f7a3ba6eb3a90e171a0eca84a1c1a587b40"
+      },
+      "local": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/runtime.py",
+        "size": 5702,
+        "mtime_ns": 1796449919343910003,
+        "sha256": "8bdb5987df639adfbad4b653dae9ec6da669913368a007d6d4c539c93ee737b6"
+      },
+      "byte_identical": false
+    },
+    "delta_fusion.py": {
+      "source": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/delta_fusion.py",
+        "size": 3926,
+        "mtime_ns": 1796377414448229592,
+        "sha256": "3d5b4a57a630df52e6ec4f5083cd819475eca8e17446376393437094d7273504"
+      },
+      "local": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/delta_fusion.py",
+        "size": 3926,
+        "mtime_ns": 1796449919336910031,
+        "sha256": "3d5b4a57a630df52e6ec4f5083cd819475eca8e17446376393437094d7273504"
+      },
+      "byte_identical": true
+    },
+    "views.py": {
+      "source": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/views.py",
+        "size": 4755,
+        "mtime_ns": 1796364415339269938,
+        "sha256": "88f74281b1843ea6d2d4e518088741e344267d423b3941fed5becfac1eaa1446"
+      },
+      "local": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/views.py",
+        "size": 4755,
+        "mtime_ns": 1796449919336910031,
+        "sha256": "88f74281b1843ea6d2d4e518088741e344267d423b3941fed5becfac1eaa1446"
+      },
+      "byte_identical": true
+    },
+    "classification_metrics.py": {
+      "source": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/classification_metrics.py",
+        "size": 1785,
+        "mtime_ns": 1796364415343269922,
+        "sha256": "1a2dced4cf1df757b4dcb4a5ec848413cdb1a86c10db935799a45055fee16bda"
+      },
+      "local": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/classification_metrics.py",
+        "size": 1785,
+        "mtime_ns": 1796449919336910031,
+        "sha256": "1a2dced4cf1df757b4dcb4a5ec848413cdb1a86c10db935799a45055fee16bda"
+      },
+      "byte_identical": true
+    },
+    "cohort.py": {
+      "source": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/cohort.py",
+        "size": 519,
+        "mtime_ns": 1796364415355269875,
+        "sha256": "78586283b9be5b860f3f0c838e9d34645cd759a8a9ce29bebab72921139b3ae6"
+      },
+      "local": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/cohort.py",
+        "size": 519,
+        "mtime_ns": 1796449919337910027,
+        "sha256": "78586283b9be5b860f3f0c838e9d34645cd759a8a9ce29bebab72921139b3ae6"
+      },
+      "byte_identical": true
+    },
+    "common.py": {
+      "source": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/common.py",
+        "size": 3198,
+        "mtime_ns": 1796364415357269867,
+        "sha256": "3c8d601ec474fea2b89558345d06d704e25abf542708c135c5f19b3f78943b66"
+      },
+      "local": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/common.py",
+        "size": 2925,
+        "mtime_ns": 1796450111066148073,
+        "sha256": "d39b3254f36ace4dfc72085f60603a4a91f7f191ca007c16f4adf5cc85e89eb6"
+      },
+      "byte_identical": false
+    }
+  },
+  "training_source_adaptations": [
+    "E12 outputs and clock.",
+    "Reuse E11 cache manifests from the independent E12 runtime.",
+    "Original architecture, data, optimization, selection and augmentation."
+  ],
+  "code": {
+    "acceptance.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/acceptance.py",
+      "size": 5810,
+      "mtime_ns": 1796452491457837307,
+      "sha256": "6e2c4e6dde481e34f08517111ebe357a68aa679f0cfdfbbdf0498537268f5c6c"
+    },
+    "checkpoint_cleanup.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/checkpoint_cleanup.py",
+      "size": 4866,
+      "mtime_ns": 1796453686349252521,
+      "sha256": "56dfbb6a419ec878c04a38fba1ddb84cc4117ff46ad6b8f203882872a2ab4ee6"
+    },
+    "classification_metrics.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/classification_metrics.py",
+      "size": 1785,
+      "mtime_ns": 1796449919336910031,
+      "sha256": "1a2dced4cf1df757b4dcb4a5ec848413cdb1a86c10db935799a45055fee16bda"
+    },
+    "cohort.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/cohort.py",
+      "size": 519,
+      "mtime_ns": 1796449919337910027,
+      "sha256": "78586283b9be5b860f3f0c838e9d34645cd759a8a9ce29bebab72921139b3ae6"
+    },
+    "common.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/common.py",
+      "size": 2925,
+      "mtime_ns": 1796450111066148073,
+      "sha256": "d39b3254f36ace4dfc72085f60603a4a91f7f191ca007c16f4adf5cc85e89eb6"
+    },
+    "coverage_audit.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/coverage_audit.py",
+      "size": 11455,
+      "mtime_ns": 1796453516681898958,
+      "sha256": "9a84872622271c619f148f64da0eff136e9b1ba73a0ac5b5dd643d9308208430"
+    },
+    "delta_fusion.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/delta_fusion.py",
+      "size": 3926,
+      "mtime_ns": 1796449919336910031,
+      "sha256": "3d5b4a57a630df52e6ec4f5083cd819475eca8e17446376393437094d7273504"
+    },
+    "diagnosis.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/diagnosis.py",
+      "size": 18031,
+      "mtime_ns": 1796449919332910047,
+      "sha256": "126877495d4c3e0cef5457b05fe2b24ea1cc47d16cbdef347699deef6857705f"
+    },
+    "dual_domain_audit.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/dual_domain_audit.py",
+      "size": 22514,
+      "mtime_ns": 1796454412602633776,
+      "sha256": "934438626c30deebd694baf7d1613b5b1177201a70ebbc6eed25040f0a6aa477"
+    },
+    "e12_resource_runner.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/e12_resource_runner.py",
+      "size": 12209,
+      "mtime_ns": 1796452262237732816,
+      "sha256": "7ba2ad657935e1f01a0144f73d4438c06a985da23668c8c747adf0a6d3f3e296"
+    },
+    "generation_audit.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/generation_audit.py",
+      "size": 9652,
+      "mtime_ns": 1796453620838502121,
+      "sha256": "5764fd09a6ecf99bc5089b9a15d46dd582717340cd4bafbce1621fe7a8de12a9"
+    },
+    "ppu_sampler.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/ppu_sampler.py",
+      "size": 1240,
+      "mtime_ns": 1796450449735802152,
+      "sha256": "2a0593f387c4a9d2dbf0e377dec4554b187a6ce38ab00167b2fdd9fdcebc6105"
+    },
+    "resource_audit.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/resource_audit.py",
+      "size": 9920,
+      "mtime_ns": 1796454831936235361,
+      "sha256": "3c74f1903ebcbbd44f6b374925abc80a81546dc5b3859f9650330445e56a6264"
+    },
+    "runtime.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/runtime.py",
+      "size": 5702,
+      "mtime_ns": 1796449919343910003,
+      "sha256": "8bdb5987df639adfbad4b653dae9ec6da669913368a007d6d4c539c93ee737b6"
+    },
+    "select_e12.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/select_e12.py",
+      "size": 9545,
+      "mtime_ns": 1796454657286878651,
+      "sha256": "78433c1a04e0cd8e7d5301692e92f55dddca2071eb61f4fea6bf059eb4accffc"
+    },
+    "verify_training.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/verify_training.py",
+      "size": 5117,
+      "mtime_ns": 1796453018384800600,
+      "sha256": "5f170e204fc3e349c380337d5b3512f14cbf54d32978d271fac5fa60dd8172f7"
+    },
+    "views.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/views.py",
+      "size": 4755,
+      "mtime_ns": 1796449919336910031,
+      "sha256": "88f74281b1843ea6d2d4e518088741e344267d423b3941fed5becfac1eaa1446"
+    }
+  },
+  "initial_code_sha256": {
+    "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/classification_metrics.py": "1a2dced4cf1df757b4dcb4a5ec848413cdb1a86c10db935799a45055fee16bda",
+    "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/cohort.py": "78586283b9be5b860f3f0c838e9d34645cd759a8a9ce29bebab72921139b3ae6",
+    "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/common.py": "d39b3254f36ace4dfc72085f60603a4a91f7f191ca007c16f4adf5cc85e89eb6",
+    "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/delta_fusion.py": "3d5b4a57a630df52e6ec4f5083cd819475eca8e17446376393437094d7273504",
+    "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/diagnosis.py": "126877495d4c3e0cef5457b05fe2b24ea1cc47d16cbdef347699deef6857705f",
+    "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/e12_resource_runner.py": "9cd86c82f63e9cf7e592d87576d885376109c43b47befb58b8d0e447d789f512",
+    "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/runtime.py": "8bdb5987df639adfbad4b653dae9ec6da669913368a007d6d4c539c93ee737b6",
+    "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/views.py": "88f74281b1843ea6d2d4e518088741e344267d423b3941fed5becfac1eaa1446"
+  },
+  "source_cohort": {
+    "path": "/model/ISCDM-2026/selected_cases.csv",
+    "size": 87760,
+    "mtime_ns": 1794412116000000000,
+    "sha256": "78dad864bf4cb13cdfb0a71c3abbe6887b9649db7730bd7ad47c2fd0ecb35ba0"
+  },
+  "cache_manifests": {
+    "train/NCCT": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/train-NCCT.json",
+      "size": 151506,
+      "mtime_ns": 1796389733768053052,
+      "sha256": "72f59d52a3ae695e4c84cfd36e9a57457cd455f0e06ff39e1550ee40e024ec23",
+      "n": 158,
+      "case_manifest_digest": "5846aa8aaad8e0f8f492120e35c9ae8050fb8578da7d4ec7067f1d69f2036676",
+      "generator_weights": {
+        "flexict": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+          "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+        }
+      }
+    },
+    "train/V5": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/train-V5.json",
+      "size": 422905,
+      "mtime_ns": 1796390980661483023,
+      "sha256": "ca5a95d123f51adda6c1a1b51a3aac845b9b13be45db91e672707e0ebfa0793a",
+      "n": 158,
+      "case_manifest_digest": "765bf2376aa719a92ea39c89bfcf8b72c3d52c922780f25ef99e57deaab4b32d",
+      "generator_weights": {
+        "v2": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+          "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+        },
+        "v4": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+          "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+        },
+        "v5_refiner": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+          "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+        }
+      }
+    },
+    "train/G3-A": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/train-G3-A.json",
+      "size": 259242,
+      "mtime_ns": 1796389837776670928,
+      "sha256": "d3c8e1641661aa419ce0b8e4efc109dd89a5f626a06b983e2f3011a4d95f4474",
+      "n": 158,
+      "case_manifest_digest": "4d6d7e5b5540b0297cfb4323f1305152d8a4bc706d627403ddedc41a8ae88565",
+      "generator_weights": {
+        "g1": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+          "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+        },
+        "g3a_refiner": {
+          "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+          "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+        }
+      }
+    },
+    "val/NCCT": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/val-NCCT.json",
+      "size": 38722,
+      "mtime_ns": 1796389750450991624,
+      "sha256": "ce38d90cacd110b2d89cf31729a165ebcb4e9038baf8d08aef72c0a29c4d7909",
+      "n": 40,
+      "case_manifest_digest": "c74486130a4ad6d1dfd9443d187ab6a36bdeed533d6511f6f4fcbf6c2e9e8bef",
+      "generator_weights": {
+        "flexict": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+          "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+        }
+      }
+    },
+    "val/V5": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/val-V5.json",
+      "size": 111141,
+      "mtime_ns": 1796390980840482364,
+      "sha256": "a57496ca490a040519274e8de64b168cb6f264d9719fadbe978115be212bcd5a",
+      "n": 40,
+      "case_manifest_digest": "c364cad73c1f1e3da12a45d339addccb158cd29a7729af720e78ff4b3ac672a9",
+      "generator_weights": {
+        "v2": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+          "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+        },
+        "v4": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+          "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+        },
+        "v5_refiner": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+          "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+        }
+      }
+    },
+    "val/G3-A": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/val-G3-A.json",
+      "size": 65850,
+      "mtime_ns": 1796389839168665831,
+      "sha256": "d9f9f0cbf0e2aefff377087add93cf443eb93945af5fd9e155841bd7c5e4ba47",
+      "n": 40,
+      "case_manifest_digest": "9fa47398cd4dba35db6dd7ecc4743e45405c92718dc5f6f50b4100aa5e24d20d",
+      "generator_weights": {
+        "g1": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+          "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+        },
+        "g3a_refiner": {
+          "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+          "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+        }
+      }
+    },
+    "test/NCCT": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/test-NCCT.json",
+      "size": 185685,
+      "mtime_ns": 1796389782159874871,
+      "sha256": "275b3fba94a45ac0cbbdd0d3bda1accf8f407905cc442b98c99732a31d09906e",
+      "n": 200,
+      "case_manifest_digest": "8a0cea9a8c83512e9cc317868050546b58aeedd8cf604f7b6157097c005300f3",
+      "generator_weights": {
+        "flexict": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+          "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+        }
+      }
+    },
+    "test/V5": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/test-V5.json",
+      "size": 426458,
+      "mtime_ns": 1796389918075376911,
+      "sha256": "7c3d1d317ea9368fffd28989f690c426a0a47b5b9d9c21ad5733fa3e72fea5ac",
+      "n": 200,
+      "case_manifest_digest": "73ef901096ae8d8d21f09b613ad97777a2b92c7a5721fa67e543b9908c59776c",
+      "generator_weights": {
+        "v2": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+          "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+        },
+        "v4": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+          "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+        },
+        "v5_refiner": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+          "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+        }
+      }
+    },
+    "test/G3-A": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/test-G3-A.json",
+      "size": 247843,
+      "mtime_ns": 1796390033279955085,
+      "sha256": "dafa8793ae54df935356f81df69a84f1cce94d75dec2319c981edcad6eacf093",
+      "n": 200,
+      "case_manifest_digest": "1ccd30c7ccb62c98e24c0c2fe50faecd8ec285482ad2081dc211d7b78e8b1c4a",
+      "generator_weights": {
+        "g1": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+          "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+        },
+        "g3a_refiner": {
+          "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+          "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+        }
+      }
+    }
+  },
+  "generation_lineages": {
+    "V5": {
+      "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+      "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+      "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+      "inference_batch_size": 96,
+      "restoration": "full"
+    },
+    "G3-A": {
+      "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+      "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+      "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+      "inference_batch_size": 1,
+      "restoration": "full"
+    }
+  },
+  "system_a_lineage": {
+    "lineage": {
+      "domain": "V5-G3A-fusion",
+      "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+      "v5": {
+        "v2": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+          "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+        },
+        "v4": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+          "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+        },
+        "v5_refiner": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+          "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+        },
+        "totalseg_fast": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+          "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+        },
+        "totalseg_crop": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+          "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+        }
+      },
+      "generation_protocol": {
+        "recipe": "aorta-v5-residual-3d-2mm-v1",
+        "precision": "bf16",
+        "compact_batch_size": 96,
+        "native_reconstruction_batch_size": 24,
+        "channels_last_3d": true,
+        "residual_projection": "upstream patch_change in native V4 HU, linear, half-to-even int16"
+      },
+      "g3a": {
+        "g1": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+          "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+        },
+        "g3a_refiner": {
+          "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+          "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+        }
+      },
+      "v5_share": 0.75
+    },
+    "cache_manifests": {
+      "train": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/train-V5-G3A-fusion.json",
+        "size": 1613632,
+        "mtime_ns": 1796410813138307230,
+        "sha256": "76ea85393360f690857e4932358a2668c67b6697a0fcb5baec00e0cac51fb03b",
+        "n": 158
+      },
+      "val": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/val-V5-G3A-fusion.json",
+        "size": 412801,
+        "mtime_ns": 1796411159901963880,
+        "sha256": "e7ef9c91044c9c6a2f01c18752d8fb810ae93f27f1b83bed70a57451d823a7d5",
+        "n": 40
+      },
+      "test": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/test-V5-G3A-fusion.json",
+        "size": 1838123,
+        "mtime_ns": 1796412653375197002,
+        "sha256": "5fb0ba170b7ef29fdc3e97266475dd28255fbf8b1e01902650a1aabc589dff37",
+        "n": 200
+      }
+    },
+    "classifier": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G4-match/seed503/best.pt",
+      "size": 578398965,
+      "mtime_ns": 1796411453514833104,
+      "sha256": "c8fd51d9b98f0c9d97ea83a863ca4df203bc259ddaa13c580c3a2a48eae0a1bc"
+    },
+    "config": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/final_selection/system_A.json",
+      "size": 16263,
+      "mtime_ns": 1796412751182819957,
+      "sha256": "46174d9ed930857b6c4cabb2548829e228e4cc6dfdafbd5650b69afaab62cedf"
+    },
+    "e12_probability": "raw at 0.5"
+  },
+  "prediction_sources": {
+    "val": {
+      "G2-C-503-V5": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/val_V5.csv",
+        "size": 1976,
+        "mtime_ns": 1796391315799249148,
+        "sha256": "c2a6ac6e48fb2bf241c3a9bcd25d8b3e9818f2b33af90eed1b61db586f80b98a",
+        "n": 40,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/training.json",
+          "size": 11796,
+          "mtime_ns": 1796391427012839698,
+          "sha256": "722328d7f2d7ce704a66f6ac501d9372b00d4739530e03f7a82ef34cfc8b0922"
+        },
+        "historical_sha256": "c2a6ac6e48fb2bf241c3a9bcd25d8b3e9818f2b33af90eed1b61db586f80b98a",
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        }
+      },
+      "G2-C-503-G3-A": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/val_G3-A.csv",
+        "size": 1986,
+        "mtime_ns": 1796391315800249144,
+        "sha256": "788ca65901ea8e7c7e78d4cea8fdb2cfa9b53bdb4def9d7c0b38e150178867d2",
+        "n": 40,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/training.json",
+          "size": 11796,
+          "mtime_ns": 1796391427012839698,
+          "sha256": "722328d7f2d7ce704a66f6ac501d9372b00d4739530e03f7a82ef34cfc8b0922"
+        },
+        "historical_sha256": null,
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        }
+      },
+      "G2-C-1208-V5": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/val_V5.csv",
+        "size": 1956,
+        "mtime_ns": 1796392402237244809,
+        "sha256": "824b6b0cac1a166473043eb7a4dbebfb3655e997d2237448d58db1cc41443e9e",
+        "n": 40,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/training.json",
+          "size": 11872,
+          "mtime_ns": 1796392406137230419,
+          "sha256": "2e17b3cc32c87d8c7145bb3a7ba24034d0f72574727ed0cbbff896ef9ce0663e"
+        },
+        "historical_sha256": "824b6b0cac1a166473043eb7a4dbebfb3655e997d2237448d58db1cc41443e9e",
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        }
+      },
+      "G2-C-1208-G3-A": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/val_G3-A.csv",
+        "size": 1966,
+        "mtime_ns": 1796392402238244805,
+        "sha256": "fbd84a7e8e0c419a45904f6f78e74cc4d4e84d23e6c6ad2d943643b3549bc8d7",
+        "n": 40,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/training.json",
+          "size": 11872,
+          "mtime_ns": 1796392406137230419,
+          "sha256": "2e17b3cc32c87d8c7145bb3a7ba24034d0f72574727ed0cbbff896ef9ce0663e"
+        },
+        "historical_sha256": null,
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        }
+      },
+      "G2-D-503-V5": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/val_V5.csv",
+        "size": 1953,
+        "mtime_ns": 1796391419416867659,
+        "sha256": "6c89369b8bd3ddeafb19e1814fba7682379ab33f011fb2fcb00807b12bd71c99",
+        "n": 40,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/training.json",
+          "size": 11744,
+          "mtime_ns": 1796391528536465919,
+          "sha256": "9218fb65ecf7c7f3bf7f363b7512f2aa93bfc42c536ca20fedc9ff3bf7f2459a"
+        },
+        "historical_sha256": "6c89369b8bd3ddeafb19e1814fba7682379ab33f011fb2fcb00807b12bd71c99",
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        }
+      },
+      "G2-D-503-G3-A": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/val_G3-A.csv",
+        "size": 1978,
+        "mtime_ns": 1796391419417867655,
+        "sha256": "1d21771f27de2d3889dbacb4f958d67ec2b66d49ccde48edfab0b0e7acc06378",
+        "n": 40,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/training.json",
+          "size": 11744,
+          "mtime_ns": 1796391528536465919,
+          "sha256": "9218fb65ecf7c7f3bf7f363b7512f2aa93bfc42c536ca20fedc9ff3bf7f2459a"
+        },
+        "historical_sha256": null,
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        }
+      },
+      "G2-E-503-NCCT": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-E/seed503/val_NCCT.csv",
+        "size": 1986,
+        "mtime_ns": 1796389886548492348,
+        "sha256": "6d067805f78721a6a25aaa941208fad6e6d779afe8e8e1789d54851a46f721af",
+        "n": 40,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-E/seed503/training.json",
+          "size": 7037,
+          "mtime_ns": 1796389963637210085,
+          "sha256": "9d812cea7a4b9db5703481ec6c631e72178ca9b0128ea325e43db469c16d18b3"
+        },
+        "historical_sha256": "6d067805f78721a6a25aaa941208fad6e6d779afe8e8e1789d54851a46f721af",
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        }
+      },
+      "G2-E-1208-NCCT": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/val_NCCT.csv",
+        "size": 1981,
+        "mtime_ns": 1796450469828722299,
+        "sha256": "376dfa586e3a0ba422f94ce428dee423e3246349f08f4531bf3dc53a35b38ec7",
+        "n": 40,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/training.json",
+          "size": 7027,
+          "mtime_ns": 1796450511083558900,
+          "sha256": "d9e8e0ca966f8ae40b120ae892c1bfa7e9d16439ace81af45a61edea7eb4a371"
+        }
+      },
+      "G4-match-503-V5-G3A-fusion": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G4-match/seed503/val_V5-G3A-fusion.csv",
+        "size": 1971,
+        "mtime_ns": 1796411452942835304,
+        "sha256": "9fafa4442f940126ccc9ff2d507b9ab791282db5e4ab071238bc02bcdab084cc",
+        "n": 40,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G4-match/seed503/training.json",
+          "size": 7107,
+          "mtime_ns": 1796411529342541476,
+          "sha256": "cfe67799c44121f59da3d9857711d4f31ab21712ec44f0e5748acb2cb1fd00b3"
+        },
+        "historical_sha256": "9fafa4442f940126ccc9ff2d507b9ab791282db5e4ab071238bc02bcdab084cc",
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        },
+        "comparison_probability": "raw at 0.5 as required by E12"
+      },
+      "System C": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/results/G2_V5_ensemble/val_predictions.csv",
+        "size": 7327,
+        "mtime_ns": 1796375060563992576,
+        "sha256": "9bb948bf037566219c7632fdfeed746e074927aa878d4694ad5a7f52dc15c41b",
+        "n": 40,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 1.1102230246251565e-16
+      },
+      "E10-503": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/results/G2_V5_seed503/val_predictions.csv",
+        "size": 3528,
+        "mtime_ns": 1796374995748243515,
+        "sha256": "4610f537d6789f33033619d4054969eb65f902a2c43d88146093ad1c1910a2c8",
+        "n": 40,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0
+      },
+      "E10-1208": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/results/G2_V5_seed1208/val_predictions.csv",
+        "size": 3553,
+        "mtime_ns": 1796375009890188764,
+        "sha256": "fa88519fdea0818891e00778937fbc4445cca2da58e1a58220000145cbf9a208",
+        "n": 40,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0
+      },
+      "E10-2026": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/results/G2_V5_seed2026/val_predictions.csv",
+        "size": 3546,
+        "mtime_ns": 1796375023747135115,
+        "sha256": "3dcb349821d2186952e5f6df7fc3b011987ed39a98d6d8c40ffa55a96d0bc70a",
+        "n": 40,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0
+      }
+    },
+    "test": {
+      "G2-C-503-V5": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/test_V5.csv",
+        "size": 8761,
+        "mtime_ns": 1796391559502351912,
+        "sha256": "790d71c0968006f4f6565fcfc28b141b19882da0468d8800208ff6dede68ce2c",
+        "n": 200,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/test_metrics.json",
+          "size": 1831,
+          "mtime_ns": 1796391559517351857,
+          "sha256": "ba37d2fe79c8943f032bc71bff55bc9dcc99b81c7dd45d9db06d54bc69bc2d7d"
+        },
+        "historical_sha256": "790d71c0968006f4f6565fcfc28b141b19882da0468d8800208ff6dede68ce2c",
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        }
+      },
+      "G2-C-503-G3-A": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/test_G3-A.csv",
+        "size": 8825,
+        "mtime_ns": 1796391559504351905,
+        "sha256": "637b8db0bcf009694c23042a36576b9a0519d2e35e0c7479fd614af724865564",
+        "n": 200,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/test_metrics.json",
+          "size": 1831,
+          "mtime_ns": 1796391559517351857,
+          "sha256": "ba37d2fe79c8943f032bc71bff55bc9dcc99b81c7dd45d9db06d54bc69bc2d7d"
+        },
+        "historical_sha256": null,
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        }
+      },
+      "G2-C-1208-V5": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/test_V5.csv",
+        "size": 8784,
+        "mtime_ns": 1796392435904120585,
+        "sha256": "ec9d8bd9f7f12aa7c05145effe2337549788e92614508da54c586188f1343079",
+        "n": 200,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/test_metrics.json",
+          "size": 1851,
+          "mtime_ns": 1796392435918120533,
+          "sha256": "164026c0bdc68a692b32aef63664161500f2f24d3691a099c525b5750cca1ff1"
+        },
+        "historical_sha256": "ec9d8bd9f7f12aa7c05145effe2337549788e92614508da54c586188f1343079",
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        }
+      },
+      "G2-C-1208-G3-A": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/test_G3-A.csv",
+        "size": 8758,
+        "mtime_ns": 1796392435905120581,
+        "sha256": "578bbade552901b74a8ada6f64301d017e5b96b36e5d1abf52d8ba48f86db214",
+        "n": 200,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/test_metrics.json",
+          "size": 1851,
+          "mtime_ns": 1796392435918120533,
+          "sha256": "164026c0bdc68a692b32aef63664161500f2f24d3691a099c525b5750cca1ff1"
+        },
+        "historical_sha256": null,
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        }
+      },
+      "G2-D-503-V5": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/test_V5.csv",
+        "size": 8725,
+        "mtime_ns": 1796391560734347376,
+        "sha256": "f6d1b8812e964962e417be0cbec006d4ca7ef35723244217102074d7b6180e71",
+        "n": 200,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/test_metrics.json",
+          "size": 1842,
+          "mtime_ns": 1796391560748347325,
+          "sha256": "85c948782685d55595129b24c6efe2ccb43355eb3ba9dc4f28ce43a5303b1e97"
+        },
+        "historical_sha256": "f6d1b8812e964962e417be0cbec006d4ca7ef35723244217102074d7b6180e71",
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        }
+      },
+      "G2-D-503-G3-A": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/test_G3-A.csv",
+        "size": 8799,
+        "mtime_ns": 1796391560735347373,
+        "sha256": "c1958ae68bb1a69c38c07e6e2e4e5d7ab388e72d8682520dcc9932be2e8a0fcb",
+        "n": 200,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/test_metrics.json",
+          "size": 1842,
+          "mtime_ns": 1796391560748347325,
+          "sha256": "85c948782685d55595129b24c6efe2ccb43355eb3ba9dc4f28ce43a5303b1e97"
+        },
+        "historical_sha256": null,
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        }
+      },
+      "G2-E-503-NCCT": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-E/seed503/test_NCCT.csv",
+        "size": 8813,
+        "mtime_ns": 1796391969201842623,
+        "sha256": "f4500157337633ff0c3a6220d9b76717ad61c21efa7d254d0f08a45d76494fc2",
+        "n": 200,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-E/seed503/test_metrics.json",
+          "size": 1042,
+          "mtime_ns": 1796391969207842600,
+          "sha256": "868b9eb2213a5f1bfdcb4d3fdef091e944d9cd40c63748d6eb767e715b948092"
+        },
+        "historical_sha256": "f4500157337633ff0c3a6220d9b76717ad61c21efa7d254d0f08a45d76494fc2",
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        }
+      },
+      "G2-E-1208-NCCT": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/test_NCCT.csv",
+        "size": 8857,
+        "mtime_ns": 1796451256594674057,
+        "sha256": "d88589e40575e76d3a83cdc111cc60c38d476b02645fbc6c5c42fbf98eb1329a",
+        "n": 200,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/test_metrics.json",
+          "size": 1075,
+          "mtime_ns": 1796451256600674034,
+          "sha256": "a65b2d5f580da326ff4efdfc4f96d3e0fdbbbe76e741f8903c4b18e3d94a0ece"
+        }
+      },
+      "G4-match-503-V5-G3A-fusion": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G4-match/seed503/test_V5-G3A-fusion.csv",
+        "size": 8774,
+        "mtime_ns": 1796412677431104267,
+        "sha256": "63ab427a6551ce04652cc1e9219c5ed213727d878534c607ee39d0c62a0f1e46",
+        "n": 200,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0,
+        "metric_reference": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G4-match/seed503/test_metrics.json",
+          "size": 1082,
+          "mtime_ns": 1796412677438104240,
+          "sha256": "fa7eedebbb8508ef9be5486ffd3509bfb485890e0d21025d299152876a930b79"
+        },
+        "historical_sha256": "63ab427a6551ce04652cc1e9219c5ed213727d878534c607ee39d0c62a0f1e46",
+        "publication": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+          "size": 271661,
+          "mtime_ns": 1796412734243885256,
+          "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+        },
+        "comparison_probability": "raw at 0.5 as required by E12"
+      },
+      "System C": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/results/G2_V5_ensemble/test_predictions.csv",
+        "size": 34881,
+        "mtime_ns": 1796375062093986653,
+        "sha256": "c828f5e2408cb8550bd9fadf4d9d400bff0ab45c9e1d20930b775aa61e9a88c8",
+        "n": 200,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 1.1102230246251565e-16
+      },
+      "E10-503": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/results/G2_V5_seed503/test_predictions.csv",
+        "size": 16186,
+        "mtime_ns": 1796374921085528852,
+        "sha256": "3505dd28c3cd5fafae9d71d8fc8b724d41cf238eef94cd089b14598ccf58342f",
+        "n": 200,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0
+      },
+      "E10-1208": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/results/G2_V5_seed1208/test_predictions.csv",
+        "size": 16250,
+        "mtime_ns": 1796374872470714381,
+        "sha256": "9b0de7193e23013a146e4ad5dc20f4f8048f530a8a305e72a30c67b6f2f12a0d",
+        "n": 200,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0
+      },
+      "E10-2026": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/results/G2_V5_seed2026/test_predictions.csv",
+        "size": 16243,
+        "mtime_ns": 1796374867374733829,
+        "sha256": "c1c7f1fed6d7121bb62dde0fce2f0fbac666c710e9996e8863c6d0961da74a5c",
+        "n": 200,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 0.0
+      }
+    }
+  },
+  "historical_weights": {
+    "classifier_0": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed503/best.pt",
+      "size": 578396896,
+      "mtime_ns": 1796369679667901113,
+      "sha256": "3912315a506d3e33fe285c3e851418cba3fc337c86fa5b189abebef2b6371353"
+    },
+    "classifier_1": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed1208/best.pt",
+      "size": 578396896,
+      "mtime_ns": 1796369754787609109,
+      "sha256": "492a5c07e7d02a9f96effe2bb21d017a25151ead00df025f6fa453cc0e8b8603"
+    },
+    "classifier_2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed2026/best.pt",
+      "size": 578396896,
+      "mtime_ns": 1796370563847350871,
+      "sha256": "a0f03ca61d466290fadb79602bf8e4c9ed04171e0ae06a8b4ce7bb7906b18597"
+    },
+    "flexict": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+      "size": 576020060,
+      "mtime_ns": 1796184901978665486,
+      "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+    },
+    "totalseg_crop": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "size": 164951587,
+      "mtime_ns": 1796224693766335878,
+      "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+    },
+    "totalseg_fast": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "size": 164939235,
+      "mtime_ns": 1796224299740926020,
+      "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+    },
+    "v2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+      "size": 1064701,
+      "mtime_ns": 1796362842793449249,
+      "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+    },
+    "v4": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+      "size": 3192741,
+      "mtime_ns": 1796362842812449174,
+      "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+    },
+    "v5_refiner": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+      "size": 96405,
+      "mtime_ns": 1796362842786449276,
+      "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+    },
+    "G2-C-503": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/best.pt",
+      "size": 578397557,
+      "mtime_ns": 1796391316361247078,
+      "sha256": "213149f29f7ee7c0d2d167f7251ec346c63258980070ab73e47ec67f742fd5d6"
+    },
+    "G2-C-1208": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/best.pt",
+      "size": 578397557,
+      "mtime_ns": 1796392402788242776,
+      "sha256": "a2ae5550a6064136b84907510a4066b8a2405722bc15ab636112f38509d789f4"
+    },
+    "G2-D-503": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/best.pt",
+      "size": 578397557,
+      "mtime_ns": 1796391419981865579,
+      "sha256": "5dc6ea0188da34365c9c32e39075f25bfc68aab9fbf80e9cf3d8bcb28199e4c7"
+    },
+    "G2-E-503": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-E/seed503/best.pt",
+      "size": 576977853,
+      "mtime_ns": 1796389887089490367,
+      "sha256": "549dd0528c3c5d108d7c5407ae7e689bc86c80495e53f4a651a78b6563054955"
+    },
+    "G4-match-503": {
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G4-match/seed503/best.pt",
+      "size": 578398965,
+      "mtime_ns": 1796411453514833104,
+      "sha256": "c8fd51d9b98f0c9d97ea83a863ca4df203bc259ddaa13c580c3a2a48eae0a1bc"
+    },
+    "g1": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+      "size": 45489475,
+      "mtime_ns": 1796187608540606400,
+      "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+    },
+    "g3a_refiner": {
+      "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+      "size": 14008117,
+      "mtime_ns": 1796280226910491926,
+      "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+    }
+  },
+  "new_weight": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/best.pt",
+    "size": 576977853,
+    "mtime_ns": 1796450470380720105,
+    "sha256": "37979c67af7f1db794f339fb8b0755c524b98beb0726be757ed38898791a3f02"
+  },
+  "training_output": {
+    "best.sha256": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/best.sha256",
+      "size": 74,
+      "mtime_ns": 1796454949996793783,
+      "sha256": "1abfb325e38fb9f9f0b8772641b0883ec56d5088e7b6716a7d46d1571d61cb21"
+    },
+    "config.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/config.json",
+      "size": 1165,
+      "mtime_ns": 1796450354254181609,
+      "sha256": "234a4b18b221d56ab847f1dde6dd6d8d80b4e1d5342e919c29cb21a9a1295bb4"
+    },
+    "training.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/training.json",
+      "size": 7027,
+      "mtime_ns": 1796450511083558900,
+      "sha256": "d9e8e0ca966f8ae40b120ae892c1bfa7e9d16439ace81af45a61edea7eb4a371"
+    },
+    "val_NCCT.csv": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/val_NCCT.csv",
+      "size": 1981,
+      "mtime_ns": 1796450469828722299,
+      "sha256": "376dfa586e3a0ba422f94ce428dee423e3246349f08f4531bf3dc53a35b38ec7"
+    },
+    "test_NCCT.csv": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/test_NCCT.csv",
+      "size": 8857,
+      "mtime_ns": 1796451256594674057,
+      "sha256": "d88589e40575e76d3a83cdc111cc60c38d476b02645fbc6c5c42fbf98eb1329a"
+    },
+    "training_verification.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/training_verification.json",
+      "size": 1652,
+      "mtime_ns": 1796453042467707691,
+      "sha256": "84f6a839065fe59ce4bb236bddaea32c44b39bcd6797eb246367804c3697dfed"
+    },
+    "epoch_resources.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/epoch_resources.json",
+      "size": 10540,
+      "mtime_ns": 1796454837706213930,
+      "sha256": "d1b7f10c1b9ffe6bb01fdfb73ec3c5bef844f2efd4cce2e2bd770a4d2f10c4ee"
+    },
+    "checkpoint_cleanup.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/checkpoint_cleanup.json",
+      "size": 3723,
+      "mtime_ns": 1796453694405221827,
+      "sha256": "766140ac013b0124bcdc1943b28baf401c7efcfe9afab51e875fc3e72c546951"
+    }
+  },
+  "final_config": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+    "size": 14599,
+    "mtime_ns": 1796454107780645024,
+    "sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc"
+  },
+  "final_inference_sources": {
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/diagnosis.py": "126877495d4c3e0cef5457b05fe2b24ea1cc47d16cbdef347699deef6857705f",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/final_inference.py": "2e9c3f1c18f2db1e592cd866057feb0fc2e85a0c1b063488ebcf42619fc4f3e5",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/g3a_native.py": "363e2843303f348bf934df37281afaaa9f90aacc8e894963d2d4806690a6d89e",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/generation_v5.py": "0cd840abb759a75526050a59d805a3f69b37569a79abaf9aa2a43daef1092350",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/ops.py": "1d4b0beab6ce008169c94c692ad4693ea2ffc65ed866c29b74da1adeeed49cf8",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/runtime.py": "6912a210f2c792699821e53187535f7a3ba6eb3a90e171a0eca84a1c1a587b40",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/select_diagnosis.py": "0fbd3d2b4bd0823da40f30b87786fe77d21afcf9293cc5a3c9a66e1a97303bac",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/common.py": "3c8d601ec474fea2b89558345d06d704e25abf542708c135c5f19b3f78943b66",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/delta_fusion.py": "3d5b4a57a630df52e6ec4f5083cd819475eca8e17446376393437094d7273504",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/views.py": "88f74281b1843ea6d2d4e518088741e344267d423b3941fed5becfac1eaa1446",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/__init__.py": "e46889d5cec6019e420f27946cc4ad166dcb7e38bd62ff3d793f86bf6e7334d2",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/checkpoints.py": "4777b9fb9e310004f72d62ee9d53a5a2ec84c7ee6dcc7763367a26c050cdbc12",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/flexi_ct_2d.py": "62f3e5463c939a2c4725677c7e7f1129d531b1e07cb80fe7f9abb946940a1b4d",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/flexi_ct_3d.py": "5697a462f598963d759f659b6a5864f210acbcf363a424d0e978dfe0393debb4",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/flexi_ct_vlm.py": "fa95c586e957c720cccbc4da4e7b729b5d7e8eb7a089c4dd1464c7a4022517ec",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/__init__.py": "b745baf826d0df619d7eaaf1d6fdd9c04e2cf87a2e74abad1ca37e435757a894",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/attention.py": "d3223edeeaaef56965146e565d8fc700cef18a9e4141650906b899df8fd6c7ef",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/block.py": "064beeddbe57274ab0e8efcbad7695293cbaf9dc1be431b270a061febd42b1cf",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/ffn_layers.py": "398b40e2f64e8630c47a41e63193a85a540a5fa986e4bb02fa28254759413893",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/layer_scale.py": "f9a10ee763a62136f9e814bfe2f2209c2cb501dfdc5573f858ab01ba9a69c23f",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/patch_embed.py": "c592c7262779c8e1789ed502aee81bdd55eba4607065f8d04ae95eea683d0ef1",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/rms_norm.py": "8509ffc53f0bbe9e353a8b9e57ca2396795640b4ecc85140c27b17127c971869",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/rope_position_encoding.py": "13097c89f66cfc33e3842c6ab94276ab643b72437e5268712b4e4ab143585e27",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/models.py": "5044bdab25eb35abe383a58c5e1bd2eeeb92ebed093bdf6662f037ad816f7b58",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/primus.py": "bf2d3a62f976597be3b08f5685944c62ebd30a78ead9ff12ba259350ffd66b56",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/text_tower.py": "14b5c2309dda20b2d0bfd5e85c41322020c62b171bd3641cffcdc897e3a11f9d",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/utils/__init__.py": "83e6ec1f0cea862f18ae111560e2eadf2fff1873e3fdd7d358dee8d32d0ade8d",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/utils/dtype.py": "0c53f5cc155ea7e9899bc611493193fef9b985f23cb7d990401e22c363ac4419",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/utils/utils.py": "d6fe7fe621b2ae3db89e3af588fbee0c78afe2130f4548dff87c94cbd734fe40",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/infer_v5_ncct_only.py": "a4b124d482fe59c3e746180acc4f49952a3dac1c5c894064cdaf5e4e2dc306d7",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/aorta_v5.py": "3d0dfcc77da4495030439a96b155b950e5ba42f376cd291b9e386578b1f5448c",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/aorta_v5_prior.py": "531fa8267173b9872e0eb52fc8a9c9a2a4c402b2361ce3c01749f7372275234f",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/cta_data.py": "35ed18606ba0a010a4fddb131b7b565d1dfa2d4d19f06bb86c9d858dc058ed3b",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/cta_models.py": "9db197169056cad43d21d84776a277e00466e78935c6f2857ab49d85238dce29",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/robust_cta.py": "b8bc262c5ac430bfa5c779018dad41e6afb52143570cd77ba47d176613c53d05",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/structure_cta.py": "e4388b99879965a0bc33b869b4e2cef37b2f698499a690b4c29a67c61c0f9244",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/train_cta.py": "19787f7b577928f5120ee6fba26ef300c5c308cf3dbf3ed3706d9ef718b8dd6d",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/validate_cta.py": "50f392f8869739491a7ff069ef59953e1838ddff351b8934a04c0427a618e429",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/isal.py": "0d6ab8a71f3ffb956979b003bf24adcfe7d92bdd512b5a8cf480843b48c0150c",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/envs/totalsegmentator_pkgs/totalsegmentator/python_api.py": "4b5580576e8c01892ad2fdbdbcb4cba56199b6ebcc6b0744c0a65ace6322d995",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/envs/totalsegmentator_pkgs/totalsegmentator/nnunet.py": "7b4f9a256f5fe9f2c04133d14b7efc5d7f3a95ab87ca05309779dd49282c22f3",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/envs/totalsegmentator_pkgs/nnunetv2/inference/predict_from_raw_data.py": "045babda2878e4a0eaaaede57b76664177a282ec7699b361c852e29ddeb14b59"
+  },
+  "prior_frozen_config_native_acceptance": {
+    "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/G5_recommended_probe.json",
+    "size": 8615,
+    "mtime_ns": 1796412785093689232,
+    "sha256": "6702166877be96b34f52c6527162f60d02d35aa23fd39730021de0192693cd5f"
+  },
+  "prior_acceptance_n": 4,
+  "historical_cleanup": {
+    "audit_before.json": {
+      "path": "/model/ISCDM-2026/maintenance/cleanup_20261205/audit_before.json",
+      "size": 2459921,
+      "mtime_ns": 1796448610404089776,
+      "sha256": "91fcbb25e4f4ccf2c105bdab9b5541ab44d06e008e4f0a9c29a696a757f8d67b"
+    },
+    "dependency_manifest.json": {
+      "path": "/model/ISCDM-2026/maintenance/cleanup_20261205/dependency_manifest.json",
+      "size": 21255,
+      "mtime_ns": 1796448614547073417,
+      "sha256": "345ec2bf90040b5bee2b3209a008216bfb7bad2a109a933ff811f2ae3c23b789"
+    },
+    "deletion_plan.csv": {
+      "path": "/model/ISCDM-2026/maintenance/cleanup_20261205/deletion_plan.csv",
+      "size": 978055,
+      "mtime_ns": 1796448614574073310,
+      "sha256": "92a62f2791b2216b9ceba0092700d0f707c5ffca51de63143a1c2c155484a82c"
+    },
+    "deletion_execution.json": {
+      "path": "/model/ISCDM-2026/maintenance/cleanup_20261205/deletion_execution.json",
+      "size": 1243530,
+      "mtime_ns": 1796448888118993166,
+      "sha256": "76d3007222f357060f37d4e16f7358e7ea11c3747912fede9041ac3c08f6427f"
+    },
+    "post_cleanup_reconciliation.json": {
+      "path": "/model/ISCDM-2026/maintenance/cleanup_20261205/post_cleanup_reconciliation.json",
+      "size": 867497,
+      "mtime_ns": 1796453959034213576,
+      "sha256": "da636040d6139358b0f5f289abf979b4ee198292a3a39f532c8e5201d99444d8"
+    },
+    "protected_hash_after.json": {
+      "path": "/model/ISCDM-2026/maintenance/cleanup_20261205/protected_hash_after.json",
+      "size": 9992,
+      "mtime_ns": 1796449186887813421,
+      "sha256": "b405ecaa51d6491f1a00e2d81b54a25df91b2680428810f6eb7ac303030f281d"
+    },
+    "final_dependency_closure.json": {
+      "path": "/model/ISCDM-2026/maintenance/cleanup_20261205/final_dependency_closure.json",
+      "size": 113672,
+      "mtime_ns": 1796454544601286204,
+      "sha256": "79597c241a360555c7dfe6015568b8a33c62747e010ab4227b7a5e371872a446"
+    },
+    "cleanup_report.md": {
+      "path": "/model/ISCDM-2026/maintenance/cleanup_20261205/cleanup_report.md",
+      "size": 4896,
+      "mtime_ns": 1796454188221362968,
+      "sha256": "0e014066b68ee9a0f3618686403a27afff9c32b36fe3d2fc19b54a5f2057afb5"
+    }
+  },
+  "configs": {
+    "candidate_freeze.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/candidate_freeze.json",
+      "size": 5169,
+      "mtime_ns": 1796452945907080208,
+      "sha256": "2958b75f9bf73eb262e2975c753e576d1b7733b045787ab9e15c11b04122dad5"
+    },
+    "final_system.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+      "size": 14599,
+      "mtime_ns": 1796454107780645024,
+      "sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc"
+    },
+    "protocol.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/protocol.json",
+      "size": 2615,
+      "mtime_ns": 1796452343582415022,
+      "sha256": "8714cd587e2d12b3ea741a133d592327b8503e562e7848fa8e8ffd3483cbff41"
+    }
+  },
+  "outputs": {
+    "branch_audit.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/branch_audit.json",
+      "size": 79217,
+      "mtime_ns": 1796454447103552771,
+      "sha256": "c7dabb1350028fc952b6c676d89bc09b1e9bd103782ac0d1d58e55689ba3d715"
+    },
+    "branch_checkpoint_audit.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/branch_checkpoint_audit.json",
+      "size": 9648,
+      "mtime_ns": 1796451253610685846,
+      "sha256": "bb87f7360bc848ddaf0613682ab864eafa411032a121a33c271984e0f1138a6e"
+    },
+    "candidate_metrics.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/candidate_metrics.json",
+      "size": 53745,
+      "mtime_ns": 1796454447106552764,
+      "sha256": "fdbc6bb182c603604ff92b4ef698b72a3f21fdcb5a911c73866d5669281da152"
+    },
+    "coverage_audit.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/coverage_audit.json",
+      "size": 34557,
+      "mtime_ns": 1796453540025810022,
+      "sha256": "ce39529a3cb134cfe1d944821651cddce24bff42935a9ad2db2189411a5fd4b6"
+    },
+    "coverage_cases.csv": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/coverage_cases.csv",
+      "size": 163608,
+      "mtime_ns": 1796453540016810056,
+      "sha256": "51e4c75fd74ae3e543bca946510807c1c612108a24c206576b66fb63ff73b8ae"
+    },
+    "generation_audit.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/generation_audit.json",
+      "size": 92448,
+      "mtime_ns": 1796453638274435689,
+      "sha256": "fd049e48b65e44d3a23874ab06d66bd8b52cd25e8d1e74fd9bf2650fecc2bf28"
+    },
+    "inference_acceptance.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/inference_acceptance.json",
+      "size": 4550,
+      "mtime_ns": 1796453158386264081,
+      "sha256": "60e0b676ee55289f49cc67a5ff8ef9776a7e22d4c48720f310adb8fde24b4525"
+    },
+    "official_rules.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/official_rules.json",
+      "size": 1345,
+      "mtime_ns": 1796452931268136683,
+      "sha256": "e6cec26ed578f1c2c765f4bd20453104b8da3d0ef67d523e7e15be9150d0e05d"
+    },
+    "paired_statistics.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/paired_statistics.json",
+      "size": 217360,
+      "mtime_ns": 1796454447115552743,
+      "sha256": "116c22963b5c7acaed6ec741dbd2a2bf4a25b0a8467c5c01af5747ec2fe04207"
+    },
+    "resource_audit.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/resource_audit.json",
+      "size": 23973,
+      "mtime_ns": 1796454837714213900,
+      "sha256": "a670602ca19eee4159f1b5bfe19acf41ca9b1d314363bf0995d8c183edb5da94"
+    },
+    "selection.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/selection.json",
+      "size": 38410,
+      "mtime_ns": 1796454675998810023,
+      "sha256": "b785dec92fac8d1cdfb88c0c67085386bc78345a254ea14e7234146c068e38eb"
+    },
+    "val_candidate_metrics.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/val_candidate_metrics.json",
+      "size": 12474,
+      "mtime_ns": 1796452898343263703,
+      "sha256": "45e1b5ddcd7b0e54e46026e1f6bdfe53247399b4cb8c89610234c42f510bfd5e"
+    }
+  },
+  "bootstrap_implementation_cross_check": {
+    "case_resamples_per_model_per_split": 16,
+    "values_compared_per_split": 3680,
+    "val_max_abs_difference": 2.220446049250313e-16,
+    "old_test_max_abs_difference": 4.440892098500626e-16
+  },
+  "time_and_scope": {
+    "ncct_test_predictions_initial": "2026-12-05T14:08:15+08:00",
+    "early_fixed_formula_table": "2026-12-05T14:20:07+08:00",
+    "val_freeze": "2026-12-05T14:42:25+08:00",
+    "selection_refit_or_weight_search": false
+  },
+  "new_test80_accessed": false
+}

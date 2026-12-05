@@ -1,0 +1,1035 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "selected": "System C",
+  "fallback": "System C",
+  "threshold": 0.5,
+  "selection_reason": "No eligible challenger met both historical development gates at fixed 0.5.",
+  "validation_freeze": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/candidate_freeze.json",
+    "size": 5169,
+    "mtime_ns": 1796452945907080208,
+    "sha256": "2958b75f9bf73eb262e2975c753e576d1b7733b045787ab9e15c11b04122dad5"
+  },
+  "old_test_gates": {
+    "min_delta_score": 0,
+    "min_delta_auroc": -0.001
+  },
+  "old_test_role": "Historical development comparison, 200 previously used patients",
+  "ranking": [
+    "System C",
+    "E12-S1",
+    "E12-S2",
+    "System A"
+  ],
+  "candidates": {
+    "System C": {
+      "generator": "V5",
+      "members": [
+        "E10-503",
+        "E10-1208",
+        "E10-2026"
+      ],
+      "status": "COMPLETE",
+      "rule_status": "COMPLETE",
+      "shared_scta": true,
+      "val": {
+        "n": 40,
+        "auroc": 1.0,
+        "acc": 0.975,
+        "sen": 1.0,
+        "spe": 0.95,
+        "f1": 0.975609756097561,
+        "auprc": 1.0,
+        "brier": 0.017608332695204825,
+        "logloss": 0.05704542785432409,
+        "ece": 0.0249634139366264,
+        "tn": 19,
+        "fp": 1,
+        "fn": 0,
+        "tp": 20,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            9.065295966347335e-07,
+            0.0005499177547355542,
+            0.07064254773043638
+          ],
+          "1": [
+            0.8800347172984633,
+            0.9999754372342428,
+            0.9999967255215736
+          ]
+        },
+        "positives": 20,
+        "negatives": 20,
+        "score": 0.9875914634146341,
+        "members": [
+          "E10-503",
+          "E10-1208",
+          "E10-2026"
+        ]
+      },
+      "old_test": {
+        "n": 200,
+        "auroc": 0.9242,
+        "acc": 0.87,
+        "sen": 0.89,
+        "spe": 0.85,
+        "f1": 0.8725490196078431,
+        "auprc": 0.9222742448905477,
+        "brier": 0.11920399416632735,
+        "logloss": 0.614618165163839,
+        "ece": 0.11167802403342177,
+        "tn": 85,
+        "fp": 15,
+        "fn": 11,
+        "tp": 89,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            1.0556904637296887e-06,
+            0.0014921409370688551,
+            0.9781931502485872
+          ],
+          "1": [
+            0.46303678657117103,
+            0.9992424736467215,
+            0.9999957351877978
+          ]
+        },
+        "positives": 100,
+        "negatives": 100,
+        "score": 0.9009023529411764,
+        "members": [
+          "E10-503",
+          "E10-1208",
+          "E10-2026"
+        ]
+      },
+      "old_test_delta_vs_System_C": {
+        "auroc": 0.0,
+        "score": 0.0,
+        "acc": 0.0,
+        "sen": 0.0,
+        "spe": 0.0,
+        "f1": 0.0,
+        "brier": 0.0
+      },
+      "passes_old_test_gate": true,
+      "comparison": null,
+      "deployment_status": "COMPLETE"
+    },
+    "System A": {
+      "generator": "G4-D",
+      "members": [
+        "G4-match-503"
+      ],
+      "status": "COMPLETE",
+      "rule_status": "COMPLETE",
+      "shared_scta": true,
+      "val": {
+        "n": 40,
+        "auroc": 0.9924999999999999,
+        "acc": 0.95,
+        "sen": 0.95,
+        "spe": 0.95,
+        "f1": 0.95,
+        "auprc": 0.9929545454545456,
+        "brier": 0.05046815092861453,
+        "logloss": 0.2012171355432867,
+        "ece": 0.05522404000679321,
+        "tn": 19,
+        "fp": 1,
+        "fn": 1,
+        "tp": 19,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            2.7131010503492944e-08,
+            3.5356250741744315e-05,
+            0.03590191185584445
+          ],
+          "1": [
+            0.9871835361098135,
+            0.9999996421894414,
+            0.9999999552685268
+          ]
+        },
+        "positives": 20,
+        "negatives": 20,
+        "score": 0.9754999999999998,
+        "members": [
+          "G4-match-503-V5-G3A-fusion"
+        ]
+      },
+      "old_test": {
+        "n": 200,
+        "auroc": 0.9220499999999999,
+        "acc": 0.845,
+        "sen": 0.82,
+        "spe": 0.87,
+        "f1": 0.841025641025641,
+        "auprc": 0.9127538491140675,
+        "brier": 0.14018708779877614,
+        "logloss": 0.8962509147617055,
+        "ece": 0.15459222493953678,
+        "tn": 87,
+        "fp": 13,
+        "fn": 18,
+        "tp": 82,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            1.725782769012759e-08,
+            7.016718594229876e-06,
+            0.9216666110200619
+          ],
+          "1": [
+            0.08242372456748634,
+            0.9998875918733935,
+            0.9999999349160917
+          ]
+        },
+        "positives": 100,
+        "negatives": 100,
+        "score": 0.888133846153846,
+        "members": [
+          "G4-match-503-V5-G3A-fusion"
+        ]
+      },
+      "old_test_delta_vs_System_C": {
+        "auroc": -0.0021500000000000963,
+        "score": -0.012768506787330325,
+        "acc": -0.025000000000000022,
+        "sen": -0.07000000000000006,
+        "spe": 0.020000000000000018,
+        "f1": -0.03152337858220211,
+        "brier": 0.020983093632448796
+      },
+      "passes_old_test_gate": false,
+      "comparison": {
+        "bootstrap_95_ci": {
+          "auroc": {
+            "delta": -0.0021500000000000963,
+            "lower_95": -0.015704999999999938,
+            "upper_95": 0.01175125000000003,
+            "draws": 2000
+          },
+          "auprc": {
+            "delta": -0.009520395776480117,
+            "lower_95": -0.02663540921066044,
+            "upper_95": 0.008188704143639374,
+            "draws": 2000
+          },
+          "acc": {
+            "delta": -0.025000000000000022,
+            "lower_95": -0.05500000000000005,
+            "upper_95": 0.0050000000000000044,
+            "draws": 2000
+          },
+          "sen": {
+            "delta": -0.07000000000000006,
+            "lower_95": -0.12371134020618557,
+            "upper_95": -0.021505376344086002,
+            "draws": 2000
+          },
+          "spe": {
+            "delta": 0.020000000000000018,
+            "lower_95": 0.0,
+            "upper_95": 0.05102040816326525,
+            "draws": 2000
+          },
+          "f1": {
+            "delta": -0.03152337858220211,
+            "lower_95": -0.06615785004344368,
+            "upper_95": -0.0012783118334454592,
+            "draws": 2000
+          },
+          "brier": {
+            "delta": 0.020983093632448796,
+            "lower_95": 0.0007280580099436974,
+            "upper_95": 0.04144571893972848,
+            "draws": 2000
+          },
+          "logloss": {
+            "delta": 0.28163274959786644,
+            "lower_95": 0.12440881799422096,
+            "upper_95": 0.4430473994482102,
+            "draws": 2000
+          },
+          "ece": {
+            "delta": 0.042914200906115016,
+            "lower_95": 0.0017482271283621735,
+            "upper_95": 0.060358021461375,
+            "draws": 2000
+          },
+          "score": {
+            "delta": -0.012768506787330325,
+            "lower_95": -0.031630571859555354,
+            "upper_95": 0.005156596107375718,
+            "draws": 2000
+          }
+        },
+        "mcnemar": {
+          "candidate_only_correct": 2,
+          "baseline_only_correct": 7,
+          "discordant_pairs": 9,
+          "exact_two_sided_p": 0.1796875
+        },
+        "error_complementarity": {
+          "n": 200,
+          "mean_probability_difference": -0.03785922295415393,
+          "mean_abs_probability_difference": 0.06457039165520312,
+          "prediction_conflicts": 9,
+          "both_correct": 167,
+          "both_wrong": 24,
+          "left_only_correct": 2,
+          "right_only_correct": 7,
+          "probability_pearson": 0.9455907991225013,
+          "probability_spearman": 0.9620796225079359,
+          "logit_pearson": 0.9608429299298603,
+          "logit_spearman": 0.9620796225079359,
+          "mcnemar_exact_p": 0.1796875
+        }
+      },
+      "deployment_status": "NO_GO"
+    },
+    "E12-S1": {
+      "generator": "V5",
+      "members": [
+        "G2-C-503-V5",
+        "G2-C-1208-V5"
+      ],
+      "status": "COMPLETE",
+      "rule_status": "COMPLETE",
+      "shared_scta": true,
+      "val": {
+        "n": 40,
+        "auroc": 0.995,
+        "acc": 0.975,
+        "sen": 0.95,
+        "spe": 1.0,
+        "f1": 0.9743589743589743,
+        "auprc": 0.9954545454545457,
+        "brier": 0.024680129545065134,
+        "logloss": 0.07254215817251733,
+        "ece": 0.03243229686104436,
+        "tn": 20,
+        "fp": 0,
+        "fn": 1,
+        "tp": 19,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            8.405026954479738e-09,
+            6.9481970824349176e-06,
+            0.02951928420381553
+          ],
+          "1": [
+            0.8881709260890307,
+            0.9999990132995937,
+            0.9999999913197768
+          ]
+        },
+        "positives": 20,
+        "negatives": 20,
+        "score": 0.984403846153846,
+        "members": [
+          "G2-C-503-V5",
+          "G2-C-1208-V5"
+        ]
+      },
+      "old_test": {
+        "n": 200,
+        "auroc": 0.9168000000000001,
+        "acc": 0.83,
+        "sen": 0.8,
+        "spe": 0.86,
+        "f1": 0.8247422680412371,
+        "auprc": 0.9135896711618389,
+        "brier": 0.14206938364764268,
+        "logloss": 0.9753498053359121,
+        "ece": 0.13862998223464804,
+        "tn": 86,
+        "fp": 14,
+        "fn": 20,
+        "tp": 80,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            6.0015981947452035e-09,
+            6.190232636018256e-06,
+            0.985328957251995
+          ],
+          "1": [
+            0.06230922248632666,
+            0.9998698356168694,
+            0.9999999758799665
+          ]
+        },
+        "positives": 100,
+        "negatives": 100,
+        "score": 0.8782913402061856,
+        "members": [
+          "G2-C-503-V5",
+          "G2-C-1208-V5"
+        ]
+      },
+      "old_test_delta_vs_System_C": {
+        "auroc": -0.007399999999999962,
+        "score": -0.022611012734990776,
+        "acc": -0.040000000000000036,
+        "sen": -0.08999999999999997,
+        "spe": 0.010000000000000009,
+        "f1": -0.047806751566606076,
+        "brier": 0.022865389481315335
+      },
+      "passes_old_test_gate": false,
+      "comparison": {
+        "bootstrap_95_ci": {
+          "auroc": {
+            "delta": -0.007399999999999962,
+            "lower_95": -0.020102500000000006,
+            "upper_95": 0.0049025000000000015,
+            "draws": 2000
+          },
+          "auprc": {
+            "delta": -0.008684573728708789,
+            "lower_95": -0.02409367133687557,
+            "upper_95": 0.005338271587445711,
+            "draws": 2000
+          },
+          "acc": {
+            "delta": -0.040000000000000036,
+            "lower_95": -0.07499999999999996,
+            "upper_95": -0.00987500000000069,
+            "draws": 2000
+          },
+          "sen": {
+            "delta": -0.08999999999999997,
+            "lower_95": -0.1495443925233645,
+            "upper_95": -0.03668343097159287,
+            "draws": 2000
+          },
+          "spe": {
+            "delta": 0.010000000000000009,
+            "lower_95": -0.021984126984127016,
+            "upper_95": 0.04546497080900741,
+            "draws": 2000
+          },
+          "f1": {
+            "delta": -0.047806751566606076,
+            "lower_95": -0.08862129957480033,
+            "upper_95": -0.013056683715669851,
+            "draws": 2000
+          },
+          "brier": {
+            "delta": 0.022865389481315335,
+            "lower_95": 0.004458696789613249,
+            "upper_95": 0.04332105729480283,
+            "draws": 2000
+          },
+          "logloss": {
+            "delta": 0.36073164017207304,
+            "lower_95": 0.1910370547480195,
+            "upper_95": 0.5486246591039702,
+            "draws": 2000
+          },
+          "ece": {
+            "delta": 0.02695195820122627,
+            "lower_95": -0.008992869938798213,
+            "upper_95": 0.046993608078057185,
+            "draws": 2000
+          },
+          "score": {
+            "delta": -0.022611012734990776,
+            "lower_95": -0.04344922541964883,
+            "upper_95": -0.00358831079996493,
+            "draws": 2000
+          }
+        },
+        "mcnemar": {
+          "candidate_only_correct": 2,
+          "baseline_only_correct": 10,
+          "discordant_pairs": 12,
+          "exact_two_sided_p": 0.03857421875
+        },
+        "error_complementarity": {
+          "n": 200,
+          "mean_probability_difference": -0.028030531856531607,
+          "mean_abs_probability_difference": 0.06243164783335429,
+          "prediction_conflicts": 12,
+          "both_correct": 164,
+          "both_wrong": 24,
+          "left_only_correct": 2,
+          "right_only_correct": 10,
+          "probability_pearson": 0.9478751743723951,
+          "probability_spearman": 0.9737343433585841,
+          "logit_pearson": 0.9734022429474022,
+          "logit_spearman": 0.9737343433585841,
+          "mcnemar_exact_p": 0.03857421875
+        }
+      },
+      "deployment_status": "NO_GO"
+    },
+    "E12-S2": {
+      "generator": "G3-A",
+      "members": [
+        "G2-C-503-G3-A",
+        "G2-C-1208-G3-A"
+      ],
+      "status": "COMPLETE",
+      "rule_status": "COMPLETE",
+      "shared_scta": true,
+      "val": {
+        "n": 40,
+        "auroc": 0.995,
+        "acc": 0.95,
+        "sen": 0.95,
+        "spe": 0.95,
+        "f1": 0.95,
+        "auprc": 0.9951190476190477,
+        "brier": 0.02965479355573707,
+        "logloss": 0.08441537314168066,
+        "ece": 0.03764225464379291,
+        "tn": 19,
+        "fp": 1,
+        "fn": 1,
+        "tp": 19,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            1.5920684062757488e-08,
+            1.9069311492089385e-05,
+            0.017548974383174046
+          ],
+          "1": [
+            0.700341949310754,
+            0.9999932534170446,
+            0.9999999830237799
+          ]
+        },
+        "positives": 20,
+        "negatives": 20,
+        "score": 0.9769999999999999,
+        "members": [
+          "G2-C-503-G3-A",
+          "G2-C-1208-G3-A"
+        ]
+      },
+      "old_test": {
+        "n": 200,
+        "auroc": 0.9221499999999999,
+        "acc": 0.835,
+        "sen": 0.8,
+        "spe": 0.87,
+        "f1": 0.8290155440414507,
+        "auprc": 0.9194639385558372,
+        "brier": 0.14545760043021855,
+        "logloss": 0.966539562320857,
+        "ece": 0.1491265534648571,
+        "tn": 87,
+        "fp": 13,
+        "fn": 20,
+        "tp": 80,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            7.58666826508416e-09,
+            2.444195903124061e-06,
+            0.9524180331446966
+          ],
+          "1": [
+            0.019481986915028667,
+            0.9999317630887202,
+            0.9999999560436509
+          ]
+        },
+        "positives": 100,
+        "negatives": 100,
+        "score": 0.8828923316062176,
+        "members": [
+          "G2-C-503-G3-A",
+          "G2-C-1208-G3-A"
+        ]
+      },
+      "old_test_delta_vs_System_C": {
+        "auroc": -0.0020500000000001073,
+        "score": -0.01801002133495877,
+        "acc": -0.03500000000000003,
+        "sen": -0.08999999999999997,
+        "spe": 0.020000000000000018,
+        "f1": -0.04353347556639242,
+        "brier": 0.0262536062638912
+      },
+      "passes_old_test_gate": false,
+      "comparison": {
+        "bootstrap_95_ci": {
+          "auroc": {
+            "delta": -0.0020500000000001073,
+            "lower_95": -0.016100000000000003,
+            "upper_95": 0.011599999999999947,
+            "draws": 2000
+          },
+          "auprc": {
+            "delta": -0.002810306334710466,
+            "lower_95": -0.01809001338975005,
+            "upper_95": 0.011885917702506323,
+            "draws": 2000
+          },
+          "acc": {
+            "delta": -0.03500000000000003,
+            "lower_95": -0.07000000000000006,
+            "upper_95": 0.0,
+            "draws": 2000
+          },
+          "sen": {
+            "delta": -0.08999999999999997,
+            "lower_95": -0.14737739234449762,
+            "upper_95": -0.03845238095238098,
+            "draws": 2000
+          },
+          "spe": {
+            "delta": 0.020000000000000018,
+            "lower_95": -0.01869158878504673,
+            "upper_95": 0.06315789473684208,
+            "draws": 2000
+          },
+          "f1": {
+            "delta": -0.04353347556639242,
+            "lower_95": -0.08484057430542602,
+            "upper_95": -0.007567049132105906,
+            "draws": 2000
+          },
+          "brier": {
+            "delta": 0.0262536062638912,
+            "lower_95": 0.0023675056486856362,
+            "upper_95": 0.05011728309193429,
+            "draws": 2000
+          },
+          "logloss": {
+            "delta": 0.351921397157018,
+            "lower_95": 0.16248576845306073,
+            "upper_95": 0.5752015746357795,
+            "draws": 2000
+          },
+          "ece": {
+            "delta": 0.037448529431435326,
+            "lower_95": -0.001802324287434657,
+            "upper_95": 0.056816000372953535,
+            "draws": 2000
+          },
+          "score": {
+            "delta": -0.01801002133495877,
+            "lower_95": -0.038835312912740644,
+            "upper_95": 0.0028373569538352804,
+            "draws": 2000
+          }
+        },
+        "mcnemar": {
+          "candidate_only_correct": 3,
+          "baseline_only_correct": 10,
+          "discordant_pairs": 13,
+          "exact_two_sided_p": 0.09228515625
+        },
+        "error_complementarity": {
+          "n": 200,
+          "mean_probability_difference": -0.04299661895868657,
+          "mean_abs_probability_difference": 0.06937603867392504,
+          "prediction_conflicts": 13,
+          "both_correct": 164,
+          "both_wrong": 23,
+          "left_only_correct": 3,
+          "right_only_correct": 10,
+          "probability_pearson": 0.937011698738187,
+          "probability_spearman": 0.972496427096906,
+          "logit_pearson": 0.9698012742199135,
+          "logit_spearman": 0.972496427096906,
+          "mcnemar_exact_p": 0.09228515625
+        }
+      },
+      "deployment_status": "NO_GO"
+    },
+    "E12-S3": {
+      "generator": "V5",
+      "members": [
+        "E10-503",
+        "E10-1208",
+        "E10-2026",
+        "G2-E-503-NCCT",
+        "G2-E-1208-NCCT"
+      ],
+      "status": "COMPLETE",
+      "rule_status": "RULE_NOT_VERIFIED",
+      "shared_scta": true,
+      "val": {
+        "n": 40,
+        "auroc": 1.0,
+        "acc": 1.0,
+        "sen": 1.0,
+        "spe": 1.0,
+        "f1": 1.0,
+        "auprc": 1.0,
+        "brier": 0.012512408478283343,
+        "logloss": 0.05672480267951695,
+        "ece": 0.04859003664313834,
+        "tn": 20,
+        "fp": 0,
+        "fn": 0,
+        "tp": 20,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            1.6018149677131212e-05,
+            0.0023580833766685817,
+            0.14304637497151929
+          ],
+          "1": [
+            0.8355715912749508,
+            0.9995854824646448,
+            0.9999643296011957
+          ]
+        },
+        "positives": 20,
+        "negatives": 20,
+        "score": 1.0,
+        "members": [
+          "E10-503",
+          "E10-1208",
+          "E10-2026",
+          "G2-E-503-NCCT",
+          "G2-E-1208-NCCT"
+        ]
+      },
+      "old_test": {
+        "n": 200,
+        "auroc": 0.9188,
+        "acc": 0.865,
+        "sen": 0.87,
+        "spe": 0.86,
+        "f1": 0.8656716417910447,
+        "auprc": 0.9171631223744767,
+        "brier": 0.11722793837704427,
+        "logloss": 0.5086056628350971,
+        "ece": 0.09555684687614364,
+        "tn": 86,
+        "fp": 14,
+        "fn": 13,
+        "tp": 87,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            2.8665869958012415e-05,
+            0.0027085865902496038,
+            0.8372193212191039
+          ],
+          "1": [
+            0.4473546836697864,
+            0.9916970479576901,
+            0.999952300045233
+          ]
+        },
+        "positives": 100,
+        "negatives": 100,
+        "score": 0.8968807462686567,
+        "members": [
+          "E10-503",
+          "E10-1208",
+          "E10-2026",
+          "G2-E-503-NCCT",
+          "G2-E-1208-NCCT"
+        ]
+      },
+      "old_test_delta_vs_System_C": {
+        "auroc": -0.005400000000000071,
+        "score": -0.0040216066725197175,
+        "acc": -0.0050000000000000044,
+        "sen": -0.020000000000000018,
+        "spe": 0.010000000000000009,
+        "f1": -0.0068773778167984245,
+        "brier": -0.001976055789283074
+      },
+      "passes_old_test_gate": false,
+      "comparison": {
+        "bootstrap_95_ci": {
+          "auroc": {
+            "delta": -0.005400000000000071,
+            "lower_95": -0.014800000000000035,
+            "upper_95": 0.0034999999999999476,
+            "draws": 2000
+          },
+          "auprc": {
+            "delta": -0.005111122516070932,
+            "lower_95": -0.02177222654961619,
+            "upper_95": 0.010349349319435545,
+            "draws": 2000
+          },
+          "acc": {
+            "delta": -0.0050000000000000044,
+            "lower_95": -0.025000000000000022,
+            "upper_95": 0.010000000000000009,
+            "draws": 2000
+          },
+          "sen": {
+            "delta": -0.020000000000000018,
+            "lower_95": -0.05103355775299816,
+            "upper_95": 0.0,
+            "draws": 2000
+          },
+          "spe": {
+            "delta": 0.010000000000000009,
+            "lower_95": 0.0,
+            "upper_95": 0.03296703296703296,
+            "draws": 2000
+          },
+          "f1": {
+            "delta": -0.0068773778167984245,
+            "lower_95": -0.026490062667279872,
+            "upper_95": 0.00881215617517932,
+            "draws": 2000
+          },
+          "brier": {
+            "delta": -0.001976055789283074,
+            "lower_95": -0.009108131524136408,
+            "upper_95": 0.004369741095010692,
+            "draws": 2000
+          },
+          "logloss": {
+            "delta": -0.10601250232874193,
+            "lower_95": -0.19216500274273327,
+            "upper_95": -0.03697211763436827,
+            "draws": 2000
+          },
+          "ece": {
+            "delta": -0.01612117715727812,
+            "lower_95": -0.038636802613699714,
+            "upper_95": 0.007414458287241005,
+            "draws": 2000
+          },
+          "score": {
+            "delta": -0.0040216066725197175,
+            "lower_95": -0.014851522586525594,
+            "upper_95": 0.0046370746055479,
+            "draws": 2000
+          }
+        },
+        "mcnemar": {
+          "candidate_only_correct": 1,
+          "baseline_only_correct": 2,
+          "discordant_pairs": 3,
+          "exact_two_sided_p": 1.0
+        },
+        "error_complementarity": {
+          "n": 200,
+          "mean_probability_difference": -0.013919930929878097,
+          "mean_abs_probability_difference": 0.025742988606198322,
+          "prediction_conflicts": 3,
+          "both_correct": 172,
+          "both_wrong": 25,
+          "left_only_correct": 1,
+          "right_only_correct": 2,
+          "probability_pearson": 0.992292017700205,
+          "probability_spearman": 0.9865776644416113,
+          "logit_pearson": 0.9862511192196821,
+          "logit_spearman": 0.9865776644416113,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "deployment_status": "NO_GO"
+    }
+  },
+  "weights": {
+    "classifier_0": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed503/best.pt",
+      "sha256": "3912315a506d3e33fe285c3e851418cba3fc337c86fa5b189abebef2b6371353"
+    },
+    "classifier_1": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed1208/best.pt",
+      "sha256": "492a5c07e7d02a9f96effe2bb21d017a25151ead00df025f6fa453cc0e8b8603"
+    },
+    "classifier_2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed2026/best.pt",
+      "sha256": "a0f03ca61d466290fadb79602bf8e4c9ed04171e0ae06a8b4ce7bb7906b18597"
+    },
+    "flexict": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+      "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+    },
+    "totalseg_crop": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+    },
+    "totalseg_fast": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+    },
+    "v2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+      "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+    },
+    "v4": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+      "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+    },
+    "v5_refiner": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+      "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+    }
+  },
+  "final_config": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+    "size": 14599,
+    "mtime_ns": 1796454107780645024,
+    "sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc"
+  },
+  "source_config": {
+    "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/final_selection/system_C_v5_three_seed.json",
+    "size": 14599,
+    "mtime_ns": 1796393239823150386,
+    "sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc"
+  },
+  "official_rules": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/official_rules.json",
+    "size": 1345,
+    "mtime_ns": 1796452931268136683,
+    "sha256": "e6cec26ed578f1c2c765f4bd20453104b8da3d0ef67d523e7e15be9150d0e05d"
+  },
+  "matched_domain_provenance": {
+    "System A": {
+      "lineage": {
+        "domain": "V5-G3A-fusion",
+        "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+        "v5": {
+          "v2": {
+            "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+            "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+          },
+          "v4": {
+            "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+            "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+          },
+          "v5_refiner": {
+            "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+            "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+          },
+          "totalseg_fast": {
+            "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+            "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+          },
+          "totalseg_crop": {
+            "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+            "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+          }
+        },
+        "generation_protocol": {
+          "recipe": "aorta-v5-residual-3d-2mm-v1",
+          "precision": "bf16",
+          "compact_batch_size": 96,
+          "native_reconstruction_batch_size": 24,
+          "channels_last_3d": true,
+          "residual_projection": "upstream patch_change in native V4 HU, linear, half-to-even int16"
+        },
+        "g3a": {
+          "g1": {
+            "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+            "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+          },
+          "g3a_refiner": {
+            "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+            "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+          }
+        },
+        "v5_share": 0.75
+      },
+      "cache_manifests": {
+        "train": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/train-V5-G3A-fusion.json",
+          "size": 1613632,
+          "mtime_ns": 1796410813138307230,
+          "sha256": "76ea85393360f690857e4932358a2668c67b6697a0fcb5baec00e0cac51fb03b",
+          "n": 158
+        },
+        "val": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/val-V5-G3A-fusion.json",
+          "size": 412801,
+          "mtime_ns": 1796411159901963880,
+          "sha256": "e7ef9c91044c9c6a2f01c18752d8fb810ae93f27f1b83bed70a57451d823a7d5",
+          "n": 40
+        },
+        "test": {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/test-V5-G3A-fusion.json",
+          "size": 1838123,
+          "mtime_ns": 1796412653375197002,
+          "sha256": "5fb0ba170b7ef29fdc3e97266475dd28255fbf8b1e01902650a1aabc589dff37",
+          "n": 200
+        }
+      },
+      "classifier": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G4-match/seed503/best.pt",
+        "size": 578398965,
+        "mtime_ns": 1796411453514833104,
+        "sha256": "c8fd51d9b98f0c9d97ea83a863ca4df203bc259ddaa13c580c3a2a48eae0a1bc"
+      },
+      "config": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/final_selection/system_A.json",
+        "size": 16263,
+        "mtime_ns": 1796412751182819957,
+        "sha256": "46174d9ed930857b6c4cabb2548829e228e4cc6dfdafbd5650b69afaab62cedf"
+      },
+      "e12_probability": "raw at 0.5"
+    },
+    "E12-S1": {
+      "lineage": {
+        "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+        "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+        "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+        "inference_batch_size": 96,
+        "restoration": "full"
+      },
+      "models": [
+        "G2-C-503",
+        "G2-C-1208"
+      ]
+    },
+    "E12-S2": {
+      "lineage": {
+        "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+        "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+        "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+        "inference_batch_size": 1,
+        "restoration": "full"
+      },
+      "models": [
+        "G2-C-503",
+        "G2-C-1208"
+      ],
+      "generator_config": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/final_selection/historical_e09.json",
+        "size": 9176,
+        "mtime_ns": 1796393239824150382,
+        "sha256": "d1bceb2cfab8143de8d919c9a88375ad3a339d9bc6274341b701d708582b9b05"
+      },
+      "generation_weights": {
+        "g1": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+          "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+        },
+        "g3a_refiner": {
+          "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+          "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+        }
+      }
+    }
+  },
+  "generation_and_diagnosis_decoupled": false,
+  "e12_s3": "RULE_NOT_VERIFIED",
+  "official_numeric_composite": null,
+  "deployment_acceptance": "COMPLETE",
+  "new_test80_accessed": false,
+  "acceptance": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/inference_acceptance.json",
+    "size": 4550,
+    "mtime_ns": 1796453158386264081,
+    "sha256": "60e0b676ee55289f49cc67a5ff8ef9776a7e22d4c48720f310adb8fde24b4525"
+  }
+}

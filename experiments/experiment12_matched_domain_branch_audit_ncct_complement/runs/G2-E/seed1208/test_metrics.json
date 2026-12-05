@@ -1,0 +1,43 @@
+{
+  "status": "COMPLETE",
+  "checkpoint": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/best.pt",
+    "size": 576977853,
+    "mtime_ns": 1796450470380720105,
+    "sha256": "37979c67af7f1db794f339fb8b0755c524b98beb0726be757ed38898791a3f02"
+  },
+  "seconds": 8.751368023455143,
+  "n": 200,
+  "metrics": {
+    "NCCT": {
+      "n": 200,
+      "auroc": 0.9131999999999999,
+      "acc": 0.83,
+      "sen": 0.78,
+      "spe": 0.88,
+      "f1": 0.8210526315789474,
+      "auprc": 0.9091654097850919,
+      "brier": 0.14606679523839622,
+      "logloss": 0.7048211142760524,
+      "ece": 0.15162188782386926,
+      "tn": 88,
+      "fp": 12,
+      "fn": 22,
+      "tp": 78,
+      "threshold": 0.5,
+      "probability_quantiles": {
+        "0": [
+          2.2603242979035746e-06,
+          0.0002182368982101996,
+          0.911921523178378
+        ],
+        "1": [
+          0.09270045649730681,
+          0.9902869198946085,
+          0.9999921585356852
+        ]
+      }
+    }
+  },
+  "disagreement": null
+}

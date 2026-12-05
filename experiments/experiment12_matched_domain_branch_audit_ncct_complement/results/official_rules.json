@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "checked_at": "2026-12-05T14:41:00+08:00",
+  "organizer_page": "https://www.imagecomputing.org/isicdm2026/#/Challenge/Four",
+  "page_data": {
+    "url": "https://www.imagecomputing.org/isicdm2026/assets/index-DgUASQuY.js",
+    "sha256": "93cfabc1bfda65515e1457747361e3512d9a06911170c25e20e45a79f2e4b6a1"
+  },
+  "test_input": "平扫 CT 由组委会提供。参考 CTA 与真实标签由组委会持有。",
+  "requested_outputs": ["合成 CTA", "病例级主动脉夹层预测概率"],
+  "diagnosis_basis": "诊断以生成的合成 CTA 为输入，可结合原始平扫 CT 与主动脉分割先验。",
+  "matched_g3a": {
+    "status": "VERIFIED",
+    "inference_from_public_task": "G3-A 同一生成链的 CTA 同时作为提交影像和分类输入，符合公开赛题的合成 CTA 输入描述。具体生成链与权重身份见 branch_audit.json。"
+  },
+  "independent_ncct_member": {
+    "status": "RULE_NOT_VERIFIED",
+    "detail": "公开任务描述允许在合成 CTA 诊断时结合 NCCT。公开页面对独立 NCCT 分类器参与概率融合未给出明确授权。"
+  },
+  "decoupled_g4d_system_c": "RULE_NOT_VERIFIED",
+  "metrics_named_by_organizer": {
+    "generation": ["MAE", "PSNR", "SSIM"],
+    "diagnosis": ["AUROC", "SEN", "SPE"]
+  },
+  "official_numeric_composite": null
+}

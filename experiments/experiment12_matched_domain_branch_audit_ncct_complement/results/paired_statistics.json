@@ -1,0 +1,5179 @@
+{
+  "status": "COMPLETE",
+  "draws": 2000,
+  "seed": 20261205,
+  "splits": {
+    "val": {
+      "E12-G1": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.007499999999999951,
+              "lower_95": -0.027562499999999965,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.007045454545454577,
+              "lower_95": -0.02833713070555175,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.025000000000000022,
+              "lower_95": -0.125,
+              "upper_95": 0.050000000000000044,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.050000000000000044,
+              "lower_95": -0.16666666666666663,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": -0.13636363636363635,
+              "upper_95": 0.13043478260869568,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.025609756097561,
+              "lower_95": -0.11764705882352944,
+              "upper_95": 0.05250965250965245,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.026286693430554498,
+              "lower_95": -0.012460880624525262,
+              "upper_95": 0.07811141455783961,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.06712489704388111,
+              "lower_95": -0.031720227277840414,
+              "upper_95": 0.1997804282485516,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.03681293218611065,
+              "lower_95": -0.011450243113406717,
+              "upper_95": 0.07891475580085155,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.012091463414634185,
+              "lower_95": -0.06283901659067882,
+              "upper_95": 0.024844497607655613,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 2,
+            "discordant_pairs": 3,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.009346319207217376,
+            "mean_abs_probability_difference": 0.05343450552476825,
+            "prediction_conflicts": 3,
+            "both_correct": 37,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 2,
+            "probability_pearson": 0.9480532810176199,
+            "probability_spearman": 0.9662257289918763,
+            "logit_pearson": 0.9807529664920389,
+            "logit_spearman": 0.9662257289918763,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-G2": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.012499999999999956,
+              "lower_95": -0.04249999999999998,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.012454811270600774,
+              "lower_95": -0.04696812229849983,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.04999999999999993,
+              "lower_95": -0.15000000000000002,
+              "upper_95": 0.04999999999999993,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.09999999999999998,
+              "lower_95": -0.25,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": -0.13636363636363635,
+              "upper_95": 0.13043478260869568,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.052532833020637826,
+              "lower_95": -0.16279069767441856,
+              "upper_95": 0.04058903571324607,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.029518371918940214,
+              "lower_95": -0.014917785134552162,
+              "upper_95": 0.08813651314825852,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.08958117945717392,
+              "lower_95": -0.034632245216468925,
+              "upper_95": 0.2640392986356942,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.027543241424065324,
+              "lower_95": -0.020439653342838895,
+              "upper_95": 0.08145689093988738,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.027879924953095547,
+              "lower_95": -0.08952625737821034,
+              "upper_95": 0.01623767885499428,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 3,
+            "discordant_pairs": 4,
+            "exact_two_sided_p": 0.625
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.018667389628383057,
+            "mean_abs_probability_difference": 0.06396973051852255,
+            "prediction_conflicts": 4,
+            "both_correct": 36,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 3,
+            "probability_pearson": 0.9346717997477975,
+            "probability_spearman": 0.9397748592870545,
+            "logit_pearson": 0.9635995282474443,
+            "logit_spearman": 0.9397748592870545,
+            "mcnemar_exact_p": 0.625
+          }
+        }
+      },
+      "E12-G3": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0050000000000000044,
+              "lower_95": -0.022499999999999964,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.004880952380952319,
+              "lower_95": -0.02345767195767208,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.04999999999999993,
+              "lower_95": -0.15000000000000002,
+              "upper_95": 0.04999999999999993,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.09999999999999998,
+              "lower_95": -0.25,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": -0.13636363636363635,
+              "upper_95": 0.13043478260869568,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.052532833020637826,
+              "lower_95": -0.16279069767441856,
+              "upper_95": 0.04058903571324607,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.026697960720034556,
+              "lower_95": -0.013798181483322342,
+              "upper_95": 0.07745144365335875,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.07304102536673626,
+              "lower_95": -0.031447841992620226,
+              "upper_95": 0.21644307740463906,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.019390046425590998,
+              "lower_95": -0.023846214821292386,
+              "upper_95": 0.07269398220721981,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.0233799249530956,
+              "lower_95": -0.08103184309339037,
+              "upper_95": 0.022833555333555244,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 3,
+            "discordant_pairs": 4,
+            "exact_two_sided_p": 0.625
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.014006854417800215,
+            "mean_abs_probability_difference": 0.05868052036427259,
+            "prediction_conflicts": 4,
+            "both_correct": 36,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 3,
+            "probability_pearson": 0.9437988059260976,
+            "probability_spearman": 0.9544090056285179,
+            "logit_pearson": 0.9687701864911753,
+            "logit_spearman": 0.9544090056285179,
+            "mcnemar_exact_p": 0.625
+          }
+        },
+        "branch_G3-A_minus_V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0050000000000000044,
+              "lower_95": -0.025000000000000022,
+              "upper_95": 0.010000000000000009,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.005409356725146197,
+              "lower_95": -0.026352183749629405,
+              "upper_95": 0.007356083459024592,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.02499999999999991,
+              "lower_95": -0.07500000000000007,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.04999999999999993,
+              "lower_95": -0.1578947368421053,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.026923076923076827,
+              "lower_95": -0.09062003179650246,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.0032316784883857155,
+              "lower_95": -0.020038149798089044,
+              "upper_95": 0.02993362524432933,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.02245628241329281,
+              "lower_95": -0.03923707684503543,
+              "upper_95": 0.09212935508615905,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.00926969076204532,
+              "lower_95": -0.037053861953293056,
+              "upper_95": 0.024263851299064436,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.015788461538461362,
+              "lower_95": -0.04615289983270186,
+              "upper_95": 0.004511278195488799,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 0,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.009321070421165683,
+            "mean_abs_probability_difference": 0.02224914875828168,
+            "prediction_conflicts": 1,
+            "both_correct": 37,
+            "both_wrong": 2,
+            "left_only_correct": 0,
+            "right_only_correct": 1,
+            "probability_pearson": 0.989713917137377,
+            "probability_spearman": 0.9856459373520392,
+            "logit_pearson": 0.9892815796801911,
+            "logit_spearman": 0.9856459373520392,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "vs_G2-C-503-V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0024999999999999467,
+              "lower_95": 0.0,
+              "upper_95": 0.015000000000000013,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0021645021645022577,
+              "lower_95": 0.0,
+              "upper_95": 0.012383900928792602,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.02499999999999991,
+              "lower_95": -0.07500000000000007,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.04999999999999993,
+              "lower_95": -0.1578947368421053,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.026923076923076827,
+              "lower_95": -0.09062003179650246,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.00041126728948005786,
+              "lower_95": -0.011090024753763913,
+              "upper_95": 0.012571477570087222,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.005916128322855152,
+              "lower_95": -0.023871756235039114,
+              "upper_95": 0.03560173726332723,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.017422885760519646,
+              "lower_95": -0.0426368969564073,
+              "upper_95": 0.011170023043842372,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.011288461538461414,
+              "lower_95": -0.03891945832387016,
+              "upper_95": 0.0060161768056505435,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 0,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.004660535210582841,
+            "mean_abs_probability_difference": 0.011124574379140838,
+            "prediction_conflicts": 1,
+            "both_correct": 37,
+            "both_wrong": 2,
+            "left_only_correct": 0,
+            "right_only_correct": 1,
+            "probability_pearson": 0.9974298947399282,
+            "probability_spearman": 0.994558593362742,
+            "logit_pearson": 0.99446841409066,
+            "logit_spearman": 0.994558593362742,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "vs_G2-C-503-G3-A": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.007499999999999951,
+              "lower_95": 0.0,
+              "upper_95": 0.02749999999999997,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.007573858889648455,
+              "lower_95": 0.0,
+              "upper_95": 0.028847919739540234,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.0028204111989056577,
+              "lower_95": -0.017251865661513283,
+              "upper_95": 0.00904934786498757,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.01654015409043766,
+              "lower_95": -0.056553370395000586,
+              "upper_95": 0.015760533180801995,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.008153194998474327,
+              "lower_95": -0.02906352229734133,
+              "upper_95": 0.020558193969242647,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.0044999999999999485,
+              "lower_95": 0.0,
+              "upper_95": 0.016541353383458635,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 0,
+            "baseline_only_correct": 0,
+            "discordant_pairs": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": 0.004660535210582845,
+            "mean_abs_probability_difference": 0.011124574379140845,
+            "prediction_conflicts": 0,
+            "both_correct": 37,
+            "both_wrong": 3,
+            "left_only_correct": 0,
+            "right_only_correct": 0,
+            "probability_pearson": 0.9974204297068208,
+            "probability_spearman": 0.9951219512195124,
+            "logit_pearson": 0.9984309796400737,
+            "logit_spearman": 0.9951219512195124,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-G4": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": -0.07499999999999996,
+              "upper_95": 0.07499999999999996,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.050000000000000044,
+              "lower_95": -0.16666666666666663,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.050000000000000044,
+              "lower_95": 0.0,
+              "upper_95": 0.15384615384615385,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.001250781738586615,
+              "lower_95": -0.07777777777777772,
+              "upper_95": 0.0714285714285714,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.0009743038189015674,
+              "lower_95": -0.03157471658716873,
+              "upper_95": 0.045779910558323526,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.0031300169644060266,
+              "lower_95": -0.08120493861831712,
+              "upper_95": 0.10486602220062576,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.0035993553734021237,
+              "lower_95": -0.05092213360823774,
+              "upper_95": 0.04003450186371008,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.00018761726078797558,
+              "lower_95": -0.037074175824175826,
+              "upper_95": 0.03645564042303162,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 2,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.03172690704771651,
+            "mean_abs_probability_difference": 0.04751546402094326,
+            "prediction_conflicts": 2,
+            "both_correct": 38,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 1,
+            "probability_pearson": 0.9556433637522723,
+            "probability_spearman": 0.9779070323624517,
+            "logit_pearson": 0.9821021141330251,
+            "logit_spearman": 0.9779070323624517,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-G5": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0025000000000000577,
+              "lower_95": -0.015000000000000013,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.0023809523809523725,
+              "lower_95": -0.01435579223408178,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.025000000000000022,
+              "lower_95": -0.125,
+              "upper_95": 0.050000000000000044,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.09999999999999998,
+              "lower_95": -0.2592995169082126,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.050000000000000044,
+              "lower_95": 0.0,
+              "upper_95": 0.15384615384615385,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.028241335044929428,
+              "lower_95": -0.1305072463768116,
+              "upper_95": 0.05848813209494319,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.011918892396593935,
+              "lower_95": -0.02435366589750426,
+              "upper_95": 0.06250020053950707,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.03074052673032751,
+              "lower_95": -0.06393362667764303,
+              "upper_95": 0.1668533989893673,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.020952281858148913,
+              "lower_95": -0.03546541568753482,
+              "upper_95": 0.06803847581634978,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.014486200256739523,
+              "lower_95": -0.0646738292215084,
+              "upper_95": 0.02513285024154588,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 2,
+            "discordant_pairs": 3,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.03982162512350716,
+            "mean_abs_probability_difference": 0.046460354184640416,
+            "prediction_conflicts": 3,
+            "both_correct": 37,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 2,
+            "probability_pearson": 0.9497536059639649,
+            "probability_spearman": 0.9707289657130737,
+            "logit_pearson": 0.9740982083427057,
+            "logit_spearman": 0.9707289657130737,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-G6": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0025000000000000577,
+              "lower_95": -0.015000000000000013,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.0023809523809523725,
+              "lower_95": -0.01435579223408178,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": -0.07499999999999996,
+              "upper_95": 0.07499999999999996,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.050000000000000044,
+              "lower_95": -0.16666666666666663,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.050000000000000044,
+              "lower_95": 0.0,
+              "upper_95": 0.15384615384615385,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.001250781738586615,
+              "lower_95": -0.07777777777777772,
+              "upper_95": 0.0714285714285714,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.0050453642441306255,
+              "lower_95": -0.03006636541778852,
+              "upper_95": 0.0523866973273522,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.011534534869081348,
+              "lower_95": -0.07412196767148728,
+              "upper_95": 0.13040350855997698,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.0007132316818942788,
+              "lower_95": -0.04902318077924117,
+              "upper_95": 0.04873752166559876,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.0016876172607880324,
+              "lower_95": -0.04288530405405408,
+              "upper_95": 0.03645564042303162,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 2,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.035774266085611836,
+            "mean_abs_probability_difference": 0.04271962220448648,
+            "prediction_conflicts": 2,
+            "both_correct": 38,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 1,
+            "probability_pearson": 0.9555127282659267,
+            "probability_spearman": 0.9731707317073173,
+            "logit_pearson": 0.9768755312675176,
+            "logit_spearman": 0.9731707317073173,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "branch_G3-A_minus_V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0025000000000000577,
+              "lower_95": -0.015000000000000013,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.0023809523809523725,
+              "lower_95": -0.01435579223408178,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.025000000000000022,
+              "lower_95": -0.07500000000000007,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.04999999999999993,
+              "lower_95": -0.1578947368421053,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.026990553306342813,
+              "lower_95": -0.09090909090909094,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.010944588577692368,
+              "lower_95": -0.0005854757938188934,
+              "upper_95": 0.027221579544405402,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.03387054369473354,
+              "lower_95": -0.001851837755508114,
+              "upper_95": 0.08013825613852193,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.024551637231551036,
+              "lower_95": -0.001582339776191765,
+              "upper_95": 0.05053018971218933,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.014298582995951548,
+              "lower_95": -0.045049467088445455,
+              "upper_95": 0.0,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 0,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.008094718075790656,
+            "mean_abs_probability_difference": 0.022075467416670286,
+            "prediction_conflicts": 1,
+            "both_correct": 38,
+            "both_wrong": 1,
+            "left_only_correct": 0,
+            "right_only_correct": 1,
+            "probability_pearson": 0.9883069255586338,
+            "probability_spearman": 0.9855045279877779,
+            "logit_pearson": 0.9910146815844273,
+            "logit_spearman": 0.9855045279877779,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "vs_G2-C-1208-V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0025000000000000577,
+              "lower_95": -0.015000000000000013,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.0023809523809523725,
+              "lower_95": -0.01435579223408178,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.004071060425229058,
+              "lower_95": -0.00040494043797797074,
+              "upper_95": 0.010623522663444606,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.014664551833487374,
+              "lower_95": -0.0010309303737206896,
+              "upper_95": 0.035092454772282636,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.002886123691507845,
+              "lower_95": -0.007679643177077401,
+              "upper_95": 0.01855778617457048,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.0015000000000000568,
+              "lower_95": -0.009090909090909038,
+              "upper_95": 0.0,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 0,
+            "baseline_only_correct": 0,
+            "discordant_pairs": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.004047359037895329,
+            "mean_abs_probability_difference": 0.011037733708335145,
+            "prediction_conflicts": 0,
+            "both_correct": 39,
+            "both_wrong": 1,
+            "left_only_correct": 0,
+            "right_only_correct": 0,
+            "probability_pearson": 0.997106241535851,
+            "probability_spearman": 0.9900089133270293,
+            "logit_pearson": 0.9951120660790906,
+            "logit_spearman": 0.9900089133270293,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "vs_G2-C-1208-G3-A": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.025000000000000022,
+              "lower_95": 0.0,
+              "upper_95": 0.07500000000000007,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.04999999999999993,
+              "lower_95": 0.0,
+              "upper_95": 0.1578947368421053,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.026990553306342813,
+              "lower_95": 0.0,
+              "upper_95": 0.09090909090909094,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.00687352815246331,
+              "lower_95": -0.017046364042229905,
+              "upper_95": 0.0001810931410144612,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.019205991861246163,
+              "lower_95": -0.04552025909006525,
+              "upper_95": 0.0008572947401585865,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.02166551354004319,
+              "lower_95": -0.04818743193950327,
+              "upper_95": 0.0007911698880958736,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.01279858299595149,
+              "lower_95": 0.0,
+              "upper_95": 0.04126855114055195,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 0,
+            "discordant_pairs": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": 0.004047359037895328,
+            "mean_abs_probability_difference": 0.01103773370833514,
+            "prediction_conflicts": 1,
+            "both_correct": 38,
+            "both_wrong": 1,
+            "left_only_correct": 1,
+            "right_only_correct": 0,
+            "probability_pearson": 0.9970384547610349,
+            "probability_spearman": 0.9983112906304064,
+            "logit_pearson": 0.998761913596999,
+            "logit_spearman": 0.9983112906304064,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-G7": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0025000000000000577,
+              "lower_95": -0.015000000000000013,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.0023809523809523725,
+              "lower_95": -0.01435579223408178,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.025000000000000022,
+              "lower_95": -0.125,
+              "upper_95": 0.050000000000000044,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.050000000000000044,
+              "lower_95": -0.16666666666666663,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": -0.13636363636363635,
+              "upper_95": 0.13043478260869568,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.025609756097561,
+              "lower_95": -0.11764705882352944,
+              "upper_95": 0.05250965250965245,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.00880401184887673,
+              "lower_95": -0.02214776130025623,
+              "upper_95": 0.04778330520212055,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.020313036722253097,
+              "lower_95": -0.04872324564074656,
+              "upper_95": 0.10902910160969818,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.01596127306704422,
+              "lower_95": -0.02810848282433285,
+              "upper_95": 0.056567668662630285,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.009091463414634293,
+              "lower_95": -0.05792636804682586,
+              "upper_95": 0.024881446256038702,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 2,
+            "discordant_pairs": 3,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.024890560251706016,
+            "mean_abs_probability_difference": 0.042511236057060794,
+            "prediction_conflicts": 3,
+            "both_correct": 37,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 2,
+            "probability_pearson": 0.9642591215126697,
+            "probability_spearman": 0.9585365853658538,
+            "logit_pearson": 0.9726264209896851,
+            "logit_spearman": 0.9585365853658538,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "vs_G2-C-503-V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.004999999999999893,
+              "lower_95": 0.0,
+              "upper_95": 0.020000000000000018,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0046645021645022045,
+              "lower_95": 0.0,
+              "upper_95": 0.019017033690946646,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.01748268158167777,
+              "lower_95": -0.04913462032370748,
+              "upper_95": 0.0010080558849580765,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.04681186032162801,
+              "lower_95": -0.1396363218344866,
+              "upper_95": 0.008477255566474143,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.020851659119066425,
+              "lower_95": -0.05519592993054967,
+              "upper_95": 0.008403399062819145,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.0029999999999998916,
+              "lower_95": 0.0,
+              "upper_95": 0.01203007518796995,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 0,
+            "baseline_only_correct": 0,
+            "discordant_pairs": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.015544241044488644,
+            "mean_abs_probability_difference": 0.022237306686795855,
+            "prediction_conflicts": 0,
+            "both_correct": 38,
+            "both_wrong": 2,
+            "left_only_correct": 0,
+            "right_only_correct": 0,
+            "probability_pearson": 0.9889334950332349,
+            "probability_spearman": 0.9951214979528917,
+            "logit_pearson": 0.994652389047038,
+            "logit_spearman": 0.9951214979528917,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "vs_G2-C-503-G3-A": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.009999999999999898,
+              "lower_95": 0.0,
+              "upper_95": 0.03749999999999998,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.010073858889648402,
+              "lower_95": 0.0,
+              "upper_95": 0.038966923491884756,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.02499999999999991,
+              "lower_95": 0.0,
+              "upper_95": 0.07500000000000007,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.04999999999999993,
+              "lower_95": 0.0,
+              "upper_95": 0.1578947368421053,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.026923076923076827,
+              "lower_95": 0.0,
+              "upper_95": 0.09062003179650246,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.020714360070063484,
+              "lower_95": -0.06721607294396094,
+              "upper_95": 0.014253162253287523,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.06926814273492082,
+              "lower_95": -0.21784445729912125,
+              "upper_95": 0.03420235276228426,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.011581968357021105,
+              "lower_95": -0.048849174247241035,
+              "upper_95": 0.013678687187952057,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.018788461538461254,
+              "lower_95": 0.0,
+              "upper_95": 0.05337999059093512,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 0,
+            "discordant_pairs": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.006223170623322959,
+            "mean_abs_probability_difference": 0.0329927664972315,
+            "prediction_conflicts": 1,
+            "both_correct": 37,
+            "both_wrong": 2,
+            "left_only_correct": 1,
+            "right_only_correct": 0,
+            "probability_pearson": 0.9754084141816893,
+            "probability_spearman": 0.9934333958724205,
+            "logit_pearson": 0.9970634650108208,
+            "logit_spearman": 0.9934333958724205,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "vs_G2-C-1208-V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0025000000000000577,
+              "lower_95": -0.015000000000000013,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.0023809523809523725,
+              "lower_95": -0.01435579223408178,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.025000000000000022,
+              "lower_95": -0.07499999999999996,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": -0.050000000000000044,
+              "lower_95": -0.16666666666666663,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.024358974358974383,
+              "lower_95": -0.08571428571428574,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.007829708029975162,
+              "lower_95": -0.0050325147271821765,
+              "upper_95": 0.02589709518458824,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.023443053686659124,
+              "lower_95": -0.014392320641881753,
+              "upper_95": 0.07279856408359402,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.019560628440446343,
+              "lower_95": -0.0032365271546729857,
+              "upper_95": 0.05469399726056779,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.008903846153846318,
+              "lower_95": -0.038635766806722684,
+              "upper_95": 0.0,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 0,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": 0.006836346796010492,
+            "mean_abs_probability_difference": 0.025053336780401735,
+            "prediction_conflicts": 1,
+            "both_correct": 38,
+            "both_wrong": 1,
+            "left_only_correct": 0,
+            "right_only_correct": 1,
+            "probability_pearson": 0.9804057971777607,
+            "probability_spearman": 0.9729349417335942,
+            "logit_pearson": 0.9789726058307207,
+            "logit_spearman": 0.9729349417335942,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "vs_G2-C-1208-G3-A": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": -0.07499999999999996,
+              "upper_95": 0.07499999999999996,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.04999999999999993,
+              "lower_95": 0.0,
+              "upper_95": 0.1578947368421053,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": -0.050000000000000044,
+              "lower_95": -0.16666666666666663,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.0026315789473684292,
+              "lower_95": -0.07145238095238092,
+              "upper_95": 0.08087811816951734,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.0031148805477172054,
+              "lower_95": -0.025223366723776675,
+              "upper_95": 0.014889586756105038,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.010427490008074414,
+              "lower_95": -0.0749451163815108,
+              "upper_95": 0.039900624304429665,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.004991008791104694,
+              "lower_95": -0.032335614919238385,
+              "upper_95": 0.030087065798492938,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.00539473684210523,
+              "lower_95": -0.03053233744090511,
+              "upper_95": 0.037380111333479946,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 2,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": 0.014931064871801148,
+            "mean_abs_probability_difference": 0.029916281700011323,
+            "prediction_conflicts": 2,
+            "both_correct": 37,
+            "both_wrong": 1,
+            "left_only_correct": 1,
+            "right_only_correct": 1,
+            "probability_pearson": 0.983980689014292,
+            "probability_spearman": 0.987616103417563,
+            "logit_pearson": 0.988063638237216,
+            "logit_spearman": 0.987616103417563,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-G8": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0025000000000000577,
+              "lower_95": -0.015000000000000013,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.0023809523809523725,
+              "lower_95": -0.01435579223408178,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.025000000000000022,
+              "lower_95": -0.125,
+              "upper_95": 0.050000000000000044,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.050000000000000044,
+              "lower_95": -0.16666666666666663,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": -0.13636363636363635,
+              "upper_95": 0.13043478260869568,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.025609756097561,
+              "lower_95": -0.11764705882352944,
+              "upper_95": 0.05250965250965245,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.01423862856512154,
+              "lower_95": -0.022797239634748275,
+              "upper_95": 0.05994289522904131,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.03410632432815455,
+              "lower_95": -0.0592830674354352,
+              "upper_95": 0.14893653275731653,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.02468139259686929,
+              "lower_95": -0.02478443000202269,
+              "upper_95": 0.06412799581906506,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.009091463414634293,
+              "lower_95": -0.05792636804682586,
+              "upper_95": 0.024881446256038702,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 2,
+            "discordant_pairs": 3,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.0020901138382398514,
+            "mean_abs_probability_difference": 0.06025675319563153,
+            "prediction_conflicts": 3,
+            "both_correct": 37,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 2,
+            "probability_pearson": 0.94026455405449,
+            "probability_spearman": 0.9634146341463417,
+            "logit_pearson": 0.9735469945576065,
+            "logit_spearman": 0.9634146341463417,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "branch_G3-A_minus_V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.004999999999999893,
+              "lower_95": -0.020000000000000018,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.0046645021645022045,
+              "lower_95": -0.019565217391304346,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.005757521998192867,
+              "lower_95": -0.0010211978487390423,
+              "upper_95": 0.017193904884628918,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.016174692138949884,
+              "lower_95": -0.0028111540521581144,
+              "upper_95": 0.044157011084357996,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.011064291353718343,
+              "lower_95": -0.03091587456910398,
+              "upper_95": 0.015432471600269369,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.0029999999999998916,
+              "lower_95": -0.012121212121212088,
+              "upper_95": 0.0,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 0,
+            "baseline_only_correct": 0,
+            "discordant_pairs": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.00762594431804618,
+            "mean_abs_probability_difference": 0.010943845750023783,
+            "prediction_conflicts": 0,
+            "both_correct": 38,
+            "both_wrong": 2,
+            "left_only_correct": 0,
+            "right_only_correct": 0,
+            "probability_pearson": 0.9976448037878847,
+            "probability_spearman": 0.9860160635150479,
+            "logit_pearson": 0.9934410477742227,
+            "logit_spearman": 0.9860160635150479,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "vs_G2-D-503-V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.0025856019648880825,
+              "lower_95": -0.000568676523684347,
+              "upper_95": 0.007936059208105072,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.007265684030803812,
+              "lower_95": -0.00151690661060836,
+              "upper_95": 0.019853045702081046,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.005100361369713681,
+              "lower_95": 0.00088397830088524,
+              "upper_95": 0.010861126417714445,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 0,
+            "baseline_only_correct": 0,
+            "discordant_pairs": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.0038129721590230868,
+            "mean_abs_probability_difference": 0.005471922875011894,
+            "prediction_conflicts": 0,
+            "both_correct": 38,
+            "both_wrong": 2,
+            "left_only_correct": 0,
+            "right_only_correct": 0,
+            "probability_pearson": 0.9994164635833122,
+            "probability_spearman": 0.9910841072452796,
+            "logit_pearson": 0.9964531704996014,
+            "logit_spearman": 0.9910841072452796,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "vs_G2-D-503-G3-A": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.004999999999999893,
+              "lower_95": 0.0,
+              "upper_95": 0.020000000000000018,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0046645021645022045,
+              "lower_95": 0.0,
+              "upper_95": 0.019565217391304346,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.0031719200333047842,
+              "lower_95": -0.009275938065679763,
+              "upper_95": 0.0004806059172903208,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.008909008108146071,
+              "lower_95": -0.02428745786400964,
+              "upper_95": 0.0012990376746282103,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.016164652723432024,
+              "lower_95": -0.007700472994021351,
+              "upper_95": 0.03779914460694799,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.0029999999999998916,
+              "lower_95": 0.0,
+              "upper_95": 0.012121212121212088,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 0,
+            "baseline_only_correct": 0,
+            "discordant_pairs": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": 0.003812972159023091,
+            "mean_abs_probability_difference": 0.00547192287501189,
+            "prediction_conflicts": 0,
+            "both_correct": 38,
+            "both_wrong": 2,
+            "left_only_correct": 0,
+            "right_only_correct": 0,
+            "probability_pearson": 0.9994055662261538,
+            "probability_spearman": 0.9981238273921202,
+            "logit_pearson": 0.9992764654800196,
+            "logit_spearman": 0.9981238273921202,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-N1": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 2.220446049250313e-16,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": -0.07499999999999996,
+              "upper_95": 0.07499999999999996,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": -0.13636363636363635,
+              "upper_95": 0.13652597402597313,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.0,
+              "lower_95": -0.06959706959706957,
+              "upper_95": 0.06666666666666665,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.00818901293112681,
+              "lower_95": -0.019485674083292687,
+              "upper_95": 0.0353471853713526,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.036268706884285296,
+              "lower_95": -0.03250815473128743,
+              "upper_95": 0.10712001499422232,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.02362392449759165,
+              "lower_95": -0.012601372275622707,
+              "upper_95": 0.06677612026618458,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.0,
+              "lower_95": -0.03642482517482515,
+              "upper_95": 0.03645564042303162,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 2,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.011196829287100907,
+            "mean_abs_probability_difference": 0.07912752195765486,
+            "prediction_conflicts": 2,
+            "both_correct": 38,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 1,
+            "probability_pearson": 0.9402560998127556,
+            "probability_spearman": 0.9789389757005164,
+            "logit_pearson": 0.9751478496020641,
+            "logit_spearman": 0.9789389757005164,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-N2": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 2.220446049250313e-16,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": -0.07499999999999996,
+              "upper_95": 0.07499999999999996,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.050000000000000044,
+              "lower_95": -0.16666666666666663,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.050000000000000044,
+              "lower_95": 0.0,
+              "upper_95": 0.15384615384615385,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.001250781738586615,
+              "lower_95": -0.07777777777777772,
+              "upper_95": 0.0714285714285714,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.003634921125599596,
+              "lower_95": -0.03168019440512006,
+              "upper_95": 0.027386466207617453,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.005468771481558131,
+              "lower_95": -0.07308308652838842,
+              "upper_95": 0.06654888951885256,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.014841030306355186,
+              "lower_95": -0.03383052065271222,
+              "upper_95": 0.0481527894651614,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.00018761726078797558,
+              "lower_95": -0.037074175824175826,
+              "upper_95": 0.03645564042303162,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 2,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.029429570103204454,
+            "mean_abs_probability_difference": 0.053336476347727445,
+            "prediction_conflicts": 2,
+            "both_correct": 38,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 1,
+            "probability_pearson": 0.9599288954858041,
+            "probability_spearman": 0.965847267896756,
+            "logit_pearson": 0.9740496178473665,
+            "logit_spearman": 0.965847267896756,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-N3": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": -0.07499999999999996,
+              "upper_95": 0.07499999999999996,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.050000000000000044,
+              "lower_95": -0.16666666666666663,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.050000000000000044,
+              "lower_95": 0.0,
+              "upper_95": 0.15384615384615385,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.001250781738586615,
+              "lower_95": -0.07777777777777772,
+              "upper_95": 0.0714285714285714,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.0014956364149097713,
+              "lower_95": -0.02737385247097816,
+              "upper_95": 0.024139559947201947,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.011756685415035648,
+              "lower_95": -0.05126161463659553,
+              "upper_95": 0.07330080189111773,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.03241843309483734,
+              "lower_95": -0.014512226359925641,
+              "upper_95": 0.06249274719599567,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.00018761726078797558,
+              "lower_95": -0.037074175824175826,
+              "upper_95": 0.03645564042303162,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 2,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.020313199695152682,
+            "mean_abs_probability_difference": 0.06250362034909449,
+            "prediction_conflicts": 2,
+            "both_correct": 38,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 1,
+            "probability_pearson": 0.9583726249131351,
+            "probability_spearman": 0.9787992495309571,
+            "logit_pearson": 0.9801887839031634,
+            "logit_spearman": 0.9787992495309571,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "seed1208_minus_seed503": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": -0.07499999999999996,
+              "upper_95": 0.07499999999999996,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.050000000000000044,
+              "lower_95": -0.16666666666666663,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.050000000000000044,
+              "lower_95": 0.0,
+              "upper_95": 0.1578947368421053,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.001250781738586615,
+              "lower_95": -0.07692307692307687,
+              "upper_95": 0.07317073170731703,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.011823934056726406,
+              "lower_95": -0.032252397984368485,
+              "upper_95": 0.0074091102234120345,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.041737478365843426,
+              "lower_95": -0.09559340858159968,
+              "upper_95": 0.008164347662348793,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.008782894191236464,
+              "lower_95": -0.054400336181645866,
+              "upper_95": 0.020329926953192138,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.00018761726078797558,
+              "lower_95": -0.037074175824175826,
+              "upper_95": 0.03651132404181179,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 2,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.018232740816103543,
+            "mean_abs_probability_difference": 0.05889586262526347,
+            "prediction_conflicts": 2,
+            "both_correct": 38,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 1,
+            "probability_pearson": 0.9666693401546439,
+            "probability_spearman": 0.9729298712364022,
+            "logit_pearson": 0.9771699757243265,
+            "logit_spearman": 0.9729298712364022,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-N4": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.025000000000000022,
+              "lower_95": 0.0,
+              "upper_95": 0.07499999999999996,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.050000000000000044,
+              "lower_95": 0.0,
+              "upper_95": 0.15384615384615385,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.024390243902439046,
+              "lower_95": 0.0,
+              "upper_95": 0.08108108108108103,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.0050959242169214825,
+              "lower_95": -0.017486538893279828,
+              "upper_95": 0.004819597231653589,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.0003206251748071459,
+              "lower_95": -0.027907018786216164,
+              "upper_95": 0.024474502447376763,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.023626622706511936,
+              "lower_95": -0.003983792897741953,
+              "upper_95": 0.043673843124073276,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.012408536585365892,
+              "lower_95": 0.0,
+              "upper_95": 0.037039473684210455,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 0,
+            "discordant_pairs": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.008125279878061081,
+            "mean_abs_probability_difference": 0.025001448139637804,
+            "prediction_conflicts": 1,
+            "both_correct": 39,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 0,
+            "probability_pearson": 0.9936181220453756,
+            "probability_spearman": 0.9894934333958726,
+            "logit_pearson": 0.9908428429111381,
+            "logit_spearman": 0.9894934333958726,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "System A": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.007500000000000062,
+              "lower_95": -0.030000000000000027,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.007045454545454355,
+              "lower_95": -0.029329378810347584,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.025000000000000022,
+              "lower_95": -0.09999999999999998,
+              "upper_95": 0.050000000000000044,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.050000000000000044,
+              "lower_95": -0.1578947368421053,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": -0.13636363636363635,
+              "upper_95": 0.13043478260869568,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.025609756097561,
+              "lower_95": -0.11764705882352944,
+              "upper_95": 0.05251270067059533,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.03285981823340971,
+              "lower_95": -0.015764353391972075,
+              "upper_95": 0.10078476692525304,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.14417170768896262,
+              "lower_95": -0.037950854035199086,
+              "upper_95": 0.405637292365777,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.030260626070166805,
+              "lower_95": -0.023482133971050898,
+              "upper_95": 0.08997559555840608,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.012091463414634296,
+              "lower_95": -0.06222778811101182,
+              "upper_95": 0.02487500000000009,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 2,
+            "discordant_pairs": 3,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.005054926768226472,
+            "mean_abs_probability_difference": 0.04558894702774623,
+            "prediction_conflicts": 3,
+            "both_correct": 37,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 2,
+            "probability_pearson": 0.9538646604263823,
+            "probability_spearman": 0.9622402562300142,
+            "logit_pearson": 0.9776024314532777,
+            "logit_spearman": 0.9622402562300142,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-S1": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0050000000000000044,
+              "lower_95": -0.022499999999999964,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.004545454545454297,
+              "lower_95": -0.022222222222222143,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": -0.07499999999999996,
+              "upper_95": 0.07499999999999996,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.050000000000000044,
+              "lower_95": -0.16666666666666663,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.050000000000000044,
+              "lower_95": 0.0,
+              "upper_95": 0.15384615384615385,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.001250781738586615,
+              "lower_95": -0.07777777777777772,
+              "upper_95": 0.0714285714285714,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.007071796849860309,
+              "lower_95": -0.0224368065933886,
+              "upper_95": 0.047848630221017985,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.015496730318193236,
+              "lower_95": -0.05181411099406647,
+              "upper_95": 0.10882287693471476,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.0074688829244179585,
+              "lower_95": -0.03182727314104405,
+              "upper_95": 0.04853622748456789,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.0031876172607880893,
+              "lower_95": -0.04405258867276894,
+              "upper_95": 0.03645564042303162,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 2,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.020536613127466925,
+            "mean_abs_probability_difference": 0.038775567175193856,
+            "prediction_conflicts": 2,
+            "both_correct": 38,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 1,
+            "probability_pearson": 0.9651890154301015,
+            "probability_spearman": 0.9664618426130063,
+            "logit_pearson": 0.9830129905113372,
+            "logit_spearman": 0.9664618426130063,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-S2": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0050000000000000044,
+              "lower_95": -0.022499999999999964,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.004880952380952319,
+              "lower_95": -0.02345767195767208,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.025000000000000022,
+              "lower_95": -0.125,
+              "upper_95": 0.050000000000000044,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.050000000000000044,
+              "lower_95": -0.16666666666666663,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": -0.13636363636363635,
+              "upper_95": 0.13043478260869568,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.025609756097561,
+              "lower_95": -0.11764705882352944,
+              "upper_95": 0.05250965250965245,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.012046460860532245,
+              "lower_95": -0.019876048803670773,
+              "upper_95": 0.04956929941792939,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.027369945287356562,
+              "lower_95": -0.04394778480414816,
+              "upper_95": 0.11297207557162106,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.012678840707166506,
+              "lower_95": -0.027313846608720556,
+              "upper_95": 0.06010873241321279,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.010591463414634239,
+              "lower_95": -0.06117560064935063,
+              "upper_95": 0.024852814716311934,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 2,
+            "discordant_pairs": 3,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.029244507375945104,
+            "mean_abs_probability_difference": 0.04625194554142749,
+            "prediction_conflicts": 3,
+            "both_correct": 37,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 2,
+            "probability_pearson": 0.9601788842670725,
+            "probability_spearman": 0.952532833020638,
+            "logit_pearson": 0.9685423309883907,
+            "logit_spearman": 0.952532833020638,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-S3": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.025000000000000022,
+              "lower_95": 0.0,
+              "upper_95": 0.07499999999999996,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.050000000000000044,
+              "lower_95": 0.0,
+              "upper_95": 0.15384615384615385,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.024390243902439046,
+              "lower_95": 0.0,
+              "upper_95": 0.08108108108108103,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.0050959242169214825,
+              "lower_95": -0.017486538893279828,
+              "upper_95": 0.004819597231653589,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.0003206251748071459,
+              "lower_95": -0.027907018786216164,
+              "upper_95": 0.024474502447376763,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.023626622706511936,
+              "lower_95": -0.003983792897741953,
+              "upper_95": 0.043673843124073276,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.012408536585365892,
+              "lower_95": 0.0,
+              "upper_95": 0.037039473684210455,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 0,
+            "discordant_pairs": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 40,
+            "mean_probability_difference": -0.008125279878061081,
+            "mean_abs_probability_difference": 0.025001448139637804,
+            "prediction_conflicts": 1,
+            "both_correct": 39,
+            "both_wrong": 0,
+            "left_only_correct": 1,
+            "right_only_correct": 0,
+            "probability_pearson": 0.9936181220453756,
+            "probability_spearman": 0.9894934333958726,
+            "logit_pearson": 0.9908428429111381,
+            "logit_spearman": 0.9894934333958726,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      }
+    },
+    "test": {
+      "E12-G1": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.005750000000000033,
+              "lower_95": -0.02134999999999998,
+              "upper_95": 0.009800000000000031,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.007214131554530323,
+              "lower_95": -0.0235999328237335,
+              "upper_95": 0.008277074731278557,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.020000000000000018,
+              "lower_95": -0.050000000000000044,
+              "upper_95": 0.010000000000000009,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.050000000000000044,
+              "lower_95": -0.09900990099009899,
+              "upper_95": -0.010000000000000009,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.010000000000000009,
+              "lower_95": -0.033352272727272717,
+              "upper_95": 0.05504587155963303,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.024064171122994638,
+              "lower_95": -0.057789575084680835,
+              "upper_95": 0.0061924419437995384,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.02621234526375474,
+              "lower_95": 0.0022812329131350925,
+              "upper_95": 0.052604936196849326,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.38454388638144754,
+              "lower_95": 0.20215481632455015,
+              "upper_95": 0.5877313696494659,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.04274115804082072,
+              "lower_95": 0.0005511217293024612,
+              "upper_95": 0.05975541361457757,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.011059625668449313,
+              "lower_95": -0.030919332924263812,
+              "upper_95": 0.006910341421035657,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 3,
+            "baseline_only_correct": 7,
+            "discordant_pairs": 10,
+            "exact_two_sided_p": 0.34375
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.02011368202882136,
+            "mean_abs_probability_difference": 0.0736098164707726,
+            "prediction_conflicts": 10,
+            "both_correct": 167,
+            "both_wrong": 23,
+            "left_only_correct": 3,
+            "right_only_correct": 7,
+            "probability_pearson": 0.9268433858564014,
+            "probability_spearman": 0.9692068376369021,
+            "logit_pearson": 0.9673424747969196,
+            "logit_spearman": 0.9692068376369021,
+            "mcnemar_exact_p": 0.34375
+          }
+        }
+      },
+      "E12-G2": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -9.999999999998899e-05,
+              "lower_95": -0.015402499999999968,
+              "upper_95": 0.015000000000000013,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.00042621089133010326,
+              "lower_95": -0.01642525109038131,
+              "upper_95": 0.015492296612302423,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.03500000000000003,
+              "lower_95": -0.06999999999999995,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.08999999999999997,
+              "lower_95": -0.15000000000000002,
+              "upper_95": -0.03809523809523807,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.020000000000000018,
+              "lower_95": -0.01869158878504673,
+              "upper_95": 0.06315789473684208,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.04353347556639242,
+              "lower_95": -0.08320821924466554,
+              "upper_95": -0.007565140351126463,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.030540764071339627,
+              "lower_95": 0.00492702036740611,
+              "upper_95": 0.05859673966743994,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.3750247678652189,
+              "lower_95": 0.1679994751995516,
+              "upper_95": 0.5957311188114176,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.04428021288879984,
+              "lower_95": 0.0013259978270762564,
+              "upper_95": 0.06468344047478346,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.016840021334958877,
+              "lower_95": -0.03828636577131979,
+              "upper_95": 0.003848324645932683,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 3,
+            "baseline_only_correct": 10,
+            "discordant_pairs": 13,
+            "exact_two_sided_p": 0.09228515625
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.048765194087938585,
+            "mean_abs_probability_difference": 0.07620027953257665,
+            "prediction_conflicts": 13,
+            "both_correct": 164,
+            "both_wrong": 23,
+            "left_only_correct": 3,
+            "right_only_correct": 10,
+            "probability_pearson": 0.9228597068628956,
+            "probability_spearman": 0.9668020477595427,
+            "logit_pearson": 0.9626751170374512,
+            "logit_spearman": 0.9668020477595427,
+            "mcnemar_exact_p": 0.09228515625
+          }
+        }
+      },
+      "E12-G3": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.001100000000000101,
+              "lower_95": -0.015802500000000035,
+              "upper_95": 0.01349999999999996,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.0008483772606073803,
+              "lower_95": -0.016377120372510226,
+              "upper_95": 0.014645567031497334,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.025000000000000022,
+              "lower_95": -0.06000000000000005,
+              "upper_95": 0.010000000000000009,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.07000000000000006,
+              "lower_95": -0.12371134020618557,
+              "upper_95": -0.021499656829100905,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.020000000000000018,
+              "lower_95": -0.03000757575757578,
+              "upper_95": 0.0714285714285714,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.03152337858220211,
+              "lower_95": -0.07002440463125366,
+              "upper_95": 0.0029107806349556167,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.021363963196157687,
+              "lower_95": -0.00115627300617636,
+              "upper_95": 0.045100929002962184,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.3006672822125138,
+              "lower_95": 0.12704859171460545,
+              "upper_95": 0.49163088225908674,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.025354223877372087,
+              "lower_95": -0.0100867093278754,
+              "upper_95": 0.04837645154188561,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.012138506787330305,
+              "lower_95": -0.0335201200737342,
+              "upper_95": 0.008916644905323765,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 4,
+            "baseline_only_correct": 9,
+            "discordant_pairs": 13,
+            "exact_two_sided_p": 0.266845703125
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.03443943805837997,
+            "mean_abs_probability_difference": 0.06664297000075373,
+            "prediction_conflicts": 13,
+            "both_correct": 165,
+            "both_wrong": 22,
+            "left_only_correct": 4,
+            "right_only_correct": 9,
+            "probability_pearson": 0.9387402223822674,
+            "probability_spearman": 0.9712367377746438,
+            "logit_pearson": 0.9695423008497003,
+            "logit_spearman": 0.9712367377746438,
+            "mcnemar_exact_p": 0.266845703125
+          }
+        },
+        "branch_G3-A_minus_V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.005650000000000044,
+              "lower_95": -0.00495250000000001,
+              "upper_95": 0.016201249999999986,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.00678792066320022,
+              "lower_95": -0.005139369454013476,
+              "upper_95": 0.019709765014575806,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.015000000000000013,
+              "lower_95": -0.04999999999999993,
+              "upper_95": 0.015000000000000013,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.039999999999999925,
+              "lower_95": -0.08235597331716185,
+              "upper_95": -0.009343631014191773,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.010000000000000009,
+              "lower_95": -0.04123711340206182,
+              "upper_95": 0.06141481280520881,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.019469304443397784,
+              "lower_95": -0.053489603500249734,
+              "upper_95": 0.011186823062954153,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.004328418807584888,
+              "lower_95": -0.018277426558442448,
+              "upper_95": 0.026797193419123632,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.009519118516228664,
+              "lower_95": -0.14242921334526334,
+              "upper_95": 0.12846310193044821,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.0015390548479791155,
+              "lower_95": -0.019565349541245794,
+              "upper_95": 0.027803219794251714,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.0057803956665095635,
+              "lower_95": -0.02210039241227837,
+              "upper_95": 0.011341718689861257,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 4,
+            "baseline_only_correct": 7,
+            "discordant_pairs": 11,
+            "exact_two_sided_p": 0.548828125
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.028651512059117222,
+            "mean_abs_probability_difference": 0.04996654546824364,
+            "prediction_conflicts": 11,
+            "both_correct": 163,
+            "both_wrong": 26,
+            "left_only_correct": 4,
+            "right_only_correct": 7,
+            "probability_pearson": 0.9412850885398697,
+            "probability_spearman": 0.9867913787306616,
+            "logit_pearson": 0.9855359901050017,
+            "logit_spearman": 0.9867913787306616,
+            "mcnemar_exact_p": 0.548828125
+          }
+        },
+        "vs_G2-C-503-V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.004649999999999932,
+              "lower_95": -0.001151249999999984,
+              "upper_95": 0.011199999999999988,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.006365754293922943,
+              "lower_95": -0.0003091787109670811,
+              "upper_95": 0.015947724127499684,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.0050000000000000044,
+              "lower_95": -0.030000000000000027,
+              "upper_95": 0.020000000000000018,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.020000000000000018,
+              "lower_95": -0.05154639175257736,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.010000000000000009,
+              "lower_95": -0.03669724770642202,
+              "upper_95": 0.05619037523849901,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.007459207459207473,
+              "lower_95": -0.03413053662997973,
+              "upper_95": 0.01670038872160488,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.004848382067597051,
+              "lower_95": -0.018547981047104364,
+              "upper_95": 0.006783227680952369,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.08387660416893372,
+              "lower_95": -0.16844167423756365,
+              "upper_95": -0.013159187995015517,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.017386934163448636,
+              "lower_95": -0.026224404568334535,
+              "upper_95": 0.0048522611671905,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.0010788811188809921,
+              "lower_95": -0.012813230506184178,
+              "upper_95": 0.01161247554940519,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 3,
+            "baseline_only_correct": 4,
+            "discordant_pairs": 7,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.014325756029558614,
+            "mean_abs_probability_difference": 0.02498327273412182,
+            "prediction_conflicts": 7,
+            "both_correct": 166,
+            "both_wrong": 27,
+            "left_only_correct": 3,
+            "right_only_correct": 4,
+            "probability_pearson": 0.9853116303446008,
+            "probability_spearman": 0.9961984758532205,
+            "logit_pearson": 0.9961364980878032,
+            "logit_spearman": 0.9961984758532205,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "vs_G2-C-503-G3-A": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.001000000000000112,
+              "lower_95": -0.007301250000000081,
+              "upper_95": 0.00605,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.000422166369277277,
+              "lower_95": -0.006458049364219348,
+              "upper_95": 0.006744220199953642,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.010000000000000009,
+              "lower_95": -0.010000000000000009,
+              "upper_95": 0.030000000000000027,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.019999999999999907,
+              "lower_95": 0.0,
+              "upper_95": 0.0505050505050505,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": -0.029126213592232997,
+              "upper_95": 0.02857142857142858,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.01201009698419031,
+              "lower_95": -0.007829286088645448,
+              "upper_95": 0.0329692131676114,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.00917680087518194,
+              "lower_95": -0.021731253717716385,
+              "upper_95": 0.0011060461777159694,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.07435748565270506,
+              "lower_95": -0.17085770220626548,
+              "upper_95": -0.0030367811275162104,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.018925989011427752,
+              "lower_95": -0.037559048975804046,
+              "upper_95": 0.005620671369814381,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.004701514547628571,
+              "lower_95": -0.004340800367692485,
+              "upper_95": 0.014867950938053535,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 3,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 4,
+            "exact_two_sided_p": 0.625
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": 0.01432575602955861,
+            "mean_abs_probability_difference": 0.024983272734121823,
+            "prediction_conflicts": 4,
+            "both_correct": 166,
+            "both_wrong": 30,
+            "left_only_correct": 3,
+            "right_only_correct": 1,
+            "probability_pearson": 0.9851118921561025,
+            "probability_spearman": 0.9947021354196276,
+            "logit_pearson": 0.9945158112983438,
+            "logit_spearman": 0.9947021354196276,
+            "mcnemar_exact_p": 0.625
+          }
+        }
+      },
+      "E12-G4": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.013149999999999884,
+              "lower_95": -0.02750124999999997,
+              "upper_95": 0.00014999999999998348,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.021118533751074642,
+              "lower_95": -0.040898268773296886,
+              "upper_95": -0.003913911381531278,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.03500000000000003,
+              "lower_95": -0.07000000000000006,
+              "upper_95": -0.004875000000000686,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.08999999999999997,
+              "lower_95": -0.15662650602409633,
+              "upper_95": -0.030303030303030276,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.020000000000000018,
+              "lower_95": 0.0,
+              "upper_95": 0.05103355775299809,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.04353347556639242,
+              "lower_95": -0.08781014372526728,
+              "upper_95": -0.007015582681946925,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.03481981815921953,
+              "lower_95": 0.013336129673654017,
+              "upper_95": 0.05970720827620376,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.6563219682662363,
+              "lower_95": 0.3935821473098665,
+              "upper_95": 0.9413915025614725,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.04356008188948925,
+              "lower_95": 0.005713976577731347,
+              "upper_95": 0.06350271225460744,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.02467002133495866,
+              "lower_95": -0.04654921008409871,
+              "upper_95": -0.004472564236374095,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 3,
+            "baseline_only_correct": 10,
+            "discordant_pairs": 13,
+            "exact_two_sided_p": 0.09228515625
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.03594738168424186,
+            "mean_abs_probability_difference": 0.06676940985065477,
+            "prediction_conflicts": 13,
+            "both_correct": 164,
+            "both_wrong": 23,
+            "left_only_correct": 3,
+            "right_only_correct": 10,
+            "probability_pearson": 0.9376794331245454,
+            "probability_spearman": 0.9680308651490774,
+            "logit_pearson": 0.9668394508118057,
+            "logit_spearman": 0.9680308651490774,
+            "mcnemar_exact_p": 0.09228515625
+          }
+        }
+      },
+      "E12-G5": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.009399999999999964,
+              "lower_95": -0.024051249999999906,
+              "upper_95": 0.004049999999999998,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.015262826900762971,
+              "lower_95": -0.0345990804773906,
+              "upper_95": 0.0010705146171109178,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.025000000000000022,
+              "lower_95": -0.06000000000000005,
+              "upper_95": 0.010000000000000009,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.07000000000000006,
+              "lower_95": -0.12222222222222223,
+              "upper_95": -0.02221611721611728,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.020000000000000018,
+              "lower_95": -0.01869158878504673,
+              "upper_95": 0.06315789473684208,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.03152337858220211,
+              "lower_95": -0.06833475439775467,
+              "upper_95": 0.00159100406060186,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.03012710951145084,
+              "lower_95": 0.005341406143221155,
+              "upper_95": 0.055235063029341315,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.6714108546661698,
+              "lower_95": 0.4013760569047397,
+              "upper_95": 0.987421990716288,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.04515131332138665,
+              "lower_95": 0.0013183931005289935,
+              "upper_95": 0.06319314524131171,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.01711850678733018,
+              "lower_95": -0.03690284577854214,
+              "upper_95": 0.0015110751746609413,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 3,
+            "baseline_only_correct": 8,
+            "discordant_pairs": 11,
+            "exact_two_sided_p": 0.2265625
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.03722804382943456,
+            "mean_abs_probability_difference": 0.06877172161502892,
+            "prediction_conflicts": 11,
+            "both_correct": 166,
+            "both_wrong": 23,
+            "left_only_correct": 3,
+            "right_only_correct": 8,
+            "probability_pearson": 0.9346989621805966,
+            "probability_spearman": 0.9677975102923404,
+            "logit_pearson": 0.9662809749425091,
+            "logit_spearman": 0.9677975102923404,
+            "mcnemar_exact_p": 0.2265625
+          }
+        }
+      },
+      "E12-G6": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.00660000000000005,
+              "lower_95": -0.01899999999999991,
+              "upper_95": 0.005299999999999971,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.012183780465931382,
+              "lower_95": -0.02954348106739716,
+              "upper_95": 0.0031106102279675287,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.030000000000000027,
+              "lower_95": -0.06000000000000005,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.07000000000000006,
+              "lower_95": -0.1208874458874459,
+              "upper_95": -0.02150537634408611,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.010000000000000009,
+              "lower_95": -0.021745102723363576,
+              "upper_95": 0.04854368932038833,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.035814325730292085,
+              "lower_95": -0.07035956274543013,
+              "upper_95": -0.004653510897390827,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.025128451820735725,
+              "lower_95": 0.005905830348576107,
+              "upper_95": 0.04477477620819962,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.5176901551349377,
+              "lower_95": 0.284664133409567,
+              "upper_95": 0.7754376537658428,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.03877097867123931,
+              "lower_95": 0.003741498046033647,
+              "upper_95": 0.05884414760050459,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.016832148859543872,
+              "lower_95": -0.03484582556140753,
+              "upper_95": 0.00016454859613143982,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 2,
+            "baseline_only_correct": 8,
+            "discordant_pairs": 10,
+            "exact_two_sided_p": 0.109375
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.03658771275683821,
+            "mean_abs_probability_difference": 0.06113008960109072,
+            "prediction_conflicts": 10,
+            "both_correct": 166,
+            "both_wrong": 24,
+            "left_only_correct": 2,
+            "right_only_correct": 8,
+            "probability_pearson": 0.9513696876314637,
+            "probability_spearman": 0.9721000315760865,
+            "logit_pearson": 0.970685435541255,
+            "logit_spearman": 0.9721000315760865,
+            "mcnemar_exact_p": 0.109375
+          }
+        },
+        "branch_G3-A_minus_V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.00374999999999992,
+              "lower_95": -0.007352500000000079,
+              "upper_95": 0.015261249999999922,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0058557068503116705,
+              "lower_95": -0.008826094813299743,
+              "upper_95": 0.020907405425212487,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.010000000000000009,
+              "lower_95": -0.025000000000000022,
+              "upper_95": 0.04500000000000004,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.019999999999999907,
+              "lower_95": -0.032258064516129004,
+              "upper_95": 0.07692307692307687,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": -0.04040404040404044,
+              "upper_95": 0.040000000000000036,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.01201009698419031,
+              "lower_95": -0.02553074228011628,
+              "upper_95": 0.05123825705540818,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.00469270864776869,
+              "lower_95": -0.03084641938835402,
+              "upper_95": 0.020538059125855306,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.015088886399933443,
+              "lower_95": -0.17458879063970245,
+              "upper_95": 0.20172684893143805,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.0015912314318974052,
+              "lower_95": -0.029616720719210562,
+              "upper_95": 0.02614682229239679,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.0075515145476284795,
+              "lower_95": -0.01132377989432303,
+              "upper_95": 0.027535153377064612,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 7,
+            "baseline_only_correct": 5,
+            "discordant_pairs": 12,
+            "exact_two_sided_p": 0.7744140625
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.0012806621451926978,
+            "mean_abs_probability_difference": 0.0512693695705575,
+            "prediction_conflicts": 12,
+            "both_correct": 162,
+            "both_wrong": 26,
+            "left_only_correct": 7,
+            "right_only_correct": 5,
+            "probability_pearson": 0.936664781557704,
+            "probability_spearman": 0.987478511451505,
+            "logit_pearson": 0.9865621981285926,
+            "logit_spearman": 0.987478511451505,
+            "mcnemar_exact_p": 0.7744140625
+          }
+        },
+        "vs_G2-C-1208-V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.006549999999999834,
+              "lower_95": -0.0006012499999999338,
+              "upper_95": 0.014902500000000011,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.00893475328514326,
+              "lower_95": -0.00044926498811644614,
+              "upper_95": 0.01974289848912013,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0050000000000000044,
+              "lower_95": -0.025000000000000022,
+              "upper_95": 0.03500000000000003,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.019999999999999907,
+              "lower_95": -0.02728535353535349,
+              "upper_95": 0.07000000000000006,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": -0.010000000000000009,
+              "lower_95": -0.046307113187954295,
+              "upper_95": 0.02174510272336355,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.007719149836100336,
+              "lower_95": -0.023867487530781672,
+              "upper_95": 0.04123230159418301,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.009691366338483803,
+              "lower_95": -0.025424254497658724,
+              "upper_95": 0.004216966115308247,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.1386318131312987,
+              "lower_95": -0.2725193747516436,
+              "upper_95": -0.023051470192755764,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.004789103218249935,
+              "lower_95": -0.022960606547101428,
+              "upper_95": 0.016377846149989366,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.007837872475414787,
+              "lower_95": -0.007417053117249641,
+              "upper_95": 0.02362208147978283,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 5,
+            "baseline_only_correct": 4,
+            "discordant_pairs": 9,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.0006403310725963472,
+            "mean_abs_probability_difference": 0.02563468478527876,
+            "prediction_conflicts": 9,
+            "both_correct": 163,
+            "both_wrong": 28,
+            "left_only_correct": 5,
+            "right_only_correct": 4,
+            "probability_pearson": 0.9839444039100441,
+            "probability_spearman": 0.9963919942571533,
+            "logit_pearson": 0.9958842295071103,
+            "logit_spearman": 0.9963919942571533,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "vs_G2-C-1208-G3-A": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0027999999999999137,
+              "lower_95": -0.002950000000000008,
+              "upper_95": 0.00900125,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0030790464348315894,
+              "lower_95": -0.004438740327687094,
+              "upper_95": 0.011269918021586547,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.0050000000000000044,
+              "lower_95": -0.02499999999999991,
+              "upper_95": 0.010000000000000009,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.0,
+              "lower_95": -0.02885315533980583,
+              "upper_95": 0.029702970297029622,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": -0.010000000000000009,
+              "lower_95": -0.03297619047619047,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.004290947148089974,
+              "lower_95": -0.023451356788207707,
+              "upper_95": 0.014150219394518474,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.004998657690715114,
+              "lower_95": -0.01736805146750042,
+              "upper_95": 0.006201141859031892,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.15372069953123213,
+              "lower_95": -0.2619647935882831,
+              "upper_95": -0.06465615995107467,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.00638033465014734,
+              "lower_95": -0.01804781421869811,
+              "upper_95": 0.015249997267855335,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.0002863579277863071,
+              "lower_95": -0.00899403457960157,
+              "upper_95": 0.009327300430817583,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 2,
+            "discordant_pairs": 3,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": 0.0006403310725963489,
+            "mean_abs_probability_difference": 0.025634684785278746,
+            "prediction_conflicts": 3,
+            "both_correct": 167,
+            "both_wrong": 30,
+            "left_only_correct": 1,
+            "right_only_correct": 2,
+            "probability_pearson": 0.9841329512931768,
+            "probability_spearman": 0.9953273166780843,
+            "logit_pearson": 0.995231596140893,
+            "logit_spearman": 0.9953273166780843,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-G7": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0034999999999999476,
+              "lower_95": -0.015800000000000036,
+              "upper_95": 0.008602500000000035,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.003739476164964173,
+              "lower_95": -0.018101761431000035,
+              "upper_95": 0.009665831105250655,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.03500000000000003,
+              "lower_95": -0.06500000000000006,
+              "upper_95": -0.0050000000000000044,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.07999999999999996,
+              "lower_95": -0.13542930825242724,
+              "upper_95": -0.030303030303030276,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.010000000000000009,
+              "lower_95": -0.021745102723363576,
+              "upper_95": 0.04854368932038833,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.04177978883861233,
+              "lower_95": -0.07786507850598402,
+              "upper_95": -0.009132500644045811,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.019130055560092202,
+              "lower_95": 0.00017495117429738036,
+              "upper_95": 0.03859360416788607,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.2869810154567979,
+              "lower_95": 0.12760874680076875,
+              "upper_95": 0.47185156568677045,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.023335512975311598,
+              "lower_95": -0.011224867553639477,
+              "upper_95": 0.04519233966380265,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.01761696832579185,
+              "lower_95": -0.03659832848164371,
+              "upper_95": 0.00020028686576733346,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 2,
+            "baseline_only_correct": 9,
+            "discordant_pairs": 11,
+            "exact_two_sided_p": 0.0654296875
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.03551357540760909,
+            "mean_abs_probability_difference": 0.05902158475178212,
+            "prediction_conflicts": 11,
+            "both_correct": 165,
+            "both_wrong": 24,
+            "left_only_correct": 2,
+            "right_only_correct": 9,
+            "probability_pearson": 0.9538235609836201,
+            "probability_spearman": 0.9763474086852173,
+            "logit_pearson": 0.9750875014972885,
+            "logit_spearman": 0.9763474086852173,
+            "mcnemar_exact_p": 0.0654296875
+          }
+        },
+        "vs_G2-C-503-V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0022500000000000853,
+              "lower_95": -0.0053499999999999685,
+              "upper_95": 0.010099999999999998,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0034746553895661503,
+              "lower_95": -0.004647594694866477,
+              "upper_95": 0.012345829919381691,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.015000000000000013,
+              "lower_95": -0.04500000000000004,
+              "upper_95": 0.015000000000000013,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.029999999999999916,
+              "lower_95": -0.06731991525423728,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.0,
+              "lower_95": -0.049517326732673304,
+              "upper_95": 0.04854368932038833,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.017715617715617693,
+              "lower_95": -0.04682774237622689,
+              "upper_95": 0.009436337258917897,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.0070822897036625365,
+              "lower_95": -0.02526603561784869,
+              "upper_95": 0.009435448654741135,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.09756287092464966,
+              "lower_95": -0.21203835085111192,
+              "upper_95": -0.0039647373173346935,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.019405645065509125,
+              "lower_95": -0.03737604909243952,
+              "upper_95": 0.009310321792597966,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.006557342657342535,
+              "lower_95": -0.01997096864695498,
+              "upper_95": 0.00826705571948287,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 3,
+            "baseline_only_correct": 6,
+            "discordant_pairs": 9,
+            "exact_two_sided_p": 0.5078125
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.015399893378787732,
+            "mean_abs_probability_difference": 0.04022701102558315,
+            "prediction_conflicts": 9,
+            "both_correct": 164,
+            "both_wrong": 27,
+            "left_only_correct": 3,
+            "right_only_correct": 6,
+            "probability_pearson": 0.970073162258833,
+            "probability_spearman": 0.9931492414645929,
+            "logit_pearson": 0.9912791433709865,
+            "logit_spearman": 0.9931492414645929,
+            "mcnemar_exact_p": 0.5078125
+          }
+        },
+        "vs_G2-C-503-G3-A": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0033999999999999586,
+              "lower_95": -0.011251249999999985,
+              "upper_95": 0.004750000000000032,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.0033132652736340695,
+              "lower_95": -0.011274173682272317,
+              "upper_95": 0.004678003514993263,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": -0.015000000000000013,
+              "upper_95": 0.015000000000000013,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.010000000000000009,
+              "lower_95": 0.0,
+              "upper_95": 0.03157894736842104,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": -0.010000000000000009,
+              "lower_95": -0.03297619047619047,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.0017536867277800905,
+              "lower_95": -0.012145156570090743,
+              "upper_95": 0.016913660402552082,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.011410708511247425,
+              "lower_95": -0.02464062125187433,
+              "upper_95": -0.00023507366455811267,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.088043752408421,
+              "lower_95": -0.2073198599658083,
+              "upper_95": 0.010073946072881987,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.02094469991348824,
+              "lower_95": -0.036202567419393865,
+              "upper_95": 0.002219187628546087,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.0007769469908329718,
+              "lower_95": -0.00877170880602313,
+              "upper_95": 0.008369176612240545,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 2,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": 0.013251618680329487,
+            "mean_abs_probability_difference": 0.031970379439477316,
+            "prediction_conflicts": 2,
+            "both_correct": 166,
+            "both_wrong": 32,
+            "left_only_correct": 1,
+            "right_only_correct": 1,
+            "probability_pearson": 0.9822896754052496,
+            "probability_spearman": 0.9918921454557275,
+            "logit_pearson": 0.9901216402594196,
+            "logit_spearman": 0.9918921454557275,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "vs_G2-C-1208-V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.009649999999999936,
+              "lower_95": -0.00044999999999995044,
+              "upper_95": 0.021349999999999984,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.01737905758611047,
+              "lower_95": 0.002482157049592301,
+              "upper_95": 0.03504263790172914,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": -0.030000000000000027,
+              "upper_95": 0.030000000000000027,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.010000000000000009,
+              "lower_95": -0.04349020544672726,
+              "upper_95": 0.0625,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": -0.010000000000000009,
+              "lower_95": -0.046307113187954295,
+              "upper_95": 0.02174510272336355,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.0017536867277800905,
+              "lower_95": -0.03394142119890512,
+              "upper_95": 0.036797864207793664,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.015689762599127327,
+              "lower_95": -0.03459527609060542,
+              "upper_95": 0.0005964995039547104,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.36934095280943846,
+              "lower_95": -0.5587817782048015,
+              "upper_95": -0.18826193752596607,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.02022456891417765,
+              "lower_95": -0.04180713628224242,
+              "upper_95": 0.006865204306236712,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.00705305300916681,
+              "lower_95": -0.010889700307072207,
+              "upper_95": 0.02443051096071095,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 5,
+            "baseline_only_correct": 5,
+            "discordant_pairs": 10,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": 0.0004338062766327687,
+            "mean_abs_probability_difference": 0.035699931631167275,
+            "prediction_conflicts": 10,
+            "both_correct": 162,
+            "both_wrong": 28,
+            "left_only_correct": 5,
+            "right_only_correct": 5,
+            "probability_pearson": 0.9732710705663238,
+            "probability_spearman": 0.983295407041156,
+            "logit_pearson": 0.9846152231341584,
+            "logit_spearman": 0.983295407041156,
+            "mcnemar_exact_p": 1.0
+          }
+        },
+        "vs_G2-C-1208-G3-A": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.005900000000000016,
+              "lower_95": -0.003553749999999944,
+              "upper_95": 0.01579999999999993,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.011523350735798799,
+              "lower_95": -0.0007585659071326217,
+              "upper_95": 0.0262488541039231,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.010000000000000009,
+              "lower_95": -0.030000000000000027,
+              "upper_95": 0.010000000000000009,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.009999999999999898,
+              "lower_95": -0.04808859223300976,
+              "upper_95": 0.02632753759398487,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": -0.010000000000000009,
+              "lower_95": -0.03297619047619047,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.01025641025641022,
+              "lower_95": -0.03431871073566897,
+              "upper_95": 0.01232786308112229,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.010997053951358637,
+              "lower_95": -0.02699619557591866,
+              "upper_95": 0.004306987590062824,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.3844298392093719,
+              "lower_95": -0.5827023679670325,
+              "upper_95": -0.21010057880018296,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.021815800346075054,
+              "lower_95": -0.038023426850566526,
+              "upper_95": 0.007580903352015734,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.0004984615384616697,
+              "lower_95": -0.012483264427036376,
+              "upper_95": 0.011388337442998777,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 3,
+            "discordant_pairs": 4,
+            "exact_two_sided_p": 0.625
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": 0.0017144684218254641,
+            "mean_abs_probability_difference": 0.0338746114245517,
+            "prediction_conflicts": 4,
+            "both_correct": 166,
+            "both_wrong": 30,
+            "left_only_correct": 1,
+            "right_only_correct": 3,
+            "probability_pearson": 0.9766786323520645,
+            "probability_spearman": 0.9817090458877286,
+            "logit_pearson": 0.9842056653318595,
+            "logit_spearman": 0.9817090458877286,
+            "mcnemar_exact_p": 0.625
+          }
+        }
+      },
+      "E12-G8": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0004999999999999449,
+              "lower_95": -0.013000000000000012,
+              "upper_95": 0.014699999999999939,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.0024944550298544588,
+              "lower_95": -0.02000708701632392,
+              "upper_95": 0.015744279254395116,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.015000000000000013,
+              "lower_95": -0.040000000000000036,
+              "upper_95": 0.010000000000000009,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.010000000000000009,
+              "lower_95": -0.045874195929558104,
+              "upper_95": 0.021276595744680882,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": -0.020000000000000018,
+              "lower_95": -0.05999999999999994,
+              "upper_95": 0.019230769230769166,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.014012434241989502,
+              "lower_95": -0.04096421885795696,
+              "upper_95": 0.009616545893719769,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.011619002885343288,
+              "lower_95": -0.0053703075757619515,
+              "upper_95": 0.02876934006967182,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.28122474767257255,
+              "lower_95": 0.12172002194449055,
+              "upper_95": 0.4642740416082979,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.0189701508130712,
+              "lower_95": -0.017219687461726717,
+              "upper_95": 0.03511988314021108,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.006051865136298407,
+              "lower_95": -0.021708985189114467,
+              "upper_95": 0.009381845865880097,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 2,
+            "baseline_only_correct": 5,
+            "discordant_pairs": 7,
+            "exact_two_sided_p": 0.453125
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": 0.00499162101758081,
+            "mean_abs_probability_difference": 0.055535445426384784,
+            "prediction_conflicts": 7,
+            "both_correct": 169,
+            "both_wrong": 24,
+            "left_only_correct": 2,
+            "right_only_correct": 5,
+            "probability_pearson": 0.9598194373122574,
+            "probability_spearman": 0.9795784894622367,
+            "logit_pearson": 0.977591234770876,
+            "logit_spearman": 0.9795784894622367,
+            "mcnemar_exact_p": 0.453125
+          }
+        },
+        "branch_G3-A_minus_V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.00044999999999995044,
+              "lower_95": -0.011899999999999914,
+              "upper_95": 0.010549999999999948,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0026113426122327255,
+              "lower_95": -0.008119130953757336,
+              "upper_95": 0.014145776162602436,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.010000000000000009,
+              "lower_95": -0.020000000000000018,
+              "upper_95": 0.040000000000000036,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.020000000000000018,
+              "lower_95": -0.05102694924123501,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.039999999999999925,
+              "lower_95": -0.011239147088866216,
+              "upper_95": 0.09756760339342518,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.005479847141106053,
+              "lower_95": -0.022648213425803802,
+              "upper_95": 0.03344084704746425,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.008633611945742553,
+              "lower_95": -0.03306696572063288,
+              "upper_95": 0.01590814817428865,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.017484180727976195,
+              "lower_95": -0.19950234315346466,
+              "upper_95": 0.16367395959432574,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.012436622143455117,
+              "lower_95": -0.03753212706095247,
+              "upper_95": 0.01694257870631419,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.006051977071165782,
+              "lower_95": -0.012792637368160331,
+              "upper_95": 0.02303342646766525,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 6,
+            "baseline_only_correct": 4,
+            "discordant_pairs": 10,
+            "exact_two_sided_p": 0.75390625
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.03629932426250744,
+            "mean_abs_probability_difference": 0.05221951762461543,
+            "prediction_conflicts": 10,
+            "both_correct": 165,
+            "both_wrong": 25,
+            "left_only_correct": 6,
+            "right_only_correct": 4,
+            "probability_pearson": 0.9353783510745214,
+            "probability_spearman": 0.9880091579522433,
+            "logit_pearson": 0.9857089390393222,
+            "logit_spearman": 0.9880091579522433,
+            "mcnemar_exact_p": 0.75390625
+          }
+        },
+        "vs_G2-D-503-V5": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.004449999999999954,
+              "lower_95": -0.0022000000000000908,
+              "upper_95": 0.011950000000000016,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.004998695101287254,
+              "lower_95": -0.0028749947771446877,
+              "upper_95": 0.014222209624915128,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.010000000000000009,
+              "lower_95": -0.010000000000000009,
+              "upper_95": 0.030000000000000027,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.0,
+              "lower_95": 0.0,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.019999999999999907,
+              "lower_95": -0.019230769230769273,
+              "upper_95": 0.06306543385490755,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.008295039472133836,
+              "lower_95": -0.008124497801986378,
+              "upper_95": 0.026247814685314712,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.01223755590261777,
+              "lower_95": -0.02637802647318046,
+              "upper_95": 0.00018169456053139448,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.12634220696274379,
+              "lower_95": -0.24862570770735687,
+              "upper_95": -0.02911863630070542,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.016119163669897157,
+              "lower_95": -0.02811536724288808,
+              "upper_95": 0.0027229909891572364,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.007414255920819901,
+              "lower_95": -0.0023822967984586108,
+              "upper_95": 0.018273407696556547,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 3,
+            "baseline_only_correct": 1,
+            "discordant_pairs": 4,
+            "exact_two_sided_p": 0.625
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.018149662131253727,
+            "mean_abs_probability_difference": 0.026109758812307714,
+            "prediction_conflicts": 4,
+            "both_correct": 168,
+            "both_wrong": 28,
+            "left_only_correct": 3,
+            "right_only_correct": 1,
+            "probability_pearson": 0.9838779569415232,
+            "probability_spearman": 0.995734592251609,
+            "logit_pearson": 0.9948162622446527,
+            "logit_spearman": 0.995734592251609,
+            "mcnemar_exact_p": 0.625
+          }
+        },
+        "vs_G2-D-503-G3-A": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.004899999999999904,
+              "lower_95": -0.0014012500000000648,
+              "upper_95": 0.012851250000000019,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": 0.0023873524890545283,
+              "lower_95": -0.0023724729986890182,
+              "upper_95": 0.007711227933281863,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": 0.0,
+              "lower_95": -0.025000000000000022,
+              "upper_95": 0.025000000000000022,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": 0.020000000000000018,
+              "lower_95": 0.0,
+              "upper_95": 0.05102694924123498,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": -0.020000000000000018,
+              "lower_95": -0.06306543385490757,
+              "upper_95": 0.019422234913382793,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": 0.0028151923310277827,
+              "lower_95": -0.019982742751955815,
+              "upper_95": 0.025891106442577017,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.0036039439568752163,
+              "lower_95": -0.01704579549304264,
+              "upper_95": 0.008366449017450872,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.10885802623476759,
+              "lower_95": -0.2330351442318818,
+              "upper_95": -0.01776942983300856,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.0036825415264420402,
+              "lower_95": -0.02368909787143718,
+              "upper_95": 0.017534817125449784,
+              "draws": 2000
+            },
+            "score": {
+              "delta": 0.0013622788496541194,
+              "lower_95": -0.009925661228438085,
+              "upper_95": 0.015086569984594596,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 3,
+            "baseline_only_correct": 3,
+            "discordant_pairs": 6,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": 0.018149662131253717,
+            "mean_abs_probability_difference": 0.026109758812307714,
+            "prediction_conflicts": 6,
+            "both_correct": 168,
+            "both_wrong": 26,
+            "left_only_correct": 3,
+            "right_only_correct": 3,
+            "probability_pearson": 0.9835450741909452,
+            "probability_spearman": 0.9958422196792153,
+            "logit_pearson": 0.9954645370380342,
+            "logit_spearman": 0.9958422196792153,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "E12-N1": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0121,
+              "lower_95": -0.03135249999999999,
+              "upper_95": 0.007699999999999932,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.007553329216821725,
+              "lower_95": -0.03004445910466775,
+              "upper_95": 0.015035926870395842,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.010000000000000009,
+              "lower_95": -0.040000000000000036,
+              "upper_95": 0.015000000000000013,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.030000000000000027,
+              "lower_95": -0.07608954451345756,
+              "upper_95": 0.01041666666666663,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.010000000000000009,
+              "lower_95": -0.021052631578947434,
+              "upper_95": 0.04495658835546469,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.01254901960784316,
+              "lower_95": -0.04291507464244707,
+              "upper_95": 0.01499113937402077,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.0046994178436540746,
+              "lower_95": -0.016289351510683805,
+              "upper_95": 0.02548848703542904,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.08671977478121551,
+              "lower_95": -0.22044807880571318,
+              "upper_95": 0.03742715302577157,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.0004691114256507173,
+              "lower_95": -0.03417345580677318,
+              "upper_95": 0.020894071037273223,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.009642352941176435,
+              "lower_95": -0.03156686166589494,
+              "upper_95": 0.008339538411515449,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 3,
+            "baseline_only_correct": 5,
+            "discordant_pairs": 8,
+            "exact_two_sided_p": 0.7265625
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.020285390681332505,
+            "mean_abs_probability_difference": 0.06690154778457853,
+            "prediction_conflicts": 8,
+            "both_correct": 169,
+            "both_wrong": 23,
+            "left_only_correct": 3,
+            "right_only_correct": 5,
+            "probability_pearson": 0.946997971397493,
+            "probability_spearman": 0.9560404161632083,
+            "logit_pearson": 0.9559291092603337,
+            "logit_spearman": 0.9560404161632083,
+            "mcnemar_exact_p": 0.7265625
+          }
+        }
+      },
+      "E12-N2": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.01100000000000012,
+              "lower_95": -0.03005500000000002,
+              "upper_95": 0.006952499999999998,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.013108835105455796,
+              "lower_95": -0.03949699324809104,
+              "upper_95": 0.011883868587640543,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.040000000000000036,
+              "lower_95": -0.07500000000000007,
+              "upper_95": -0.0050000000000000044,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.10999999999999999,
+              "lower_95": -0.17392568250758342,
+              "upper_95": -0.05102040816326525,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.030000000000000027,
+              "lower_95": 0.0,
+              "upper_95": 0.06742936620486525,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.05149638802889578,
+              "lower_95": -0.09351986760544402,
+              "upper_95": -0.012897822927225836,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.02686280107206887,
+              "lower_95": 0.002115548905185341,
+              "upper_95": 0.05124472822390361,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.09020294911221338,
+              "lower_95": -0.062188877255354894,
+              "upper_95": 0.23183454027680295,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.039943863790447495,
+              "lower_95": -0.003976866873978671,
+              "upper_95": 0.05986498140206531,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.02732445820433438,
+              "lower_95": -0.0509162988759608,
+              "upper_95": -0.003573762280475539,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 3,
+            "baseline_only_correct": 11,
+            "discordant_pairs": 14,
+            "exact_two_sided_p": 0.057373046875
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.049314263968058006,
+            "mean_abs_probability_difference": 0.07982653108440355,
+            "prediction_conflicts": 14,
+            "both_correct": 163,
+            "both_wrong": 23,
+            "left_only_correct": 3,
+            "right_only_correct": 11,
+            "probability_pearson": 0.9215606451191789,
+            "probability_spearman": 0.9568870018687987,
+            "logit_pearson": 0.9557292256501284,
+            "logit_spearman": 0.9568870018687987,
+            "mcnemar_exact_p": 0.057373046875
+          }
+        }
+      },
+      "E12-N3": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.010199999999999987,
+              "lower_95": -0.026000000000000023,
+              "upper_95": 0.006399999999999964,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.00712396186344233,
+              "lower_95": -0.02853723128270879,
+              "upper_95": 0.013730148991262577,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.040000000000000036,
+              "lower_95": -0.07000000000000006,
+              "upper_95": -0.010000000000000009,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.08999999999999997,
+              "lower_95": -0.1473684210526316,
+              "upper_95": -0.03921568627450989,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.010000000000000009,
+              "lower_95": -0.021052631578947434,
+              "upper_95": 0.04506570790974459,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.047806751566606076,
+              "lower_95": -0.08458207252746883,
+              "upper_95": -0.013974927423327845,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.008094903331854031,
+              "lower_95": -0.011239108782510568,
+              "upper_95": 0.026646239386278688,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.08304132687409282,
+              "lower_95": -0.20938970573150623,
+              "upper_95": 0.03005174666747976,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.00890026318768923,
+              "lower_95": -0.031035122283117656,
+              "upper_95": 0.02960297482162804,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.024291012734990902,
+              "lower_95": -0.04609194767797595,
+              "upper_95": -0.0034789347114637242,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 2,
+            "baseline_only_correct": 10,
+            "discordant_pairs": 12,
+            "exact_two_sided_p": 0.03857421875
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.03479982732469526,
+            "mean_abs_probability_difference": 0.06435747151549583,
+            "prediction_conflicts": 12,
+            "both_correct": 164,
+            "both_wrong": 24,
+            "left_only_correct": 2,
+            "right_only_correct": 10,
+            "probability_pearson": 0.9509375924185565,
+            "probability_spearman": 0.9676231905797646,
+            "logit_pearson": 0.9656991027468994,
+            "logit_spearman": 0.9676231905797646,
+            "mcnemar_exact_p": 0.03857421875
+          }
+        },
+        "seed1208_minus_seed503": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": 0.0010999999999998789,
+              "lower_95": -0.017602500000000056,
+              "upper_95": 0.019702500000000036,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.005555505888634071,
+              "lower_95": -0.02662141700266816,
+              "upper_95": 0.01492756916184677,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.030000000000000027,
+              "lower_95": -0.06499999999999995,
+              "upper_95": 0.0050000000000000044,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.07999999999999996,
+              "lower_95": -0.13830577206656838,
+              "upper_95": -0.030927835051546393,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.020000000000000018,
+              "lower_95": -0.027522935779816463,
+              "upper_95": 0.06862745098039214,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.03894736842105262,
+              "lower_95": -0.07887872238538689,
+              "upper_95": -0.002543360130729586,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.022163383228414796,
+              "lower_95": -0.002878755979906997,
+              "upper_95": 0.048413541379720475,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.1769227238934289,
+              "lower_95": 0.05348243256803036,
+              "upper_95": 0.30702203174001486,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.04041297521609821,
+              "lower_95": 0.00023543887588973938,
+              "upper_95": 0.06324786182664985,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.017682105263157943,
+              "lower_95": -0.038757183469874494,
+              "upper_95": 0.006573055091285531,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 4,
+            "baseline_only_correct": 10,
+            "discordant_pairs": 14,
+            "exact_two_sided_p": 0.1795654296875
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.0290288732867255,
+            "mean_abs_probability_difference": 0.07800859700650455,
+            "prediction_conflicts": 14,
+            "both_correct": 162,
+            "both_wrong": 24,
+            "left_only_correct": 4,
+            "right_only_correct": 10,
+            "probability_pearson": 0.929866896436131,
+            "probability_spearman": 0.9505789719105969,
+            "logit_pearson": 0.9554000173026944,
+            "logit_spearman": 0.9505789719105969,
+            "mcnemar_exact_p": 0.1795654296875
+          }
+        }
+      },
+      "E12-N4": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.005400000000000071,
+              "lower_95": -0.014800000000000035,
+              "upper_95": 0.0034999999999999476,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.005111122516070932,
+              "lower_95": -0.02177222654961619,
+              "upper_95": 0.010349349319435545,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.0050000000000000044,
+              "lower_95": -0.025000000000000022,
+              "upper_95": 0.010000000000000009,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.020000000000000018,
+              "lower_95": -0.05103355775299816,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.010000000000000009,
+              "lower_95": 0.0,
+              "upper_95": 0.03296703296703296,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.0068773778167984245,
+              "lower_95": -0.026490062667279872,
+              "upper_95": 0.00881215617517932,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.001976055789283074,
+              "lower_95": -0.009108131524136408,
+              "upper_95": 0.004369741095010692,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.10601250232874193,
+              "lower_95": -0.19216500274273327,
+              "upper_95": -0.03697211763436827,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.01612117715727812,
+              "lower_95": -0.038636802613699714,
+              "upper_95": 0.007414458287241005,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.0040216066725197175,
+              "lower_95": -0.014851522586525594,
+              "upper_95": 0.0046370746055479,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 2,
+            "discordant_pairs": 3,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.013919930929878097,
+            "mean_abs_probability_difference": 0.025742988606198322,
+            "prediction_conflicts": 3,
+            "both_correct": 172,
+            "both_wrong": 25,
+            "left_only_correct": 1,
+            "right_only_correct": 2,
+            "probability_pearson": 0.992292017700205,
+            "probability_spearman": 0.9865776644416113,
+            "logit_pearson": 0.9862511192196821,
+            "logit_spearman": 0.9865776644416113,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "System A": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0021500000000000963,
+              "lower_95": -0.015704999999999938,
+              "upper_95": 0.01175125000000003,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.009520395776480117,
+              "lower_95": -0.02663540921066044,
+              "upper_95": 0.008188704143639374,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.025000000000000022,
+              "lower_95": -0.05500000000000005,
+              "upper_95": 0.0050000000000000044,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.07000000000000006,
+              "lower_95": -0.12371134020618557,
+              "upper_95": -0.021505376344086002,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.020000000000000018,
+              "lower_95": 0.0,
+              "upper_95": 0.05102040816326525,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.03152337858220211,
+              "lower_95": -0.06615785004344368,
+              "upper_95": -0.0012783118334454592,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.020983093632448796,
+              "lower_95": 0.0007280580099436974,
+              "upper_95": 0.04144571893972848,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.28163274959786644,
+              "lower_95": 0.12440881799422096,
+              "upper_95": 0.4430473994482102,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.042914200906115016,
+              "lower_95": 0.0017482271283621735,
+              "upper_95": 0.060358021461375,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.012768506787330325,
+              "lower_95": -0.031630571859555354,
+              "upper_95": 0.005156596107375718,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 2,
+            "baseline_only_correct": 7,
+            "discordant_pairs": 9,
+            "exact_two_sided_p": 0.1796875
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.03785922295415393,
+            "mean_abs_probability_difference": 0.06457039165520312,
+            "prediction_conflicts": 9,
+            "both_correct": 167,
+            "both_wrong": 24,
+            "left_only_correct": 2,
+            "right_only_correct": 7,
+            "probability_pearson": 0.9455907991225013,
+            "probability_spearman": 0.9620796225079359,
+            "logit_pearson": 0.9608429299298603,
+            "logit_spearman": 0.9620796225079359,
+            "mcnemar_exact_p": 0.1796875
+          }
+        }
+      },
+      "E12-S1": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.007399999999999962,
+              "lower_95": -0.020102500000000006,
+              "upper_95": 0.0049025000000000015,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.008684573728708789,
+              "lower_95": -0.02409367133687557,
+              "upper_95": 0.005338271587445711,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.040000000000000036,
+              "lower_95": -0.07499999999999996,
+              "upper_95": -0.00987500000000069,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.08999999999999997,
+              "lower_95": -0.1495443925233645,
+              "upper_95": -0.03668343097159287,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.010000000000000009,
+              "lower_95": -0.021984126984127016,
+              "upper_95": 0.04546497080900741,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.047806751566606076,
+              "lower_95": -0.08862129957480033,
+              "upper_95": -0.013056683715669851,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.022865389481315335,
+              "lower_95": 0.004458696789613249,
+              "upper_95": 0.04332105729480283,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.36073164017207304,
+              "lower_95": 0.1910370547480195,
+              "upper_95": 0.5486246591039702,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.02695195820122627,
+              "lower_95": -0.008992869938798213,
+              "upper_95": 0.046993608078057185,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.022611012734990776,
+              "lower_95": -0.04344922541964883,
+              "upper_95": -0.00358831079996493,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 2,
+            "baseline_only_correct": 10,
+            "discordant_pairs": 12,
+            "exact_two_sided_p": 0.03857421875
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.028030531856531607,
+            "mean_abs_probability_difference": 0.06243164783335429,
+            "prediction_conflicts": 12,
+            "both_correct": 164,
+            "both_wrong": 24,
+            "left_only_correct": 2,
+            "right_only_correct": 10,
+            "probability_pearson": 0.9478751743723951,
+            "probability_spearman": 0.9737343433585841,
+            "logit_pearson": 0.9734022429474022,
+            "logit_spearman": 0.9737343433585841,
+            "mcnemar_exact_p": 0.03857421875
+          }
+        }
+      },
+      "E12-S2": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.0020500000000001073,
+              "lower_95": -0.016100000000000003,
+              "upper_95": 0.011599999999999947,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.002810306334710466,
+              "lower_95": -0.01809001338975005,
+              "upper_95": 0.011885917702506323,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.03500000000000003,
+              "lower_95": -0.07000000000000006,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.08999999999999997,
+              "lower_95": -0.14737739234449762,
+              "upper_95": -0.03845238095238098,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.020000000000000018,
+              "lower_95": -0.01869158878504673,
+              "upper_95": 0.06315789473684208,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.04353347556639242,
+              "lower_95": -0.08484057430542602,
+              "upper_95": -0.007567049132105906,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": 0.0262536062638912,
+              "lower_95": 0.0023675056486856362,
+              "upper_95": 0.05011728309193429,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": 0.351921397157018,
+              "lower_95": 0.16248576845306073,
+              "upper_95": 0.5752015746357795,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": 0.037448529431435326,
+              "lower_95": -0.001802324287434657,
+              "upper_95": 0.056816000372953535,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.01801002133495877,
+              "lower_95": -0.038835312912740644,
+              "upper_95": 0.0028373569538352804,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 3,
+            "baseline_only_correct": 10,
+            "discordant_pairs": 13,
+            "exact_two_sided_p": 0.09228515625
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.04299661895868657,
+            "mean_abs_probability_difference": 0.06937603867392504,
+            "prediction_conflicts": 13,
+            "both_correct": 164,
+            "both_wrong": 23,
+            "left_only_correct": 3,
+            "right_only_correct": 10,
+            "probability_pearson": 0.937011698738187,
+            "probability_spearman": 0.972496427096906,
+            "logit_pearson": 0.9698012742199135,
+            "logit_spearman": 0.972496427096906,
+            "mcnemar_exact_p": 0.09228515625
+          }
+        }
+      },
+      "E12-S3": {
+        "vs_System_C": {
+          "bootstrap_95_ci": {
+            "auroc": {
+              "delta": -0.005400000000000071,
+              "lower_95": -0.014800000000000035,
+              "upper_95": 0.0034999999999999476,
+              "draws": 2000
+            },
+            "auprc": {
+              "delta": -0.005111122516070932,
+              "lower_95": -0.02177222654961619,
+              "upper_95": 0.010349349319435545,
+              "draws": 2000
+            },
+            "acc": {
+              "delta": -0.0050000000000000044,
+              "lower_95": -0.025000000000000022,
+              "upper_95": 0.010000000000000009,
+              "draws": 2000
+            },
+            "sen": {
+              "delta": -0.020000000000000018,
+              "lower_95": -0.05103355775299816,
+              "upper_95": 0.0,
+              "draws": 2000
+            },
+            "spe": {
+              "delta": 0.010000000000000009,
+              "lower_95": 0.0,
+              "upper_95": 0.03296703296703296,
+              "draws": 2000
+            },
+            "f1": {
+              "delta": -0.0068773778167984245,
+              "lower_95": -0.026490062667279872,
+              "upper_95": 0.00881215617517932,
+              "draws": 2000
+            },
+            "brier": {
+              "delta": -0.001976055789283074,
+              "lower_95": -0.009108131524136408,
+              "upper_95": 0.004369741095010692,
+              "draws": 2000
+            },
+            "logloss": {
+              "delta": -0.10601250232874193,
+              "lower_95": -0.19216500274273327,
+              "upper_95": -0.03697211763436827,
+              "draws": 2000
+            },
+            "ece": {
+              "delta": -0.01612117715727812,
+              "lower_95": -0.038636802613699714,
+              "upper_95": 0.007414458287241005,
+              "draws": 2000
+            },
+            "score": {
+              "delta": -0.0040216066725197175,
+              "lower_95": -0.014851522586525594,
+              "upper_95": 0.0046370746055479,
+              "draws": 2000
+            }
+          },
+          "mcnemar": {
+            "candidate_only_correct": 1,
+            "baseline_only_correct": 2,
+            "discordant_pairs": 3,
+            "exact_two_sided_p": 1.0
+          },
+          "error_complementarity": {
+            "n": 200,
+            "mean_probability_difference": -0.013919930929878097,
+            "mean_abs_probability_difference": 0.025742988606198322,
+            "prediction_conflicts": 3,
+            "both_correct": 172,
+            "both_wrong": 25,
+            "left_only_correct": 1,
+            "right_only_correct": 2,
+            "probability_pearson": 0.992292017700205,
+            "probability_spearman": 0.9865776644416113,
+            "logit_pearson": 0.9862511192196821,
+            "logit_spearman": 0.9865776644416113,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      }
+    }
+  },
+  "interval": "paired percentile 95%",
+  "auroc_resampling": "stratified patient paired",
+  "other_metric_resampling": "patient paired with all Score components recomputed jointly",
+  "hypothesis_tests": "unadjusted, exploratory"
+}

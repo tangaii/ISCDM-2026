@@ -1,0 +1,45 @@
+{
+  "status": "COMPLETE",
+  "physical_ppu": "0",
+  "device": "cuda:0",
+  "matches_seed503_except_seed": true,
+  "epochs": 20,
+  "steps": 800,
+  "resume": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/latest.pt",
+    "size": 1730509387,
+    "mtime_ns": 1796450509995563093,
+    "sha256": "9d50ea1c15226d6a14a93aced2071624246fbf3ae5c31ecdd52414aa780dee58",
+    "step": 800,
+    "scheduler_epoch": 800,
+    "optimizer_state_entries": 221,
+    "rng_restored": true
+  },
+  "best": {
+    "checkpoint": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/best.pt",
+      "size": 576977853,
+      "mtime_ns": 1796450470380720105,
+      "sha256": "37979c67af7f1db794f339fb8b0755c524b98beb0726be757ed38898791a3f02"
+    },
+    "best_step": 600,
+    "val": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/val_NCCT.csv",
+      "size": 1981,
+      "mtime_ns": 1796450469828722299,
+      "sha256": "376dfa586e3a0ba422f94ce428dee423e3246349f08f4531bf3dc53a35b38ec7",
+      "n": 40,
+      "byte_identical": true
+    },
+    "old_test": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/test_NCCT.csv",
+      "size": 8857,
+      "mtime_ns": 1796451256594674057,
+      "sha256": "d88589e40575e76d3a83cdc111cc60c38d476b02645fbc6c5c42fbf98eb1329a",
+      "n": 200,
+      "byte_identical": true
+    }
+  },
+  "peak_allocated_bytes": 975640064,
+  "peak_reserved_bytes": 1168113664
+}

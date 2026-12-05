@@ -1,0 +1,231 @@
+{
+  "status": "COMPLETE",
+  "device": "cuda:0",
+  "checkpoints": [
+    {
+      "arm": "G2-C",
+      "seed": 503,
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/best.pt",
+      "sha256": "213149f29f7ee7c0d2d167f7251ec346c63258980070ab73e47ec67f742fd5d6",
+      "signature": {
+        "arm": "G2-C",
+        "train_lineages": {
+          "V5": {
+            "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+            "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+            "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+            "inference_batch_size": 96,
+            "restoration": "full"
+          },
+          "G3-A": {
+            "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+            "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+            "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+            "inference_batch_size": 1,
+            "restoration": "full"
+          }
+        },
+        "allowed_inference_domains": [
+          "V5",
+          "G3-A"
+        ],
+        "lineage": {
+          "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+          "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+          "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+          "inference_batch_size": 96,
+          "restoration": "full"
+        },
+        "cache_manifest_sha256": {
+          "train/NCCT": "5846aa8aaad8e0f8f492120e35c9ae8050fb8578da7d4ec7067f1d69f2036676",
+          "train/V5": "765bf2376aa719a92ea39c89bfcf8b72c3d52c922780f25ef99e57deaab4b32d",
+          "train/G3-A": "4d6d7e5b5540b0297cfb4323f1305152d8a4bc706d627403ddedc41a8ae88565",
+          "val/NCCT": "c74486130a4ad6d1dfd9443d187ab6a36bdeed533d6511f6f4fcbf6c2e9e8bef",
+          "val/V5": "c364cad73c1f1e3da12a45d339addccb158cd29a7729af720e78ff4b3ac672a9",
+          "val/G3-A": "9fa47398cd4dba35db6dd7ecc4743e45405c92718dc5f6f50b4100aa5e24d20d"
+        },
+        "input_dhw": [
+          224,
+          160,
+          160
+        ],
+        "patch_size": 16,
+        "precision": "bf16",
+        "pretrained": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+        "pretrained_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+        "training_cohort": "Train158",
+        "epochs": 20,
+        "updates": 800,
+        "validate_steps": [
+          200,
+          400,
+          600,
+          800
+        ],
+        "seed": 503,
+        "backbone_lr": 8e-06,
+        "head_lr": 0.0002,
+        "weight_decay": 0.05,
+        "grad_clip": 1.0,
+        "scheduler": "constant (E10)",
+        "effective_batch": 4,
+        "microbatch": 4,
+        "js_weight": 0.0,
+        "pair_augmentation": "E10 geometry, layers and shared intensity, correlated + independent noise"
+      },
+      "model_state_loaded": true,
+      "device": "cuda:0",
+      "allocated_bytes_after_load": 592720896
+    },
+    {
+      "arm": "G2-C",
+      "seed": 1208,
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/best.pt",
+      "sha256": "a2ae5550a6064136b84907510a4066b8a2405722bc15ab636112f38509d789f4",
+      "signature": {
+        "arm": "G2-C",
+        "train_lineages": {
+          "V5": {
+            "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+            "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+            "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+            "inference_batch_size": 96,
+            "restoration": "full"
+          },
+          "G3-A": {
+            "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+            "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+            "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+            "inference_batch_size": 1,
+            "restoration": "full"
+          }
+        },
+        "allowed_inference_domains": [
+          "V5",
+          "G3-A"
+        ],
+        "lineage": {
+          "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+          "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+          "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+          "inference_batch_size": 96,
+          "restoration": "full"
+        },
+        "cache_manifest_sha256": {
+          "train/NCCT": "5846aa8aaad8e0f8f492120e35c9ae8050fb8578da7d4ec7067f1d69f2036676",
+          "train/V5": "765bf2376aa719a92ea39c89bfcf8b72c3d52c922780f25ef99e57deaab4b32d",
+          "train/G3-A": "4d6d7e5b5540b0297cfb4323f1305152d8a4bc706d627403ddedc41a8ae88565",
+          "val/NCCT": "c74486130a4ad6d1dfd9443d187ab6a36bdeed533d6511f6f4fcbf6c2e9e8bef",
+          "val/V5": "c364cad73c1f1e3da12a45d339addccb158cd29a7729af720e78ff4b3ac672a9",
+          "val/G3-A": "9fa47398cd4dba35db6dd7ecc4743e45405c92718dc5f6f50b4100aa5e24d20d"
+        },
+        "input_dhw": [
+          224,
+          160,
+          160
+        ],
+        "patch_size": 16,
+        "precision": "bf16",
+        "pretrained": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+        "pretrained_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+        "training_cohort": "Train158",
+        "epochs": 20,
+        "updates": 800,
+        "validate_steps": [
+          200,
+          400,
+          600,
+          800
+        ],
+        "seed": 1208,
+        "backbone_lr": 8e-06,
+        "head_lr": 0.0002,
+        "weight_decay": 0.05,
+        "grad_clip": 1.0,
+        "scheduler": "constant (E10)",
+        "effective_batch": 4,
+        "microbatch": 4,
+        "js_weight": 0.0,
+        "pair_augmentation": "E10 geometry, layers and shared intensity, correlated + independent noise"
+      },
+      "model_state_loaded": true,
+      "device": "cuda:0",
+      "allocated_bytes_after_load": 592720896
+    },
+    {
+      "arm": "G2-D",
+      "seed": 503,
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/best.pt",
+      "sha256": "5dc6ea0188da34365c9c32e39075f25bfc68aab9fbf80e9cf3d8bcb28199e4c7",
+      "signature": {
+        "arm": "G2-D",
+        "train_lineages": {
+          "V5": {
+            "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+            "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+            "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+            "inference_batch_size": 96,
+            "restoration": "full"
+          },
+          "G3-A": {
+            "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+            "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+            "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+            "inference_batch_size": 1,
+            "restoration": "full"
+          }
+        },
+        "allowed_inference_domains": [
+          "V5",
+          "G3-A"
+        ],
+        "lineage": {
+          "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+          "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+          "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+          "inference_batch_size": 96,
+          "restoration": "full"
+        },
+        "cache_manifest_sha256": {
+          "train/NCCT": "5846aa8aaad8e0f8f492120e35c9ae8050fb8578da7d4ec7067f1d69f2036676",
+          "train/V5": "765bf2376aa719a92ea39c89bfcf8b72c3d52c922780f25ef99e57deaab4b32d",
+          "train/G3-A": "4d6d7e5b5540b0297cfb4323f1305152d8a4bc706d627403ddedc41a8ae88565",
+          "val/NCCT": "c74486130a4ad6d1dfd9443d187ab6a36bdeed533d6511f6f4fcbf6c2e9e8bef",
+          "val/V5": "c364cad73c1f1e3da12a45d339addccb158cd29a7729af720e78ff4b3ac672a9",
+          "val/G3-A": "9fa47398cd4dba35db6dd7ecc4743e45405c92718dc5f6f50b4100aa5e24d20d"
+        },
+        "input_dhw": [
+          224,
+          160,
+          160
+        ],
+        "patch_size": 16,
+        "precision": "bf16",
+        "pretrained": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+        "pretrained_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+        "training_cohort": "Train158",
+        "epochs": 20,
+        "updates": 800,
+        "validate_steps": [
+          200,
+          400,
+          600,
+          800
+        ],
+        "seed": 503,
+        "backbone_lr": 8e-06,
+        "head_lr": 0.0002,
+        "weight_decay": 0.05,
+        "grad_clip": 1.0,
+        "scheduler": "constant (E10)",
+        "effective_batch": 4,
+        "microbatch": 4,
+        "js_weight": 0.1,
+        "pair_augmentation": "E10 geometry, layers and shared intensity, correlated + independent noise"
+      },
+      "model_state_loaded": true,
+      "device": "cuda:0",
+      "allocated_bytes_after_load": 592720896
+    }
+  ]
+}

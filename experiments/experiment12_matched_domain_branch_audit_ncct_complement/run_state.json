@@ -1,0 +1,171 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "began": "2026-12-05T13:58:26.116365+08:00",
+  "deadline": "2026-12-05T21:00:00+08:00",
+  "cleanup": "COMPLETE_WITH_LIMITATIONS",
+  "groups": {
+    "cleanup_unlinks": "COMPLETE",
+    "cleanup_mapping_evidence": "COMPLETE_WITH_LIMITATIONS",
+    "historical_dependencies": "COMPLETE",
+    "G2-C-503": "COMPLETE",
+    "G2-C-1208": "COMPLETE",
+    "G2-D-503": "COMPLETE",
+    "G2-E-503": "COMPLETE",
+    "G2-E-1208": "COMPLETE",
+    "paired_statistics": "COMPLETE",
+    "coverage": "COMPLETE",
+    "generation_metrics": "COMPLETE",
+    "local_edge_hu_panel": "COMPLETE_WITH_LIMITATIONS",
+    "official_rules": "COMPLETE_WITH_LIMITATIONS",
+    "selection": "COMPLETE_WITH_LIMITATIONS",
+    "resources": "COMPLETE_WITH_LIMITATIONS",
+    "production_acceptance_cached": "COMPLETE",
+    "fresh_generation_E12": "NO_GO",
+    "G4-D_generation_with_System_C_diagnosis": "NO_GO",
+    "E12-G1": "COMPLETE",
+    "E12-G2": "COMPLETE",
+    "E12-G3": "COMPLETE",
+    "E12-G4": "COMPLETE",
+    "E12-G5": "COMPLETE",
+    "E12-G6": "COMPLETE",
+    "E12-G7": "COMPLETE",
+    "E12-G8": "COMPLETE",
+    "E12-N1": "COMPLETE",
+    "E12-N2": "COMPLETE",
+    "E12-N3": "COMPLETE",
+    "E12-N4": "COMPLETE",
+    "System C": "COMPLETE",
+    "System A": "NO_GO",
+    "E12-S1": "NO_GO",
+    "E12-S2": "NO_GO",
+    "E12-S3": "NO_GO"
+  },
+  "new_test80_accessed": false,
+  "resource_runner": "code/e12_resource_runner.py",
+  "safe_runner_attempt": {
+    "status": "BLOCKED",
+    "reason": "old E07 disk guard 0.8029 ratio"
+  },
+  "completed_at": "2026-12-05T15:18:37+08:00",
+  "recommended_system": "System C",
+  "model_freeze_time": "2026-12-05T14:42:25+08:00",
+  "best_ncct": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/best.pt",
+    "size": 576977853,
+    "mtime_ns": 1796450470380720105,
+    "sha256": "37979c67af7f1db794f339fb8b0755c524b98beb0726be757ed38898791a3f02"
+  },
+  "trained_epochs": 20,
+  "trained_updates": 800,
+  "selection": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/selection.json",
+    "size": 38410,
+    "mtime_ns": 1796454675998810023,
+    "sha256": "b785dec92fac8d1cdfb88c0c67085386bc78345a254ea14e7234146c068e38eb"
+  },
+  "final_config": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+    "size": 14599,
+    "mtime_ns": 1796454107780645024,
+    "sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc"
+  },
+  "old_test_system_c": {
+    "n": 200,
+    "auroc": 0.9242,
+    "acc": 0.87,
+    "sen": 0.89,
+    "spe": 0.85,
+    "f1": 0.8725490196078431,
+    "auprc": 0.9222742448905477,
+    "brier": 0.11920399416632735,
+    "logloss": 0.614618165163839,
+    "ece": 0.11167802403342177,
+    "tn": 85,
+    "fp": 15,
+    "fn": 11,
+    "tp": 89,
+    "threshold": 0.5,
+    "probability_quantiles": {
+      "0": [
+        1.0556904637296887e-06,
+        0.0014921409370688551,
+        0.9781931502485872
+      ],
+      "1": [
+        0.46303678657117103,
+        0.9992424736467215,
+        0.9999957351877978
+      ]
+    },
+    "positives": 100,
+    "negatives": 100,
+    "score": 0.9009023529411764,
+    "members": [
+      "E10-503",
+      "E10-1208",
+      "E10-2026"
+    ]
+  },
+  "final_acceptance": {
+    "status": "COMPLETE",
+    "cases": 2,
+    "fresh_generation": false
+  },
+  "cleanup_deleted_files": 1886,
+  "cleanup_free_increase_bytes": 32060645376,
+  "resources": {
+    "formal_memory_peak_bytes": 108816605184,
+    "maintenance_memory_peak_bytes": 135539924992,
+    "oom_kills": 0,
+    "overlap_seconds": 12.500842
+  },
+  "tasks": {
+    "E12-BRANCH-RECORD-CHECK": "COMPLETE",
+    "E12-CHECKPOINT-CLEANUP": "COMPLETE",
+    "E12-COVERAGE-RETRY": "COMPLETE",
+    "E12-COVERAGE": "FAILED",
+    "E12-DUAL-DOMAIN-ANALYSIS-RETRY": "COMPLETE",
+    "E12-DUAL-DOMAIN-ANALYSIS": "FAILED",
+    "E12-END-TO-END": "COMPLETE",
+    "E12-G2E-1208-EVAL1": "COMPLETE",
+    "E12-G2E-1208-RESTORE-CHECK": "COMPLETE",
+    "E12-G2E-1208-VERIFY": "COMPLETE",
+    "E12-G2E-1208": "COMPLETE",
+    "E12-GENERATION-PROFILE": "COMPLETE",
+    "E12-P1-CHECKPOINT-AUDIT-FINAL": "COMPLETE",
+    "E12-P1-CHECKPOINT-AUDIT-RETRY": "COMPLETE",
+    "E12-P1-CHECKPOINT-AUDIT": "COMPLETE",
+    "E12-PAIRED-STATISTICS-FINAL": "COMPLETE",
+    "E12-POST-CLEANUP-RECONCILIATION": "COMPLETE",
+    "E12-PREDICTION-FINAL": "COMPLETE",
+    "E12-PROTECTED-CONFIG-CLOSURE": "COMPLETE",
+    "E12-RECONCILE-FINAL": "COMPLETE"
+  },
+  "failed_task_attempts": {
+    "E12-P1-CHECKPOINT-AUDIT": "FAILED",
+    "E12-DUAL-DOMAIN-ANALYSIS": "FAILED",
+    "E12-COVERAGE": "FAILED"
+  },
+  "rule_not_verified": [
+    "E12-S3",
+    "G4-D_generation_with_System_C_diagnosis"
+  ],
+  "open_items": [
+    "Independent confirmation for an NCCT-only ensemble member.",
+    "E12 production acceptance reused V5 images for two historical cases.",
+    "Pre-unlink mapping evidence was not retained.",
+    "The early fixed-formula tabulation read old Test200 before the explicit validation freeze."
+  ],
+  "report": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/report.md",
+    "size": 22405,
+    "mtime_ns": 1796455495684696710,
+    "sha256": "674094c362938cb5103486c7d7183754df597125ff11d38f16e800eef92ac2ce"
+  },
+  "provenance": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/provenance.json",
+    "size": 73158,
+    "mtime_ns": 1796455123332137169,
+    "sha256": "5d6b7530a1f66cbbd4fb834cddae8c411c55b579111b7db1bf1a9035df285567"
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "splits": {
+    "val": {
+      "n": 40,
+      "systems": {
+        "V5": {
+          "n": 40,
+          "means": {
+            "full_mae_hu": 64.66180098147149,
+            "full_psnr_db": 27.70993396071784,
+            "full_ssim_local_3d": 0.821596151133287,
+            "roi_mae_hu": 125.47386615930941,
+            "roi_psnr_db": 29.604369109772296,
+            "roi_ssim_local_3d": 0.7148093028498128,
+            "roi_4mm_mae_hu": 110.74245107323873,
+            "roi_4mm_psnr_db": 29.985637915750793,
+            "roi_4mm_ssim_local_3d": 0.7084761207861974
+          },
+          "case_metrics": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/generation/val-fusion/base.csv",
+            "size": 8530,
+            "mtime_ns": 1796399822159358869,
+            "sha256": "2b5a677cd52c8adde26b3304d69de5024b35ab2583a6f395180ff250ce4d7b1d"
+          }
+        },
+        "G3-A": {
+          "n": 40,
+          "means": {
+            "full_mae_hu": 66.15783157953221,
+            "full_psnr_db": 27.94981137923752,
+            "full_ssim_local_3d": 0.8207943754929502,
+            "roi_mae_hu": 131.83883757509392,
+            "roi_psnr_db": 28.964713628778554,
+            "roi_ssim_local_3d": 0.6825891336723562,
+            "roi_4mm_mae_hu": 116.65550784551178,
+            "roi_4mm_psnr_db": 29.30495550758756,
+            "roi_4mm_ssim_local_3d": 0.6781130590636467
+          },
+          "case_metrics": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/generation/val-fusion/g3a.csv",
+            "size": 8519,
+            "mtime_ns": 1796399822159358869,
+            "sha256": "b49b9c1f19e0f3814de6945d901346ac2b427c49e0c9596187d34b516cd0853a"
+          }
+        },
+        "G4-D": {
+          "n": 40,
+          "means": {
+            "full_mae_hu": 63.51161411995581,
+            "full_psnr_db": 27.898415362606563,
+            "full_ssim_local_3d": 0.8261515955125345,
+            "roi_mae_hu": 124.61999700295374,
+            "roi_psnr_db": 29.68719576236615,
+            "roi_ssim_local_3d": 0.7189576095062137,
+            "roi_4mm_mae_hu": 109.6921145336532,
+            "roi_4mm_psnr_db": 30.08927798253051,
+            "roi_4mm_ssim_local_3d": 0.7126532095270048
+          },
+          "case_metrics": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/generation/val-fusion/G4-D.csv",
+            "size": 8517,
+            "mtime_ns": 1796399822163358854,
+            "sha256": "b81d241581ef07ff0ebb3d1ac2d534c75e336b30fa167b344b17f0e97bdd084f"
+          }
+        }
+      },
+      "source": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/generation/val-fusion/summary.json",
+        "size": 6012,
+        "mtime_ns": 1796399822165358847,
+        "sha256": "ae9cd920f5d59f4a15957d1f75a2074a281649c581eb1e652baf5f858a915bbf"
+      },
+      "evaluation": {
+        "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/code/evaluate_g4_test200.py": "e692b7f1a7f6315218dd308c01111e005dc715dcef9562fb0300d1a027757f38",
+        "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/code/metrics_chunked.py": "61aab6973b243a091eb7d39436830a84c00c2fcad3d559790a57a0a5ddc9a09a",
+        "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/evaluate_generation_e11.py": "3e863b40066abedc2f37f9978c2dcac3f14c84ba4687d740daf48f23f5afa9ef",
+        "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/local_cache.py": "eae4ca3e0d220ee9024264d77dd207e00bc8dadbe5381e7fd667d7c42e1326bf"
+      },
+      "generation_weights": {
+        "v2": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+          "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+        },
+        "v4": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+          "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+        },
+        "v5_refiner": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+          "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+        },
+        "totalseg_fast": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+          "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+        },
+        "totalseg_crop": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+          "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+        },
+        "g1": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+          "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+        },
+        "g3a_refiner": {
+          "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+          "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+        }
+      },
+      "local_panel": {
+        "n": 4,
+        "n_per_label": 2,
+        "case_equal_means": {
+          "reference_CTA": {
+            "roi_hu_quantiles": [
+              105.48247151374818,
+              193.00866842269897,
+              219.40012741088867,
+              234.43079948425293,
+              256.9793092727661
+            ],
+            "roi_enhancement_vs_ncct_hu_quantiles": [
+              62.04435296058655,
+              141.57277059555054,
+              170.40813827514648,
+              191.70647192001343,
+              219.38864088058472
+            ],
+            "local_edge_magnitude_hu_per_mm_quantiles": [
+              10.069629621505738,
+              26.94366466999054,
+              43.24796485900879,
+              59.18970251083374,
+              101.37379479408256
+            ],
+            "local_edge_mae_vs_reference_hu_per_mm": 0.0
+          },
+          "V5": {
+            "roi_hu_quantiles": [
+              97.67554121017456,
+              163.05714321136475,
+              203.46536445617676,
+              237.67555141448975,
+              285.50106296539303
+            ],
+            "roi_enhancement_vs_ncct_hu_quantiles": [
+              64.9252046108246,
+              118.34373235702515,
+              155.85628509521484,
+              188.74345207214355,
+              231.76758518218992
+            ],
+            "local_edge_magnitude_hu_per_mm_quantiles": [
+              9.226808565855027,
+              19.263888657093048,
+              30.647159576416016,
+              47.131200313568115,
+              101.43150863647446
+            ],
+            "local_edge_mae_vs_reference_hu_per_mm": 23.3031108379364
+          },
+          "G3-A": {
+            "roi_hu_quantiles": [
+              66.3118124961853,
+              122.6598105430603,
+              163.07566833496094,
+              200.67224597930908,
+              250.373770904541
+            ],
+            "roi_enhancement_vs_ncct_hu_quantiles": [
+              22.634053277969358,
+              74.49864625930786,
+              117.28442764282227,
+              155.69973182678223,
+              206.75701026916502
+            ],
+            "local_edge_magnitude_hu_per_mm_quantiles": [
+              4.5553320974111555,
+              13.981404960155487,
+              24.01958441734314,
+              36.5781751871109,
+              78.2788069248199
+            ],
+            "local_edge_mae_vs_reference_hu_per_mm": 25.131746768951416
+          },
+          "G4-D": {
+            "roi_hu_quantiles": [
+              93.61890296936035,
+              156.39411163330078,
+              194.43118858337402,
+              226.14885425567627,
+              268.9943742752075
+            ],
+            "roi_enhancement_vs_ncct_hu_quantiles": [
+              59.183129739761355,
+              110.69425344467163,
+              146.58562469482422,
+              178.41734409332275,
+              217.6132839202881
+            ],
+            "local_edge_magnitude_hu_per_mm_quantiles": [
+              8.070154589414596,
+              17.772532761096954,
+              28.60460114479065,
+              43.57412028312683,
+              93.02778601646403
+            ],
+            "local_edge_mae_vs_reference_hu_per_mm": 22.766791105270386
+          }
+        }
+      }
+    },
+    "test": {
+      "n": 200,
+      "systems": {
+        "V5": {
+          "n": 200,
+          "means": {
+            "full_mae_hu": 63.58807405410263,
+            "full_psnr_db": 27.86509457772698,
+            "full_ssim_local_3d": 0.8320237007073424,
+            "roi_mae_hu": 107.74241362416745,
+            "roi_psnr_db": 30.83658231388013,
+            "roi_ssim_local_3d": 0.7673098926355542,
+            "roi_4mm_mae_hu": 97.13813909452179,
+            "roi_4mm_psnr_db": 30.94238957401555,
+            "roi_4mm_ssim_local_3d": 0.7526754457946145
+          },
+          "case_metrics": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/generation/test-all/base.csv",
+            "size": 40723,
+            "mtime_ns": 1796408580523932629,
+            "sha256": "b000201bb7d007c9167143baee19190e13ef418f7db7a341213dbec7ebef2d29"
+          }
+        },
+        "G3-A": {
+          "n": 200,
+          "means": {
+            "full_mae_hu": 66.87789519841725,
+            "full_psnr_db": 27.82008878776746,
+            "full_ssim_local_3d": 0.8280477430367061,
+            "roi_mae_hu": 116.29821863715343,
+            "roi_psnr_db": 29.829143975765373,
+            "roi_ssim_local_3d": 0.7341641049300843,
+            "roi_4mm_mae_hu": 103.00798527066375,
+            "roi_4mm_psnr_db": 30.221157367460815,
+            "roi_4mm_ssim_local_3d": 0.7212658588918256
+          },
+          "case_metrics": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/generation/test-all/g3a.csv",
+            "size": 40792,
+            "mtime_ns": 1796408580535932582,
+            "sha256": "b1e5a18bb64d05df03a2117025657c8b4bcf17ffb047b8e0933080f9fb0b82d7"
+          }
+        },
+        "G4-D": {
+          "n": 200,
+          "means": {
+            "full_mae_hu": 62.7314397994132,
+            "full_psnr_db": 28.00835229751212,
+            "full_ssim_local_3d": 0.8361022799611927,
+            "roi_mae_hu": 106.2245794578995,
+            "roi_psnr_db": 30.979285212358306,
+            "roi_ssim_local_3d": 0.7734564974491462,
+            "roi_4mm_mae_hu": 95.24486902644828,
+            "roi_4mm_psnr_db": 31.131810267014274,
+            "roi_4mm_ssim_local_3d": 0.7588038241600964
+          },
+          "case_metrics": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/generation/test-all/G4-D.csv",
+            "size": 40763,
+            "mtime_ns": 1796408580539932566,
+            "sha256": "03b615ca0687c822caf11a26623bfe965a38bb6471385d0adc138ce9f19096e4"
+          }
+        }
+      },
+      "source": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/generation/test-all/summary.json",
+        "size": 6021,
+        "mtime_ns": 1796408580544932547,
+        "sha256": "86d23eeb4e0f5fe283ecd899f6e344fc6a733699ff185d6a8cd850c7442c6048"
+      },
+      "evaluation": {
+        "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/code/evaluate_g4_test200.py": "e692b7f1a7f6315218dd308c01111e005dc715dcef9562fb0300d1a027757f38",
+        "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/code/metrics_chunked.py": "61aab6973b243a091eb7d39436830a84c00c2fcad3d559790a57a0a5ddc9a09a",
+        "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/evaluate_generation_e11.py": "3e863b40066abedc2f37f9978c2dcac3f14c84ba4687d740daf48f23f5afa9ef",
+        "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/local_cache.py": "eae4ca3e0d220ee9024264d77dd207e00bc8dadbe5381e7fd667d7c42e1326bf"
+      },
+      "generation_weights": {
+        "v2": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+          "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+        },
+        "v4": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+          "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+        },
+        "v5_refiner": {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+          "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+        },
+        "totalseg_fast": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+          "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+        },
+        "totalseg_crop": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+          "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+        },
+        "g1": {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+          "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+        },
+        "g3a_refiner": {
+          "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+          "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+        }
+      },
+      "local_panel": {
+        "n": 4,
+        "n_per_label": 2,
+        "case_equal_means": {
+          "reference_CTA": {
+            "roi_hu_quantiles": [
+              126.62367372512817,
+              279.5982713699341,
+              325.7922782897949,
+              377.7558765411377,
+              418.90614395141597
+            ],
+            "roi_enhancement_vs_ncct_hu_quantiles": [
+              85.82424373626709,
+              234.19881057739258,
+              282.8221263885498,
+              333.4451446533203,
+              375.1402339935302
+            ],
+            "local_edge_magnitude_hu_per_mm_quantiles": [
+              17.71149876117706,
+              49.82122278213501,
+              79.62882232666016,
+              110.58317136764526,
+              176.94808712005613
+            ],
+            "local_edge_mae_vs_reference_hu_per_mm": 0.0
+          },
+          "V5": {
+            "roi_hu_quantiles": [
+              145.56614723205567,
+              244.7257432937622,
+              305.7661552429199,
+              354.68697929382324,
+              411.7411182403564
+            ],
+            "roi_enhancement_vs_ncct_hu_quantiles": [
+              108.30447788238526,
+              201.00182723999023,
+              260.4505958557129,
+              308.79738998413086,
+              366.2629009246825
+            ],
+            "local_edge_magnitude_hu_per_mm_quantiles": [
+              12.193095469474791,
+              28.69613814353943,
+              46.2676682472229,
+              69.03157353401184,
+              152.19751148223875
+            ],
+            "local_edge_mae_vs_reference_hu_per_mm": 38.36327409744263
+          },
+          "G3-A": {
+            "roi_hu_quantiles": [
+              105.2232334136963,
+              206.01939868927002,
+              277.1720485687256,
+              342.3616876602173,
+              413.43973541259766
+            ],
+            "roi_enhancement_vs_ncct_hu_quantiles": [
+              65.34866094589233,
+              161.40921926498413,
+              233.41160202026367,
+              298.4175691604614,
+              368.402961730957
+            ],
+            "local_edge_magnitude_hu_per_mm_quantiles": [
+              9.699485576152801,
+              25.449492573738098,
+              41.72321796417236,
+              61.492915391922,
+              129.99693851470943
+            ],
+            "local_edge_mae_vs_reference_hu_per_mm": 43.03992748260498
+          },
+          "G4-D": {
+            "roi_hu_quantiles": [
+              140.44734859466553,
+              239.255539894104,
+              301.84395599365234,
+              348.6722183227539,
+              398.52390518188474
+            ],
+            "roi_enhancement_vs_ncct_hu_quantiles": [
+              102.5259446144104,
+              195.2089786529541,
+              256.6429634094238,
+              303.29605293273926,
+              353.4301906585693
+            ],
+            "local_edge_magnitude_hu_per_mm_quantiles": [
+              11.497961568832398,
+              28.0472491979599,
+              45.05092430114746,
+              65.87477660179138,
+              144.7396909713744
+            ],
+            "local_edge_mae_vs_reference_hu_per_mm": 38.892266273498535
+          }
+        }
+      }
+    }
+  },
+  "local_quantiles": [
+    0.05,
+    0.25,
+    0.5,
+    0.75,
+    0.95
+  ],
+  "local_panel_rule": "First two lexicographically sorted case IDs of each label per split.",
+  "local_definition": "Inner and outer one-voxel ROI boundary in the valid classifier crop. Edge is the Euclidean gradient magnitude in HU/mm. Enhancement is CTA HU minus matched NCCT HU in the ROI.",
+  "reference": "Val40 local truth cache; four old Test200 native reference CTA and ROI pairs.",
+  "new_generation": false,
+  "new_test80_accessed": false,
+  "official_composite": null
+}

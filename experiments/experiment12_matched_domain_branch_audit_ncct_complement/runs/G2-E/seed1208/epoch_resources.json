@@ -1,0 +1,340 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "epochs": [
+    {
+      "epoch": 1,
+      "updates": 40,
+      "interval_seconds": 10.0,
+      "cumulative_seconds": 10.0,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105709416448,
+        "file_cache_bytes": 100910075904,
+        "anonymous_bytes": 4596523008,
+        "time": "2026-12-05T13:59:25+08:00",
+        "samples": 10,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 2,
+      "updates": 80,
+      "interval_seconds": 6.5,
+      "cumulative_seconds": 16.5,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105711030272,
+        "file_cache_bytes": 100910075904,
+        "anonymous_bytes": 4596592640,
+        "time": "2026-12-05T13:59:31+08:00",
+        "samples": 7,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 3,
+      "updates": 120,
+      "interval_seconds": 6.6,
+      "cumulative_seconds": 23.1,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105712119808,
+        "file_cache_bytes": 100910075904,
+        "anonymous_bytes": 4596912128,
+        "time": "2026-12-05T13:59:33+08:00",
+        "samples": 6,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 4,
+      "updates": 160,
+      "interval_seconds": 6.5,
+      "cumulative_seconds": 29.6,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105709490176,
+        "file_cache_bytes": 100910211072,
+        "anonymous_bytes": 4596948992,
+        "time": "2026-12-05T13:59:42+08:00",
+        "samples": 6,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 5,
+      "updates": 200,
+      "interval_seconds": 6.5,
+      "cumulative_seconds": 36.1,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105710268416,
+        "file_cache_bytes": 100910211072,
+        "anonymous_bytes": 4595806208,
+        "time": "2026-12-05T13:59:48+08:00",
+        "samples": 6,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": true
+    },
+    {
+      "epoch": 6,
+      "updates": 240,
+      "interval_seconds": 12.4,
+      "cumulative_seconds": 48.5,
+      "includes_previous_validation_or_save_if_any": true,
+      "sampled_memory": {
+        "memory_bytes": 107434713088,
+        "file_cache_bytes": 102640361472,
+        "anonymous_bytes": 4591489024,
+        "time": "2026-12-05T13:59:57+08:00",
+        "samples": 13,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 7,
+      "updates": 280,
+      "interval_seconds": 6.5,
+      "cumulative_seconds": 55.0,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105702428672,
+        "file_cache_bytes": 100909940736,
+        "anonymous_bytes": 4587671552,
+        "time": "2026-12-05T14:00:07+08:00",
+        "samples": 6,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 8,
+      "updates": 320,
+      "interval_seconds": 6.6,
+      "cumulative_seconds": 61.6,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105704538112,
+        "file_cache_bytes": 100910075904,
+        "anonymous_bytes": 4592107520,
+        "time": "2026-12-05T14:00:12+08:00",
+        "samples": 7,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 9,
+      "updates": 360,
+      "interval_seconds": 6.5,
+      "cumulative_seconds": 68.1,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105700425728,
+        "file_cache_bytes": 100910075904,
+        "anonymous_bytes": 4587225088,
+        "time": "2026-12-05T14:00:22+08:00",
+        "samples": 6,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 10,
+      "updates": 400,
+      "interval_seconds": 6.6,
+      "cumulative_seconds": 74.7,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105704497152,
+        "file_cache_bytes": 100910075904,
+        "anonymous_bytes": 4592254976,
+        "time": "2026-12-05T14:00:28+08:00",
+        "samples": 7,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": true
+    },
+    {
+      "epoch": 11,
+      "updates": 440,
+      "interval_seconds": 11.3,
+      "cumulative_seconds": 86.0,
+      "includes_previous_validation_or_save_if_any": true,
+      "sampled_memory": {
+        "memory_bytes": 107431952384,
+        "file_cache_bytes": 102640631808,
+        "anonymous_bytes": 4589113344,
+        "time": "2026-12-05T14:00:34+08:00",
+        "samples": 11,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 12,
+      "updates": 480,
+      "interval_seconds": 6.6,
+      "cumulative_seconds": 92.6,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105706389504,
+        "file_cache_bytes": 100910481408,
+        "anonymous_bytes": 4595671040,
+        "time": "2026-12-05T14:00:47+08:00",
+        "samples": 7,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 13,
+      "updates": 520,
+      "interval_seconds": 6.5,
+      "cumulative_seconds": 99.1,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105715109888,
+        "file_cache_bytes": 100910481408,
+        "anonymous_bytes": 4602068992,
+        "time": "2026-12-05T14:00:54+08:00",
+        "samples": 6,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 14,
+      "updates": 560,
+      "interval_seconds": 6.6,
+      "cumulative_seconds": 105.7,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105710448640,
+        "file_cache_bytes": 100910481408,
+        "anonymous_bytes": 4599345152,
+        "time": "2026-12-05T14:00:57+08:00",
+        "samples": 7,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 15,
+      "updates": 600,
+      "interval_seconds": 6.5,
+      "cumulative_seconds": 112.2,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105703596032,
+        "file_cache_bytes": 100910481408,
+        "anonymous_bytes": 4592115712,
+        "time": "2026-12-05T14:01:02+08:00",
+        "samples": 6,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": true
+    },
+    {
+      "epoch": 16,
+      "updates": 640,
+      "interval_seconds": 12.4,
+      "cumulative_seconds": 124.6,
+      "includes_previous_validation_or_save_if_any": true,
+      "sampled_memory": {
+        "memory_bytes": 107433345024,
+        "file_cache_bytes": 102640496640,
+        "anonymous_bytes": 4592017408,
+        "time": "2026-12-05T14:01:12+08:00",
+        "samples": 13,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 17,
+      "updates": 680,
+      "interval_seconds": 6.5,
+      "cumulative_seconds": 131.1,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105716592640,
+        "file_cache_bytes": 100910211072,
+        "anonymous_bytes": 4604497920,
+        "time": "2026-12-05T14:01:26+08:00",
+        "samples": 5,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 18,
+      "updates": 720,
+      "interval_seconds": 6.6,
+      "cumulative_seconds": 137.7,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105720070144,
+        "file_cache_bytes": 100910211072,
+        "anonymous_bytes": 4607086592,
+        "time": "2026-12-05T14:01:32+08:00",
+        "samples": 7,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 19,
+      "updates": 760,
+      "interval_seconds": 6.5,
+      "cumulative_seconds": 144.2,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105722781696,
+        "file_cache_bytes": 100910211072,
+        "anonymous_bytes": 4608036864,
+        "time": "2026-12-05T14:01:37+08:00",
+        "samples": 6,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": false
+    },
+    {
+      "epoch": 20,
+      "updates": 800,
+      "interval_seconds": 6.5,
+      "cumulative_seconds": 150.7,
+      "includes_previous_validation_or_save_if_any": false,
+      "sampled_memory": {
+        "memory_bytes": 105721569280,
+        "file_cache_bytes": 100910211072,
+        "anonymous_bytes": 4609585152,
+        "time": "2026-12-05T14:01:46+08:00",
+        "samples": 7,
+        "ppu_smi_peak_bytes": 7172259840
+      },
+      "validation_scheduled": true
+    }
+  ],
+  "updates": 800,
+  "training_start_estimated_from_training_json_mtime": "2026-12-05T13:59:15.553862+08:00",
+  "final_validation_and_checkpoint_seconds": 4.83,
+  "official_training_seconds": 155.5296966508031,
+  "official_validation_seconds": 4.327476467937231,
+  "diagnosis_peak_allocated_gib": 5.227880477905273,
+  "diagnosis_peak_reserved_gib": 6.203125,
+  "milestones_source": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/e12_runner.log",
+    "size": 1005,
+    "mtime_ns": 1796450511084558897,
+    "sha256": "0faae574d79ba0955a68e24b9c8dc1b1a550ae4f7148a778184235e533fa5bf6"
+  },
+  "timing_method": "Relative milestones from unchanged diagnosis.py, aligned to training.json completion mtime.",
+  "sampling_method": "Observed cgroup rows roughly every second and physical PPU rows roughly every five seconds. Per-epoch peaks are sampled, not allocator maxima."
+}

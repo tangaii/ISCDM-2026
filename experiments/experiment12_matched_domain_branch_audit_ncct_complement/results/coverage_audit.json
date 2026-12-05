@@ -1,0 +1,690 @@
+{
+  "status": "COMPLETE",
+  "system": "System C",
+  "threshold": 0.5,
+  "cohort": {
+    "path": "/model/ISCDM-2026/selected_cases.csv",
+    "size": 87760,
+    "mtime_ns": 1794412116000000000,
+    "sha256": "78dad864bf4cb13cdfb0a71c3abbe6887b9649db7730bd7ad47c2fd0ecb35ba0"
+  },
+  "weights": {
+    "totalseg_crop": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+    },
+    "totalseg_fast": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+    }
+  },
+  "case_file": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/coverage_cases.csv",
+    "size": 163608,
+    "mtime_ns": 1796453540016810056,
+    "sha256": "51e4c75fd74ae3e543bca946510807c1c612108a24c206576b66fb63ff73b8ae"
+  },
+  "splits": {
+    "val": {
+      "metrics": {
+        "n": 40,
+        "tn": 19,
+        "fp": 1,
+        "fn": 0,
+        "tp": 20,
+        "auroc": 1.0,
+        "acc": 0.975,
+        "sen": 1.0,
+        "spe": 0.95,
+        "f1": 0.975609756097561,
+        "positives": 20,
+        "negatives": 20
+      },
+      "equipment": {
+        "Philips": {
+          "n": 21,
+          "tn": 5,
+          "fp": 1,
+          "fn": 0,
+          "tp": 15,
+          "auroc": 1.0,
+          "acc": 0.9523809523809523,
+          "sen": 1.0,
+          "spe": 0.8333333333333334,
+          "f1": 0.967741935483871,
+          "positives": 15,
+          "negatives": 6
+        },
+        "Siemens": {
+          "n": 10,
+          "tn": 8,
+          "fp": 0,
+          "fn": 0,
+          "tp": 2,
+          "auroc": 1.0,
+          "acc": 1.0,
+          "sen": 1.0,
+          "spe": 1.0,
+          "f1": 1.0,
+          "positives": 2,
+          "negatives": 8
+        },
+        "GE": {
+          "auroc": null,
+          "acc": null,
+          "sen": null,
+          "spe": null,
+          "f1": null,
+          "n": 0,
+          "positives": 0,
+          "negatives": 0
+        },
+        "Toshiba": {
+          "n": 9,
+          "tn": 6,
+          "fp": 0,
+          "fn": 0,
+          "tp": 3,
+          "auroc": 1.0,
+          "acc": 1.0,
+          "sen": 1.0,
+          "spe": 1.0,
+          "f1": 1.0,
+          "positives": 3,
+          "negatives": 6
+        },
+        "Other": {
+          "auroc": null,
+          "acc": null,
+          "sen": null,
+          "spe": null,
+          "f1": null,
+          "n": 0,
+          "positives": 0,
+          "negatives": 0
+        }
+      },
+      "hospital": {
+        "[4] 广西": {
+          "n": 40,
+          "tn": 19,
+          "fp": 1,
+          "fn": 0,
+          "tp": 20,
+          "auroc": 1.0,
+          "acc": 0.975,
+          "sen": 1.0,
+          "spe": 0.95,
+          "f1": 0.975609756097561,
+          "positives": 20,
+          "negatives": 20
+        }
+      },
+      "slice_thickness": {
+        "<=1 mm": {
+          "n": 39,
+          "tn": 19,
+          "fp": 1,
+          "fn": 0,
+          "tp": 19,
+          "auroc": 1.0,
+          "acc": 0.9743589743589743,
+          "sen": 1.0,
+          "spe": 0.95,
+          "f1": 0.9743589743589743,
+          "positives": 19,
+          "negatives": 20
+        },
+        "(1,2] mm": {
+          "auroc": null,
+          "acc": null,
+          "sen": null,
+          "spe": null,
+          "f1": null,
+          "n": 0,
+          "positives": 0,
+          "negatives": 0
+        },
+        ">2 mm": {
+          "n": 1,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "tp": 1,
+          "auroc": null,
+          "acc": 1.0,
+          "sen": 1.0,
+          "spe": null,
+          "f1": 1.0,
+          "positives": 1,
+          "negatives": 0
+        }
+      },
+      "at_least_3_mm": {
+        "n": 1,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "tp": 1,
+        "auroc": null,
+        "acc": 1.0,
+        "sen": 1.0,
+        "spe": null,
+        "f1": 1.0,
+        "positives": 1,
+        "negatives": 0
+      },
+      "predictions": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/results/G2_V5_ensemble/val_predictions.csv",
+        "size": 7327,
+        "mtime_ns": 1796375060563992576,
+        "sha256": "9bb948bf037566219c7632fdfeed746e074927aa878d4694ad5a7f52dc15c41b",
+        "n": 40,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 1.1102230246251565e-16
+      },
+      "ncct_manifest": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/val-NCCT.json",
+        "size": 38722,
+        "mtime_ns": 1796389750450991624,
+        "sha256": "ce38d90cacd110b2d89cf31729a165ebcb4e9038baf8d08aef72c0a29c4d7909"
+      },
+      "coverage_quantiles_0_10_50_90_100": {
+        "prior_intersection_fraction": [
+          0.8161440212949774,
+          0.8881700329426994,
+          0.9741650641744422,
+          1.0,
+          1.0
+        ],
+        "z_aorta_span_fraction": [
+          0.835820895522388,
+          0.8812156945839129,
+          0.956415561340833,
+          0.9972696222148274,
+          1.0
+        ],
+        "z_prior_mask_center_fraction": [
+          0.8161440212949774,
+          0.8881700329426994,
+          0.9741650641744422,
+          1.0,
+          1.0
+        ]
+      },
+      "flags": {
+        "touches_classifier_boundary": 34,
+        "touches_internal_crop_boundary": 23,
+        "native_z_boundary_contact": 29,
+        "crop_z_span_below_90pct": 7
+      },
+      "error_association": {
+        "touches_classifier_boundary": {
+          "n": 40,
+          "table_errors_correct_flagged_then_other": [
+            [
+              1,
+              33
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "error_rate_flagged": 0.029411764705882353,
+          "error_rate_other": 0.0,
+          "fisher_exact_p": 1.0,
+          "odds_ratio": null
+        },
+        "touches_internal_crop_boundary": {
+          "n": 40,
+          "table_errors_correct_flagged_then_other": [
+            [
+              1,
+              22
+            ],
+            [
+              0,
+              17
+            ]
+          ],
+          "error_rate_flagged": 0.043478260869565216,
+          "error_rate_other": 0.0,
+          "fisher_exact_p": 1.0,
+          "odds_ratio": null
+        },
+        "native_z_boundary_contact": {
+          "n": 40,
+          "table_errors_correct_flagged_then_other": [
+            [
+              1,
+              28
+            ],
+            [
+              0,
+              11
+            ]
+          ],
+          "error_rate_flagged": 0.034482758620689655,
+          "error_rate_other": 0.0,
+          "fisher_exact_p": 1.0,
+          "odds_ratio": null
+        },
+        "crop_z_span_below_90pct": {
+          "n": 40,
+          "table_errors_correct_flagged_then_other": [
+            [
+              1,
+              6
+            ],
+            [
+              0,
+              33
+            ]
+          ],
+          "error_rate_flagged": 0.14285714285714285,
+          "error_rate_other": 0.0,
+          "fisher_exact_p": 0.17500000000000002,
+          "odds_ratio": null
+        }
+      }
+    },
+    "test": {
+      "metrics": {
+        "n": 200,
+        "tn": 85,
+        "fp": 15,
+        "fn": 11,
+        "tp": 89,
+        "auroc": 0.9242,
+        "acc": 0.87,
+        "sen": 0.89,
+        "spe": 0.85,
+        "f1": 0.8725490196078431,
+        "positives": 100,
+        "negatives": 100
+      },
+      "equipment": {
+        "Philips": {
+          "n": 33,
+          "tn": 8,
+          "fp": 1,
+          "fn": 0,
+          "tp": 24,
+          "auroc": 0.9814814814814814,
+          "acc": 0.9696969696969697,
+          "sen": 1.0,
+          "spe": 0.8888888888888888,
+          "f1": 0.9795918367346939,
+          "positives": 24,
+          "negatives": 9
+        },
+        "Siemens": {
+          "n": 45,
+          "tn": 20,
+          "fp": 6,
+          "fn": 3,
+          "tp": 16,
+          "auroc": 0.8724696356275303,
+          "acc": 0.8,
+          "sen": 0.8421052631578947,
+          "spe": 0.7692307692307693,
+          "f1": 0.7804878048780488,
+          "positives": 19,
+          "negatives": 26
+        },
+        "GE": {
+          "n": 88,
+          "tn": 27,
+          "fp": 7,
+          "fn": 8,
+          "tp": 46,
+          "auroc": 0.8736383442265795,
+          "acc": 0.8295454545454546,
+          "sen": 0.8518518518518519,
+          "spe": 0.7941176470588235,
+          "f1": 0.8598130841121495,
+          "positives": 54,
+          "negatives": 34
+        },
+        "Toshiba": {
+          "n": 32,
+          "tn": 28,
+          "fp": 1,
+          "fn": 0,
+          "tp": 3,
+          "auroc": 1.0,
+          "acc": 0.96875,
+          "sen": 1.0,
+          "spe": 0.9655172413793104,
+          "f1": 0.8571428571428571,
+          "positives": 3,
+          "negatives": 29
+        },
+        "Other": {
+          "n": 2,
+          "tn": 2,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0,
+          "auroc": null,
+          "acc": 1.0,
+          "sen": null,
+          "spe": 1.0,
+          "f1": 0.0,
+          "positives": 0,
+          "negatives": 2
+        }
+      },
+      "hospital": {
+        "[0] 北京安贞": {
+          "n": 5,
+          "tn": 5,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0,
+          "auroc": null,
+          "acc": 1.0,
+          "sen": null,
+          "spe": 1.0,
+          "f1": 0.0,
+          "positives": 0,
+          "negatives": 5
+        },
+        "[1] 福建协和": {
+          "n": 55,
+          "tn": 6,
+          "fp": 5,
+          "fn": 8,
+          "tp": 36,
+          "auroc": 0.7603305785123967,
+          "acc": 0.7636363636363637,
+          "sen": 0.8181818181818182,
+          "spe": 0.5454545454545454,
+          "f1": 0.8470588235294118,
+          "positives": 44,
+          "negatives": 11
+        },
+        "[2] 清远": {
+          "n": 33,
+          "tn": 18,
+          "fp": 5,
+          "fn": 0,
+          "tp": 10,
+          "auroc": 0.9217391304347826,
+          "acc": 0.8484848484848485,
+          "sen": 1.0,
+          "spe": 0.782608695652174,
+          "f1": 0.8,
+          "positives": 10,
+          "negatives": 23
+        },
+        "[3] 广东人民": {
+          "n": 36,
+          "tn": 11,
+          "fp": 0,
+          "fn": 0,
+          "tp": 25,
+          "auroc": 1.0,
+          "acc": 1.0,
+          "sen": 1.0,
+          "spe": 1.0,
+          "f1": 1.0,
+          "positives": 25,
+          "negatives": 11
+        },
+        "[5] 惠州": {
+          "n": 7,
+          "tn": 3,
+          "fp": 1,
+          "fn": 0,
+          "tp": 3,
+          "auroc": 1.0,
+          "acc": 0.8571428571428571,
+          "sen": 1.0,
+          "spe": 0.75,
+          "f1": 0.8571428571428571,
+          "positives": 3,
+          "negatives": 4
+        },
+        "[6] 福建省立": {
+          "n": 9,
+          "tn": 3,
+          "fp": 2,
+          "fn": 0,
+          "tp": 4,
+          "auroc": 0.7,
+          "acc": 0.7777777777777778,
+          "sen": 1.0,
+          "spe": 0.6,
+          "f1": 0.8,
+          "positives": 4,
+          "negatives": 5
+        },
+        "[7] 附二院": {
+          "n": 20,
+          "tn": 14,
+          "fp": 1,
+          "fn": 0,
+          "tp": 5,
+          "auroc": 0.9866666666666667,
+          "acc": 0.95,
+          "sen": 1.0,
+          "spe": 0.9333333333333333,
+          "f1": 0.9090909090909091,
+          "positives": 5,
+          "negatives": 15
+        },
+        "[8] 附四院": {
+          "n": 20,
+          "tn": 18,
+          "fp": 1,
+          "fn": 0,
+          "tp": 1,
+          "auroc": 1.0,
+          "acc": 0.95,
+          "sen": 1.0,
+          "spe": 0.9473684210526315,
+          "f1": 0.6666666666666666,
+          "positives": 1,
+          "negatives": 19
+        },
+        "[9] 钦州": {
+          "n": 15,
+          "tn": 7,
+          "fp": 0,
+          "fn": 3,
+          "tp": 5,
+          "auroc": 0.9107142857142857,
+          "acc": 0.8,
+          "sen": 0.625,
+          "spe": 1.0,
+          "f1": 0.7692307692307693,
+          "positives": 8,
+          "negatives": 7
+        }
+      },
+      "slice_thickness": {
+        "<=1 mm": {
+          "n": 67,
+          "tn": 28,
+          "fp": 2,
+          "fn": 3,
+          "tp": 34,
+          "auroc": 0.972972972972973,
+          "acc": 0.9253731343283582,
+          "sen": 0.918918918918919,
+          "spe": 0.9333333333333333,
+          "f1": 0.9315068493150684,
+          "positives": 37,
+          "negatives": 30
+        },
+        "(1,2] mm": {
+          "n": 80,
+          "tn": 22,
+          "fp": 7,
+          "fn": 8,
+          "tp": 43,
+          "auroc": 0.8532792427315754,
+          "acc": 0.8125,
+          "sen": 0.8431372549019608,
+          "spe": 0.7586206896551724,
+          "f1": 0.8514851485148515,
+          "positives": 51,
+          "negatives": 29
+        },
+        ">2 mm": {
+          "n": 53,
+          "tn": 35,
+          "fp": 6,
+          "fn": 0,
+          "tp": 12,
+          "auroc": 0.9573170731707317,
+          "acc": 0.8867924528301887,
+          "sen": 1.0,
+          "spe": 0.8536585365853658,
+          "f1": 0.8,
+          "positives": 12,
+          "negatives": 41
+        }
+      },
+      "at_least_3_mm": {
+        "n": 53,
+        "tn": 35,
+        "fp": 6,
+        "fn": 0,
+        "tp": 12,
+        "auroc": 0.9573170731707317,
+        "acc": 0.8867924528301887,
+        "sen": 1.0,
+        "spe": 0.8536585365853658,
+        "f1": 0.8,
+        "positives": 12,
+        "negatives": 41
+      },
+      "predictions": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/results/G2_V5_ensemble/test_predictions.csv",
+        "size": 34881,
+        "mtime_ns": 1796375062093986653,
+        "sha256": "c828f5e2408cb8550bd9fadf4d9d400bff0ab45c9e1d20930b775aa61e9a88c8",
+        "n": 200,
+        "original_order_matches": true,
+        "sigmoid_max_abs_error": 1.1102230246251565e-16
+      },
+      "ncct_manifest": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/test-NCCT.json",
+        "size": 185685,
+        "mtime_ns": 1796389782159874871,
+        "sha256": "275b3fba94a45ac0cbbdd0d3bda1accf8f407905cc442b98c99732a31d09906e"
+      },
+      "coverage_quantiles_0_10_50_90_100": {
+        "prior_intersection_fraction": [
+          0.6263708452842922,
+          0.8582941285084085,
+          0.9664968171214807,
+          1.0,
+          1.0
+        ],
+        "z_aorta_span_fraction": [
+          0.7987114845938377,
+          0.864364707420577,
+          0.9430134398551723,
+          0.9984758417789658,
+          1.0
+        ],
+        "z_prior_mask_center_fraction": [
+          0.6263708452842922,
+          0.8582941285084085,
+          0.9664968171214807,
+          1.0,
+          1.0
+        ]
+      },
+      "flags": {
+        "touches_classifier_boundary": 159,
+        "touches_internal_crop_boundary": 130,
+        "native_z_boundary_contact": 116,
+        "crop_z_span_below_90pct": 49
+      },
+      "error_association": {
+        "touches_classifier_boundary": {
+          "n": 200,
+          "table_errors_correct_flagged_then_other": [
+            [
+              21,
+              138
+            ],
+            [
+              5,
+              36
+            ]
+          ],
+          "error_rate_flagged": 0.1320754716981132,
+          "error_rate_other": 0.12195121951219512,
+          "fisher_exact_p": 1.0,
+          "odds_ratio": 1.0956521739130434
+        },
+        "touches_internal_crop_boundary": {
+          "n": 200,
+          "table_errors_correct_flagged_then_other": [
+            [
+              15,
+              115
+            ],
+            [
+              11,
+              59
+            ]
+          ],
+          "error_rate_flagged": 0.11538461538461539,
+          "error_rate_other": 0.15714285714285714,
+          "fisher_exact_p": 0.5088084086886727,
+          "odds_ratio": 0.6996047430830039
+        },
+        "native_z_boundary_contact": {
+          "n": 200,
+          "table_errors_correct_flagged_then_other": [
+            [
+              16,
+              100
+            ],
+            [
+              10,
+              74
+            ]
+          ],
+          "error_rate_flagged": 0.13793103448275862,
+          "error_rate_other": 0.11904761904761904,
+          "fisher_exact_p": 0.8319978132506565,
+          "odds_ratio": 1.184
+        },
+        "crop_z_span_below_90pct": {
+          "n": 200,
+          "table_errors_correct_flagged_then_other": [
+            [
+              2,
+              47
+            ],
+            [
+              24,
+              127
+            ]
+          ],
+          "error_rate_flagged": 0.04081632653061224,
+          "error_rate_other": 0.15894039735099338,
+          "fisher_exact_p": 0.0474706209102744,
+          "odds_ratio": 0.225177304964539
+        }
+      }
+    }
+  },
+  "definitions": {
+    "intersection": "2 mm NCCT prior voxel centers inside valid classifier support",
+    "z_span": "overlap of prior voxel extent and crop along canonical Z",
+    "boundary": "prior voxel center within its projected half-voxel extent of a face",
+    "suspected_scan_range_insufficiency": "prior touches inferior or superior native NCCT Z edge",
+    "thickness": "NIfTI Z spacing used as a proxy for slice thickness",
+    "fisher": "two-sided, unadjusted exploratory comparisons"
+  },
+  "new_test80_accessed": false
+}

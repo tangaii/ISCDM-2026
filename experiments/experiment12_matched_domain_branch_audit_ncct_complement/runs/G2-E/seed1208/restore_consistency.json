@@ -1,0 +1,7 @@
+{
+  "status": "COMPLETE",
+  "before_sha256": "d88589e40575e76d3a83cdc111cc60c38d476b02645fbc6c5c42fbf98eb1329a",
+  "after_sha256": "d88589e40575e76d3a83cdc111cc60c38d476b02645fbc6c5c42fbf98eb1329a",
+  "byte_identical": true,
+  "n_rows": 200
+}

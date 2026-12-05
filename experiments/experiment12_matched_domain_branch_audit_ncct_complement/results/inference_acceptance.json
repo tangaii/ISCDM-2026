@@ -1,0 +1,28 @@
+{
+  "status": "COMPLETE",
+  "mode": "formal NCCT entry, verified V5 cache, live classifier forward and merge",
+  "n": 2,
+  "engine": {
+    "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/final_inference.py",
+    "size": 21990,
+    "mtime_ns": 1796392983536098928,
+    "sha256": "2e9c3f1c18f2db1e592cd866057feb0fc2e85a0c1b063488ebcf42619fc4f3e5"
+  },
+  "fresh_generation_exercised": false,
+  "new_test80_accessed": false,
+  "inference_record": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/acceptance/output/inference_record.json",
+    "size": 2925,
+    "mtime_ns": 1796453158384264088,
+    "sha256": "5285c22f0ace1d22691216b891863e92bf7c66d91619891cd776a6b760b10c32"
+  },
+  "configuration": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+    "size": 14599,
+    "mtime_ns": 1796453111943441031,
+    "sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc"
+  },
+  "seconds": 21.41465685889125,
+  "peak_allocated_bytes": 2375624704,
+  "peak_reserved_bytes": 2524971008
+}

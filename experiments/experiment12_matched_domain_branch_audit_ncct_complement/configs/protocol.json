@@ -1,0 +1,70 @@
+{
+  "experiment": "E12_matched_domain_branch_audit_ncct_complement",
+  "deadline": "2026-12-05T21:00:00+08:00",
+  "cohorts": {
+    "train": "Train158",
+    "validation": "Val40",
+    "historical_test": "old_Test200",
+    "isolated": "new_Test80"
+  },
+  "training": {
+    "arm": "G2-E",
+    "model": "E11_NCCTClassifier",
+    "backbone": "official_FlexiCT-3D",
+    "input": "NCCT",
+    "seed": 1208,
+    "epochs": 20,
+    "updates": 800,
+    "effective_batch": 4,
+    "microbatch": 4,
+    "backbone_lr": 0.000008,
+    "head_lr": 0.0002,
+    "weight_decay": 0.05,
+    "optimizer": "AdamW",
+    "precision": "BF16",
+    "gradient_clip": 1.0,
+    "validation_steps": [200, 400, 600, 800],
+    "initialization": "same official FlexiCT-3D and E11 G2-E seed503 protocol"
+  },
+  "branch_analysis": {
+    "G1": "G2-C-503-V5",
+    "G2": "G2-C-503-G3A",
+    "G3": "G2-C-503 dual-domain probability mean",
+    "G4": "G2-C-1208-V5",
+    "G5": "G2-C-1208-G3A",
+    "G6": "G2-C-1208 dual-domain probability mean",
+    "G7": "G2-C 503 and 1208 four-branch probability mean",
+    "G8": "G2-D-503 dual-domain probability mean"
+  },
+  "ncct_analysis": {
+    "N1": "G2-E seed503",
+    "N2": "G2-E seed1208",
+    "N3": "two NCCT seed probability mean",
+    "N4": "System C three V5 seeds plus two NCCT seeds, fixed five-model probability mean"
+  },
+  "selection": {
+    "score": "0.60 AUROC + 0.15 ACC + 0.15 F1 + 0.10 min(SEN,SPE)",
+    "threshold": 0.5,
+    "weight_search": false,
+    "paired_bootstrap_draws": 2000,
+    "test_usage": "historical development evaluation only",
+    "shared_scta": true,
+    "candidates": {
+      "System C": {"generator": "V5", "members": ["E10-503", "E10-1208", "E10-2026"]},
+      "System A": {"generator": "G4-D", "members": ["G4-match-503"]},
+      "E12-S1": {"generator": "V5", "members": ["G2-C-503-V5", "G2-C-1208-V5"]},
+      "E12-S2": {"generator": "G3-A", "members": ["G2-C-503-G3-A", "G2-C-1208-G3-A"]},
+      "E12-S3": {"generator": "V5", "members": ["E10-503", "E10-1208", "E10-2026", "G2-E-503-NCCT", "G2-E-1208-NCCT"]}
+    },
+    "old_test_promotion_gate": {"min_delta_score": 0, "min_delta_auroc": -0.001},
+    "official_rule_verification": "Organizer Challenge Four requires diagnosis based on generated CTA and permits adding plain CT or aortic segmentation priors. Whether an independently trained NCCT-only model may contribute an ensemble probability remains RULE_NOT_VERIFIED."
+  },
+  "resources": {
+    "cpu_hard_gib": 130,
+    "normal_gib": 100,
+    "warning_gib": 110,
+    "no_new_heavy_gib": 120,
+    "stop_low_priority_gib": 125,
+    "max_one_main_task_per_ppu": true
+  }
+}

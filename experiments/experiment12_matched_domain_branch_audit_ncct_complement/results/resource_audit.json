@@ -1,0 +1,594 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "total_case_training_updates": 800,
+  "e07_monitor_path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G0_recovery/resource_monitor.csv",
+  "last_telemetry_sample": "2026-12-05T15:13:57+08:00",
+  "cgroup_limit_bytes": 180388626432,
+  "formal_observed_peak_bytes": 108816605184,
+  "formal_e07_sample_peak": {
+    "memory_bytes": 108615491584,
+    "file_cache_bytes": 100922105856,
+    "anonymous_bytes": 7492591616,
+    "time": "2026-12-05T14:14:11+08:00",
+    "samples": 4483
+  },
+  "runner_peak_across_tasks": 108816605184,
+  "maintenance_unlink_peak": {
+    "memory_bytes": 135539924992,
+    "file_cache_bytes": 132984496128,
+    "anonymous_bytes": 2338312192,
+    "time": "2026-12-05T13:34:04+08:00",
+    "samples": 45
+  },
+  "memory_events": {
+    "oom_kill_disable": 0,
+    "under_oom": 0,
+    "oom_kill": 0,
+    "failcnt": 0
+  },
+  "formal_samples_at_or_above": {
+    "100": 10,
+    "110": 0,
+    "120": 0,
+    "125": 0,
+    "130": 0
+  },
+  "training": {
+    "ppu": 0,
+    "task": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-G2E-1208.json",
+      "size": 1111,
+      "mtime_ns": 1796450529064489604,
+      "sha256": "ef5c3de51bec7686a669620e08dc3cfd5be12adacf6132fc882246b968d74a12"
+    },
+    "e07_samples": {
+      "memory_bytes": 107448414208,
+      "file_cache_bytes": 102640766976,
+      "anonymous_bytes": 4607361024,
+      "time": "2026-12-05T14:01:50+08:00",
+      "samples": 179,
+      "ppu_smi_peak_bytes": 7172259840
+    },
+    "epoch_resources": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/epoch_resources.json",
+      "size": 10540,
+      "mtime_ns": 1796454837706213930,
+      "sha256": "d1b7f10c1b9ffe6bb01fdfb73ec3c5bef844f2efd4cce2e2bd770a4d2f10c4ee"
+    }
+  },
+  "independent_checkpoint_audit": {
+    "ppu": 1,
+    "task": {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-P1-CHECKPOINT-AUDIT-FINAL.json",
+      "size": 1092,
+      "mtime_ns": 1796451255454678561,
+      "sha256": "5c7b21f5ea90e0959977c8b8a1e70b7df1fb825297fed609ba6b52669cf75c46"
+    },
+    "e07_samples": {
+      "memory_bytes": 108615491584,
+      "file_cache_bytes": 100922105856,
+      "anonymous_bytes": 7492591616,
+      "time": "2026-12-05T14:14:11+08:00",
+      "samples": 13,
+      "ppu_smi_peak_bytes": 27262976
+    },
+    "model_count": 3,
+    "observed_model_bytes_after_load": 592720896,
+    "physical_sampling_note": "A brief allocator residency can be missed by the physical sampler."
+  },
+  "simultaneous_inference_verification_seconds": 12.500842,
+  "direct_training_and_ppu1_overlap": false,
+  "tasks": {
+    "E12-BRANCH-RECORD-CHECK": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-BRANCH-RECORD-CHECK.json",
+        "size": 1059,
+        "mtime_ns": 1796454448089550456,
+        "sha256": "2f938821eb7add4035bc7f616ee8739b30086cdaa072ee3cb4d466240e5a54c0"
+      },
+      "status": "COMPLETE",
+      "ppu": "cpu",
+      "pid": 101017,
+      "pgid": 101017,
+      "cpu_budget_gib": 8.0,
+      "started": "2026-12-05T15:07:05+08:00",
+      "finished": "2026-12-05T15:07:28+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 23.00813354924321,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/analysis/e12_runner.log",
+      "checkpoint": null,
+      "progress": null,
+      "runner_peak_memory_bytes": 86398726144,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-CHECKPOINT-CLEANUP": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-CHECKPOINT-CLEANUP.json",
+        "size": 1084,
+        "mtime_ns": 1796453695051219366,
+        "sha256": "a2ea8ca3d7875c7c76fb0d64e4e831bc51a6fd22effdfb47ad9d7b38f03fa17c"
+      },
+      "status": "COMPLETE",
+      "ppu": "cpu",
+      "pid": 85467,
+      "pgid": 85467,
+      "cpu_budget_gib": 6.0,
+      "started": "2026-12-05T14:54:46+08:00",
+      "finished": "2026-12-05T14:54:55+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 8.352102644741535,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/training_verification/e12_runner.log",
+      "checkpoint": null,
+      "progress": null,
+      "runner_peak_memory_bytes": 101269729280,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-COVERAGE-RETRY": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-COVERAGE-RETRY.json",
+        "size": 1052,
+        "mtime_ns": 1796453541041806150,
+        "sha256": "64cde00959c9ce170c8cab766f236ee157a3d24cec88540c651c93ff1125b81e"
+      },
+      "status": "COMPLETE",
+      "ppu": "cpu",
+      "pid": 82215,
+      "pgid": 82215,
+      "cpu_budget_gib": 8.0,
+      "started": "2026-12-05T14:52:10+08:00",
+      "finished": "2026-12-05T14:52:21+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 10.458613224327564,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/coverage/e12_runner.log",
+      "checkpoint": null,
+      "progress": null,
+      "runner_peak_memory_bytes": 101067149312,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-COVERAGE": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-COVERAGE.json",
+        "size": 1042,
+        "mtime_ns": 1796453489415002847,
+        "sha256": "33d067b70489d8d7ba572a5e505fe8e23336910907b75744de74b8058ac6c500"
+      },
+      "status": "FAILED",
+      "ppu": "cpu",
+      "pid": 81276,
+      "pgid": 81276,
+      "cpu_budget_gib": 8.0,
+      "started": "2026-12-05T14:51:25+08:00",
+      "finished": "2026-12-05T14:51:29+08:00",
+      "exit_code": 1,
+      "elapsed_seconds": 4.221914246678352,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/coverage/e12_runner.log",
+      "checkpoint": null,
+      "progress": null,
+      "runner_peak_memory_bytes": 101042823168,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-DUAL-DOMAIN-ANALYSIS-RETRY": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-DUAL-DOMAIN-ANALYSIS-RETRY.json",
+        "size": 920,
+        "mtime_ns": 1796451607549290529,
+        "sha256": "246f708ea49e24eae213f5a153e870d8c5231b42f642c600cc69223ea74d0532"
+      },
+      "status": "COMPLETE",
+      "ppu": "cpu",
+      "pid": 36276,
+      "pgid": 36276,
+      "cpu_budget_gib": 6.0,
+      "started": "2026-12-05T14:15:53.740773+08:00",
+      "finished": "2026-12-05T14:20:07.550158+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 253.80940127372742,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/analysis/e12_runner.log",
+      "checkpoint": null,
+      "progress": null,
+      "runner_peak_memory_bytes": 103505362944,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-DUAL-DOMAIN-ANALYSIS": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-DUAL-DOMAIN-ANALYSIS.json",
+        "size": 912,
+        "mtime_ns": 1796451326284398735,
+        "sha256": "d9615977f46831f98f0badc54009fa2bd9de7ca6dc9b2a941b9533001c02811f"
+      },
+      "status": "FAILED",
+      "ppu": "cpu",
+      "pid": 35668,
+      "pgid": 35668,
+      "cpu_budget_gib": 6.0,
+      "started": "2026-12-05T14:15:24.155519+08:00",
+      "finished": "2026-12-05T14:15:26.285210+08:00",
+      "exit_code": 1,
+      "elapsed_seconds": 2.1297056674957275,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/analysis/e12_runner.log",
+      "checkpoint": null,
+      "progress": null,
+      "runner_peak_memory_bytes": 103487799296,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-END-TO-END": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-END-TO-END.json",
+        "size": 1162,
+        "mtime_ns": 1796453161950250502,
+        "sha256": "7d44049145de5e6c6eca7c87b0ea1ee766377aec6b81032f590968e9b59c1203"
+      },
+      "status": "COMPLETE",
+      "ppu": "0",
+      "pid": 73912,
+      "pgid": 73912,
+      "cpu_budget_gib": 12.0,
+      "started": "2026-12-05T14:45:32+08:00",
+      "finished": "2026-12-05T14:46:01+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 29.38600691780448,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/acceptance/e12_runner.log",
+      "checkpoint": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+      "progress": null,
+      "runner_peak_memory_bytes": 104893018112,
+      "runner_peak_ppu_mib": 2648
+    },
+    "E12-G2E-1208-EVAL1": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-G2E-1208-EVAL1.json",
+        "size": 1114,
+        "mtime_ns": 1796450895742076474,
+        "sha256": "c3f077edd889e085f17f530d574a74d19dca61de0500fe186cc85db922568ae7"
+      },
+      "status": "COMPLETE",
+      "ppu": "0",
+      "pid": 25844,
+      "pgid": 25844,
+      "cpu_budget_gib": 12.0,
+      "started": "2026-12-05T14:07:45.649273+08:00",
+      "finished": "2026-12-05T14:08:15.743390+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 30.09412908554077,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/e12_runner.log",
+      "checkpoint": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/best.pt",
+      "progress": null,
+      "runner_peak_memory_bytes": 103412645888,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-G2E-1208-RESTORE-CHECK": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-G2E-1208-RESTORE-CHECK.json",
+        "size": 1126,
+        "mtime_ns": 1796451259607662154,
+        "sha256": "d2b9e324aaa061b4a12f30d6ffd787e94ac6520f60181c65f12085aa07a58952"
+      },
+      "status": "COMPLETE",
+      "ppu": "0",
+      "pid": 33867,
+      "pgid": 33867,
+      "cpu_budget_gib": 12.0,
+      "started": "2026-12-05T14:14:02.866167+08:00",
+      "finished": "2026-12-05T14:14:19.608673+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 16.742518663406372,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/e12_runner.log",
+      "checkpoint": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/best.pt",
+      "progress": null,
+      "runner_peak_memory_bytes": 108813307904,
+      "runner_peak_ppu_mib": 1342
+    },
+    "E12-G2E-1208-VERIFY": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-G2E-1208-VERIFY.json",
+        "size": 1194,
+        "mtime_ns": 1796453045751695022,
+        "sha256": "c4b1e76e3555aab9b6c7cd7d770f7ec8033fd90f41d47b05d6d476e153f61cde"
+      },
+      "status": "COMPLETE",
+      "ppu": "0",
+      "pid": 71327,
+      "pgid": 71327,
+      "cpu_budget_gib": 10.0,
+      "started": "2026-12-05T14:43:50+08:00",
+      "finished": "2026-12-05T14:44:05+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 15.6777225099504,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/training_verification/e12_runner.log",
+      "checkpoint": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/best.pt",
+      "progress": null,
+      "runner_peak_memory_bytes": 105513840640,
+      "runner_peak_ppu_mib": 1342
+    },
+    "E12-G2E-1208": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-G2E-1208.json",
+        "size": 1111,
+        "mtime_ns": 1796450529064489604,
+        "sha256": "ef5c3de51bec7686a669620e08dc3cfd5be12adacf6132fc882246b968d74a12"
+      },
+      "status": "COMPLETE",
+      "ppu": "0",
+      "pid": 15563,
+      "pgid": 15563,
+      "cpu_budget_gib": 24.0,
+      "started": "2026-12-05T13:59:08.754561+08:00",
+      "finished": "2026-12-05T14:02:09.065556+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 180.31100726127625,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/e12_runner.log",
+      "checkpoint": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/G2-E/seed1208/latest.pt",
+      "progress": null,
+      "runner_peak_memory_bytes": 105793335296,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-GENERATION-PROFILE": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-GENERATION-PROFILE.json",
+        "size": 1074,
+        "mtime_ns": 1796453638778433768,
+        "sha256": "6ca081a2a272a4140290e0318e597e316918473aa85ce263cab6701f9edd95dd"
+      },
+      "status": "COMPLETE",
+      "ppu": "cpu",
+      "pid": 84077,
+      "pgid": 84077,
+      "cpu_budget_gib": 10.0,
+      "started": "2026-12-05T14:53:41+08:00",
+      "finished": "2026-12-05T14:53:58+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 17.683752071112394,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/generation_audit/e12_runner.log",
+      "checkpoint": null,
+      "progress": null,
+      "runner_peak_memory_bytes": 101033385984,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-P1-CHECKPOINT-AUDIT-FINAL": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-P1-CHECKPOINT-AUDIT-FINAL.json",
+        "size": 1092,
+        "mtime_ns": 1796451255454678561,
+        "sha256": "5c7b21f5ea90e0959977c8b8a1e70b7df1fb825297fed609ba6b52669cf75c46"
+      },
+      "status": "COMPLETE",
+      "ppu": "1",
+      "pid": 33872,
+      "pgid": 33872,
+      "cpu_budget_gib": 4.0,
+      "started": "2026-12-05T14:14:02.954513+08:00",
+      "finished": "2026-12-05T14:14:15.455355+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 12.500858545303345,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/branch_audit_final/e12_runner.log",
+      "checkpoint": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/best.pt",
+      "progress": null,
+      "runner_peak_memory_bytes": 108816605184,
+      "runner_peak_ppu_mib": 26
+    },
+    "E12-P1-CHECKPOINT-AUDIT-RETRY": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-P1-CHECKPOINT-AUDIT-RETRY.json",
+        "size": 1091,
+        "mtime_ns": 1796451118305218742,
+        "sha256": "2abaa09fb9e4e3ba7985646acea2ffe4480519b309b5903e1c05dd2fc5eef290"
+      },
+      "status": "COMPLETE",
+      "ppu": "1",
+      "pid": 30651,
+      "pgid": 30651,
+      "cpu_budget_gib": 4.0,
+      "started": "2026-12-05T14:11:28.208845+08:00",
+      "finished": "2026-12-05T14:11:58.306053+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 30.097219228744507,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/branch_audit_retry/e12_runner.log",
+      "checkpoint": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/best.pt",
+      "progress": null,
+      "runner_peak_memory_bytes": 103430631424,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-P1-CHECKPOINT-AUDIT": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-P1-CHECKPOINT-AUDIT.json",
+        "size": 1078,
+        "mtime_ns": 1796451005758652483,
+        "sha256": "d4976a42c0a41a845aee7da327d2713340baf5a1bcd221c20e57447eddaa219b"
+      },
+      "status": "COMPLETE",
+      "ppu": "1",
+      "pid": 28062,
+      "pgid": 28062,
+      "cpu_budget_gib": 4.0,
+      "started": "2026-12-05T14:09:35.659812+08:00",
+      "finished": "2026-12-05T14:10:05.759228+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 30.09943199157715,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/branch_audit/e12_runner.log",
+      "checkpoint": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/best.pt",
+      "progress": null,
+      "runner_peak_memory_bytes": 103417950208,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-PAIRED-STATISTICS-FINAL": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-PAIRED-STATISTICS-FINAL.json",
+        "size": 1062,
+        "mtime_ns": 1796454075837768553,
+        "sha256": "3d6dbd1afb32b6b18473b7234b422db2b7ffd32f9f6d6da71196794f57d751e0"
+      },
+      "status": "COMPLETE",
+      "ppu": "cpu",
+      "pid": 93095,
+      "pgid": 93095,
+      "cpu_budget_gib": 8.0,
+      "started": "2026-12-05T15:00:52+08:00",
+      "finished": "2026-12-05T15:01:15+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 22.939902685582638,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/analysis/e12_runner.log",
+      "checkpoint": null,
+      "progress": null,
+      "runner_peak_memory_bytes": 86401556480,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-POST-CLEANUP-RECONCILIATION": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-POST-CLEANUP-RECONCILIATION.json",
+        "size": 1011,
+        "mtime_ns": 1796453804323803031,
+        "sha256": "2abca970e30e2b2dc96241034278359087806e62a66480370229587db495aafb"
+      },
+      "status": "COMPLETE",
+      "ppu": "cpu",
+      "pid": 87317,
+      "pgid": 87317,
+      "cpu_budget_gib": 7.0,
+      "started": "2026-12-05T14:56:17+08:00",
+      "finished": "2026-12-05T14:56:44+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 26.547369804233313,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/cleanup_audit/e12_runner.log",
+      "checkpoint": null,
+      "progress": null,
+      "runner_peak_memory_bytes": 99968151552,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-PREDICTION-FINAL": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-PREDICTION-FINAL.json",
+        "size": 1057,
+        "mtime_ns": 1796452986407923961,
+        "sha256": "f0a16444c2c9212e28bd7897f9481ce711141886a32f2e1db171285c7b4ab4a5"
+      },
+      "status": "COMPLETE",
+      "ppu": "cpu",
+      "pid": 69999,
+      "pgid": 69999,
+      "cpu_budget_gib": 8.0,
+      "started": "2026-12-05T14:42:50+08:00",
+      "finished": "2026-12-05T14:43:06+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 15.644506938755512,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/analysis/e12_runner.log",
+      "checkpoint": null,
+      "progress": null,
+      "runner_peak_memory_bytes": 103741313024,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-PROTECTED-CONFIG-CLOSURE": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-PROTECTED-CONFIG-CLOSURE.json",
+        "size": 1019,
+        "mtime_ns": 1796454545176284128,
+        "sha256": "d339610862b7555fa1860e13dedf8ee6ac252a2d31698863922f281c873be1eb"
+      },
+      "status": "COMPLETE",
+      "ppu": "cpu",
+      "pid": 103350,
+      "pgid": 103350,
+      "cpu_budget_gib": 6.0,
+      "started": "2026-12-05T15:08:56+08:00",
+      "finished": "2026-12-05T15:09:05+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 8.199530117213726,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/cleanup_audit/e12_runner.log",
+      "checkpoint": null,
+      "progress": null,
+      "runner_peak_memory_bytes": 86112624640,
+      "runner_peak_ppu_mib": 0
+    },
+    "E12-RECONCILE-FINAL": {
+      "registry": {
+        "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/E12-RECONCILE-FINAL.json",
+        "size": 999,
+        "mtime_ns": 1796453959588211465,
+        "sha256": "a367f64485a85fba235faf96cb9f3daf00d7addef3931bf865bc15bd3604a0f6"
+      },
+      "status": "COMPLETE",
+      "ppu": "cpu",
+      "pid": 90614,
+      "pgid": 90614,
+      "cpu_budget_gib": 8.0,
+      "started": "2026-12-05T14:58:52+08:00",
+      "finished": "2026-12-05T14:59:19+08:00",
+      "exit_code": 0,
+      "elapsed_seconds": 26.705519646406174,
+      "log_path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/cleanup_audit/e12_runner.log",
+      "checkpoint": null,
+      "progress": null,
+      "runner_peak_memory_bytes": 86781632512,
+      "runner_peak_ppu_mib": 0
+    }
+  },
+  "failed_attempt_events": [
+    {
+      "timestamp": "2026-12-05T14:09:02+08:00",
+      "event": "finished",
+      "task_id": "E12-P1-CHECKPOINT-AUDIT",
+      "return_code": 1,
+      "elapsed_seconds": 30.075992584228516,
+      "peak_memory_bytes": 103416397824,
+      "peak_ppu_mib": 0
+    },
+    {
+      "timestamp": "2026-12-05T14:15:26+08:00",
+      "event": "finished",
+      "task_id": "E12-DUAL-DOMAIN-ANALYSIS",
+      "return_code": 1,
+      "elapsed_seconds": 2.1297056674957275,
+      "peak_memory_bytes": 103487799296,
+      "peak_ppu_mib": 0
+    },
+    {
+      "timestamp": "2026-12-05T14:51:29+08:00",
+      "event": "finished",
+      "task_id": "E12-COVERAGE",
+      "return_code": 1,
+      "elapsed_seconds": 4.221914246678352,
+      "peak_memory_bytes": 101042823168,
+      "peak_ppu_mib": 0
+    }
+  ],
+  "task_event_source": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/runs/task_events.jsonl",
+    "size": 14536,
+    "mtime_ns": 1796454545177284125,
+    "sha256": "1eda43e9baad40f114917f94ea125a47035077b9096f748a38a0c29a79bfcc3b"
+  },
+  "old_safe_runner_block": {
+    "status": "NO_GO",
+    "observed_used_ratio": 0.8029,
+    "event_log": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G0_recovery/resource_events.jsonl"
+  },
+  "e12_runner": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/e12_resource_runner.py",
+    "size": 12209,
+    "mtime_ns": 1796452262237732816,
+    "sha256": "7ba2ad657935e1f01a0144f73d4438c06a985da23668c8c747adf0a6d3f3e296"
+  },
+  "ppu_end": {
+    "cards": [
+      {
+        "ppu": 0,
+        "used_mib": 2,
+        "total_mib": 98304,
+        "util_percent": 0,
+        "pids": []
+      },
+      {
+        "ppu": 1,
+        "used_mib": 2,
+        "total_mib": 98304,
+        "util_percent": 0,
+        "pids": []
+      }
+    ]
+  },
+  "disk_at_resource_audit": {
+    "total_bytes": 3719290880000,
+    "free_bytes": 727520481280,
+    "used_ratio": 0.8043926907701288,
+    "inode_free": 464965880
+  },
+  "new_test80_accessed": false
+}

@@ -1,0 +1,1964 @@
+{
+  "status": "COMPLETE",
+  "generated_at": "2026-12-05T15:07:08+08:00",
+  "splits": {
+    "val": {
+      "n": 40,
+      "positives": 20,
+      "negatives": 20,
+      "case_ids_sha256": "7961192af82890dc98185ccd0dc211f08cc1dbf4aa3c51541cdf20351d399674",
+      "labels_sha256": "0341ec25970f8dd97c667ad2c08bf99fc434f1608656bb27249d7257bcd9bec1",
+      "branches": {
+        "G2-C-503-V5": {
+          "n": 40,
+          "auroc": 0.9925,
+          "acc": 0.95,
+          "sen": 0.95,
+          "spe": 0.95,
+          "f1": 0.95,
+          "auprc": 0.9929545454545454,
+          "brier": 0.04389502612575932,
+          "logloss": 0.1241703248982052,
+          "ece": 0.061776346122737046,
+          "tn": 19,
+          "fp": 1,
+          "fn": 1,
+          "tp": 19,
+          "threshold": 0.5,
+          "probability_quantiles": {
+            "0": [
+              1.657878508963265e-08,
+              1.2585793852550255e-05,
+              0.04193217392776814
+            ],
+            "1": [
+              0.9323020773216588,
+              0.9999980394887621,
+              0.9999999827421723
+            ]
+          },
+          "positives": 20,
+          "negatives": 20,
+          "score": 0.9754999999999999,
+          "members": [
+            "G2-C-503-V5"
+          ],
+          "prediction": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/val_V5.csv",
+            "size": 1976,
+            "mtime_ns": 1796391315799249148,
+            "sha256": "c2a6ac6e48fb2bf241c3a9bcd25d8b3e9818f2b33af90eed1b61db586f80b98a",
+            "n": 40,
+            "original_order_matches": true,
+            "sigmoid_max_abs_error": 0.0,
+            "metric_reference": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/training.json",
+              "size": 11796,
+              "mtime_ns": 1796391427012839698,
+              "sha256": "722328d7f2d7ce704a66f6ac501d9372b00d4739530e03f7a82ef34cfc8b0922"
+            },
+            "historical_sha256": "c2a6ac6e48fb2bf241c3a9bcd25d8b3e9818f2b33af90eed1b61db586f80b98a",
+            "publication": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+              "size": 271661,
+              "mtime_ns": 1796412734243885256,
+              "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+            }
+          },
+          "lineage_verified": true
+        },
+        "G2-C-503-G3-A": {
+          "n": 40,
+          "auroc": 0.9875,
+          "acc": 0.925,
+          "sen": 0.9,
+          "spe": 0.95,
+          "f1": 0.9230769230769231,
+          "auprc": 0.9875451887293992,
+          "brier": 0.04712670461414504,
+          "logloss": 0.14662660731149801,
+          "ece": 0.052506655360691726,
+          "tn": 19,
+          "fp": 1,
+          "fn": 2,
+          "tp": 18,
+          "threshold": 0.5,
+          "probability_quantiles": {
+            "0": [
+              3.0203791700792186e-08,
+              2.6069671596981238e-05,
+              0.030060005509527317
+            ],
+            "1": [
+              0.8439539094455051,
+              0.9999865951621624,
+              0.9999999663034593
+            ]
+          },
+          "positives": 20,
+          "negatives": 20,
+          "score": 0.9597115384615386,
+          "members": [
+            "G2-C-503-G3-A"
+          ],
+          "prediction": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/val_G3-A.csv",
+            "size": 1986,
+            "mtime_ns": 1796391315800249144,
+            "sha256": "788ca65901ea8e7c7e78d4cea8fdb2cfa9b53bdb4def9d7c0b38e150178867d2",
+            "n": 40,
+            "original_order_matches": true,
+            "sigmoid_max_abs_error": 0.0,
+            "metric_reference": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/training.json",
+              "size": 11796,
+              "mtime_ns": 1796391427012839698,
+              "sha256": "722328d7f2d7ce704a66f6ac501d9372b00d4739530e03f7a82ef34cfc8b0922"
+            },
+            "historical_sha256": null,
+            "publication": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+              "size": 271661,
+              "mtime_ns": 1796412734243885256,
+              "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+            }
+          },
+          "lineage_verified": true
+        },
+        "G2-C-1208-V5": {
+          "n": 40,
+          "auroc": 1.0,
+          "acc": 0.975,
+          "sen": 0.95,
+          "spe": 1.0,
+          "f1": 0.9743589743589743,
+          "auprc": 1.0,
+          "brier": 0.018582636514106392,
+          "logloss": 0.05391541088991807,
+          "ece": 0.021364058563224278,
+          "tn": 20,
+          "fp": 0,
+          "fn": 1,
+          "tp": 19,
+          "threshold": 0.5,
+          "probability_quantiles": {
+            "0": [
+              2.7748903384988115e-09,
+              2.966353900846426e-07,
+              0.00295053009158523
+            ],
+            "1": [
+              0.981947502065001,
+              0.9999999788160907,
+              0.9999999998973812
+            ]
+          },
+          "positives": 20,
+          "negatives": 20,
+          "score": 0.9874038461538461,
+          "members": [
+            "G2-C-1208-V5"
+          ],
+          "prediction": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/val_V5.csv",
+            "size": 1956,
+            "mtime_ns": 1796392402237244809,
+            "sha256": "824b6b0cac1a166473043eb7a4dbebfb3655e997d2237448d58db1cc41443e9e",
+            "n": 40,
+            "original_order_matches": true,
+            "sigmoid_max_abs_error": 0.0,
+            "metric_reference": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/training.json",
+              "size": 11872,
+              "mtime_ns": 1796392406137230419,
+              "sha256": "2e17b3cc32c87d8c7145bb3a7ba24034d0f72574727ed0cbbff896ef9ce0663e"
+            },
+            "historical_sha256": "824b6b0cac1a166473043eb7a4dbebfb3655e997d2237448d58db1cc41443e9e",
+            "publication": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+              "size": 271661,
+              "mtime_ns": 1796412734243885256,
+              "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+            }
+          },
+          "lineage_verified": true
+        },
+        "G2-C-1208-G3-A": {
+          "n": 40,
+          "auroc": 0.9974999999999999,
+          "acc": 0.95,
+          "sen": 0.9,
+          "spe": 1.0,
+          "f1": 0.9473684210526315,
+          "auprc": 0.9976190476190476,
+          "brier": 0.02952722509179876,
+          "logloss": 0.0877859545846516,
+          "ece": 0.045915695794775314,
+          "tn": 20,
+          "fp": 0,
+          "fn": 2,
+          "tp": 18,
+          "threshold": 0.5,
+          "probability_quantiles": {
+            "0": [
+              1.4166087846364159e-09,
+              1.805813600554629e-06,
+              0.0063841272908110504
+            ],
+            "1": [
+              0.8957313426113152,
+              0.9999999378720745,
+              0.999999999799633
+            ]
+          },
+          "positives": 20,
+          "negatives": 20,
+          "score": 0.9731052631578946,
+          "members": [
+            "G2-C-1208-G3-A"
+          ],
+          "prediction": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/val_G3-A.csv",
+            "size": 1966,
+            "mtime_ns": 1796392402238244805,
+            "sha256": "fbd84a7e8e0c419a45904f6f78e74cc4d4e84d23e6c6ad2d943643b3549bc8d7",
+            "n": 40,
+            "original_order_matches": true,
+            "sigmoid_max_abs_error": 0.0,
+            "metric_reference": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/training.json",
+              "size": 11872,
+              "mtime_ns": 1796392406137230419,
+              "sha256": "2e17b3cc32c87d8c7145bb3a7ba24034d0f72574727ed0cbbff896ef9ce0663e"
+            },
+            "historical_sha256": null,
+            "publication": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+              "size": 271661,
+              "mtime_ns": 1796412734243885256,
+              "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+            }
+          },
+          "lineage_verified": true
+        },
+        "G2-D-503-V5": {
+          "n": 40,
+          "auroc": 0.9974999999999999,
+          "acc": 0.95,
+          "sen": 0.95,
+          "spe": 0.95,
+          "f1": 0.95,
+          "auprc": 0.9976190476190476,
+          "brier": 0.029261359295438282,
+          "logloss": 0.08388606815167483,
+          "ece": 0.04454444516378201,
+          "tn": 19,
+          "fp": 1,
+          "fn": 1,
+          "tp": 19,
+          "threshold": 0.5,
+          "probability_quantiles": {
+            "0": [
+              2.0867285311754717e-08,
+              2.344573056084627e-05,
+              0.034825664283394904
+            ],
+            "1": [
+              0.9810451719357908,
+              0.9999996599226233,
+              0.9999999754454401
+            ]
+          },
+          "positives": 20,
+          "negatives": 20,
+          "score": 0.9784999999999998,
+          "members": [
+            "G2-D-503-V5"
+          ],
+          "prediction": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/val_V5.csv",
+            "size": 1953,
+            "mtime_ns": 1796391419416867659,
+            "sha256": "6c89369b8bd3ddeafb19e1814fba7682379ab33f011fb2fcb00807b12bd71c99",
+            "n": 40,
+            "original_order_matches": true,
+            "sigmoid_max_abs_error": 0.0,
+            "metric_reference": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/training.json",
+              "size": 11744,
+              "mtime_ns": 1796391528536465919,
+              "sha256": "9218fb65ecf7c7f3bf7f363b7512f2aa93bfc42c536ca20fedc9ff3bf7f2459a"
+            },
+            "historical_sha256": "6c89369b8bd3ddeafb19e1814fba7682379ab33f011fb2fcb00807b12bd71c99",
+            "publication": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+              "size": 271661,
+              "mtime_ns": 1796412734243885256,
+              "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+            }
+          },
+          "lineage_verified": true
+        },
+        "G2-D-503-G3-A": {
+          "n": 40,
+          "auroc": 0.9925,
+          "acc": 0.95,
+          "sen": 0.95,
+          "spe": 0.95,
+          "f1": 0.95,
+          "auprc": 0.9929545454545454,
+          "brier": 0.03501888129363115,
+          "logloss": 0.10006076029062472,
+          "ece": 0.03348015381006367,
+          "tn": 19,
+          "fp": 1,
+          "fn": 1,
+          "tp": 19,
+          "threshold": 0.5,
+          "probability_quantiles": {
+            "0": [
+              4.285535422345171e-08,
+              3.5783373858588096e-05,
+              0.06186930104414453
+            ],
+            "1": [
+              0.933735496839301,
+              0.9999987183817853,
+              0.9999999781008915
+            ]
+          },
+          "positives": 20,
+          "negatives": 20,
+          "score": 0.9754999999999999,
+          "members": [
+            "G2-D-503-G3-A"
+          ],
+          "prediction": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/val_G3-A.csv",
+            "size": 1978,
+            "mtime_ns": 1796391419417867655,
+            "sha256": "1d21771f27de2d3889dbacb4f958d67ec2b66d49ccde48edfab0b0e7acc06378",
+            "n": 40,
+            "original_order_matches": true,
+            "sigmoid_max_abs_error": 0.0,
+            "metric_reference": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/training.json",
+              "size": 11744,
+              "mtime_ns": 1796391528536465919,
+              "sha256": "9218fb65ecf7c7f3bf7f363b7512f2aa93bfc42c536ca20fedc9ff3bf7f2459a"
+            },
+            "historical_sha256": null,
+            "publication": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+              "size": 271661,
+              "mtime_ns": 1796412734243885256,
+              "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+            }
+          },
+          "lineage_verified": true
+        }
+      }
+    },
+    "test": {
+      "n": 200,
+      "positives": 100,
+      "negatives": 100,
+      "case_ids_sha256": "f6ac6ce10eb8cf154c8a6cc93b6049241e4b293de786c8d4d7c18c3d24f99a6f",
+      "labels_sha256": "172f1803ccd0497a2244dae085b438a4a62fda92c2cde3c5f67354bdea2f402c",
+      "branches": {
+        "G2-C-503-V5": {
+          "n": 200,
+          "auroc": 0.91845,
+          "acc": 0.85,
+          "sen": 0.84,
+          "spe": 0.86,
+          "f1": 0.8484848484848485,
+          "auprc": 0.9150601133360173,
+          "brier": 0.1454163394300821,
+          "logloss": 0.9991620515452866,
+          "ece": 0.1544191820742425,
+          "tn": 86,
+          "fp": 14,
+          "fn": 16,
+          "tp": 84,
+          "threshold": 0.5,
+          "probability_quantiles": {
+            "0": [
+              1.0344406474324356e-08,
+              9.590666135314687e-06,
+              0.9863556713921319
+            ],
+            "1": [
+              0.020852122606440388,
+              0.9999432536451175,
+              0.9999999536395884
+            ]
+          },
+          "positives": 100,
+          "negatives": 100,
+          "score": 0.8898427272727271,
+          "members": [
+            "G2-C-503-V5"
+          ],
+          "prediction": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/test_V5.csv",
+            "size": 8761,
+            "mtime_ns": 1796391559502351912,
+            "sha256": "790d71c0968006f4f6565fcfc28b141b19882da0468d8800208ff6dede68ce2c",
+            "n": 200,
+            "original_order_matches": true,
+            "sigmoid_max_abs_error": 0.0,
+            "metric_reference": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/test_metrics.json",
+              "size": 1831,
+              "mtime_ns": 1796391559517351857,
+              "sha256": "ba37d2fe79c8943f032bc71bff55bc9dcc99b81c7dd45d9db06d54bc69bc2d7d"
+            },
+            "historical_sha256": "790d71c0968006f4f6565fcfc28b141b19882da0468d8800208ff6dede68ce2c",
+            "publication": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+              "size": 271661,
+              "mtime_ns": 1796412734243885256,
+              "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+            }
+          },
+          "lineage_verified": true
+        },
+        "G2-C-503-G3-A": {
+          "n": 200,
+          "auroc": 0.9241,
+          "acc": 0.835,
+          "sen": 0.8,
+          "spe": 0.87,
+          "f1": 0.8290155440414507,
+          "auprc": 0.9218480339992176,
+          "brier": 0.14974475823766698,
+          "logloss": 0.9896429330290579,
+          "ece": 0.1559582369222216,
+          "tn": 87,
+          "fp": 13,
+          "fn": 20,
+          "tp": 80,
+          "threshold": 0.5,
+          "probability_quantiles": {
+            "0": [
+              1.3282480794507129e-08,
+              4.495181578513688e-06,
+              0.9055531339321745
+            ],
+            "1": [
+              0.010605591949814924,
+              0.9998939891206571,
+              0.9999999123575255
+            ]
+          },
+          "positives": 100,
+          "negatives": 100,
+          "score": 0.8840623316062175,
+          "members": [
+            "G2-C-503-G3-A"
+          ],
+          "prediction": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/test_G3-A.csv",
+            "size": 8825,
+            "mtime_ns": 1796391559504351905,
+            "sha256": "637b8db0bcf009694c23042a36576b9a0519d2e35e0c7479fd614af724865564",
+            "n": 200,
+            "original_order_matches": true,
+            "sigmoid_max_abs_error": 0.0,
+            "metric_reference": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/test_metrics.json",
+              "size": 1831,
+              "mtime_ns": 1796391559517351857,
+              "sha256": "ba37d2fe79c8943f032bc71bff55bc9dcc99b81c7dd45d9db06d54bc69bc2d7d"
+            },
+            "historical_sha256": null,
+            "publication": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+              "size": 271661,
+              "mtime_ns": 1796412734243885256,
+              "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+            }
+          },
+          "lineage_verified": true
+        },
+        "G2-C-1208-V5": {
+          "n": 200,
+          "auroc": 0.9110500000000001,
+          "acc": 0.835,
+          "sen": 0.8,
+          "spe": 0.87,
+          "f1": 0.8290155440414507,
+          "auprc": 0.901155711139473,
+          "brier": 0.15402381232554688,
+          "logloss": 1.2709401334300754,
+          "ece": 0.155238105922911,
+          "tn": 87,
+          "fp": 13,
+          "fn": 20,
+          "tp": 80,
+          "threshold": 0.5,
+          "probability_quantiles": {
+            "0": [
+              2.1243857333792485e-10,
+              3.8237567212182164e-07,
+              0.9846828903970495
+            ],
+            "1": [
+              0.0011924270082273446,
+              0.9999857075067309,
+              0.9999999993387043
+            ]
+          },
+          "positives": 100,
+          "negatives": 100,
+          "score": 0.8762323316062177,
+          "members": [
+            "G2-C-1208-V5"
+          ],
+          "prediction": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/test_V5.csv",
+            "size": 8784,
+            "mtime_ns": 1796392435904120585,
+            "sha256": "ec9d8bd9f7f12aa7c05145effe2337549788e92614508da54c586188f1343079",
+            "n": 200,
+            "original_order_matches": true,
+            "sigmoid_max_abs_error": 0.0,
+            "metric_reference": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/test_metrics.json",
+              "size": 1851,
+              "mtime_ns": 1796392435918120533,
+              "sha256": "164026c0bdc68a692b32aef63664161500f2f24d3691a099c525b5750cca1ff1"
+            },
+            "historical_sha256": "ec9d8bd9f7f12aa7c05145effe2337549788e92614508da54c586188f1343079",
+            "publication": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+              "size": 271661,
+              "mtime_ns": 1796412734243885256,
+              "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+            }
+          },
+          "lineage_verified": true
+        },
+        "G2-C-1208-G3-A": {
+          "n": 200,
+          "auroc": 0.9148000000000001,
+          "acc": 0.845,
+          "sen": 0.82,
+          "spe": 0.87,
+          "f1": 0.841025641025641,
+          "auprc": 0.9070114179897847,
+          "brier": 0.1493311036777782,
+          "logloss": 1.2860290198300088,
+          "ece": 0.15682933735480842,
+          "tn": 87,
+          "fp": 13,
+          "fn": 18,
+          "tp": 82,
+          "threshold": 0.5,
+          "probability_quantiles": {
+            "0": [
+              1.302168614441022e-10,
+              2.3373156045679416e-07,
+              0.99360506489264
+            ],
+            "1": [
+              0.002996450407898473,
+              0.9999925307453691,
+              0.9999999992715789
+            ]
+          },
+          "positives": 100,
+          "negatives": 100,
+          "score": 0.8837838461538462,
+          "members": [
+            "G2-C-1208-G3-A"
+          ],
+          "prediction": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/test_G3-A.csv",
+            "size": 8758,
+            "mtime_ns": 1796392435905120581,
+            "sha256": "578bbade552901b74a8ada6f64301d017e5b96b36e5d1abf52d8ba48f86db214",
+            "n": 200,
+            "original_order_matches": true,
+            "sigmoid_max_abs_error": 0.0,
+            "metric_reference": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/test_metrics.json",
+              "size": 1851,
+              "mtime_ns": 1796392435918120533,
+              "sha256": "164026c0bdc68a692b32aef63664161500f2f24d3691a099c525b5750cca1ff1"
+            },
+            "historical_sha256": null,
+            "publication": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+              "size": 271661,
+              "mtime_ns": 1796412734243885256,
+              "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+            }
+          },
+          "lineage_verified": true
+        },
+        "G2-D-503-V5": {
+          "n": 200,
+          "auroc": 0.92025,
+          "acc": 0.845,
+          "sen": 0.88,
+          "spe": 0.81,
+          "f1": 0.8502415458937198,
+          "auprc": 0.9147810947594059,
+          "brier": 0.1430605529542884,
+          "logloss": 1.0221851197991554,
+          "ece": 0.14676733851639012,
+          "tn": 81,
+          "fp": 19,
+          "fn": 12,
+          "tp": 88,
+          "threshold": 0.5,
+          "probability_quantiles": {
+            "0": [
+              1.0467401685178159e-08,
+              3.321419494792514e-05,
+              0.9979214069619978
+            ],
+            "1": [
+              0.1426559409771765,
+              0.9999801226164324,
+              0.9999999882782519
+            ]
+          },
+          "positives": 100,
+          "negatives": 100,
+          "score": 0.8874362318840581,
+          "members": [
+            "G2-D-503-V5"
+          ],
+          "prediction": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/test_V5.csv",
+            "size": 8725,
+            "mtime_ns": 1796391560734347376,
+            "sha256": "f6d1b8812e964962e417be0cbec006d4ca7ef35723244217102074d7b6180e71",
+            "n": 200,
+            "original_order_matches": true,
+            "sigmoid_max_abs_error": 0.0,
+            "metric_reference": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/test_metrics.json",
+              "size": 1842,
+              "mtime_ns": 1796391560748347325,
+              "sha256": "85c948782685d55595129b24c6efe2ccb43355eb3ba9dc4f28ce43a5303b1e97"
+            },
+            "historical_sha256": "f6d1b8812e964962e417be0cbec006d4ca7ef35723244217102074d7b6180e71",
+            "publication": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+              "size": 271661,
+              "mtime_ns": 1796412734243885256,
+              "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+            }
+          },
+          "lineage_verified": true
+        },
+        "G2-D-503-G3-A": {
+          "n": 200,
+          "auroc": 0.9198000000000001,
+          "acc": 0.855,
+          "sen": 0.86,
+          "spe": 0.85,
+          "f1": 0.8557213930348259,
+          "auprc": 0.9173924373716387,
+          "brier": 0.13442694100854585,
+          "logloss": 1.0047009390711792,
+          "ece": 0.134330716372935,
+          "tn": 85,
+          "fp": 15,
+          "fn": 14,
+          "tp": 86,
+          "threshold": 0.5,
+          "probability_quantiles": {
+            "0": [
+              1.1861120010657661e-08,
+              6.621445489177663e-06,
+              0.9020515424906203
+            ],
+            "1": [
+              0.01563803471586376,
+              0.9999456501934799,
+              0.9999999810558464
+            ]
+          },
+          "positives": 100,
+          "negatives": 100,
+          "score": 0.8934882089552239,
+          "members": [
+            "G2-D-503-G3-A"
+          ],
+          "prediction": {
+            "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/test_G3-A.csv",
+            "size": 8799,
+            "mtime_ns": 1796391560735347373,
+            "sha256": "c1958ae68bb1a69c38c07e6e2e4e5d7ab388e72d8682520dcc9932be2e8a0fcb",
+            "n": 200,
+            "original_order_matches": true,
+            "sigmoid_max_abs_error": 0.0,
+            "metric_reference": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/test_metrics.json",
+              "size": 1842,
+              "mtime_ns": 1796391560748347325,
+              "sha256": "85c948782685d55595129b24c6efe2ccb43355eb3ba9dc4f28ce43a5303b1e97"
+            },
+            "historical_sha256": null,
+            "publication": {
+              "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/results/diagnosis/summary.json",
+              "size": 271661,
+              "mtime_ns": 1796412734243885256,
+              "sha256": "a2b798b0fb229d07107c3bca4163045a8e188785b4bf608771544ecfe87a617e"
+            }
+          },
+          "lineage_verified": true
+        }
+      }
+    }
+  },
+  "groups": {
+    "E12-G1": {
+      "val": {
+        "n": 40,
+        "auroc": 0.9925,
+        "acc": 0.95,
+        "sen": 0.95,
+        "spe": 0.95,
+        "f1": 0.95,
+        "auprc": 0.9929545454545454,
+        "brier": 0.04389502612575932,
+        "logloss": 0.1241703248982052,
+        "ece": 0.061776346122737046,
+        "tn": 19,
+        "fp": 1,
+        "fn": 1,
+        "tp": 19,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            1.657878508963265e-08,
+            1.2585793852550255e-05,
+            0.04193217392776814
+          ],
+          "1": [
+            0.9323020773216588,
+            0.9999980394887621,
+            0.9999999827421723
+          ]
+        },
+        "positives": 20,
+        "negatives": 20,
+        "score": 0.9754999999999999,
+        "members": [
+          "G2-C-503-V5"
+        ]
+      },
+      "test": {
+        "n": 200,
+        "auroc": 0.91845,
+        "acc": 0.85,
+        "sen": 0.84,
+        "spe": 0.86,
+        "f1": 0.8484848484848485,
+        "auprc": 0.9150601133360173,
+        "brier": 0.1454163394300821,
+        "logloss": 0.9991620515452866,
+        "ece": 0.1544191820742425,
+        "tn": 86,
+        "fp": 14,
+        "fn": 16,
+        "tp": 84,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            1.0344406474324356e-08,
+            9.590666135314687e-06,
+            0.9863556713921319
+          ],
+          "1": [
+            0.020852122606440388,
+            0.9999432536451175,
+            0.9999999536395884
+          ]
+        },
+        "positives": 100,
+        "negatives": 100,
+        "score": 0.8898427272727271,
+        "members": [
+          "G2-C-503-V5"
+        ]
+      }
+    },
+    "E12-G2": {
+      "val": {
+        "n": 40,
+        "auroc": 0.9875,
+        "acc": 0.925,
+        "sen": 0.9,
+        "spe": 0.95,
+        "f1": 0.9230769230769231,
+        "auprc": 0.9875451887293992,
+        "brier": 0.04712670461414504,
+        "logloss": 0.14662660731149801,
+        "ece": 0.052506655360691726,
+        "tn": 19,
+        "fp": 1,
+        "fn": 2,
+        "tp": 18,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            3.0203791700792186e-08,
+            2.6069671596981238e-05,
+            0.030060005509527317
+          ],
+          "1": [
+            0.8439539094455051,
+            0.9999865951621624,
+            0.9999999663034593
+          ]
+        },
+        "positives": 20,
+        "negatives": 20,
+        "score": 0.9597115384615386,
+        "members": [
+          "G2-C-503-G3-A"
+        ]
+      },
+      "test": {
+        "n": 200,
+        "auroc": 0.9241,
+        "acc": 0.835,
+        "sen": 0.8,
+        "spe": 0.87,
+        "f1": 0.8290155440414507,
+        "auprc": 0.9218480339992176,
+        "brier": 0.14974475823766698,
+        "logloss": 0.9896429330290579,
+        "ece": 0.1559582369222216,
+        "tn": 87,
+        "fp": 13,
+        "fn": 20,
+        "tp": 80,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            1.3282480794507129e-08,
+            4.495181578513688e-06,
+            0.9055531339321745
+          ],
+          "1": [
+            0.010605591949814924,
+            0.9998939891206571,
+            0.9999999123575255
+          ]
+        },
+        "positives": 100,
+        "negatives": 100,
+        "score": 0.8840623316062175,
+        "members": [
+          "G2-C-503-G3-A"
+        ]
+      }
+    },
+    "E12-G3": {
+      "val": {
+        "n": 40,
+        "auroc": 0.995,
+        "acc": 0.925,
+        "sen": 0.9,
+        "spe": 0.95,
+        "f1": 0.9230769230769231,
+        "auprc": 0.9951190476190477,
+        "brier": 0.04430629341523938,
+        "logloss": 0.13008645322106036,
+        "ece": 0.0443534603622174,
+        "tn": 19,
+        "fp": 1,
+        "fn": 2,
+        "tp": 18,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            2.0675117993232643e-08,
+            2.5253905089912187e-05,
+            0.035996089718647734
+          ],
+          "1": [
+            0.8888588053199739,
+            0.9999769283631209,
+            0.9999999723337661
+          ]
+        },
+        "positives": 20,
+        "negatives": 20,
+        "score": 0.9642115384615385,
+        "members": [
+          "G2-C-503-V5",
+          "G2-C-503-G3-A"
+        ],
+        "disagreement": {
+          "n": 40,
+          "mean_probability_difference": 0.009321070421165683,
+          "mean_abs_probability_difference": 0.02224914875828168,
+          "prediction_conflicts": 1,
+          "both_correct": 37,
+          "both_wrong": 2,
+          "left_only_correct": 1,
+          "right_only_correct": 0,
+          "probability_pearson": 0.989713917137377,
+          "probability_spearman": 0.9856459373520391,
+          "logit_pearson": 0.9892815796801911,
+          "logit_spearman": 0.9856459373520391,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "test": {
+        "n": 200,
+        "auroc": 0.9230999999999999,
+        "acc": 0.845,
+        "sen": 0.82,
+        "spe": 0.87,
+        "f1": 0.841025641025641,
+        "auprc": 0.9214258676299403,
+        "brier": 0.14056795736248504,
+        "logloss": 0.9152854473763529,
+        "ece": 0.13703224791079385,
+        "tn": 87,
+        "fp": 13,
+        "fn": 18,
+        "tp": 82,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            1.2643612257095218e-08,
+            6.433335409347967e-06,
+            0.6732969276783999
+          ],
+          "1": [
+            0.022323127745059106,
+            0.9998952286452132,
+            0.9999999396681806
+          ]
+        },
+        "positives": 100,
+        "negatives": 100,
+        "score": 0.8887638461538461,
+        "members": [
+          "G2-C-503-V5",
+          "G2-C-503-G3-A"
+        ],
+        "disagreement": {
+          "n": 200,
+          "mean_probability_difference": 0.028651512059117222,
+          "mean_abs_probability_difference": 0.04996654546824364,
+          "prediction_conflicts": 11,
+          "both_correct": 163,
+          "both_wrong": 26,
+          "left_only_correct": 7,
+          "right_only_correct": 4,
+          "probability_pearson": 0.9412850885398697,
+          "probability_spearman": 0.9867913787306616,
+          "logit_pearson": 0.9855359901050017,
+          "logit_spearman": 0.9867913787306616,
+          "mcnemar_exact_p": 0.548828125
+        }
+      }
+    },
+    "E12-G4": {
+      "val": {
+        "n": 40,
+        "auroc": 1.0,
+        "acc": 0.975,
+        "sen": 0.95,
+        "spe": 1.0,
+        "f1": 0.9743589743589743,
+        "auprc": 1.0,
+        "brier": 0.018582636514106392,
+        "logloss": 0.05391541088991807,
+        "ece": 0.021364058563224278,
+        "tn": 20,
+        "fp": 0,
+        "fn": 1,
+        "tp": 19,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            2.7748903384988115e-09,
+            2.966353900846426e-07,
+            0.00295053009158523
+          ],
+          "1": [
+            0.981947502065001,
+            0.9999999788160907,
+            0.9999999998973812
+          ]
+        },
+        "positives": 20,
+        "negatives": 20,
+        "score": 0.9874038461538461,
+        "members": [
+          "G2-C-1208-V5"
+        ]
+      },
+      "test": {
+        "n": 200,
+        "auroc": 0.9110500000000001,
+        "acc": 0.835,
+        "sen": 0.8,
+        "spe": 0.87,
+        "f1": 0.8290155440414507,
+        "auprc": 0.901155711139473,
+        "brier": 0.15402381232554688,
+        "logloss": 1.2709401334300754,
+        "ece": 0.155238105922911,
+        "tn": 87,
+        "fp": 13,
+        "fn": 20,
+        "tp": 80,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            2.1243857333792485e-10,
+            3.8237567212182164e-07,
+            0.9846828903970495
+          ],
+          "1": [
+            0.0011924270082273446,
+            0.9999857075067309,
+            0.9999999993387043
+          ]
+        },
+        "positives": 100,
+        "negatives": 100,
+        "score": 0.8762323316062177,
+        "members": [
+          "G2-C-1208-V5"
+        ]
+      }
+    },
+    "E12-G5": {
+      "val": {
+        "n": 40,
+        "auroc": 0.9974999999999999,
+        "acc": 0.95,
+        "sen": 0.9,
+        "spe": 1.0,
+        "f1": 0.9473684210526315,
+        "auprc": 0.9976190476190476,
+        "brier": 0.02952722509179876,
+        "logloss": 0.0877859545846516,
+        "ece": 0.045915695794775314,
+        "tn": 20,
+        "fp": 0,
+        "fn": 2,
+        "tp": 18,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            1.4166087846364159e-09,
+            1.805813600554629e-06,
+            0.0063841272908110504
+          ],
+          "1": [
+            0.8957313426113152,
+            0.9999999378720745,
+            0.999999999799633
+          ]
+        },
+        "positives": 20,
+        "negatives": 20,
+        "score": 0.9731052631578946,
+        "members": [
+          "G2-C-1208-G3-A"
+        ]
+      },
+      "test": {
+        "n": 200,
+        "auroc": 0.9148000000000001,
+        "acc": 0.845,
+        "sen": 0.82,
+        "spe": 0.87,
+        "f1": 0.841025641025641,
+        "auprc": 0.9070114179897847,
+        "brier": 0.1493311036777782,
+        "logloss": 1.2860290198300088,
+        "ece": 0.15682933735480842,
+        "tn": 87,
+        "fp": 13,
+        "fn": 18,
+        "tp": 82,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            1.302168614441022e-10,
+            2.3373156045679416e-07,
+            0.99360506489264
+          ],
+          "1": [
+            0.002996450407898473,
+            0.9999925307453691,
+            0.9999999992715789
+          ]
+        },
+        "positives": 100,
+        "negatives": 100,
+        "score": 0.8837838461538462,
+        "members": [
+          "G2-C-1208-G3-A"
+        ]
+      }
+    },
+    "E12-G6": {
+      "val": {
+        "n": 40,
+        "auroc": 0.9974999999999999,
+        "acc": 0.975,
+        "sen": 0.95,
+        "spe": 1.0,
+        "f1": 0.9743589743589743,
+        "auprc": 0.9976190476190476,
+        "brier": 0.02265369693933545,
+        "logloss": 0.06857996272340544,
+        "ece": 0.024250182254732123,
+        "tn": 20,
+        "fp": 0,
+        "fn": 1,
+        "tp": 19,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            2.729892844666175e-09,
+            1.5642876487024657e-06,
+            0.012035914710158743
+          ],
+          "1": [
+            0.9391204734229852,
+            0.9999999447433984,
+            0.9999999998485071
+          ]
+        },
+        "positives": 20,
+        "negatives": 20,
+        "score": 0.9859038461538461,
+        "members": [
+          "G2-C-1208-V5",
+          "G2-C-1208-G3-A"
+        ],
+        "disagreement": {
+          "n": 40,
+          "mean_probability_difference": 0.008094718075790656,
+          "mean_abs_probability_difference": 0.022075467416670286,
+          "prediction_conflicts": 1,
+          "both_correct": 38,
+          "both_wrong": 1,
+          "left_only_correct": 1,
+          "right_only_correct": 0,
+          "probability_pearson": 0.9883069255586338,
+          "probability_spearman": 0.985504527987778,
+          "logit_pearson": 0.9910146815844273,
+          "logit_spearman": 0.985504527987778,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "test": {
+        "n": 200,
+        "auroc": 0.9176,
+        "acc": 0.84,
+        "sen": 0.82,
+        "spe": 0.86,
+        "f1": 0.8367346938775511,
+        "auprc": 0.9100904644246163,
+        "brier": 0.14433244598706307,
+        "logloss": 1.1323083202987767,
+        "ece": 0.15044900270466108,
+        "tn": 86,
+        "fp": 14,
+        "fn": 18,
+        "tp": 82,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            2.610439127300732e-10,
+            3.4308887505336173e-07,
+            0.9597863704036723
+          ],
+          "1": [
+            0.01598730696536631,
+            0.9999878876356301,
+            0.9999999991496886
+          ]
+        },
+        "positives": 100,
+        "negatives": 100,
+        "score": 0.8840702040816325,
+        "members": [
+          "G2-C-1208-V5",
+          "G2-C-1208-G3-A"
+        ],
+        "disagreement": {
+          "n": 200,
+          "mean_probability_difference": 0.0012806621451926978,
+          "mean_abs_probability_difference": 0.0512693695705575,
+          "prediction_conflicts": 12,
+          "both_correct": 162,
+          "both_wrong": 26,
+          "left_only_correct": 5,
+          "right_only_correct": 7,
+          "probability_pearson": 0.936664781557704,
+          "probability_spearman": 0.987478511451505,
+          "logit_pearson": 0.9865621981285926,
+          "logit_spearman": 0.987478511451505,
+          "mcnemar_exact_p": 0.7744140625
+        }
+      }
+    },
+    "E12-G7": {
+      "val": {
+        "n": 40,
+        "auroc": 0.9974999999999999,
+        "acc": 0.95,
+        "sen": 0.95,
+        "spe": 0.95,
+        "f1": 0.95,
+        "auprc": 0.9976190476190476,
+        "brier": 0.026412344544081555,
+        "logloss": 0.07735846457657719,
+        "ece": 0.04092468700367062,
+        "tn": 19,
+        "fp": 1,
+        "fn": 1,
+        "tp": 19,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            1.0918295731730472e-08,
+            1.3693742856641261e-05,
+            0.02353412929349479
+          ],
+          "1": [
+            0.7942564376998922,
+            0.9999884591376731,
+            0.9999999860911367
+          ]
+        },
+        "positives": 20,
+        "negatives": 20,
+        "score": 0.9784999999999998,
+        "members": [
+          "G2-C-503-V5",
+          "G2-C-503-G3-A",
+          "G2-C-1208-V5",
+          "G2-C-1208-G3-A"
+        ],
+        "within_seed_disagreement": {
+          "503": {
+            "n": 40,
+            "mean_probability_difference": 0.009321070421165683,
+            "mean_abs_probability_difference": 0.02224914875828168,
+            "prediction_conflicts": 1,
+            "both_correct": 37,
+            "both_wrong": 2,
+            "left_only_correct": 1,
+            "right_only_correct": 0,
+            "probability_pearson": 0.989713917137377,
+            "probability_spearman": 0.9856459373520391,
+            "logit_pearson": 0.9892815796801911,
+            "logit_spearman": 0.9856459373520391,
+            "mcnemar_exact_p": 1.0
+          },
+          "1208": {
+            "n": 40,
+            "mean_probability_difference": 0.008094718075790656,
+            "mean_abs_probability_difference": 0.022075467416670286,
+            "prediction_conflicts": 1,
+            "both_correct": 38,
+            "both_wrong": 1,
+            "left_only_correct": 1,
+            "right_only_correct": 0,
+            "probability_pearson": 0.9883069255586338,
+            "probability_spearman": 0.985504527987778,
+            "logit_pearson": 0.9910146815844273,
+            "logit_spearman": 0.985504527987778,
+            "mcnemar_exact_p": 1.0
+          }
+        }
+      },
+      "test": {
+        "n": 200,
+        "auroc": 0.9207000000000001,
+        "acc": 0.835,
+        "sen": 0.81,
+        "spe": 0.86,
+        "f1": 0.8307692307692308,
+        "auprc": 0.9185347687255835,
+        "brier": 0.13833404972641955,
+        "logloss": 0.9015991806206369,
+        "ece": 0.13501353700873336,
+        "tn": 86,
+        "fp": 14,
+        "fn": 19,
+        "tp": 81,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            7.654263911070476e-09,
+            3.681481452481081e-06,
+            0.8153690061601946
+          ],
+          "1": [
+            0.09610841313504083,
+            0.9998052373092821,
+            0.999999969435628
+          ]
+        },
+        "positives": 100,
+        "negatives": 100,
+        "score": 0.8832853846153845,
+        "members": [
+          "G2-C-503-V5",
+          "G2-C-503-G3-A",
+          "G2-C-1208-V5",
+          "G2-C-1208-G3-A"
+        ],
+        "within_seed_disagreement": {
+          "503": {
+            "n": 200,
+            "mean_probability_difference": 0.028651512059117222,
+            "mean_abs_probability_difference": 0.04996654546824364,
+            "prediction_conflicts": 11,
+            "both_correct": 163,
+            "both_wrong": 26,
+            "left_only_correct": 7,
+            "right_only_correct": 4,
+            "probability_pearson": 0.9412850885398697,
+            "probability_spearman": 0.9867913787306616,
+            "logit_pearson": 0.9855359901050017,
+            "logit_spearman": 0.9867913787306616,
+            "mcnemar_exact_p": 0.548828125
+          },
+          "1208": {
+            "n": 200,
+            "mean_probability_difference": 0.0012806621451926978,
+            "mean_abs_probability_difference": 0.0512693695705575,
+            "prediction_conflicts": 12,
+            "both_correct": 162,
+            "both_wrong": 26,
+            "left_only_correct": 5,
+            "right_only_correct": 7,
+            "probability_pearson": 0.936664781557704,
+            "probability_spearman": 0.987478511451505,
+            "logit_pearson": 0.9865621981285926,
+            "logit_spearman": 0.987478511451505,
+            "mcnemar_exact_p": 0.7744140625
+          }
+        }
+      }
+    },
+    "E12-G8": {
+      "val": {
+        "n": 40,
+        "auroc": 0.9974999999999999,
+        "acc": 0.95,
+        "sen": 0.95,
+        "spe": 0.95,
+        "f1": 0.95,
+        "auprc": 0.9976190476190476,
+        "brier": 0.031846961260326365,
+        "logloss": 0.09115175218247865,
+        "ece": 0.04964480653349569,
+        "tn": 19,
+        "fp": 1,
+        "fn": 1,
+        "tp": 19,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            3.186131976760321e-08,
+            2.779168278652356e-05,
+            0.04805995956632085
+          ],
+          "1": [
+            0.9562283265353247,
+            0.9999991181192309,
+            0.9999999764954502
+          ]
+        },
+        "positives": 20,
+        "negatives": 20,
+        "score": 0.9784999999999998,
+        "members": [
+          "G2-D-503-V5",
+          "G2-D-503-G3-A"
+        ],
+        "disagreement": {
+          "n": 40,
+          "mean_probability_difference": 0.00762594431804618,
+          "mean_abs_probability_difference": 0.010943845750023783,
+          "prediction_conflicts": 0,
+          "both_correct": 38,
+          "both_wrong": 2,
+          "left_only_correct": 0,
+          "right_only_correct": 0,
+          "probability_pearson": 0.9976448037878847,
+          "probability_spearman": 0.9860160635150479,
+          "logit_pearson": 0.9934410477742227,
+          "logit_spearman": 0.9860160635150479,
+          "mcnemar_exact_p": 1.0
+        }
+      },
+      "test": {
+        "n": 200,
+        "auroc": 0.9247,
+        "acc": 0.855,
+        "sen": 0.88,
+        "spe": 0.83,
+        "f1": 0.8585365853658536,
+        "auprc": 0.9197797898606932,
+        "brier": 0.13082299705167064,
+        "logloss": 0.8958429128364116,
+        "ece": 0.13064817484649296,
+        "tn": 83,
+        "fp": 17,
+        "fn": 12,
+        "tp": 88,
+        "threshold": 0.5,
+        "probability_quantiles": {
+          "0": [
+            1.317623734862902e-08,
+            2.2460123821277916e-05,
+            0.9386999076289393
+          ],
+          "1": [
+            0.10267119385615738,
+            0.9999475712284887,
+            0.9999999829214412
+          ]
+        },
+        "positives": 100,
+        "negatives": 100,
+        "score": 0.894850487804878,
+        "members": [
+          "G2-D-503-V5",
+          "G2-D-503-G3-A"
+        ],
+        "disagreement": {
+          "n": 200,
+          "mean_probability_difference": 0.03629932426250744,
+          "mean_abs_probability_difference": 0.05221951762461543,
+          "prediction_conflicts": 10,
+          "both_correct": 165,
+          "both_wrong": 25,
+          "left_only_correct": 4,
+          "right_only_correct": 6,
+          "probability_pearson": 0.9353783510745214,
+          "probability_spearman": 0.9880091579522434,
+          "logit_pearson": 0.9857089390393222,
+          "logit_spearman": 0.9880091579522434,
+          "mcnemar_exact_p": 0.75390625
+        }
+      }
+    }
+  },
+  "cross_domain_averages": "research only",
+  "new_test80_accessed": false,
+  "lineage": {
+    "status": "COMPLETE",
+    "preprocessing": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+    "strategy": "Current cache size and mtime checked against previously SHA256-audited E11 manifests",
+    "cohort": {
+      "path": "/model/ISCDM-2026/selected_cases.csv",
+      "size": 87760,
+      "mtime_ns": 1794412116000000000,
+      "sha256": "78dad864bf4cb13cdfb0a71c3abbe6887b9649db7730bd7ad47c2fd0ecb35ba0"
+    },
+    "cache_manifests": {
+      "train/NCCT": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/train-NCCT.json",
+        "size": 151506,
+        "mtime_ns": 1796389733768053052,
+        "sha256": "72f59d52a3ae695e4c84cfd36e9a57457cd455f0e06ff39e1550ee40e024ec23",
+        "n": 158,
+        "case_manifest_digest": "5846aa8aaad8e0f8f492120e35c9ae8050fb8578da7d4ec7067f1d69f2036676",
+        "generator_weights": {
+          "flexict": {
+            "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+            "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+          }
+        }
+      },
+      "train/V5": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/train-V5.json",
+        "size": 422905,
+        "mtime_ns": 1796390980661483023,
+        "sha256": "ca5a95d123f51adda6c1a1b51a3aac845b9b13be45db91e672707e0ebfa0793a",
+        "n": 158,
+        "case_manifest_digest": "765bf2376aa719a92ea39c89bfcf8b72c3d52c922780f25ef99e57deaab4b32d",
+        "generator_weights": {
+          "v2": {
+            "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+            "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+          },
+          "v4": {
+            "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+            "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+          },
+          "v5_refiner": {
+            "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+            "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+          }
+        }
+      },
+      "train/G3-A": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/train-G3-A.json",
+        "size": 259242,
+        "mtime_ns": 1796389837776670928,
+        "sha256": "d3c8e1641661aa419ce0b8e4efc109dd89a5f626a06b983e2f3011a4d95f4474",
+        "n": 158,
+        "case_manifest_digest": "4d6d7e5b5540b0297cfb4323f1305152d8a4bc706d627403ddedc41a8ae88565",
+        "generator_weights": {
+          "g1": {
+            "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+            "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+          },
+          "g3a_refiner": {
+            "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+            "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+          }
+        }
+      },
+      "val/NCCT": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/val-NCCT.json",
+        "size": 38722,
+        "mtime_ns": 1796389750450991624,
+        "sha256": "ce38d90cacd110b2d89cf31729a165ebcb4e9038baf8d08aef72c0a29c4d7909",
+        "n": 40,
+        "case_manifest_digest": "c74486130a4ad6d1dfd9443d187ab6a36bdeed533d6511f6f4fcbf6c2e9e8bef",
+        "generator_weights": {
+          "flexict": {
+            "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+            "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+          }
+        }
+      },
+      "val/V5": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/val-V5.json",
+        "size": 111141,
+        "mtime_ns": 1796390980840482364,
+        "sha256": "a57496ca490a040519274e8de64b168cb6f264d9719fadbe978115be212bcd5a",
+        "n": 40,
+        "case_manifest_digest": "c364cad73c1f1e3da12a45d339addccb158cd29a7729af720e78ff4b3ac672a9",
+        "generator_weights": {
+          "v2": {
+            "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+            "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+          },
+          "v4": {
+            "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+            "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+          },
+          "v5_refiner": {
+            "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+            "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+          }
+        }
+      },
+      "val/G3-A": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/val-G3-A.json",
+        "size": 65850,
+        "mtime_ns": 1796389839168665831,
+        "sha256": "d9f9f0cbf0e2aefff377087add93cf443eb93945af5fd9e155841bd7c5e4ba47",
+        "n": 40,
+        "case_manifest_digest": "9fa47398cd4dba35db6dd7ecc4743e45405c92718dc5f6f50b4100aa5e24d20d",
+        "generator_weights": {
+          "g1": {
+            "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+            "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+          },
+          "g3a_refiner": {
+            "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+            "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+          }
+        }
+      },
+      "test/NCCT": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/test-NCCT.json",
+        "size": 185685,
+        "mtime_ns": 1796389782159874871,
+        "sha256": "275b3fba94a45ac0cbbdd0d3bda1accf8f407905cc442b98c99732a31d09906e",
+        "n": 200,
+        "case_manifest_digest": "8a0cea9a8c83512e9cc317868050546b58aeedd8cf604f7b6157097c005300f3",
+        "generator_weights": {
+          "flexict": {
+            "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+            "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+          }
+        }
+      },
+      "test/V5": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/test-V5.json",
+        "size": 426458,
+        "mtime_ns": 1796389918075376911,
+        "sha256": "7c3d1d317ea9368fffd28989f690c426a0a47b5b9d9c21ad5733fa3e72fea5ac",
+        "n": 200,
+        "case_manifest_digest": "73ef901096ae8d8d21f09b613ad97777a2b92c7a5721fa67e543b9908c59776c",
+        "generator_weights": {
+          "v2": {
+            "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+            "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+          },
+          "v4": {
+            "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+            "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+          },
+          "v5_refiner": {
+            "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+            "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+          }
+        }
+      },
+      "test/G3-A": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/test-G3-A.json",
+        "size": 247843,
+        "mtime_ns": 1796390033279955085,
+        "sha256": "dafa8793ae54df935356f81df69a84f1cce94d75dec2319c981edcad6eacf093",
+        "n": 200,
+        "case_manifest_digest": "1ccd30c7ccb62c98e24c0c2fe50faecd8ec285482ad2081dc211d7b78e8b1c4a",
+        "generator_weights": {
+          "g1": {
+            "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+            "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+          },
+          "g3a_refiner": {
+            "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+            "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+          }
+        }
+      }
+    },
+    "generation_lineages": {
+      "V5": {
+        "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+        "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+        "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+        "inference_batch_size": 96,
+        "restoration": "full"
+      },
+      "G3-A": {
+        "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+        "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+        "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+        "inference_batch_size": 1,
+        "restoration": "full"
+      }
+    },
+    "weights": {
+      "v2": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+        "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+      },
+      "v4": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+        "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+      },
+      "v5_refiner": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+        "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+      },
+      "g1": {
+        "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/runs/G1_baseline/ctagan_official_continuation/best.pt",
+        "sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521"
+      },
+      "g3a_refiner": {
+        "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/runs/G3_roi_refinement/A/best.pt",
+        "sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0"
+      },
+      "flexict": {
+        "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+        "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+      }
+    }
+  },
+  "checkpoints": {
+    "G2-C-503": {
+      "arm": "G2-C",
+      "seed": 503,
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/best.pt",
+      "sha256": "213149f29f7ee7c0d2d167f7251ec346c63258980070ab73e47ec67f742fd5d6",
+      "signature": {
+        "arm": "G2-C",
+        "train_lineages": {
+          "V5": {
+            "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+            "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+            "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+            "inference_batch_size": 96,
+            "restoration": "full"
+          },
+          "G3-A": {
+            "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+            "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+            "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+            "inference_batch_size": 1,
+            "restoration": "full"
+          }
+        },
+        "allowed_inference_domains": [
+          "V5",
+          "G3-A"
+        ],
+        "lineage": {
+          "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+          "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+          "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+          "inference_batch_size": 96,
+          "restoration": "full"
+        },
+        "cache_manifest_sha256": {
+          "train/NCCT": "5846aa8aaad8e0f8f492120e35c9ae8050fb8578da7d4ec7067f1d69f2036676",
+          "train/V5": "765bf2376aa719a92ea39c89bfcf8b72c3d52c922780f25ef99e57deaab4b32d",
+          "train/G3-A": "4d6d7e5b5540b0297cfb4323f1305152d8a4bc706d627403ddedc41a8ae88565",
+          "val/NCCT": "c74486130a4ad6d1dfd9443d187ab6a36bdeed533d6511f6f4fcbf6c2e9e8bef",
+          "val/V5": "c364cad73c1f1e3da12a45d339addccb158cd29a7729af720e78ff4b3ac672a9",
+          "val/G3-A": "9fa47398cd4dba35db6dd7ecc4743e45405c92718dc5f6f50b4100aa5e24d20d"
+        },
+        "input_dhw": [
+          224,
+          160,
+          160
+        ],
+        "patch_size": 16,
+        "precision": "bf16",
+        "pretrained": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+        "pretrained_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+        "training_cohort": "Train158",
+        "epochs": 20,
+        "updates": 800,
+        "validate_steps": [
+          200,
+          400,
+          600,
+          800
+        ],
+        "seed": 503,
+        "backbone_lr": 8e-06,
+        "head_lr": 0.0002,
+        "weight_decay": 0.05,
+        "grad_clip": 1.0,
+        "scheduler": "constant (E10)",
+        "effective_batch": 4,
+        "microbatch": 4,
+        "js_weight": 0.0,
+        "pair_augmentation": "E10 geometry, layers and shared intensity, correlated + independent noise"
+      },
+      "model_state_loaded": true,
+      "device": "cuda:0",
+      "allocated_bytes_after_load": 592720896,
+      "config": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/config.json",
+        "size": 2414,
+        "mtime_ns": 1796390988139455491,
+        "sha256": "d0d99d24f0a576749f3f9d78ccfe87bf2a65bbe0e2ea45805108353b1d132e5b"
+      },
+      "training_record": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/training.json",
+        "size": 11796,
+        "mtime_ns": 1796391427012839698,
+        "sha256": "722328d7f2d7ce704a66f6ac501d9372b00d4739530e03f7a82ef34cfc8b0922"
+      },
+      "test_record": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed503/test_metrics.json",
+        "size": 1831,
+        "mtime_ns": 1796391559517351857,
+        "sha256": "ba37d2fe79c8943f032bc71bff55bc9dcc99b81c7dd45d9db06d54bc69bc2d7d"
+      }
+    },
+    "G2-C-1208": {
+      "arm": "G2-C",
+      "seed": 1208,
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/best.pt",
+      "sha256": "a2ae5550a6064136b84907510a4066b8a2405722bc15ab636112f38509d789f4",
+      "signature": {
+        "arm": "G2-C",
+        "train_lineages": {
+          "V5": {
+            "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+            "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+            "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+            "inference_batch_size": 96,
+            "restoration": "full"
+          },
+          "G3-A": {
+            "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+            "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+            "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+            "inference_batch_size": 1,
+            "restoration": "full"
+          }
+        },
+        "allowed_inference_domains": [
+          "V5",
+          "G3-A"
+        ],
+        "lineage": {
+          "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+          "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+          "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+          "inference_batch_size": 96,
+          "restoration": "full"
+        },
+        "cache_manifest_sha256": {
+          "train/NCCT": "5846aa8aaad8e0f8f492120e35c9ae8050fb8578da7d4ec7067f1d69f2036676",
+          "train/V5": "765bf2376aa719a92ea39c89bfcf8b72c3d52c922780f25ef99e57deaab4b32d",
+          "train/G3-A": "4d6d7e5b5540b0297cfb4323f1305152d8a4bc706d627403ddedc41a8ae88565",
+          "val/NCCT": "c74486130a4ad6d1dfd9443d187ab6a36bdeed533d6511f6f4fcbf6c2e9e8bef",
+          "val/V5": "c364cad73c1f1e3da12a45d339addccb158cd29a7729af720e78ff4b3ac672a9",
+          "val/G3-A": "9fa47398cd4dba35db6dd7ecc4743e45405c92718dc5f6f50b4100aa5e24d20d"
+        },
+        "input_dhw": [
+          224,
+          160,
+          160
+        ],
+        "patch_size": 16,
+        "precision": "bf16",
+        "pretrained": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+        "pretrained_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+        "training_cohort": "Train158",
+        "epochs": 20,
+        "updates": 800,
+        "validate_steps": [
+          200,
+          400,
+          600,
+          800
+        ],
+        "seed": 1208,
+        "backbone_lr": 8e-06,
+        "head_lr": 0.0002,
+        "weight_decay": 0.05,
+        "grad_clip": 1.0,
+        "scheduler": "constant (E10)",
+        "effective_batch": 4,
+        "microbatch": 4,
+        "js_weight": 0.0,
+        "pair_augmentation": "E10 geometry, layers and shared intensity, correlated + independent noise"
+      },
+      "model_state_loaded": true,
+      "device": "cuda:0",
+      "allocated_bytes_after_load": 592720896,
+      "config": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/config.json",
+        "size": 2415,
+        "mtime_ns": 1796391960539874583,
+        "sha256": "80062cbc89d916f1e70a723103b24010fd6b9c54985c84e76eb35a2e352bda94"
+      },
+      "training_record": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/training.json",
+        "size": 11872,
+        "mtime_ns": 1796392406137230419,
+        "sha256": "2e17b3cc32c87d8c7145bb3a7ba24034d0f72574727ed0cbbff896ef9ce0663e"
+      },
+      "test_record": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-C/seed1208/test_metrics.json",
+        "size": 1851,
+        "mtime_ns": 1796392435918120533,
+        "sha256": "164026c0bdc68a692b32aef63664161500f2f24d3691a099c525b5750cca1ff1"
+      }
+    },
+    "G2-D-503": {
+      "arm": "G2-D",
+      "seed": 503,
+      "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/best.pt",
+      "sha256": "5dc6ea0188da34365c9c32e39075f25bfc68aab9fbf80e9cf3d8bcb28199e4c7",
+      "signature": {
+        "arm": "G2-D",
+        "train_lineages": {
+          "V5": {
+            "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+            "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+            "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+            "inference_batch_size": 96,
+            "restoration": "full"
+          },
+          "G3-A": {
+            "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+            "generator_sha256": "74036f39dcdd9cee6f173e6776cbb3dd2d8be1126897f13499ea5db722628521",
+            "refiner_sha256": "abea1e922291d0af95fb0dab2fabe968ce466063c4e8d7faee31b89818b34ee0",
+            "inference_batch_size": 1,
+            "restoration": "full"
+          }
+        },
+        "allowed_inference_domains": [
+          "V5",
+          "G3-A"
+        ],
+        "lineage": {
+          "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+          "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+          "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+          "inference_batch_size": 96,
+          "restoration": "full"
+        },
+        "cache_manifest_sha256": {
+          "train/NCCT": "5846aa8aaad8e0f8f492120e35c9ae8050fb8578da7d4ec7067f1d69f2036676",
+          "train/V5": "765bf2376aa719a92ea39c89bfcf8b72c3d52c922780f25ef99e57deaab4b32d",
+          "train/G3-A": "4d6d7e5b5540b0297cfb4323f1305152d8a4bc706d627403ddedc41a8ae88565",
+          "val/NCCT": "c74486130a4ad6d1dfd9443d187ab6a36bdeed533d6511f6f4fcbf6c2e9e8bef",
+          "val/V5": "c364cad73c1f1e3da12a45d339addccb158cd29a7729af720e78ff4b3ac672a9",
+          "val/G3-A": "9fa47398cd4dba35db6dd7ecc4743e45405c92718dc5f6f50b4100aa5e24d20d"
+        },
+        "input_dhw": [
+          224,
+          160,
+          160
+        ],
+        "patch_size": 16,
+        "precision": "bf16",
+        "pretrained": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+        "pretrained_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+        "training_cohort": "Train158",
+        "epochs": 20,
+        "updates": 800,
+        "validate_steps": [
+          200,
+          400,
+          600,
+          800
+        ],
+        "seed": 503,
+        "backbone_lr": 8e-06,
+        "head_lr": 0.0002,
+        "weight_decay": 0.05,
+        "grad_clip": 1.0,
+        "scheduler": "constant (E10)",
+        "effective_batch": 4,
+        "microbatch": 4,
+        "js_weight": 0.1,
+        "pair_augmentation": "E10 geometry, layers and shared intensity, correlated + independent noise"
+      },
+      "model_state_loaded": true,
+      "device": "cuda:0",
+      "allocated_bytes_after_load": 592720896,
+      "config": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/config.json",
+        "size": 2414,
+        "mtime_ns": 1796390988139455491,
+        "sha256": "ae7ac1b243c6d5b22f2fa1c6b4ad483d78492d13cb6fe6062d49701ce0b098de"
+      },
+      "training_record": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/training.json",
+        "size": 11744,
+        "mtime_ns": 1796391528536465919,
+        "sha256": "9218fb65ecf7c7f3bf7f363b7512f2aa93bfc42c536ca20fedc9ff3bf7f2459a"
+      },
+      "test_record": {
+        "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G2-D/seed503/test_metrics.json",
+        "size": 1842,
+        "mtime_ns": 1796391560748347325,
+        "sha256": "85c948782685d55595129b24c6efe2ccb43355eb3ba9dc4f28ce43a5303b1e97"
+      }
+    }
+  }
+}
