@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETE",
+  "group": "Teacher",
+  "seed": 1208,
+  "ppu": 1,
+  "step": 600,
+  "epoch": 15,
+  "seconds": 299.4642179310322,
+  "samples_seen": 2400,
+  "last_update_loss": 0.07068803906440735,
+  "last_grad_norm": 31.066303253173828,
+  "peak_cgroup_bytes": 97383759872,
+  "peak_ppu_allocated_bytes": 3913573888,
+  "peak_ppu_reserved_bytes": 4001366016,
+  "hundred_step_seconds": {
+    "100": 191.81498244032264,
+    "200": 18.92064579203725,
+    "300": 22.135202169418335,
+    "400": 19.717608887702227,
+    "500": 22.702296763658524,
+    "600": 19.654142048209906
+  },
+  "feature_layout": {
+    "patch_grid_dhw": [
+      14,
+      10,
+      10
+    ],
+    "tokens": 1400,
+    "embedding_dim": 864
+  },
+  "updated_at": "2026-12-05T17:43:54+08:00"
+}

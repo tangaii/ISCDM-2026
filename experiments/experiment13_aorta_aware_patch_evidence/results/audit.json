@@ -1,0 +1,278 @@
+{
+  "stage": "dev",
+  "started": "2026-12-05T17:20:04+08:00",
+  "status": "PASS",
+  "splits": {
+    "train": {
+      "name": "Train158",
+      "n_expected": 158,
+      "authorized_rows_sha256": "d2fe1e6094561166ca1a7afd15c85984f9c08d23af6de8f939b26c91fb6e68ce",
+      "registry": [
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/train-NCCT.json",
+          "size": 151506,
+          "mtime_ns": 1796389733768053052,
+          "sha256": "72f59d52a3ae695e4c84cfd36e9a57457cd455f0e06ff39e1550ee40e024ec23"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/train-V5.json",
+          "size": 422905,
+          "mtime_ns": 1796390980661483023,
+          "sha256": "ca5a95d123f51adda6c1a1b51a3aac845b9b13be45db91e672707e0ebfa0793a"
+        }
+      ],
+      "labels": {
+        "1": 78,
+        "0": 80
+      },
+      "hospitals": {
+        "[4] 广西": 158
+      }
+    },
+    "val": {
+      "name": "Val40",
+      "n_expected": 40,
+      "authorized_rows_sha256": "9b4fbcf8169d1d39540b5d526c7e834b293fcd3f3fae26e6a25f47467fcc7b58",
+      "registry": [
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/val-NCCT.json",
+          "size": 38722,
+          "mtime_ns": 1796389750450991624,
+          "sha256": "ce38d90cacd110b2d89cf31729a165ebcb4e9038baf8d08aef72c0a29c4d7909"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/val-V5.json",
+          "size": 111141,
+          "mtime_ns": 1796390980840482364,
+          "sha256": "a57496ca490a040519274e8de64b168cb6f264d9719fadbe978115be212bcd5a"
+        }
+      ],
+      "labels": {
+        "1": 20,
+        "0": 20
+      },
+      "hospitals": {
+        "[4] 广西": 40
+      }
+    }
+  },
+  "scope": "E10 allowlist only; new_Test80 untouched",
+  "region_protocol": "E10/E09 aligned 1.5mm DHW ROI + Euclidean 3–8mm shell inside valid crop",
+  "grid_dhw": [
+    14,
+    10,
+    10
+  ],
+  "errors": {},
+  "teacher": {
+    "status": "PASS",
+    "cohort": "Train158",
+    "origin": "/model/ISCDM-2026/训练验证/train/enhance",
+    "registration": "native NCCT shape, spacing, affine and classifier bounds matched; curated registration QC",
+    "full_gzip_crc": true,
+    "record": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/results/teacher_audit.json",
+    "sha256": "51ac726f4a6a03254677fc72c785a03edf9a5d106276053ec4022351c61a28ce",
+    "verified": 158
+  },
+  "weights": {
+    "flexict": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+      "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+    },
+    "v2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+      "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+    },
+    "v4": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+      "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+    },
+    "v5_refiner": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+      "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+    },
+    "totalseg_crop": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+    },
+    "totalseg_fast": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+    }
+  },
+  "cohort_references": {
+    "selected_cases": "/model/ISCDM-2026/selected_cases.csv",
+    "allowlist": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/configs/case_manifest.csv",
+      "size": 71224,
+      "mtime_ns": 1796363536407725850,
+      "sha256": "f1d228bd0983ea34637beddae779b56b8fb4a558fc8a87764a02147353f95779"
+    }
+  },
+  "token_weights": {
+    "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/cache/region_token_masks.npz",
+    "size": 167875,
+    "mtime_ns": 1796462432275162290,
+    "sha256": "c8007132540a54590f80399f8719e96dc7c7c459acf71c551d9b7c919244d3df"
+  },
+  "cache_lineage_sha256": "a740bc761096b3b89a0a071cba06171ab7215381581e0bd609e65f00e0f6b868",
+  "finished": "2026-12-05T17:20:32+08:00",
+  "seconds": 27.466397985816002,
+  "case_verification_summary": {
+    "train": {
+      "verified_E11_native_HU_lineage": 17,
+      "native_verified": 141
+    },
+    "val": {
+      "verified_E11_native_HU_lineage": 5,
+      "native_verified": 35
+    }
+  },
+  "historical_code_review": {
+    "E07": {
+      "files": [
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/code/prepare_g4_aorta_prior_cache.py",
+          "size": 8147,
+          "mtime_ns": 1796253354443263788,
+          "sha256": "30a6e4a23399f798d87ec1eadf4312968684cabf8d61855a33570e202a072056"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/models.py",
+          "size": 30250,
+          "mtime_ns": 1796181028088488155,
+          "sha256": "5044bdab25eb35abe383a58c5e1bd2eeeb92ebed093bdf6662f037ad816f7b58"
+        }
+      ],
+      "use": "Existing NCCT-derived aorta prior method and official FlexiCT checkpoint. No segmentation rerun."
+    },
+    "E08": {
+      "files": [
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment08_aorta_fidelity_robust_diagnosis/code/prepare_classifier.py",
+          "size": 11407,
+          "mtime_ns": 1796287722896231605,
+          "sha256": "dae25c597a4636af7ea811f487cedc74f3778bfb44591f3476e2f15a469acbb9"
+        }
+      ],
+      "use": "Read-only NCCT HU caches with classifier-space sidecars."
+    },
+    "E09": {
+      "files": [
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment09_aorta_refinement_ensemble/code/prepare_classifier.py",
+          "size": 14027,
+          "mtime_ns": 1796308391742670646,
+          "sha256": "6a61e552c4a81f1077681217dfdef4734001d3fd9ca8697d6d52bcb2f815d715"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment09_aorta_refinement_ensemble/code/views.py",
+          "size": 4755,
+          "mtime_ns": 1796303243443420482,
+          "sha256": "88f74281b1843ea6d2d4e518088741e344267d423b3941fed5becfac1eaa1446"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment09_aorta_refinement_ensemble/code/delta_fusion.py",
+          "size": 2331,
+          "mtime_ns": 1796279956590499919,
+          "sha256": "a9cda9eefcdc2ee845f60d33703edb2db72f30d2faeb2631bfcadf0a16f052e3"
+        }
+      ],
+      "use": "Physical native crop and common RAS, 1.5 mm resampling and valid bounds."
+    },
+    "E10": {
+      "files": [
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/delta_fusion.py",
+          "size": 3926,
+          "mtime_ns": 1796377414448229592,
+          "sha256": "3d5b4a57a630df52e6ec4f5083cd819475eca8e17446376393437094d7273504"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/aorta_views.py",
+          "size": 3373,
+          "mtime_ns": 1796377460671049527,
+          "sha256": "9effcd57550c0e72fe706e5d794aec598519b215eecd727adb0f8123f6891c25"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/prepare_aorta_masks.py",
+          "size": 6541,
+          "mtime_ns": 1796379633644448299,
+          "sha256": "2eaebfb5dc92bc5c6f3370611e55a88b0fe2fc76b558e4ad2ddf554f0a14e01e"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/train_aorta_delta.py",
+          "size": 13899,
+          "mtime_ns": 1796381706965562220,
+          "sha256": "866b337ff7591cd7b92e89695e6427e44da2bcdcb961a43f6eab8c42e89df092"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/views.py",
+          "size": 4755,
+          "mtime_ns": 1796364415339269938,
+          "sha256": "88f74281b1843ea6d2d4e518088741e344267d423b3941fed5becfac1eaa1446"
+        }
+      ],
+      "use": "G5-B negative HU-delta result and packed, physically aligned NCCT prior; only the latter is reused."
+    },
+    "E11": {
+      "files": [
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/diagnosis.py",
+          "size": 18031,
+          "mtime_ns": 1796391450174754423,
+          "sha256": "126877495d4c3e0cef5457b05fe2b24ea1cc47d16cbdef347699deef6857705f"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/runtime.py",
+          "size": 5979,
+          "mtime_ns": 1796392128591254507,
+          "sha256": "6912a210f2c792699821e53187535f7a3ba6eb3a90e171a0eca84a1c1a587b40"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/final_inference.py",
+          "size": 21990,
+          "mtime_ns": 1796392983536098928,
+          "sha256": "2e9c3f1c18f2db1e592cd866057feb0fc2e85a0c1b063488ebcf42619fc4f3e5"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/generation_v5.py",
+          "size": 12508,
+          "mtime_ns": 1796392595346532276,
+          "sha256": "0cd840abb759a75526050a59d805a3f69b37569a79abaf9aa2a43daef1092350"
+        }
+      ],
+      "use": "Strict checkpoint and native V5 lineage, BF16 training schedule and production V5 pipeline."
+    },
+    "E12": {
+      "files": [
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/diagnosis.py",
+          "size": 18031,
+          "mtime_ns": 1796449919332910047,
+          "sha256": "126877495d4c3e0cef5457b05fe2b24ea1cc47d16cbdef347699deef6857705f"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/coverage_audit.py",
+          "size": 11455,
+          "mtime_ns": 1796453516681898958,
+          "sha256": "9a84872622271c619f148f64da0eff136e9b1ba73a0ac5b5dd643d9308208430"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/e12_resource_runner.py",
+          "size": 12209,
+          "mtime_ns": 1796452262237732816,
+          "sha256": "7ba2ad657935e1f01a0144f73d4438c06a985da23668c8c747adf0a6d3f3e296"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/dual_domain_audit.py",
+          "size": 22514,
+          "mtime_ns": 1796454412602633776,
+          "sha256": "934438626c30deebd694baf7d1613b5b1177201a70ebbc6eed25040f0a6aa477"
+        }
+      ],
+      "use": "System C, paired patient outputs, verified prior census and resource measurement.",
+      "diagnosis_source_matches_E11": true
+    }
+  }
+}

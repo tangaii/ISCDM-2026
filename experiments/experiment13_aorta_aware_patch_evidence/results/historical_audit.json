@@ -1,0 +1,96 @@
+{
+  "stage": "historical",
+  "started": "2026-12-05T18:05:47+08:00",
+  "status": "PASS",
+  "splits": {
+    "test": {
+      "name": "old_Test200",
+      "n_expected": 200,
+      "authorized_rows_sha256": "4a70e2ce0bb51cf5af1ae26c8db8c9686b1f59f0dca3521b2e14cce58430ac44",
+      "registry": [
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/test-NCCT.json",
+          "size": 185685,
+          "mtime_ns": 1796389782159874871,
+          "sha256": "275b3fba94a45ac0cbbdd0d3bda1accf8f407905cc442b98c99732a31d09906e"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/test-V5.json",
+          "size": 426458,
+          "mtime_ns": 1796389918075376911,
+          "sha256": "7c3d1d317ea9368fffd28989f690c426a0a47b5b9d9c21ad5733fa3e72fea5ac"
+        }
+      ],
+      "labels": {
+        "1": 100,
+        "0": 100
+      },
+      "hospitals": {
+        "[3] 广东人民": 36,
+        "[2] 清远": 33,
+        "[7] 附二院": 20,
+        "[9] 钦州": 15,
+        "[0] 北京安贞": 5,
+        "[6] 福建省立": 9,
+        "[5] 惠州": 7,
+        "[1] 福建协和": 55,
+        "[8] 附四院": 20
+      }
+    }
+  },
+  "scope": "E10 allowlist only; new_Test80 untouched",
+  "region_protocol": "E10/E09 aligned 1.5mm DHW ROI + Euclidean 3–8mm shell inside valid crop",
+  "grid_dhw": [
+    14,
+    10,
+    10
+  ],
+  "errors": {},
+  "teacher": {
+    "status": "PENDING"
+  },
+  "weights": {
+    "flexict": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+      "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+    },
+    "v2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+      "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+    },
+    "v4": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+      "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+    },
+    "v5_refiner": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+      "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+    },
+    "totalseg_crop": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+    },
+    "totalseg_fast": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+    }
+  },
+  "cohort_references": {
+    "selected_cases": "/model/ISCDM-2026/selected_cases.csv",
+    "allowlist": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/configs/case_manifest.csv",
+      "size": 71224,
+      "mtime_ns": 1796363536407725850,
+      "sha256": "f1d228bd0983ea34637beddae779b56b8fb4a558fc8a87764a02147353f95779"
+    }
+  },
+  "token_weights": {
+    "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/cache/old_test_region_token_masks.npz",
+    "size": 169944,
+    "mtime_ns": 1796465196724680748,
+    "sha256": "61762f2c22a4cfc497186205c5ce434c3e4ab5e11df7d28524fba59373be9db7"
+  },
+  "cache_lineage_sha256": "b6c1a6023e169eba89bff91eba752231d9adff57d99475070679dbf382b6f593",
+  "finished": "2026-12-05T18:06:36+08:00",
+  "seconds": 49.216714799404144
+}

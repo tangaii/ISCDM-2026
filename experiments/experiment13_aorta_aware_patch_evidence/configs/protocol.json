@@ -1,0 +1,113 @@
+{
+  "name": "AAER · Aorta-Aware Evidence and Robustness Learning",
+  "status": "PRESPECIFIED",
+  "cohorts": {
+    "training": "Train158",
+    "validation": "Val40",
+    "historical": "old_Test200 after training and Val40-only selection freeze",
+    "isolated": "new_Test80"
+  },
+  "seeds": [
+    503,
+    1208
+  ],
+  "bands_mm": [
+    3,
+    8
+  ],
+  "input_dhw": [
+    224,
+    160,
+    160
+  ],
+  "patch_size": 16,
+  "groups": {
+    "G0": "E12 System C, three raw V5 seeds",
+    "G1": [],
+    "G2": [
+      "aorta"
+    ],
+    "G3": [
+      "aorta",
+      "peri"
+    ],
+    "G4": [
+      "aorta",
+      "peri",
+      "delta"
+    ],
+    "G5": [
+      "aorta",
+      "peri",
+      "delta",
+      "teacher"
+    ],
+    "G6": [
+      "aorta",
+      "peri",
+      "delta",
+      "teacher",
+      "consistency"
+    ]
+  },
+  "backbone_lr": 8e-06,
+  "head_lr": 0.0002,
+  "weight_decay": 0.05,
+  "gradient_clip": 1,
+  "precision": "BF16 autocast with FP32 parameters and optimizer",
+  "optimizer": "AdamW, constant rates",
+  "epochs": 15,
+  "updates": 600,
+  "effective_batch": 4,
+  "microbatch": 2,
+  "epoch_tail": "Use all 158 unique cases per epoch. Fill the final 2 slots by repeating the first 2 IDs in the seeded epoch permutation. Count 160 presentations and 40 full four-sample updates.",
+  "checkpoint_rule": "Only update 600 qualifies as the final model. Evaluate Val40 at updates 200, 400, 600. Teacher uses step 600 without validation.",
+  "teacher": {
+    "fit_split": "Train158",
+    "matched_seed": true,
+    "weight": 0.05,
+    "consistency_weight": 0.05,
+    "training_target": "frozen single-modality aortic ROI feature, same crop and flips; training only"
+  },
+  "fusion": {
+    "width": 128,
+    "head_width": 256,
+    "dropout": 0.35,
+    "global_delta": "sCTA CLS minus NCCT CLS",
+    "regions": "two 1.5 mm soft occupancy channels; average all voxels in each 16³ patch, row-major DHW",
+    "augmentation": "E10/E11 thickness, blurring, gain/bias and correlated noise applied on the physical cropped grid; paired full-grid XY flips applied jointly to inputs and occupancy patch weights."
+  },
+  "val_selection": {
+    "baseline": "System C",
+    "candidate": "equal probability mean of both formal seeds of G2–G6",
+    "rank": "AUROC, ACC, then lower log loss",
+    "threshold": 0.5,
+    "calibration": "none",
+    "min_delta_auroc": -0.005,
+    "min_delta_acc": -0.025,
+    "min_delta_sen": -0.05,
+    "min_delta_spe": -0.05,
+    "max_delta_brier": 0.01,
+    "max_delta_logloss": 0.05,
+    "local_contribution": "For at least one active local branch, aggregate fixed-checkpoint masking reduces AUROC or increases log loss on Val40. Also report all branch deltas. Before deployment require verified independent inference and rule compliance."
+  },
+  "bootstrap": {
+    "seed": 20261205,
+    "draws": 2000,
+    "hospital": "resample hospitals as whole clusters, preserving multiplicity; Val40 1 cluster makes CI inestimable. Vendor and spacing results are descriptive."
+  },
+  "deadlines_bjt": {
+    "no_large_training_start": "2026-12-06T08:00:00+08:00",
+    "freeze": "2026-12-06T08:30:00+08:00",
+    "deadline": "2026-12-06T09:00:00+08:00"
+  },
+  "resource": {
+    "hard_memory_gib": 130,
+    "stop_all_gib": 128,
+    "free_disk_gib": 50,
+    "monitor_seconds": 3,
+    "max_trainers": 4,
+    "max_trainers_per_ppu": 2
+  },
+  "artifact_policy": "Read-only E01–E12; atomically append project summary. No full derived volume caches."
+}

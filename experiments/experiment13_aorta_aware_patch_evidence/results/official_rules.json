@@ -1,0 +1,10 @@
+{
+  "status": "PUBLIC_INPUT_RULE_VERIFIED",
+  "checked_at": "2026-12-05T17:31:28+08:00",
+  "public_task": "https://www.imagecomputing.org/isicdm2026/#/Challenge/Four",
+  "public_asset": "https://www.imagecomputing.org/isicdm2026/assets/index-DgUASQuY.js",
+  "public_asset_sha256": "93cfabc1bfda65515e1457747361e3512d9a06911170c25e20e45a79f2e4b6a1",
+  "description": "官网允许在基于同链路合成 CTA 的二分类预测中结合原始平扫 CT 和主动脉分割先验。",
+  "interpretation": "AAER shares the V5 output between generation and diagnosis and uses the NCCT-only prior. Student deployment has no real CTA or standalone NCCT-only probability.",
+  "teacher_privileged_training": "No new public permission inferred for other data or independent model members. Distillation uses the provided training data only."
+}

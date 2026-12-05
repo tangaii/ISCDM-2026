@@ -1,0 +1,350 @@
+{
+  "status": "PASS",
+  "sample_interval_seconds": 3,
+  "samples": 985,
+  "start": "2026-12-05T17:25:45+08:00",
+  "cgroup_version": 1,
+  "memory_limit_bytes": 180388626432,
+  "peak_cgroup_bytes": 111578632192,
+  "peak_anon_bytes": 17763295232,
+  "peak_file_cache_bytes": 97303388160,
+  "memory_levels": {
+    "NORMAL": 985
+  },
+  "oom": {
+    "kernel_counter_supported": false,
+    "max_oom_count": null,
+    "max_oom_kill": 0,
+    "max_failcnt": 0,
+    "observed_under_oom": 0
+  },
+  "peak_ppu_mib": [
+    13691,
+    13707
+  ],
+  "average_training_ppu_util_pct": [
+    57.87797619047619,
+    58.61904761904762
+  ],
+  "peak_task_cpu_pct": 591.6,
+  "peak_read_mib_s": 1042.554,
+  "peak_write_mib_s": 1088.849,
+  "minimum_disk_free_bytes": 692020473856,
+  "max_simultaneous_trainers_sampled": 4,
+  "concurrency_trial": [
+    {
+      "timestamp": "2026-12-05T17:30:40+08:00",
+      "event": "expansion_trial",
+      "primary": "G2",
+      "concurrent": "G3",
+      "single_updates_s": 5.83699098664118
+    },
+    {
+      "timestamp": "2026-12-05T17:31:39+08:00",
+      "event": "expansion_retained",
+      "aggregate_updates_s": 7.6100935309582685
+    }
+  ],
+  "tasks": [
+    {
+      "timestamp": "2026-12-05T17:29:21+08:00",
+      "event": "finished",
+      "task": "G1-seed503",
+      "return_code": 0,
+      "success": true,
+      "stopped_reason": null,
+      "cgroup_peak_bytes": 92503945216,
+      "ppu_peak_mib": 6852,
+      "wall_seconds": 216.54680721834302
+    },
+    {
+      "timestamp": "2026-12-05T17:29:21+08:00",
+      "event": "finished",
+      "task": "G1-seed1208",
+      "return_code": 0,
+      "success": true,
+      "stopped_reason": null,
+      "cgroup_peak_bytes": 92503945216,
+      "ppu_peak_mib": 6846,
+      "wall_seconds": 216.5405519194901
+    },
+    {
+      "timestamp": "2026-12-05T17:33:51+08:00",
+      "event": "finished",
+      "task": "G2-seed503",
+      "return_code": 0,
+      "success": true,
+      "stopped_reason": null,
+      "cgroup_peak_bytes": 96485105664,
+      "ppu_peak_mib": 13691,
+      "wall_seconds": 269.48593601211905
+    },
+    {
+      "timestamp": "2026-12-05T17:33:51+08:00",
+      "event": "finished",
+      "task": "G2-seed1208",
+      "return_code": 0,
+      "success": true,
+      "stopped_reason": null,
+      "cgroup_peak_bytes": 96485105664,
+      "ppu_peak_mib": 13707,
+      "wall_seconds": 269.4791634194553
+    },
+    {
+      "timestamp": "2026-12-05T17:35:16+08:00",
+      "event": "finished",
+      "task": "G3-seed503",
+      "return_code": 0,
+      "success": true,
+      "stopped_reason": null,
+      "cgroup_peak_bytes": 96485105664,
+      "ppu_peak_mib": 13691,
+      "wall_seconds": 275.7229101881385
+    },
+    {
+      "timestamp": "2026-12-05T17:35:16+08:00",
+      "event": "finished",
+      "task": "G3-seed1208",
+      "return_code": 0,
+      "success": true,
+      "stopped_reason": null,
+      "cgroup_peak_bytes": 96485105664,
+      "ppu_peak_mib": 13707,
+      "wall_seconds": 275.70244596526027
+    },
+    {
+      "timestamp": "2026-12-05T17:38:50+08:00",
+      "event": "finished",
+      "task": "G4-seed1208",
+      "return_code": 0,
+      "success": true,
+      "stopped_reason": null,
+      "cgroup_peak_bytes": 90849984512,
+      "ppu_peak_mib": 6862,
+      "wall_seconds": 213.56003840640187
+    },
+    {
+      "timestamp": "2026-12-05T17:38:53+08:00",
+      "event": "finished",
+      "task": "G4-seed503",
+      "return_code": 0,
+      "success": true,
+      "stopped_reason": null,
+      "cgroup_peak_bytes": 90849984512,
+      "ppu_peak_mib": 6854,
+      "wall_seconds": 216.62164436653256
+    },
+    {
+      "timestamp": "2026-12-05T17:43:52+08:00",
+      "event": "finished",
+      "task": "Teacher-seed503",
+      "return_code": 0,
+      "success": true,
+      "stopped_reason": null,
+      "cgroup_peak_bytes": 99109904384,
+      "ppu_peak_mib": 4316,
+      "wall_seconds": 299.48593716323376
+    },
+    {
+      "timestamp": "2026-12-05T17:43:58+08:00",
+      "event": "finished",
+      "task": "Teacher-seed1208",
+      "return_code": 0,
+      "success": true,
+      "stopped_reason": null,
+      "cgroup_peak_bytes": 99109904384,
+      "ppu_peak_mib": 4304,
+      "wall_seconds": 308.6427958905697
+    },
+    {
+      "timestamp": "2026-12-05T17:50:35+08:00",
+      "event": "finished",
+      "task": "G5-seed503",
+      "return_code": 0,
+      "success": true,
+      "stopped_reason": null,
+      "cgroup_peak_bytes": 98208063488,
+      "ppu_peak_mib": 6844,
+      "wall_seconds": 399.68071934580803
+    },
+    {
+      "timestamp": "2026-12-05T17:50:41+08:00",
+      "event": "finished",
+      "task": "G5-seed1208",
+      "return_code": 0,
+      "success": true,
+      "stopped_reason": null,
+      "cgroup_peak_bytes": 98208063488,
+      "ppu_peak_mib": 6872,
+      "wall_seconds": 402.7255250364542
+    },
+    {
+      "timestamp": "2026-12-05T17:59:53+08:00",
+      "event": "finished",
+      "task": "G6-seed1208",
+      "return_code": 0,
+      "success": true,
+      "stopped_reason": null,
+      "cgroup_peak_bytes": 98284097536,
+      "ppu_peak_mib": 11394,
+      "wall_seconds": 552.0852293744683
+    },
+    {
+      "timestamp": "2026-12-05T17:59:56+08:00",
+      "event": "finished",
+      "task": "G6-seed503",
+      "return_code": 0,
+      "success": true,
+      "stopped_reason": null,
+      "cgroup_peak_bytes": 98284097536,
+      "ppu_peak_mib": 11390,
+      "wall_seconds": 558.1972874104977
+    },
+    {
+      "timestamp": "2026-12-05T18:04:30+08:00",
+      "event": "finished",
+      "task": "val-1208",
+      "return_code": 0,
+      "cgroup_peak_bytes": 111578632192,
+      "ppu_peak_mib": 3964,
+      "wall_seconds": 271.0145534873009,
+      "stopped_reason": null
+    },
+    {
+      "timestamp": "2026-12-05T18:04:39+08:00",
+      "event": "finished",
+      "task": "val-503",
+      "return_code": 0,
+      "cgroup_peak_bytes": 111565926400,
+      "ppu_peak_mib": 3964,
+      "wall_seconds": 280.146732095629,
+      "stopped_reason": null
+    },
+    {
+      "timestamp": "2026-12-05T18:04:48+08:00",
+      "event": "finished",
+      "task": "val-analysis",
+      "return_code": 0,
+      "cgroup_peak_bytes": 75377086464,
+      "ppu_peak_mib": 0,
+      "wall_seconds": 9.103604953736067,
+      "stopped_reason": null
+    },
+    {
+      "timestamp": "2026-12-05T18:04:54+08:00",
+      "event": "finished",
+      "task": "prepare-acceptance",
+      "return_code": 0,
+      "cgroup_peak_bytes": 75313344512,
+      "ppu_peak_mib": 0,
+      "wall_seconds": 6.06714440882206,
+      "stopped_reason": null
+    },
+    {
+      "timestamp": "2026-12-05T18:05:37+08:00",
+      "event": "finished",
+      "task": "acceptance-aaer",
+      "return_code": 0,
+      "cgroup_peak_bytes": 81915027456,
+      "ppu_peak_mib": 2128,
+      "wall_seconds": 42.80386057123542,
+      "stopped_reason": null
+    },
+    {
+      "timestamp": "2026-12-05T18:05:40+08:00",
+      "event": "finished",
+      "task": "acceptance-system-c",
+      "return_code": 0,
+      "cgroup_peak_bytes": 81917640704,
+      "ppu_peak_mib": 2668,
+      "wall_seconds": 45.845533315092325,
+      "stopped_reason": null
+    },
+    {
+      "timestamp": "2026-12-05T18:05:46+08:00",
+      "event": "finished",
+      "task": "seal-deployment",
+      "return_code": 0,
+      "cgroup_peak_bytes": 74734870528,
+      "ppu_peak_mib": 0,
+      "wall_seconds": 6.065738175064325,
+      "stopped_reason": null
+    },
+    {
+      "timestamp": "2026-12-05T18:06:38+08:00",
+      "event": "finished",
+      "task": "historical-audit",
+      "return_code": 0,
+      "cgroup_peak_bytes": 74664140800,
+      "ppu_peak_mib": 0,
+      "wall_seconds": 51.83899196237326,
+      "stopped_reason": null
+    },
+    {
+      "timestamp": "2026-12-05T18:08:00+08:00",
+      "event": "finished",
+      "task": "historical-503",
+      "return_code": 0,
+      "cgroup_peak_bytes": 75274424320,
+      "ppu_peak_mib": 1528,
+      "wall_seconds": 82.12510972842574,
+      "stopped_reason": null
+    },
+    {
+      "timestamp": "2026-12-05T18:08:00+08:00",
+      "event": "finished",
+      "task": "historical-1208",
+      "return_code": 0,
+      "cgroup_peak_bytes": 75289554944,
+      "ppu_peak_mib": 1528,
+      "wall_seconds": 82.14987818151712,
+      "stopped_reason": null
+    },
+    {
+      "timestamp": "2026-12-05T18:08:09+08:00",
+      "event": "finished",
+      "task": "historical-analysis",
+      "return_code": 0,
+      "cgroup_peak_bytes": 61069430784,
+      "ppu_peak_mib": 0,
+      "wall_seconds": 9.099829468876123,
+      "stopped_reason": null
+    },
+    {
+      "timestamp": "2026-12-05T18:08:22+08:00",
+      "event": "finished",
+      "task": "freeze-report",
+      "return_code": 0,
+      "cgroup_peak_bytes": 60807852032,
+      "ppu_peak_mib": 0,
+      "wall_seconds": 12.156691797077656,
+      "stopped_reason": null
+    }
+  ],
+  "e13_checkpoint_page_cache_advice": [
+    {
+      "timestamp": "2026-12-05T18:03:23+08:00",
+      "event": "e13_checkpoint_page_cache_advice",
+      "files": 14,
+      "pre_gib": 103.451,
+      "post_gib": 88.214,
+      "target": "E13 latest.pt only; training recovery files retained until final artifact verification"
+    }
+  ],
+  "coverage": "3-second scheduler and post-training phase measurements; initial corpus audits also checked cgroup and disk at case admission.",
+  "memory_files": {
+    "v1": [
+      "memory.usage_in_bytes",
+      "memory.limit_in_bytes",
+      "memory.stat",
+      "memory.oom_control",
+      "memory.failcnt"
+    ],
+    "v2": [
+      "memory.current",
+      "memory.max",
+      "memory.stat",
+      "memory.events"
+    ]
+  }
+}

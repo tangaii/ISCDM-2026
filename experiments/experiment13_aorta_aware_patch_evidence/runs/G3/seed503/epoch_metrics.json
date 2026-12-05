@@ -1,0 +1,237 @@
+{
+  "train_epochs": [
+    {
+      "epoch": 1,
+      "step": 40,
+      "presentations": 160,
+      "loss": 0.6266983166337013,
+      "bce": 0.6266983166337013,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    },
+    {
+      "epoch": 2,
+      "step": 80,
+      "presentations": 160,
+      "loss": 0.5063771922141314,
+      "bce": 0.5063771922141314,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    },
+    {
+      "epoch": 3,
+      "step": 120,
+      "presentations": 160,
+      "loss": 0.3987612623721361,
+      "bce": 0.3987612623721361,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    },
+    {
+      "epoch": 4,
+      "step": 160,
+      "presentations": 160,
+      "loss": 0.4533125286689028,
+      "bce": 0.4533125286689028,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    },
+    {
+      "epoch": 5,
+      "step": 200,
+      "presentations": 160,
+      "loss": 0.344183792732656,
+      "bce": 0.344183792732656,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    },
+    {
+      "epoch": 6,
+      "step": 240,
+      "presentations": 160,
+      "loss": 0.30715533748880264,
+      "bce": 0.30715533748880264,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    },
+    {
+      "epoch": 7,
+      "step": 280,
+      "presentations": 160,
+      "loss": 0.3754172328597633,
+      "bce": 0.3754172328597633,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    },
+    {
+      "epoch": 8,
+      "step": 320,
+      "presentations": 160,
+      "loss": 0.21954306936022477,
+      "bce": 0.21954306936022477,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    },
+    {
+      "epoch": 9,
+      "step": 360,
+      "presentations": 160,
+      "loss": 0.21034118070747354,
+      "bce": 0.21034118070747354,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    },
+    {
+      "epoch": 10,
+      "step": 400,
+      "presentations": 160,
+      "loss": 0.24705505889978668,
+      "bce": 0.24705505889978668,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    },
+    {
+      "epoch": 11,
+      "step": 440,
+      "presentations": 160,
+      "loss": 0.06793880858440389,
+      "bce": 0.06793880858440389,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    },
+    {
+      "epoch": 12,
+      "step": 480,
+      "presentations": 160,
+      "loss": 0.10590407220042834,
+      "bce": 0.10590407220042834,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    },
+    {
+      "epoch": 13,
+      "step": 520,
+      "presentations": 160,
+      "loss": 0.10492918870033918,
+      "bce": 0.10492918870033918,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    },
+    {
+      "epoch": 14,
+      "step": 560,
+      "presentations": 160,
+      "loss": 0.08888051984386039,
+      "bce": 0.08888051984386039,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    },
+    {
+      "epoch": 15,
+      "step": 600,
+      "presentations": 160,
+      "loss": 0.11118700085777392,
+      "bce": 0.11118700085777392,
+      "cosine_loss": 0.0,
+      "consistency_js": 0.0
+    }
+  ],
+  "val_at_updates": {
+    "200": {
+      "n": 40,
+      "auroc": 0.98875,
+      "acc": 0.875,
+      "sen": 1.0,
+      "spe": 0.75,
+      "f1": 0.8888888888888888,
+      "auprc": 0.9883466819221968,
+      "brier": 0.08976281430468616,
+      "logloss": 0.2728510516505812,
+      "ece": 0.10399790071207698,
+      "tn": 15,
+      "fp": 5,
+      "fn": 0,
+      "tp": 20,
+      "threshold": 0.5,
+      "probability_quantiles": {
+        "0": [
+          0.0005117962139375778,
+          0.0034998611192964208,
+          0.8724070827549445
+        ],
+        "1": [
+          0.9558454806935971,
+          0.994604710726521,
+          0.9964063974185798
+        ]
+      },
+      "positive": 20,
+      "negative": 20,
+      "reference_composite": 0.9328333333333332
+    },
+    "400": {
+      "n": 40,
+      "auroc": 0.99,
+      "acc": 0.975,
+      "sen": 1.0,
+      "spe": 0.95,
+      "f1": 0.975609756097561,
+      "auprc": 0.9897096908939014,
+      "brier": 0.02588650602267222,
+      "logloss": 0.11693258798762385,
+      "ece": 0.031141644671170494,
+      "tn": 19,
+      "fp": 1,
+      "fn": 0,
+      "tp": 20,
+      "threshold": 0.5,
+      "probability_quantiles": {
+        "0": [
+          5.7369499241486055e-06,
+          2.3656189751134176e-05,
+          0.09659154172641608
+        ],
+        "1": [
+          0.9603003174627245,
+          0.9995841311740699,
+          0.9998686482029348
+        ]
+      },
+      "positive": 20,
+      "negative": 20,
+      "reference_composite": 0.9815914634146341
+    },
+    "600": {
+      "n": 40,
+      "auroc": 0.9975,
+      "acc": 0.975,
+      "sen": 1.0,
+      "spe": 0.95,
+      "f1": 0.975609756097561,
+      "auprc": 0.9976190476190477,
+      "brier": 0.02787311824967672,
+      "logloss": 0.12302927577989378,
+      "ece": 0.03968204679654045,
+      "tn": 19,
+      "fp": 1,
+      "fn": 0,
+      "tp": 20,
+      "threshold": 0.5,
+      "probability_quantiles": {
+        "0": [
+          3.407062143251487e-07,
+          3.3467280928213305e-06,
+          0.07733043883434926
+        ],
+        "1": [
+          0.9983248802144555,
+          0.9999852610180254,
+          0.999991165347067
+        ]
+      },
+      "positive": 20,
+      "negative": 20,
+      "reference_composite": 0.9860914634146342
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "audit": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/results/audit.json",
+  "protocol": {
+    "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/configs/protocol.json",
+    "size": 3457,
+    "mtime_ns": 1796462246935868620,
+    "sha256": "89db9d6b4bf86ebeadfca863801cec650840d28df12a36dd54e88b3d90da9eb7"
+  },
+  "official_weights": {
+    "flexict": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+      "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+    },
+    "v2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+      "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+    },
+    "v4": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+      "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+    },
+    "v5_refiner": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+      "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+    },
+    "totalseg_crop": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+    },
+    "totalseg_fast": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+    }
+  },
+  "E10_negative_result": {
+    "G5-A_AUROC": 0.9975,
+    "G5-B_AUROC": 0.98875,
+    "source": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/report.md"
+  },
+  "E09_physical_view": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+  "region_weights": {
+    "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/cache/region_token_masks.npz",
+    "size": 167875,
+    "mtime_ns": 1796462432275162290,
+    "sha256": "c8007132540a54590f80399f8719e96dc7c7c459acf71c551d9b7c919244d3df"
+  },
+  "E12_baseline": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+    "size": 14599,
+    "mtime_ns": 1796454107780645024,
+    "sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc"
+  },
+  "scope": "E10 allowlist only; new_Test80 untouched",
+  "formal_reports": {
+    "audit.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/results/audit.json",
+      "size": 1226756,
+      "mtime_ns": 1796464344988893461,
+      "sha256": "4b3c8f0e1ca169cab4c13a3773508e17a605bc79c660c82d9a2fee24388fbd01"
+    },
+    "teacher_audit.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/results/teacher_audit.json",
+      "size": 319648,
+      "mtime_ns": 1796462596658535832,
+      "sha256": "51ac726f4a6a03254677fc72c785a03edf9a5d106276053ec4022351c61a28ce"
+    },
+    "historical_audit.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/results/historical_audit.json",
+      "size": 943381,
+      "mtime_ns": 1796465196782680530,
+      "sha256": "a7a45f97ba8d7ef2da80df05deccbea9dfc0a5d95607412bce8e2879f142ebda"
+    },
+    "official_rules.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/results/official_rules.json",
+      "size": 832,
+      "mtime_ns": 1796463088206665782,
+      "sha256": "22494661322a4e5fc0ff3f5ba14c2e9c148f31a87fe3d85c79c2b17c6eb47237"
+    },
+    "final_selection.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/results/final_selection.json",
+      "size": 4132,
+      "mtime_ns": 1796465144798875762,
+      "sha256": "72167286deafbabfec90d68f5395c280c22434f7796ad80ec90b9f4ec82e5e45"
+    },
+    "inference_acceptance.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/results/inference_acceptance.json",
+      "size": 1464,
+      "mtime_ns": 1796465144792875785,
+      "sha256": "f986e7f2feddb4d6dc9fec3925115577d23222a5afacbf9a0392b76bba186bf9"
+    }
+  },
+  "frozen_code": {
+    "code/analysis.py": "85d3626a5ac5e0f0c9daa7021418b27aaf8412510e3af96e81146f9040d1ac8e",
+    "code/audit.py": "a43ccc91e96fe27a8d9040c0f695cc42c7a87c4e2a8b69967f9b8b510a225ed9",
+    "code/data.py": "8d1440149cf0aea242392b42dff9f93a7082652bba8b518f8b3be04b132560a9",
+    "code/deployment_audit.py": "3370e9283af9ed030824575d5be55160ff6997c840d6ebae79c8f1d3f0488d3f",
+    "code/evaluate.py": "c29bcb080cfdf67dd4be50174a8d481c71e4ff2ecf0eab280938ef887f2ec0c4",
+    "code/evaluation_runner.py": "9b5c4df018a3839b3f34969968dd2cf414a201a9fe9973d47315a4a43cff2778",
+    "code/geometry.py": "60cd5d432c8fc8843e7b9be64218b48ee93cf8667f75fb18bf71451b0b541a5a",
+    "code/inference.py": "763ad09ba37ab11e6acd5695ccd992e4d9531c2f876699e94165894488280b9c",
+    "code/model.py": "bb20e187bdb1b4459fa46f0538ce9ff776e4aa10efbef82f0edae721f7ca24a4",
+    "code/prediction.py": "3f74980f4b5daaa110589809bcd3521ba688636093eda1fb4a0bb03e3f157621",
+    "code/report.py": "b9731ff012b41c64b71515914c3081e06a435cf76d9d53b4006a3a334996c36d",
+    "code/resource_runner.py": "d82f868054de84a2f7cfbff8704536120cb8ac4d6a2a9a1076aee644a39e7005",
+    "code/resources.py": "110047205e1d3fdf28a44a7c64f8b140885525ecd184bb8202f059acada0d2fc",
+    "code/settings.py": "ca496549f26052dd5d191165c4ad1f54b94d23828461c94f223b661d2c67fdb1",
+    "code/train.py": "a9a7217e6594f7b7c9b88c94b416edfc9fd35e604255ee39d6398b5387ba83ff",
+    "code/v5_bridge.py": "e281386a6a3be2e12d11248f8d8e6b236eac39e87bcb2137b99ca8723c877224"
+  },
+  "frozen_at": "2026-12-05T18:10:01+08:00"
+}

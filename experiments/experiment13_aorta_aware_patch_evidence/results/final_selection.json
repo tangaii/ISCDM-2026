@@ -1,0 +1,131 @@
+{
+  "val40_group_order": [
+    "G1",
+    "G4",
+    "G3",
+    "G5",
+    "G2",
+    "G6"
+  ],
+  "eligible_local_groups": [
+    "G4"
+  ],
+  "checks": {
+    "G2": {
+      "val40_checks": {
+        "auroc": true,
+        "acc": true,
+        "sen": true,
+        "spe": true,
+        "brier": false,
+        "logloss": false
+      },
+      "contributing_local_branches": [
+        "aorta"
+      ],
+      "val40_eligible": false
+    },
+    "G3": {
+      "val40_checks": {
+        "auroc": true,
+        "acc": true,
+        "sen": true,
+        "spe": true,
+        "brier": false,
+        "logloss": false
+      },
+      "contributing_local_branches": [
+        "aorta",
+        "peri"
+      ],
+      "val40_eligible": false
+    },
+    "G4": {
+      "val40_checks": {
+        "auroc": true,
+        "acc": true,
+        "sen": true,
+        "spe": true,
+        "brier": true,
+        "logloss": true
+      },
+      "contributing_local_branches": [
+        "aorta",
+        "peri",
+        "delta"
+      ],
+      "val40_eligible": true
+    },
+    "G5": {
+      "val40_checks": {
+        "auroc": true,
+        "acc": true,
+        "sen": true,
+        "spe": true,
+        "brier": false,
+        "logloss": true
+      },
+      "contributing_local_branches": [
+        "aorta",
+        "peri",
+        "delta"
+      ],
+      "val40_eligible": false
+    },
+    "G6": {
+      "val40_checks": {
+        "auroc": false,
+        "acc": true,
+        "sen": true,
+        "spe": true,
+        "brier": false,
+        "logloss": false
+      },
+      "contributing_local_branches": [
+        "peri",
+        "delta"
+      ],
+      "val40_eligible": false
+    }
+  },
+  "preferred_challenger": "G4",
+  "acceptance_challenger": "G4",
+  "default": "System C",
+  "ranking_inputs": "Val40 and Val40 mechanism ablation exclusively",
+  "final_system": "G4",
+  "independent_acceptance": {
+    "System C": {
+      "status": "PASS",
+      "n_cases": 2,
+      "max_abs_probability_difference_vs_Val40": 0.0,
+      "inference_record": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/acceptance/system_c/inference/inference_record.json",
+      "inference_record_sha256": "41ef5075a08541a5e9b8e8b46014bd83efb061dd4777b8906ab45a11f93c8c10",
+      "original_entrypoint": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/final_inference.py",
+      "generator": "verified existing V5 cache",
+      "labels_or_historical_prediction_csv_supplied_to_inference": false
+    },
+    "AAER": {
+      "status": "PASS",
+      "candidate": "G4",
+      "n_cases": 2,
+      "max_abs_probability_difference_vs_Val40": 0.0,
+      "native_geometry_hu_prior_and_probability_verified": true,
+      "inference_record": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/acceptance/aaer/inference_record.json",
+      "inference_record_sha256": "500618a3d07663aa450c58de9dcdae405230926767d622c9f7c0a75e7eaf4cdb",
+      "generation": "Verified existing native V5 reused; a clean V5 generation was unnecessary for the two audited cases.",
+      "labels_or_historical_prediction_csv_supplied_to_inference": false
+    }
+  },
+  "public_input_rule": "PUBLIC_INPUT_RULE_VERIFIED",
+  "config": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/configs/final_system.json",
+  "config_sha256": "a0ad7421c4bb9d5d80e39b616022202d27b28856f203926509de406ea8e77c7e",
+  "fallback": {
+    "config": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+    "config_sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc",
+    "entrypoint": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/final_inference.py",
+    "original_acceptance": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/inference_acceptance.json"
+  },
+  "frozen_at": "2026-12-05T18:05:44+08:00",
+  "reason": "Prespecified Val40 and mechanism gates, independent acceptance and public inputs all passed.",
+  "historical_development_used_for_selection": false
+}

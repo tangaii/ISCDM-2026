@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETE",
+  "group": "G6",
+  "seed": 503,
+  "ppu": 0,
+  "step": 600,
+  "epoch": 15,
+  "seconds": 550.6461382098496,
+  "samples_seen": 2400,
+  "last_update_loss": 0.005653067491948605,
+  "last_grad_norm": 0.07731425762176514,
+  "peak_cgroup_bytes": 96989560832,
+  "peak_ppu_allocated_bytes": 10054196736,
+  "peak_ppu_reserved_bytes": 11412701184,
+  "hundred_step_seconds": {
+    "100": 245.6513833105564,
+    "200": 57.872770085930824,
+    "300": 62.24526931345463,
+    "400": 57.619571182876825,
+    "500": 62.40668924897909,
+    "600": 57.659441869705915
+  },
+  "feature_layout": {
+    "patch_grid_dhw": [
+      14,
+      10,
+      10
+    ],
+    "tokens": 1400,
+    "embedding_dim": 864
+  },
+  "updated_at": "2026-12-05T17:59:53+08:00"
+}

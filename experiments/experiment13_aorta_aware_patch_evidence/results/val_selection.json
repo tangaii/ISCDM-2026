@@ -1,0 +1,95 @@
+{
+  "val40_group_order": [
+    "G1",
+    "G4",
+    "G3",
+    "G5",
+    "G2",
+    "G6"
+  ],
+  "eligible_local_groups": [
+    "G4"
+  ],
+  "checks": {
+    "G2": {
+      "val40_checks": {
+        "auroc": true,
+        "acc": true,
+        "sen": true,
+        "spe": true,
+        "brier": false,
+        "logloss": false
+      },
+      "contributing_local_branches": [
+        "aorta"
+      ],
+      "val40_eligible": false
+    },
+    "G3": {
+      "val40_checks": {
+        "auroc": true,
+        "acc": true,
+        "sen": true,
+        "spe": true,
+        "brier": false,
+        "logloss": false
+      },
+      "contributing_local_branches": [
+        "aorta",
+        "peri"
+      ],
+      "val40_eligible": false
+    },
+    "G4": {
+      "val40_checks": {
+        "auroc": true,
+        "acc": true,
+        "sen": true,
+        "spe": true,
+        "brier": true,
+        "logloss": true
+      },
+      "contributing_local_branches": [
+        "aorta",
+        "peri",
+        "delta"
+      ],
+      "val40_eligible": true
+    },
+    "G5": {
+      "val40_checks": {
+        "auroc": true,
+        "acc": true,
+        "sen": true,
+        "spe": true,
+        "brier": false,
+        "logloss": true
+      },
+      "contributing_local_branches": [
+        "aorta",
+        "peri",
+        "delta"
+      ],
+      "val40_eligible": false
+    },
+    "G6": {
+      "val40_checks": {
+        "auroc": false,
+        "acc": true,
+        "sen": true,
+        "spe": true,
+        "brier": false,
+        "logloss": false
+      },
+      "contributing_local_branches": [
+        "peri",
+        "delta"
+      ],
+      "val40_eligible": false
+    }
+  },
+  "preferred_challenger": "G4",
+  "acceptance_challenger": "G4",
+  "default": "System C",
+  "ranking_inputs": "Val40 and Val40 mechanism ablation exclusively"
+}

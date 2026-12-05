@@ -1,0 +1,27 @@
+{
+  "fixtures": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/results/inference_fixtures.json",
+  "started_selection_from": "Val40",
+  "tests": {
+    "System C": {
+      "status": "PASS",
+      "n_cases": 2,
+      "max_abs_probability_difference_vs_Val40": 0.0,
+      "inference_record": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/acceptance/system_c/inference/inference_record.json",
+      "inference_record_sha256": "41ef5075a08541a5e9b8e8b46014bd83efb061dd4777b8906ab45a11f93c8c10",
+      "original_entrypoint": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/final_inference.py",
+      "generator": "verified existing V5 cache",
+      "labels_or_historical_prediction_csv_supplied_to_inference": false
+    },
+    "AAER": {
+      "status": "PASS",
+      "candidate": "G4",
+      "n_cases": 2,
+      "max_abs_probability_difference_vs_Val40": 0.0,
+      "native_geometry_hu_prior_and_probability_verified": true,
+      "inference_record": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/acceptance/aaer/inference_record.json",
+      "inference_record_sha256": "500618a3d07663aa450c58de9dcdae405230926767d622c9f7c0a75e7eaf4cdb",
+      "generation": "Verified existing native V5 reused; a clean V5 generation was unnecessary for the two audited cases.",
+      "labels_or_historical_prediction_csv_supplied_to_inference": false
+    }
+  }
+}

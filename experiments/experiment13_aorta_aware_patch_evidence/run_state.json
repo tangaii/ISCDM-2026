@@ -1,0 +1,25 @@
+{
+  "status": "COMPLETE_AUDITED",
+  "phase": "FROZEN",
+  "groups": {
+    "G0": "REFERENCE",
+    "G1": "COMPLETE",
+    "G2": "COMPLETE",
+    "G3": "COMPLETE",
+    "G4": "COMPLETE",
+    "Teacher": "COMPLETE",
+    "G5": "COMPLETE",
+    "G6": "COMPLETE"
+  },
+  "isolation": "Strict allowlist from E10; new_Test80 untouched.",
+  "updated_at": "2026-12-05T18:10:01+08:00",
+  "reasons": {},
+  "selected_system": "G4",
+  "remaining": [],
+  "report": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/report.md",
+  "report_sha256": "c264e930e95902cb740b30863a8848d500035c0283da7812ff74539a1a263435",
+  "final_system_config": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/configs/final_system.json",
+  "final_system_config_sha256": "a0ad7421c4bb9d5d80e39b616022202d27b28856f203926509de406ea8e77c7e",
+  "verified_best_weights": 14,
+  "new_Test80_access": false
+}

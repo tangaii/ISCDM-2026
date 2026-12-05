@@ -1,0 +1,28 @@
+{
+  "status": "COMPLETE",
+  "split": "Train158",
+  "n": 158,
+  "seed": 503,
+  "definition": "cosine between student clean V5 sCTA aorta pooled token and matched frozen teacher real CTA aorta token",
+  "interpretation": "training-cohort mechanism measurement",
+  "groups": {
+    "G4": {
+      "mean_cosine": 0.8707833844649641,
+      "median_cosine": 0.880867063999176,
+      "mean_cosine_gain_vs_G4": 0.0,
+      "fraction_increased_vs_G4": 0.0
+    },
+    "G5": {
+      "mean_cosine": 0.913411869278437,
+      "median_cosine": 0.9270797073841095,
+      "mean_cosine_gain_vs_G4": 0.042628484813472894,
+      "fraction_increased_vs_G4": 0.9683544303797469
+    },
+    "G6": {
+      "mean_cosine": 0.9148048558567143,
+      "median_cosine": 0.9244011044502258,
+      "mean_cosine_gain_vs_G4": 0.044021471391750285,
+      "fraction_increased_vs_G4": 0.9810126582278481
+    }
+  }
+}

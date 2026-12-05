@@ -1,0 +1,61 @@
+{
+  "architecture": "aaer-flexict3d-cls-roi-gated-v1",
+  "group": "G2",
+  "features": [
+    "aorta"
+  ],
+  "seed": 1208,
+  "physical_ppu": 1,
+  "source_protocol_sha256": "89db9d6b4bf86ebeadfca863801cec650840d28df12a36dd54e88b3d90da9eb7",
+  "cohort": "Train158",
+  "train_n": 158,
+  "val_cohort": "Val40",
+  "val_n": 40,
+  "threshold": 0.5,
+  "input_dhw": [
+    224,
+    160,
+    160
+  ],
+  "patch_size": 16,
+  "expected_grid_dhw": [
+    14,
+    10,
+    10
+  ],
+  "precision": "BF16",
+  "backbone": "Official FlexiCT-3D",
+  "backbone_path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+  "backbone_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+  "optimizer": "AdamW",
+  "backbone_lr": 8e-06,
+  "head_lr": 0.0002,
+  "weight_decay": 0.05,
+  "gradient_clip": 1,
+  "scheduler": "constant",
+  "epochs": 15,
+  "updates": 600,
+  "effective_batch": 4,
+  "microbatch": 2,
+  "validation_updates": [
+    200,
+    400,
+    600
+  ],
+  "epoch_tail": "Use all 158 unique cases per epoch. Fill the final 2 slots by repeating the first 2 IDs in the seeded epoch permutation. Count 160 presentations and 40 full four-sample updates.",
+  "training_augmentation": "E10/E11 thickness, blurring, gain/bias and correlated noise applied on the physical cropped grid; paired full-grid XY flips applied jointly to inputs and occupancy patch weights.",
+  "cache_lineage_sha256": "a740bc761096b3b89a0a071cba06171ab7215381581e0bd609e65f00e0f6b868",
+  "token_cache_sha256": "c8007132540a54590f80399f8719e96dc7c7c459acf71c551d9b7c919244d3df",
+  "lambda_distill": 0.0,
+  "lambda_cons": 0.0,
+  "distill_from": null,
+  "teacher_cta_lineage_sha256": null,
+  "code_sha256": {
+    "settings.py": "ca496549f26052dd5d191165c4ad1f54b94d23828461c94f223b661d2c67fdb1",
+    "geometry.py": "60cd5d432c8fc8843e7b9be64218b48ee93cf8667f75fb18bf71451b0b541a5a",
+    "model.py": "bb20e187bdb1b4459fa46f0538ce9ff776e4aa10efbef82f0edae721f7ca24a4",
+    "data.py": "8d1440149cf0aea242392b42dff9f93a7082652bba8b518f8b3be04b132560a9",
+    "prediction.py": "3f74980f4b5daaa110589809bcd3521ba688636093eda1fb4a0bb03e3f157621",
+    "train.py": "a9a7217e6594f7b7c9b88c94b416edfc9fd35e604255ee39d6398b5387ba83ff"
+  }
+}

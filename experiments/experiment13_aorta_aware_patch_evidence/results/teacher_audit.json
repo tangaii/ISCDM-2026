@@ -1,0 +1,85 @@
+{
+  "stage": "teacher",
+  "started": "2026-12-05T17:22:11+08:00",
+  "status": "PASS",
+  "splits": {
+    "train": {
+      "name": "Train158",
+      "n_expected": 158,
+      "authorized_rows_sha256": "d2fe1e6094561166ca1a7afd15c85984f9c08d23af6de8f939b26c91fb6e68ce",
+      "registry": [
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/train-NCCT.json",
+          "size": 151506,
+          "mtime_ns": 1796389733768053052,
+          "sha256": "72f59d52a3ae695e4c84cfd36e9a57457cd455f0e06ff39e1550ee40e024ec23"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/train-V5.json",
+          "size": 422905,
+          "mtime_ns": 1796390980661483023,
+          "sha256": "ca5a95d123f51adda6c1a1b51a3aac845b9b13be45db91e672707e0ebfa0793a"
+        }
+      ],
+      "labels": {
+        "1": 78,
+        "0": 80
+      },
+      "hospitals": {
+        "[4] 广西": 158
+      }
+    }
+  },
+  "scope": "E10 allowlist only; new_Test80 untouched",
+  "region_protocol": "E10/E09 aligned 1.5mm DHW ROI + Euclidean 3–8mm shell inside valid crop",
+  "grid_dhw": [
+    14,
+    10,
+    10
+  ],
+  "errors": {},
+  "teacher": {
+    "status": "PASS",
+    "cohort": "Train158",
+    "origin": "/model/ISCDM-2026/训练验证/train/enhance",
+    "registration": "native NCCT shape, spacing, affine and classifier bounds matched; curated registration QC",
+    "full_gzip_crc": true
+  },
+  "weights": {
+    "flexict": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+      "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+    },
+    "v2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+      "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+    },
+    "v4": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+      "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+    },
+    "v5_refiner": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+      "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+    },
+    "totalseg_crop": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+    },
+    "totalseg_fast": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+    }
+  },
+  "cohort_references": {
+    "selected_cases": "/model/ISCDM-2026/selected_cases.csv",
+    "allowlist": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/configs/case_manifest.csv",
+      "size": 71224,
+      "mtime_ns": 1796363536407725850,
+      "sha256": "f1d228bd0983ea34637beddae779b56b8fb4a558fc8a87764a02147353f95779"
+    }
+  },
+  "finished": "2026-12-05T17:23:16+08:00",
+  "seconds": 65.15390768274665
+}

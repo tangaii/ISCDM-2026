@@ -1,0 +1,56 @@
+{
+  "status": "COMPLETE",
+  "finished": "2026-12-05T17:59:56+08:00",
+  "groups": {
+    "G1": {
+      "status": "COMPLETE",
+      "seeds": {
+        "503": true,
+        "1208": true
+      }
+    },
+    "G2": {
+      "status": "COMPLETE",
+      "seeds": {
+        "503": true,
+        "1208": true
+      }
+    },
+    "G3": {
+      "status": "COMPLETE",
+      "seeds": {
+        "503": true,
+        "1208": true
+      }
+    },
+    "G4": {
+      "status": "COMPLETE",
+      "seeds": {
+        "503": true,
+        "1208": true
+      }
+    },
+    "Teacher": {
+      "status": "COMPLETE",
+      "seeds": {
+        "503": true,
+        "1208": true
+      }
+    },
+    "G5": {
+      "status": "COMPLETE",
+      "seeds": {
+        "503": true,
+        "1208": true
+      }
+    },
+    "G6": {
+      "status": "COMPLETE",
+      "seeds": {
+        "503": true,
+        "1208": true
+      }
+    }
+  },
+  "reasons": {}
+}

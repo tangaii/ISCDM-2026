@@ -1,0 +1,89 @@
+{
+  "removed": {
+    "G1/seed503": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G1/seed503/latest.pt",
+      "bytes": 1736273679,
+      "removed_at": "2026-12-05T18:08:19+08:00",
+      "basis": "600-step best strict reload + SHA256 + verified AdamW/RNG recovery payload"
+    },
+    "G1/seed1208": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G1/seed1208/latest.pt",
+      "bytes": 1736273679,
+      "removed_at": "2026-12-05T18:08:19+08:00",
+      "basis": "600-step best strict reload + SHA256 + verified AdamW/RNG recovery payload"
+    },
+    "G2/seed503": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G2/seed503/latest.pt",
+      "bytes": 1738447467,
+      "removed_at": "2026-12-05T18:08:19+08:00",
+      "basis": "600-step best strict reload + SHA256 + verified AdamW/RNG recovery payload"
+    },
+    "G2/seed1208": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G2/seed1208/latest.pt",
+      "bytes": 1738447467,
+      "removed_at": "2026-12-05T18:08:19+08:00",
+      "basis": "600-step best strict reload + SHA256 + verified AdamW/RNG recovery payload"
+    },
+    "G3/seed503": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G3/seed503/latest.pt",
+      "bytes": 1740223379,
+      "removed_at": "2026-12-05T18:08:19+08:00",
+      "basis": "600-step best strict reload + SHA256 + verified AdamW/RNG recovery payload"
+    },
+    "G3/seed1208": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G3/seed1208/latest.pt",
+      "bytes": 1740223379,
+      "removed_at": "2026-12-05T18:08:19+08:00",
+      "basis": "600-step best strict reload + SHA256 + verified AdamW/RNG recovery payload"
+    },
+    "G4/seed503": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G4/seed503/latest.pt",
+      "bytes": 1741999291,
+      "removed_at": "2026-12-05T18:08:19+08:00",
+      "basis": "600-step best strict reload + SHA256 + verified AdamW/RNG recovery payload"
+    },
+    "G4/seed1208": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G4/seed1208/latest.pt",
+      "bytes": 1741999291,
+      "removed_at": "2026-12-05T18:08:19+08:00",
+      "basis": "600-step best strict reload + SHA256 + verified AdamW/RNG recovery payload"
+    },
+    "G5/seed503": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G5/seed503/latest.pt",
+      "bytes": 1741999611,
+      "removed_at": "2026-12-05T18:08:19+08:00",
+      "basis": "600-step best strict reload + SHA256 + verified AdamW/RNG recovery payload"
+    },
+    "G5/seed1208": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G5/seed1208/latest.pt",
+      "bytes": 1741999611,
+      "removed_at": "2026-12-05T18:08:19+08:00",
+      "basis": "600-step best strict reload + SHA256 + verified AdamW/RNG recovery payload"
+    },
+    "G6/seed503": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G6/seed503/latest.pt",
+      "bytes": 1741999611,
+      "removed_at": "2026-12-05T18:08:19+08:00",
+      "basis": "600-step best strict reload + SHA256 + verified AdamW/RNG recovery payload"
+    },
+    "G6/seed1208": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G6/seed1208/latest.pt",
+      "bytes": 1741999611,
+      "removed_at": "2026-12-05T18:08:19+08:00",
+      "basis": "600-step best strict reload + SHA256 + verified AdamW/RNG recovery payload"
+    },
+    "Teacher/seed503": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/Teacher/seed503/latest.pt",
+      "bytes": 1730894955,
+      "removed_at": "2026-12-05T18:08:19+08:00",
+      "basis": "600-step best strict reload + SHA256 + verified AdamW/RNG recovery payload"
+    },
+    "Teacher/seed1208": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/Teacher/seed1208/latest.pt",
+      "bytes": 1730894955,
+      "removed_at": "2026-12-05T18:08:19+08:00",
+      "basis": "600-step best strict reload + SHA256 + verified AdamW/RNG recovery payload"
+    }
+  },
+  "total_bytes": 24343675986
+}
