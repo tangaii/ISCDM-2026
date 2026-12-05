@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "validated": "2026-12-05T20:54:13+08:00",
+  "protocol_sha256": "81139536749403317a90574d3ff1460316abe9a507d2d48774ccf02618e3a311",
+  "e13_audit": {
+    "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/results/historical_audit.json",
+    "size": 943381,
+    "mtime_ns": 1796465196782680530,
+    "sha256": "a7a45f97ba8d7ef2da80df05deccbea9dfc0a5d95607412bce8e2879f142ebda"
+  },
+  "e10_allowlist": {
+    "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/configs/case_manifest.csv",
+    "size": 71224,
+    "mtime_ns": 1796363536407725850,
+    "sha256": "f1d228bd0983ea34637beddae779b56b8fb4a558fc8a87764a02147353f95779"
+  },
+  "token_weights": {
+    "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/cache/old_test_region_token_masks.npz",
+    "size": 169944,
+    "mtime_ns": 1796465196724680748,
+    "sha256": "61762f2c22a4cfc497186205c5ce434c3e4ab5e11df7d28524fba59373be9db7"
+  },
+  "cache_lineage_sha256": "b6c1a6023e169eba89bff91eba752231d9adff57d99475070679dbf382b6f593",
+  "splits": {
+    "test": {
+      "n": 200,
+      "labels": {
+        "0": 100,
+        "1": 100
+      },
+      "case_records_sha256": "20b4d599c99a96ca5917fb4c129156b1d31d46f027313d66e51438f10f6ac9b0",
+      "e13_registry": [
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/test-NCCT.json",
+          "size": 185685,
+          "mtime_ns": 1796389782159874871,
+          "sha256": "275b3fba94a45ac0cbbdd0d3bda1accf8f407905cc442b98c99732a31d09906e"
+        },
+        {
+          "path": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/runs/G0/test-V5.json",
+          "size": 426458,
+          "mtime_ns": 1796389918075376911,
+          "sha256": "7c3d1d317ea9368fffd28989f690c426a0a47b5b9d9c21ad5733fa3e72fea5ac"
+        }
+      ]
+    }
+  },
+  "isolated": "new_Test80 untouched",
+  "medical_image_reuse": "existing audited images, no full cache created"
+}

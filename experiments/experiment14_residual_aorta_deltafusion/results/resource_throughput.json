@@ -1,0 +1,649 @@
+{
+  "method": "contiguous fixed-active scheduler windows",
+  "measurements": {
+    "full": {
+      "monitor_snapshots": 615,
+      "longest_sample_gap_s": 2.7394543699920177,
+      "windows": [
+        {
+          "jobs": [
+            "G1-1208",
+            "G1-503"
+          ],
+          "n": 2,
+          "seconds": 17.79997542127967,
+          "logged_updates": 40,
+          "updates_per_second": 2.2471941142222285,
+          "device_mean_util_pct": [
+            22.0,
+            32.5
+          ],
+          "process_threads_max": 12,
+          "cpu_seconds_per_second": 1.9707892381728942,
+          "read_mib_s": 402.20034469493197,
+          "write_mib_s": 0.0026334306026041736
+        },
+        {
+          "jobs": [
+            "G1-1208",
+            "G1-503",
+            "G2-1208",
+            "G2-503"
+          ],
+          "n": 4,
+          "seconds": 81.97746622934937,
+          "logged_updates": 640,
+          "updates_per_second": 7.8070234350676815,
+          "device_mean_util_pct": [
+            84.54545454545455,
+            80.3030303030303
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.9183938559569382,
+          "read_mib_s": 42.79739343473296,
+          "write_mib_s": 33.35553621650038
+        },
+        {
+          "jobs": [
+            "G1-1208",
+            "G1-503",
+            "G2-1208",
+            "G2-503"
+          ],
+          "n": 4,
+          "seconds": 197.16989486292005,
+          "logged_updates": 1600,
+          "updates_per_second": 8.114829097577905,
+          "device_mean_util_pct": [
+            87.1025641025641,
+            88.41025641025641
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.9184988181747915,
+          "read_mib_s": 19.584414922646435,
+          "write_mib_s": 55.70065447940439
+        },
+        {
+          "jobs": [
+            "G2-1208",
+            "G2-503",
+            "G3-1208",
+            "G3-503"
+          ],
+          "n": 4,
+          "seconds": 12.748058632016182,
+          "logged_updates": 60,
+          "updates_per_second": 4.706598999263517,
+          "device_mean_util_pct": [
+            46.333333333333336,
+            59.666666666666664
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.830387152233962,
+          "read_mib_s": 303.431312006621,
+          "write_mib_s": 86.71081324287691
+        },
+        {
+          "jobs": [
+            "G3-1208",
+            "G3-503",
+            "Targets-1208",
+            "Targets-503"
+          ],
+          "n": 4,
+          "seconds": 262.89726765081286,
+          "logged_updates": 1160,
+          "updates_per_second": 4.412369935851683,
+          "device_mean_util_pct": [
+            44.88461538461539,
+            50.11538461538461
+          ],
+          "process_threads_max": 22,
+          "cpu_seconds_per_second": 3.9306228217347736,
+          "read_mib_s": 129.58152517392537,
+          "write_mib_s": 27.34458395284038
+        },
+        {
+          "jobs": [
+            "G5-1208",
+            "G5-503",
+            "Targets-1208",
+            "Targets-503"
+          ],
+          "n": 4,
+          "seconds": 171.2515728957951,
+          "logged_updates": 420,
+          "updates_per_second": 2.4525322185248823,
+          "device_mean_util_pct": [
+            50.38235294117647,
+            56.294117647058826
+          ],
+          "process_threads_max": 22,
+          "cpu_seconds_per_second": 3.9396426473147197,
+          "read_mib_s": 130.1457936889247,
+          "write_mib_s": 19.38613581096934
+        },
+        {
+          "jobs": [
+            "G4-1208",
+            "G4-503",
+            "G5-1208",
+            "G5-503"
+          ],
+          "n": 4,
+          "seconds": 287.1426367647946,
+          "logged_updates": 1880,
+          "updates_per_second": 6.547268706527736,
+          "device_mean_util_pct": [
+            90.26548672566372,
+            90.10619469026548
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.9319831172436563,
+          "read_mib_s": 15.41133023593716,
+          "write_mib_s": 38.51670788814041
+        },
+        {
+          "jobs": [
+            "G5-503",
+            "G6-1208",
+            "G6-503"
+          ],
+          "n": 3,
+          "seconds": 15.301011674106121,
+          "logged_updates": 20,
+          "updates_per_second": 1.3071031135703248,
+          "device_mean_util_pct": [
+            70.85714285714286,
+            48.285714285714285
+          ],
+          "process_threads_max": 18,
+          "cpu_seconds_per_second": 2.894579845001482,
+          "read_mib_s": 108.43977617884747,
+          "write_mib_s": 36.14854931037182
+        },
+        {
+          "jobs": [
+            "G6-1208",
+            "G6-503"
+          ],
+          "n": 2,
+          "seconds": 440.29274309799075,
+          "logged_updates": 1160,
+          "updates_per_second": 2.6346107633707523,
+          "device_mean_util_pct": [
+            72.62068965517241,
+            64.05747126436782
+          ],
+          "process_threads_max": 12,
+          "cpu_seconds_per_second": 1.9707342753248291,
+          "read_mib_s": 7.53703087779814,
+          "write_mib_s": 17.583560446684388
+        }
+      ]
+    },
+    "oof": {
+      "monitor_snapshots": 1212,
+      "longest_sample_gap_s": 2.8464405201375484,
+      "windows": [
+        {
+          "jobs": [
+            "F1-G1-1208",
+            "F1-G1-503"
+          ],
+          "n": 2,
+          "seconds": 17.76409114524722,
+          "logged_updates": 40,
+          "updates_per_second": 2.251733549042389,
+          "device_mean_util_pct": [
+            31.0,
+            29.25
+          ],
+          "process_threads_max": 12,
+          "cpu_seconds_per_second": 1.9657633883140055,
+          "read_mib_s": 31.665222929262992,
+          "write_mib_s": 0.0026387502527840494
+        },
+        {
+          "jobs": [
+            "F1-G1-1208",
+            "F1-G1-503",
+            "F2-G1-1208",
+            "F2-G1-503"
+          ],
+          "n": 4,
+          "seconds": 220.24724216014147,
+          "logged_updates": 1800,
+          "updates_per_second": 8.17263354739862,
+          "device_mean_util_pct": [
+            83.63218390804597,
+            74.59770114942529
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.9203669091674103,
+          "read_mib_s": 20.066404778346946,
+          "write_mib_s": 65.10485181046677
+        },
+        {
+          "jobs": [
+            "F2-G1-1208",
+            "F2-G1-503",
+            "F3-G1-1208",
+            "F3-G1-503"
+          ],
+          "n": 4,
+          "seconds": 12.729689918458462,
+          "logged_updates": 40,
+          "updates_per_second": 3.1422603579682415,
+          "device_mean_util_pct": [
+            56.0,
+            44.0
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.769141299382907,
+          "read_mib_s": 346.55480098169016,
+          "write_mib_s": 86.67145769593164
+        },
+        {
+          "jobs": [
+            "F3-G1-1208",
+            "F3-G1-503",
+            "F4-G1-1208",
+            "F4-G1-503"
+          ],
+          "n": 4,
+          "seconds": 223.40796959400177,
+          "logged_updates": 1820,
+          "updates_per_second": 8.146531224053811,
+          "device_mean_util_pct": [
+            79.43181818181819,
+            82.06818181818181
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.914632058960715,
+          "read_mib_s": 19.782334793300315,
+          "write_mib_s": 64.18302814379538
+        },
+        {
+          "jobs": [
+            "F1-Teacher-1208",
+            "F1-Teacher-503",
+            "F5-G1-1208",
+            "F5-G1-503"
+          ],
+          "n": 4,
+          "seconds": 204.86302580684423,
+          "logged_updates": 940,
+          "updates_per_second": 4.588431691359875,
+          "device_mean_util_pct": [
+            51.58024691358025,
+            55.4320987654321
+          ],
+          "process_threads_max": 26,
+          "cpu_seconds_per_second": 5.695024738627199,
+          "read_mib_s": 188.4990814492298,
+          "write_mib_s": 37.68960748695553
+        },
+        {
+          "jobs": [
+            "F1-Teacher-1208",
+            "F1-Teacher-503",
+            "F2-Teacher-1208",
+            "F2-Teacher-503"
+          ],
+          "n": 4,
+          "seconds": 102.4952931292355,
+          "logged_updates": 920,
+          "updates_per_second": 8.976021941222015,
+          "device_mean_util_pct": [
+            53.26829268292683,
+            47.80487804878049
+          ],
+          "process_threads_max": 26,
+          "cpu_seconds_per_second": 5.671967777749368,
+          "read_mib_s": 174.5564532528446,
+          "write_mib_s": 75.17936692257815
+        },
+        {
+          "jobs": [
+            "F1-G4-1208",
+            "F1-G4-503",
+            "F2-Teacher-1208",
+            "F2-Teacher-503"
+          ],
+          "n": 4,
+          "seconds": 204.64656275510788,
+          "logged_updates": 1800,
+          "updates_per_second": 8.795652249258572,
+          "device_mean_util_pct": [
+            62.69135802469136,
+            70.8395061728395
+          ],
+          "process_threads_max": 26,
+          "cpu_seconds_per_second": 4.656906948104669,
+          "read_mib_s": 71.69309807224603,
+          "write_mib_s": 70.07748869284174
+        },
+        {
+          "jobs": [
+            "F2-G4-1208",
+            "F2-G4-503",
+            "F3-Teacher-1208",
+            "F3-Teacher-503"
+          ],
+          "n": 4,
+          "seconds": 189.0777594074607,
+          "logged_updates": 860,
+          "updates_per_second": 4.548393225597245,
+          "device_mean_util_pct": [
+            51.653333333333336,
+            49.6
+          ],
+          "process_threads_max": 26,
+          "cpu_seconds_per_second": 5.732139006705588,
+          "read_mib_s": 245.48793437795777,
+          "write_mib_s": 40.944877119664675
+        },
+        {
+          "jobs": [
+            "F3-Teacher-1208",
+            "F3-Teacher-503",
+            "F4-Teacher-1208",
+            "F4-Teacher-503"
+          ],
+          "n": 4,
+          "seconds": 102.40698825195432,
+          "logged_updates": 840,
+          "updates_per_second": 8.202565218824015,
+          "device_mean_util_pct": [
+            37.31707317073171,
+            50.390243902439025
+          ],
+          "process_threads_max": 27,
+          "cpu_seconds_per_second": 5.779293094177149,
+          "read_mib_s": 170.6993339604087,
+          "write_mib_s": 69.86961379184446
+        },
+        {
+          "jobs": [
+            "F3-G4-1208",
+            "F3-Teacher-503",
+            "F4-Teacher-1208",
+            "F4-Teacher-503"
+          ],
+          "n": 4,
+          "seconds": 20.409200064837933,
+          "logged_updates": 60,
+          "updates_per_second": 2.9398506462470926,
+          "device_mean_util_pct": [
+            45.333333333333336,
+            20.88888888888889
+          ],
+          "process_threads_max": 26,
+          "cpu_seconds_per_second": 5.75769749067493,
+          "read_mib_s": 259.16965367069633,
+          "write_mib_s": 27.051219462108012
+        },
+        {
+          "jobs": [
+            "F3-G4-1208",
+            "F3-G4-503",
+            "F4-Teacher-1208",
+            "F4-Teacher-503"
+          ],
+          "n": 4,
+          "seconds": 184.70122120529413,
+          "logged_updates": 1740,
+          "updates_per_second": 9.420619899778584,
+          "device_mean_util_pct": [
+            71.01369863013699,
+            73.12328767123287
+          ],
+          "process_threads_max": 26,
+          "cpu_seconds_per_second": 4.57235742400058,
+          "read_mib_s": 61.57670693529776,
+          "write_mib_s": 68.66372271249762
+        },
+        {
+          "jobs": [
+            "F3-G4-1208",
+            "F3-G4-503",
+            "F4-G4-1208",
+            "F4-G4-503"
+          ],
+          "n": 4,
+          "seconds": 17.8788825199008,
+          "logged_updates": 100,
+          "updates_per_second": 5.593190731506348,
+          "device_mean_util_pct": [
+            62.5,
+            61.25
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.856505009373626,
+          "read_mib_s": 123.80986500616494,
+          "write_mib_s": 30.93842865370923
+        },
+        {
+          "jobs": [
+            "F3-G4-503",
+            "F4-G4-1208",
+            "F4-G4-503",
+            "F5-Teacher-1208"
+          ],
+          "n": 4,
+          "seconds": 20.477449636906385,
+          "logged_updates": 120,
+          "updates_per_second": 5.86010475561003,
+          "device_mean_util_pct": [
+            85.33333333333333,
+            43.77777777777778
+          ],
+          "process_threads_max": 25,
+          "cpu_seconds_per_second": 4.6455980450098515,
+          "read_mib_s": 206.29876919029303,
+          "write_mib_s": 27.012564909600066
+        },
+        {
+          "jobs": [
+            "F4-G4-1208",
+            "F4-G4-503",
+            "F5-Teacher-1208",
+            "F5-Teacher-503"
+          ],
+          "n": 4,
+          "seconds": 171.32805363833904,
+          "logged_updates": 780,
+          "updates_per_second": 4.55266947493913,
+          "device_mean_util_pct": [
+            48.55882352941177,
+            45.26470588235294
+          ],
+          "process_threads_max": 26,
+          "cpu_seconds_per_second": 5.730059842227233,
+          "read_mib_s": 252.06715925468254,
+          "write_mib_s": 45.18647572943415
+        },
+        {
+          "jobs": [
+            "F1-G6-1208",
+            "F1-G6-503",
+            "F5-Teacher-1208",
+            "F5-Teacher-503"
+          ],
+          "n": 4,
+          "seconds": 110.85054786875844,
+          "logged_updates": 1100,
+          "updates_per_second": 9.923270756427343,
+          "device_mean_util_pct": [
+            75.0909090909091,
+            89.68181818181819
+          ],
+          "process_threads_max": 25,
+          "cpu_seconds_per_second": 4.08486930110715,
+          "read_mib_s": 40.91439239316768,
+          "write_mib_s": 52.55143597167361
+        },
+        {
+          "jobs": [
+            "F1-G6-1208",
+            "F1-G6-503",
+            "F5-G4-1208",
+            "F5-Teacher-503"
+          ],
+          "n": 4,
+          "seconds": 28.170854035764933,
+          "logged_updates": 200,
+          "updates_per_second": 7.099536270575452,
+          "device_mean_util_pct": [
+            79.16666666666667,
+            76.83333333333333
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.922138812679409,
+          "read_mib_s": 78.34837460724036,
+          "write_mib_s": 19.59985063104628
+        },
+        {
+          "jobs": [
+            "F1-G6-1208",
+            "F1-G6-503",
+            "F5-G4-1208",
+            "F5-G4-503"
+          ],
+          "n": 4,
+          "seconds": 210.49829360842705,
+          "logged_updates": 1380,
+          "updates_per_second": 6.55587262178525,
+          "device_mean_util_pct": [
+            86.53012048192771,
+            81.90361445783132
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.929248003969986,
+          "read_mib_s": 10.515469001224178,
+          "write_mib_s": 65.67320532282248
+        },
+        {
+          "jobs": [
+            "F1-G6-1208",
+            "F1-G6-503",
+            "F2-G6-1208",
+            "F5-G4-503"
+          ],
+          "n": 4,
+          "seconds": 28.316755063831806,
+          "logged_updates": 140,
+          "updates_per_second": 4.944069321658189,
+          "device_mean_util_pct": [
+            91.5,
+            79.16666666666667
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.8902762605276098,
+          "read_mib_s": 78.10829427715875,
+          "write_mib_s": 19.534867651786165
+        },
+        {
+          "jobs": [
+            "F1-G6-1208",
+            "F1-G6-503",
+            "F2-G6-1208",
+            "F2-G6-503"
+          ],
+          "n": 4,
+          "seconds": 12.94047224149108,
+          "logged_updates": 60,
+          "updates_per_second": 4.636615950353172,
+          "device_mean_util_pct": [
+            55.0,
+            61.666666666666664
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.7355669173345323,
+          "read_mib_s": 299.1489672098663,
+          "write_mib_s": 85.4863991325662
+        },
+        {
+          "jobs": [
+            "F2-G6-1208",
+            "F2-G6-503",
+            "F3-G6-1208",
+            "F3-G6-503"
+          ],
+          "n": 4,
+          "seconds": 367.3091914206743,
+          "logged_updates": 1720,
+          "updates_per_second": 4.682703401315397,
+          "device_mean_util_pct": [
+            90.51388888888889,
+            86.86111111111111
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.9367650844977193,
+          "read_mib_s": 7.548306889017163,
+          "write_mib_s": 37.636622405991574
+        },
+        {
+          "jobs": [
+            "F2-G6-503",
+            "F3-G6-1208",
+            "F3-G6-503",
+            "F4-G6-1208"
+          ],
+          "n": 4,
+          "seconds": 30.710203737020493,
+          "logged_updates": 140,
+          "updates_per_second": 4.558745399374638,
+          "device_mean_util_pct": [
+            83.07692307692308,
+            85.84615384615384
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.894796694422865,
+          "read_mib_s": 89.90993245744866,
+          "write_mib_s": 18.012386607294715
+        },
+        {
+          "jobs": [
+            "F4-G6-1208",
+            "F4-G6-503",
+            "F5-G6-1208",
+            "F5-G6-503"
+          ],
+          "n": 4,
+          "seconds": 362.4041187129915,
+          "logged_updates": 1720,
+          "updates_per_second": 4.746082925625264,
+          "device_mean_util_pct": [
+            88.35211267605634,
+            88.92957746478874
+          ],
+          "process_threads_max": 24,
+          "cpu_seconds_per_second": 3.934668306375633,
+          "read_mib_s": 7.650320924458663,
+          "write_mib_s": 38.14603790678284
+        },
+        {
+          "jobs": [
+            "F4-G6-503",
+            "F5-G6-1208",
+            "F5-G6-503"
+          ],
+          "n": 3,
+          "seconds": 38.38123955205083,
+          "logged_updates": 140,
+          "updates_per_second": 3.6476153879850233,
+          "device_mean_util_pct": [
+            87.25,
+            66.75
+          ],
+          "process_threads_max": 18,
+          "cpu_seconds_per_second": 2.9183528543443087,
+          "read_mib_s": 43.23095949649549,
+          "write_mib_s": 14.411846456909018
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "COMPLETE",
+  "wall_seconds": 94.18200194090605,
+  "exit_codes": {
+    "0": 0,
+    "1": 0
+  },
+  "peak_memory": {
+    "current": 108483198976,
+    "anon": 7927029760,
+    "file": 100439285760
+  },
+  "peak_ppu_mib": {
+    "0": 1406,
+    "1": 1406
+  },
+  "minimum_disk_bytes": 760621625344,
+  "initial_events": {
+    "version": 1,
+    "current": 93576331264,
+    "limit": 180388626432,
+    "anon": 2608775168,
+    "file": 90796400640,
+    "oom": null,
+    "oom_kill": 0,
+    "failcnt": 0,
+    "under_oom": 0,
+    "event_source": "memory.oom_control + memory.failcnt",
+    "events": {
+      "oom_kill_disable": 0,
+      "under_oom": 0,
+      "oom_kill": 0
+    }
+  },
+  "final_events": {
+    "version": 1,
+    "current": 102847922176,
+    "limit": 180388626432,
+    "anon": 2599206912,
+    "file": 100075683840,
+    "oom": null,
+    "oom_kill": 0,
+    "failcnt": 0,
+    "under_oom": 0,
+    "event_source": "memory.oom_control + memory.failcnt",
+    "events": {
+      "oom_kill_disable": 0,
+      "under_oom": 0,
+      "oom_kill": 0
+    }
+  },
+  "cold_cache_hints": 0
+}

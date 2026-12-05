@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETE",
+  "metrics": {
+    "n": 40,
+    "positive": 20,
+    "negative": 20,
+    "auroc": 0.995,
+    "auroc_probability_fp64": 0.995,
+    "auprc": 0.9954545454545454,
+    "acc": 0.925,
+    "sen": 0.95,
+    "spe": 0.9,
+    "f1": 0.926829268292683,
+    "ba": 0.925,
+    "brier": 0.04038212291576558,
+    "logloss": 0.12507759250431824,
+    "ece": 0.03499125532783223,
+    "tn": 18,
+    "fp": 2,
+    "fn": 1,
+    "tp": 19,
+    "threshold": 0.5,
+    "numeric": {
+      "p_exact_zero": 0,
+      "p_exact_one": 0,
+      "logloss_clipped": 0,
+      "probability_ties": 0,
+      "ranking_ties": 0
+    },
+    "logloss_logspace": 0.12507759250431824
+  },
+  "method": "double-seed equal probability raw"
+}

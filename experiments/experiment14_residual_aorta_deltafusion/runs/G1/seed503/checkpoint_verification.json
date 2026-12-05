@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "weight_sha256": "ac2679666280a9c19d3ae8bd381b8ad6a69a2c8bde2065f401bb5264d2274f2b",
+  "config_sha256": "99566665a474d95d321faa99e6b2574ef7cf2d99bb8e058059a5d6222a3c2a00",
+  "strict_load": true,
+  "step": 600,
+  "max_absolute_reloaded_logit_difference": 0.0,
+  "reloaded_n": 40,
+  "resume_verifications": [
+    {
+      "status": "PASS",
+      "step": 200,
+      "restored_at": "2026-12-05T19:31:32+08:00",
+      "model_all_tensor_probes": "3b5694554367e0086c3b8e4ecbb2d9218e52342854d90e87d8ca0a86ca3dfb6c",
+      "optimizer_tensor_probes": "6bde94f59bc19036dc100aac5e1eb44980102bfc31ec4374e69dfd82e87884ee",
+      "optimizer_slots": 225,
+      "cpu_rng": "b283581b5e9379c5f3f3686a8a52461a70293dc1a5922c081c1e679b8ae9d455",
+      "ppu_rng": "16d03f663af4c8d054862660c98a9218ee878277ae1d79a8f16912b2dc7ce5f2"
+    }
+  ],
+  "predictions_sha256": "b89457a33446d1c7fca1bb25b39b1b19f203e86ff3502f2c24435bc4090fec04",
+  "independent_val_after_all_runs": {
+    "status": "PASS",
+    "n": 40,
+    "max_abs_logit_diff": 0.0
+  }
+}

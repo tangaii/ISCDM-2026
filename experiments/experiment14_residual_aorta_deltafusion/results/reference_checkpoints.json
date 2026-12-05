@@ -1,0 +1,109 @@
+{
+  "at": "2026-12-05T20:35:01+08:00",
+  "status": "PASS",
+  "system_c": {
+    "configuration": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+    "config_sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc",
+    "data": {
+      "classifier_0": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed503/best.pt",
+        "sha256": "3912315a506d3e33fe285c3e851418cba3fc337c86fa5b189abebef2b6371353"
+      },
+      "classifier_1": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed1208/best.pt",
+        "sha256": "492a5c07e7d02a9f96effe2bb21d017a25151ead00df025f6fa453cc0e8b8603"
+      },
+      "classifier_2": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed2026/best.pt",
+        "sha256": "a0f03ca61d466290fadb79602bf8e4c9ed04171e0ae06a8b4ce7bb7906b18597"
+      },
+      "flexict": {
+        "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+        "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+      },
+      "totalseg_crop": {
+        "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+      },
+      "totalseg_fast": {
+        "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+      },
+      "v2": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+        "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+      },
+      "v4": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+        "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+      },
+      "v5_refiner": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+        "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+      }
+    }
+  },
+  "e13": {
+    "G4": {
+      "503": {
+        "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G4/seed503/best.pt",
+        "sha256": "5f01ea94c7b459bae02840ab7f49afabb87611227733bfef243caa76dd77b074",
+        "config_path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G4/seed503/config.json",
+        "config_sha256": "8279933f9693889f5fa3457836d3011a71fbb67917abefe78c03f16ea9f5de44",
+        "val_path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G4/seed503/val_predictions.csv",
+        "val_sha256": "fe96b7c989e22656fc332114188c008369c71e8f42465104fa614593e76113e5",
+        "replay_sha256": "744afcc2538e3ad472af05b77882aa1b27001a83c7493d2deadfc1ce98b1f452"
+      },
+      "1208": {
+        "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G4/seed1208/best.pt",
+        "sha256": "4996d6d83f49b9623e467e4f7e718d562251ef107bc255c7a84b66a4113c66a9",
+        "config_path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G4/seed1208/config.json",
+        "config_sha256": "7bf1c2bd478ed71c2693412646eb664cec6cb444bcbb64f631fb571903b6e79a",
+        "val_path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G4/seed1208/val_predictions.csv",
+        "val_sha256": "3e3316919bebc20041e3a5a0e4960aae2bb4b399cc8835e50be5fac9f3402464",
+        "replay_sha256": "7418ed9412d32620beb2d5c7bf647ce75f6de2040a10ade389796759f85242ca"
+      }
+    },
+    "G5": {
+      "503": {
+        "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G5/seed503/best.pt",
+        "sha256": "72d27b98065a6cd388d7c2666be39ed9bb863c45667b7d23f171854408ec0e90",
+        "config_path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G5/seed503/config.json",
+        "config_sha256": "2cbd6fa7bd10e33da6eb953c93f88ccc6cfcb1aa11287f6fb90319e738f2d899",
+        "val_path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G5/seed503/val_predictions.csv",
+        "val_sha256": "f356cf81d071162d502de12147ae2fc3420a11b9141233183ab066cab9cf63d3",
+        "replay_sha256": "2f6eb7964453605752abba9c94b2f92e99b1fae9672f56f673629ce37a527988"
+      },
+      "1208": {
+        "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G5/seed1208/best.pt",
+        "sha256": "5dee2f1f004ec596447e095d1e693550a28f305d4a511d51edcd23a6dbae59d8",
+        "config_path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G5/seed1208/config.json",
+        "config_sha256": "c15ceee39ebfaf559dfad2dd33969668433072a4aee2d1276b6c951f3d535f0a",
+        "val_path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G5/seed1208/val_predictions.csv",
+        "val_sha256": "432f73cda284bd7d8b5cc0649868b7f9b2c749979f8ee995fbbef3090221dbf0",
+        "replay_sha256": "b123088a9272d3c2cf093941e9b2e10006443d300fce4e6d887440871341b2fb"
+      }
+    },
+    "G6": {
+      "503": {
+        "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G6/seed503/best.pt",
+        "sha256": "02c79d4af1ccf178e4c9693e5248f43b85f34bdb85963880541bf6e6a1e79acc",
+        "config_path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G6/seed503/config.json",
+        "config_sha256": "4512bfe8ec31aa873b124bd5a0d09e9a8795d0e41d150a9c4594a6dd674debc5",
+        "val_path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G6/seed503/val_predictions.csv",
+        "val_sha256": "13c0cf5672464dfccfc07de8f9f856b7e5b85fa5172c5f1900ce4625bfe0465d",
+        "replay_sha256": "be9916211b6ceffda5d457659514b8b6b6efe2b2e0ab773c07eb840d501ab7d3"
+      },
+      "1208": {
+        "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G6/seed1208/best.pt",
+        "sha256": "12a13d843cf686e55ba71ebb7d77fac0a59b41d1de3053e707b4e9bd14e18c44",
+        "config_path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G6/seed1208/config.json",
+        "config_sha256": "6c7ff65fd10335ec95dfe7f990b7569f98a42156a218216ca99a8239bd5376b2",
+        "val_path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G6/seed1208/val_predictions.csv",
+        "val_sha256": "6dc5522776b5a5549db4f26aaae358934eae7832f275557539c7fac5c2b6d418",
+        "replay_sha256": "f4bceb7cf28976e8a49f202ae93cfe69aa341332aaea3f7af79855f228cbed12"
+      }
+    }
+  },
+  "protocol_sha256": "81139536749403317a90574d3ff1460316abe9a507d2d48774ccf02618e3a311"
+}

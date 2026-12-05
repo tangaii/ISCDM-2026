@@ -1,0 +1,111 @@
+{
+  "step": 480,
+  "epoch": 15,
+  "sample_presentations": 1920,
+  "backbone_calls": 1920,
+  "backbone_sample_forwards": 3840,
+  "validation": {
+    "480": {
+      "n": 32,
+      "positive": 16,
+      "negative": 16,
+      "auroc": 0.89453125,
+      "auroc_probability_fp64": 0.89453125,
+      "auprc": 0.8835446773406332,
+      "acc": 0.8125,
+      "sen": 0.8125,
+      "spe": 0.8125,
+      "f1": 0.8125,
+      "ba": 0.8125,
+      "brier": 0.13205727256643823,
+      "logloss": 0.4047213672108929,
+      "ece": 0.15260330748744022,
+      "tn": 13,
+      "fp": 3,
+      "fn": 3,
+      "tp": 13,
+      "threshold": 0.5,
+      "numeric": {
+        "p_exact_zero": 0,
+        "p_exact_one": 0,
+        "logloss_clipped": 0,
+        "probability_ties": 0,
+        "ranking_ties": 0
+      },
+      "logloss_logspace": 0.40472136721089297
+    }
+  },
+  "initial_global_sha256": "953b37f37406d2c4a290977015856d5935b2e55151e34b240bfbe7d45728db67",
+  "gradient_probe_max": {
+    "backbone.blocks.0.attn.qkv.weight": 0.05646735429763794,
+    "backbone.cls_token": 0.040630634874105453,
+    "delta_gate.0.weight": 0.0006138629396446049,
+    "delta_projection.0.weight": 0.00010599422239465639,
+    "head.1.weight": 0.4622599184513092
+  },
+  "resumes": [],
+  "peak_cgroup_bytes": 97709903872,
+  "peak_device_allocated": 5213573120,
+  "peak_device_reserved": 5786042368,
+  "last_loss": 0.8474549651145935,
+  "last_gradient_norm": 53.94572448730469,
+  "status": "COMPLETE",
+  "completed": "2026-12-05T20:04:41+08:00",
+  "group": "G1",
+  "seed": 503,
+  "fold": 3,
+  "physical_ppu": 0,
+  "training_config_sha256": "3beee56468ce5e960bb0224d87f4fb32c4a098984a7e06dab1a8d76fdcc338d0",
+  "weight_sha256": "b945cc1c1d7c61b4a199304e94b1b9a873356a0f0235207b6b0f4d1535e6db66",
+  "seconds": 241.44746290147305,
+  "seconds_after_setup": 238.03302993252873,
+  "timing": {
+    "setup_seconds": 3.4144315607845783,
+    "prior_seconds": 192.56893558055162,
+    "steps100": {
+      "100": 47.95455480366945,
+      "200": 45.729466646909714,
+      "300": 48.99220744520426,
+      "400": 46.476050708442926
+    }
+  },
+  "parameter_probe_change_l2": {
+    "backbone.blocks.0.attn.qkv.weight": 0.0018688732955785986,
+    "backbone.cls_token": 0.0025120625885718477,
+    "delta_gate.0.weight": 0.049632424146128874,
+    "delta_projection.0.weight": 0.055265642184594996,
+    "head.1.weight": 0.05823524283111607
+  },
+  "n_unique_train": 126,
+  "fixed_metrics": {
+    "n": 32,
+    "positive": 16,
+    "negative": 16,
+    "auroc": 0.89453125,
+    "auroc_probability_fp64": 0.89453125,
+    "auprc": 0.8835446773406332,
+    "acc": 0.8125,
+    "sen": 0.8125,
+    "spe": 0.8125,
+    "f1": 0.8125,
+    "ba": 0.8125,
+    "brier": 0.13205727256643823,
+    "logloss": 0.4047213672108929,
+    "ece": 0.15260330748744022,
+    "tn": 13,
+    "fp": 3,
+    "fn": 3,
+    "tp": 13,
+    "threshold": 0.5,
+    "numeric": {
+      "p_exact_zero": 0,
+      "p_exact_one": 0,
+      "logloss_clipped": 0,
+      "probability_ties": 0,
+      "ranking_ties": 0
+    },
+    "logloss_logspace": 0.40472136721089297
+  },
+  "n_eval": 32,
+  "teacher_has_gradients": null
+}

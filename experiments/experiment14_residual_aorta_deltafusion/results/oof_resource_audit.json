@@ -1,0 +1,105 @@
+{
+  "status": "COMPLETE",
+  "stage": "oof",
+  "elapsed_seconds": 3105.017943341285,
+  "completed": [
+    "F1-G1-503",
+    "F1-G1-1208",
+    "F2-G1-503",
+    "F2-G1-1208",
+    "F3-G1-503",
+    "F3-G1-1208",
+    "F4-G1-503",
+    "F4-G1-1208",
+    "F5-G1-503",
+    "F5-G1-1208",
+    "F1-Teacher-503",
+    "F1-G4-503",
+    "F1-Teacher-1208",
+    "F1-G4-1208",
+    "F2-Teacher-503",
+    "F2-G4-503",
+    "F2-Teacher-1208",
+    "F2-G4-1208",
+    "F3-Teacher-503",
+    "F3-G4-503",
+    "F3-Teacher-1208",
+    "F3-G4-1208",
+    "F4-Teacher-503",
+    "F4-G4-503",
+    "F4-Teacher-1208",
+    "F4-G4-1208",
+    "F5-Teacher-503",
+    "F5-G4-503",
+    "F5-Teacher-1208",
+    "F5-G4-1208",
+    "F1-G6-503",
+    "F1-G6-1208",
+    "F2-G6-503",
+    "F2-G6-1208",
+    "F3-G6-503",
+    "F3-G6-1208",
+    "F4-G6-503",
+    "F4-G6-1208",
+    "F5-G6-503",
+    "F5-G6-1208"
+  ],
+  "failed": [],
+  "pending": [],
+  "peak_bytes": {
+    "current": 110689550336,
+    "anon": 22168674304,
+    "file": 93525037056
+  },
+  "peak_ppu_mib": {
+    "0": 17895,
+    "1": 17895
+  },
+  "disk_min_bytes": 656053010432,
+  "initial_events": {
+    "version": 1,
+    "current": 86281977856,
+    "limit": 180388626432,
+    "anon": 2631569408,
+    "file": 83494760448,
+    "oom": null,
+    "oom_kill": 0,
+    "failcnt": 0,
+    "under_oom": 0,
+    "event_source": "memory.oom_control + memory.failcnt",
+    "events": {
+      "oom_kill_disable": 0,
+      "under_oom": 0,
+      "oom_kill": 0
+    }
+  },
+  "final_events": {
+    "version": 1,
+    "current": 93211631616,
+    "limit": 180388626432,
+    "anon": 2486038528,
+    "file": 90552692736,
+    "oom": null,
+    "oom_kill": 0,
+    "failcnt": 0,
+    "under_oom": 0,
+    "event_source": "memory.oom_control + memory.failcnt",
+    "events": {
+      "oom_kill_disable": 0,
+      "under_oom": 0,
+      "oom_kill": 0
+    }
+  },
+  "observed_step_throughput": {
+    "two_jobs": {
+      "updates": 60,
+      "seconds": 5.077848669141531,
+      "updates_per_second": 11.816027595431216
+    },
+    "four_jobs": {
+      "updates": 18480,
+      "seconds": 1615.400671493262,
+      "updates_per_second": 11.439886293297905
+    }
+  }
+}

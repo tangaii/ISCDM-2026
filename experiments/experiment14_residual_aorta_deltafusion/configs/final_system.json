@@ -1,0 +1,200 @@
+{
+  "schema": "e14.ncct-only.v1",
+  "phase": "FROZEN",
+  "architecture": "e14-residual-aorta-deltafusion-v1",
+  "threshold": 0.5,
+  "preprocess": "e14-e10-hu-delta-full-grid-xy-v1",
+  "backbone_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+  "protocol_sha256": "81139536749403317a90574d3ff1460316abe9a507d2d48774ccf02618e3a311",
+  "data_audit_sha256": "51f814086678ee03fef4e875913af20f669f5d75920a51d8aab0848b1d89cf87",
+  "selection_sha256": "515c8655594cd1a977235b89132b402779a79da65b172f6e97c8c0e5f4fde830",
+  "cold_fixtures": {
+    "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/cold_fixtures.json",
+    "size": 767,
+    "mtime_ns": 1796469494689241284,
+    "sha256": "3207dca5b64c34cc9fd7edfc872511f20de835c7c9af4890545c2f45d7df76bc"
+  },
+  "authorization": {
+    "split": "val",
+    "source": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/results/audit.json",
+      "size": 1226756,
+      "mtime_ns": 1796464344988893461,
+      "sha256": "4b3c8f0e1ca169cab4c13a3773508e17a605bc79c660c82d9a2fee24388fbd01"
+    },
+    "case_records_sha256": "05111b11daf532bf4e95180b7fd96c783fdf5e59490552534410d1f1030e2af4"
+  },
+  "v5": {
+    "weights": {
+      "flexict": {
+        "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+        "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+      },
+      "v2": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+        "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+      },
+      "v4": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+        "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+      },
+      "v5_refiner": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+        "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+      },
+      "totalseg_crop": {
+        "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+      },
+      "totalseg_fast": {
+        "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+      }
+    },
+    "protocol": {
+      "recipe": "aorta-v5-residual-3d-2mm-v1",
+      "precision": "bf16",
+      "compact_batch_size": 96,
+      "native_reconstruction_batch_size": 24,
+      "channels_last_3d": true,
+      "residual_projection": "upstream patch_change in native V4 HU, linear, half-to-even int16"
+    },
+    "attempts": 2
+  },
+  "system_c": {
+    "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+    "size": 14599,
+    "mtime_ns": 1796454107780645024,
+    "sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc"
+  },
+  "e13_frozen": {
+    "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/configs/final_system.json",
+    "size": 4462,
+    "mtime_ns": 1796465144793875781,
+    "sha256": "a0ad7421c4bb9d5d80e39b616022202d27b28856f203926509de406ea8e77c7e"
+  },
+  "upstream_code_sha256": {
+    "/model/ISCDM-2026/experiments/experiment05_external_generalization/code/experiment.py": "8a40dc310a0c6fdc19db7306271304b1a8efb4c986988bf830486d090e04ff42",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/envs/totalsegmentator_pkgs/nnunetv2/inference/predict_from_raw_data.py": "045babda2878e4a0eaaaede57b76664177a282ec7699b361c852e29ddeb14b59",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/envs/totalsegmentator_pkgs/totalsegmentator/nnunet.py": "7b4f9a256f5fe9f2c04133d14b7efc5d7f3a95ab87ca05309779dd49282c22f3",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/envs/totalsegmentator_pkgs/totalsegmentator/python_api.py": "4b5580576e8c01892ad2fdbdbcb4cba56199b6ebcc6b0744c0a65ace6322d995",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/__init__.py": "e46889d5cec6019e420f27946cc4ad166dcb7e38bd62ff3d793f86bf6e7334d2",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/checkpoints.py": "4777b9fb9e310004f72d62ee9d53a5a2ec84c7ee6dcc7763367a26c050cdbc12",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/flexi_ct_2d.py": "62f3e5463c939a2c4725677c7e7f1129d531b1e07cb80fe7f9abb946940a1b4d",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/flexi_ct_3d.py": "5697a462f598963d759f659b6a5864f210acbcf363a424d0e978dfe0393debb4",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/flexi_ct_vlm.py": "fa95c586e957c720cccbc4da4e7b729b5d7e8eb7a089c4dd1464c7a4022517ec",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/__init__.py": "b745baf826d0df619d7eaaf1d6fdd9c04e2cf87a2e74abad1ca37e435757a894",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/attention.py": "d3223edeeaaef56965146e565d8fc700cef18a9e4141650906b899df8fd6c7ef",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/block.py": "064beeddbe57274ab0e8efcbad7695293cbaf9dc1be431b270a061febd42b1cf",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/ffn_layers.py": "398b40e2f64e8630c47a41e63193a85a540a5fa986e4bb02fa28254759413893",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/layer_scale.py": "f9a10ee763a62136f9e814bfe2f2209c2cb501dfdc5573f858ab01ba9a69c23f",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/patch_embed.py": "c592c7262779c8e1789ed502aee81bdd55eba4607065f8d04ae95eea683d0ef1",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/rms_norm.py": "8509ffc53f0bbe9e353a8b9e57ca2396795640b4ecc85140c27b17127c971869",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/rope_position_encoding.py": "13097c89f66cfc33e3842c6ab94276ab643b72437e5268712b4e4ab143585e27",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/models.py": "5044bdab25eb35abe383a58c5e1bd2eeeb92ebed093bdf6662f037ad816f7b58",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/primus.py": "bf2d3a62f976597be3b08f5685944c62ebd30a78ead9ff12ba259350ffd66b56",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/text_tower.py": "14b5c2309dda20b2d0bfd5e85c41322020c62b171bd3641cffcdc897e3a11f9d",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/utils/__init__.py": "83e6ec1f0cea862f18ae111560e2eadf2fff1873e3fdd7d358dee8d32d0ade8d",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/utils/dtype.py": "0c53f5cc155ea7e9899bc611493193fef9b985f23cb7d990401e22c363ac4419",
+    "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/utils/utils.py": "d6fe7fe621b2ae3db89e3af588fbee0c78afe2130f4548dff87c94cbd734fe40",
+    "/model/ISCDM-2026/experiments/experiment09_aorta_refinement_ensemble/code/classification_metrics.py": "1a2dced4cf1df757b4dcb4a5ec848413cdb1a86c10db935799a45055fee16bda",
+    "/model/ISCDM-2026/experiments/experiment09_aorta_refinement_ensemble/code/common.py": "dd4e3e85922c81142096392b311ee2746aa8aeef921736890aa9f12e20296e5a",
+    "/model/ISCDM-2026/experiments/experiment09_aorta_refinement_ensemble/code/delta_fusion.py": "a9cda9eefcdc2ee845f60d33703edb2db72f30d2faeb2631bfcadf0a16f052e3",
+    "/model/ISCDM-2026/experiments/experiment09_aorta_refinement_ensemble/code/views.py": "88f74281b1843ea6d2d4e518088741e344267d423b3941fed5becfac1eaa1446",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/aorta_views.py": "9effcd57550c0e72fe706e5d794aec598519b215eecd727adb0f8123f6891c25",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/common.py": "3c8d601ec474fea2b89558345d06d704e25abf542708c135c5f19b3f78943b66",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/delta_fusion.py": "3d5b4a57a630df52e6ec4f5083cd819475eca8e17446376393437094d7273504",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/train_classifier.py": "f6565cbffb20b9f586f3ef37c72304ea9ee3adf6973fe927634082ae80c202d9",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/views.py": "88f74281b1843ea6d2d4e518088741e344267d423b3941fed5becfac1eaa1446",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/aorta_v5.py": "3d0dfcc77da4495030439a96b155b950e5ba42f376cd291b9e386578b1f5448c",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/aorta_v5_prior.py": "531fa8267173b9872e0eb52fc8a9c9a2a4c402b2361ce3c01749f7372275234f",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/cta_data.py": "35ed18606ba0a010a4fddb131b7b565d1dfa2d4d19f06bb86c9d858dc058ed3b",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/cta_models.py": "9db197169056cad43d21d84776a277e00466e78935c6f2857ab49d85238dce29",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/infer_v5_ncct_only.py": "a4b124d482fe59c3e746180acc4f49952a3dac1c5c894064cdaf5e4e2dc306d7",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/isal.py": "0d6ab8a71f3ffb956979b003bf24adcfe7d92bdd512b5a8cf480843b48c0150c",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/robust_cta.py": "b8bc262c5ac430bfa5c779018dad41e6afb52143570cd77ba47d176613c53d05",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/structure_cta.py": "e4388b99879965a0bc33b869b4e2cef37b2f698499a690b4c29a67c61c0f9244",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/train_cta.py": "19787f7b577928f5120ee6fba26ef300c5c308cf3dbf3ed3706d9ef718b8dd6d",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/validate_cta.py": "50f392f8869739491a7ff069ef59953e1838ddff351b8934a04c0427a618e429",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/diagnosis.py": "126877495d4c3e0cef5457b05fe2b24ea1cc47d16cbdef347699deef6857705f",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/final_inference.py": "2e9c3f1c18f2db1e592cd866057feb0fc2e85a0c1b063488ebcf42619fc4f3e5",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/g3a_native.py": "363e2843303f348bf934df37281afaaa9f90aacc8e894963d2d4806690a6d89e",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/generation_v5.py": "0cd840abb759a75526050a59d805a3f69b37569a79abaf9aa2a43daef1092350",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/ops.py": "1d4b0beab6ce008169c94c692ad4693ea2ffc65ed866c29b74da1adeeed49cf8",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/runtime.py": "6912a210f2c792699821e53187535f7a3ba6eb3a90e171a0eca84a1c1a587b40",
+    "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/select_diagnosis.py": "0fbd3d2b4bd0823da40f30b87786fe77d21afcf9293cc5a3c9a66e1a97303bac",
+    "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/diagnosis.py": "126877495d4c3e0cef5457b05fe2b24ea1cc47d16cbdef347699deef6857705f",
+    "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/code/select_e12.py": "78433c1a04e0cd8e7d5301692e92f55dddca2071eb61f4fea6bf059eb4accffc",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/analysis.py": "85d3626a5ac5e0f0c9daa7021418b27aaf8412510e3af96e81146f9040d1ac8e",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/audit.py": "a43ccc91e96fe27a8d9040c0f695cc42c7a87c4e2a8b69967f9b8b510a225ed9",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/data.py": "8d1440149cf0aea242392b42dff9f93a7082652bba8b518f8b3be04b132560a9",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/deployment_audit.py": "3370e9283af9ed030824575d5be55160ff6997c840d6ebae79c8f1d3f0488d3f",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/geometry.py": "60cd5d432c8fc8843e7b9be64218b48ee93cf8667f75fb18bf71451b0b541a5a",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/inference.py": "763ad09ba37ab11e6acd5695ccd992e4d9531c2f876699e94165894488280b9c",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/model.py": "bb20e187bdb1b4459fa46f0538ce9ff776e4aa10efbef82f0edae721f7ca24a4",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/prediction.py": "3f74980f4b5daaa110589809bcd3521ba688636093eda1fb4a0bb03e3f157621",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/resources.py": "110047205e1d3fdf28a44a7c64f8b140885525ecd184bb8202f059acada0d2fc",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/settings.py": "ca496549f26052dd5d191165c4ad1f54b94d23828461c94f223b661d2c67fdb1",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/train.py": "a9a7217e6594f7b7c9b88c94b416edfc9fd35e604255ee39d6398b5387ba83ff",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/v5_bridge.py": "e281386a6a3be2e12d11248f8d8e6b236eac39e87bcb2137b99ca8723c877224"
+  },
+  "e14_code_sha256": {
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/inference.py": "000c063bffaf30e8fa672f35e67977b763ba3bcf6b782b9fb575f3830df7d1d7",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/settings.py": "2223984c34a29ff9cab9f39518a19b066fa72e96377c343eba172bbe218811e0",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/audit.py": "cd3b3bfc395fd74f7ab406a360c4cae52e6fe4a071354ae5416b6f13e69ff182",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/data.py": "adf24544702427d8bbddc1924f1ae651af3742ff29387116d5401d261b129dee",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/model.py": "880115c2450ede8021345833e24c62277f7c84fd99d97008d692d87e40821815",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/metrics.py": "970cb410eee7de2c7b64c86ac8265e35463eb0da84effafb64d7639ace17fbcd",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/prediction.py": "12fbe621a0c6d318f081992f0801c046a5dd2c6d4cf407333e25cfae24942c8d",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/calibration.py": "a6b08f7d0b9b9d786bfa2435707ac021e3d66ad5a71dac5fa98c7652dff71261"
+  },
+  "deployment_dependency_sha256": {
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/classification_metrics.py": "1a2dced4cf1df757b4dcb4a5ec848413cdb1a86c10db935799a45055fee16bda",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/roi_e07_reference.py": "614471fdc7936f882f73991a446427c3a88c2d71cc9a5a2e0f0a1f2a83f1d5fb",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/openpyxl.py": "d68d065fa5fd37d6c9c77a079ee93b926e31067a8d9de27fe2e59ea2317c6bd8",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/v5/validate_robust_cta.py": "e7dfd6ea62be4e6991deb45c1d632f803eb5dd945b415a7f8de201cf19beb75d"
+  },
+  "entrypoint": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/inference.py",
+  "systems": {
+    "G4": {
+      "group": "G4",
+      "members": [
+        {
+          "group": "G4",
+          "seed": 503,
+          "fold": null,
+          "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G4/seed503/best.pt",
+          "step": 600,
+          "sha256": "0d51307294e59a88f6656e03e024c1db400bcf06c0056df4db149dc060138ada",
+          "config_sha256": "1aea69d5b5e6ae47d9f5a65ffb6440fc8bc3779fe799622b7620e6a3062a134c",
+          "predictions_sha256": "c881b0354a9b29d613c91fccc4e47e390cc51e19ded0ead2567000b44bc00aff"
+        },
+        {
+          "group": "G4",
+          "seed": 1208,
+          "fold": null,
+          "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G4/seed1208/best.pt",
+          "step": 600,
+          "sha256": "4f5795034464cdd41490b10bb4e7d68fa2b01fc4f2c9667ae4704afc4b4d72ce",
+          "config_sha256": "ad645ddaf1e2ea48313736e220679d4ec16677cef3bb8e926f0b12d79ac95e84",
+          "predictions_sha256": "bbcd468a4891ccbb858b224167b8788f35aa5dee8f4073cecd28aee2cded67c2"
+        }
+      ],
+      "combine": "equal_seed_probabilities",
+      "threshold": 0.5,
+      "calibration": {
+        "kind": "raw"
+      },
+      "fallback": "System C"
+    }
+  },
+  "primary": "G4",
+  "probe_groups": [
+    "G4",
+    "G1"
+  ],
+  "frozen_at": "2026-12-05T20:53:35+08:00",
+  "recommendation": "G4",
+  "selection": "GO_REPLACEMENT",
+  "acceptance_sha256": "ba91f9c461efa5ba33e9fa762122ba6c26401423683bc45e5eebc43f72e15d3a"
+}

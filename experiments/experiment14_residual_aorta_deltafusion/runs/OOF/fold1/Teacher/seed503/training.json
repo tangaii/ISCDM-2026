@@ -1,0 +1,49 @@
+{
+  "step": 480,
+  "epoch": 15,
+  "sample_presentations": 1920,
+  "backbone_calls": 960,
+  "backbone_sample_forwards": 1920,
+  "validation": {},
+  "initial_global_sha256": null,
+  "gradient_probe_max": {
+    "backbone.blocks.0.attn.qkv.weight": 0.026253828778862953,
+    "backbone.cls_token": 0.007966184057295322,
+    "project.0.weight": 0.19784554839134216
+  },
+  "resumes": [],
+  "peak_cgroup_bytes": 107756457984,
+  "peak_device_allocated": 3916648960,
+  "peak_device_reserved": 4001366016,
+  "last_loss": 0.02263358235359192,
+  "last_gradient_norm": 12.726361274719238,
+  "status": "COMPLETE",
+  "completed": "2026-12-05T20:10:21+08:00",
+  "group": "Teacher",
+  "seed": 503,
+  "fold": 1,
+  "physical_ppu": 0,
+  "training_config_sha256": "f9262b6a3acd455e11f22d2bf8959cee28f293f79762c8cae602bd9b0ade24da",
+  "weight_sha256": "e41c6c5423359550c6adbd3222e791374b632e368bc18e45f6e44f25d14cb07f",
+  "seconds": 314.1308315061033,
+  "seconds_after_setup": 107.04223791509867,
+  "timing": {
+    "setup_seconds": 207.08859099820256,
+    "prior_seconds": 291.64212869107723,
+    "steps100": {
+      "100": 23.26803094148636,
+      "200": 19.63438869267702,
+      "300": 22.37040850520134,
+      "400": 19.278631892055273
+    }
+  },
+  "parameter_probe_change_l2": {
+    "backbone.blocks.0.attn.qkv.weight": 0.0019109694830402985,
+    "backbone.cls_token": 0.0024378111351158714,
+    "project.0.weight": 0.02417044467113328
+  },
+  "n_unique_train": 127,
+  "fixed_metrics": null,
+  "n_eval": 0,
+  "teacher_has_gradients": null
+}

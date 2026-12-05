@@ -1,0 +1,107 @@
+{
+  "at": "2026-12-05T20:18:41+08:00",
+  "reference": "https://github.com/tangaii/ISCDM-2026/commit/c003851ba78ecf50f75fabd43bf5541fd2ad6e8b",
+  "file_release_check": {
+    "code/audit.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/audit.py",
+      "server_git_blob": "6d12f9ee593082f1f710b08464c6af0b508e960d",
+      "commit_git_blob": "6d12f9ee593082f1f710b08464c6af0b508e960d",
+      "match": true,
+      "server_sha256": "a43ccc91e96fe27a8d9040c0f695cc42c7a87c4e2a8b69967f9b8b510a225ed9"
+    },
+    "code/data.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/data.py",
+      "server_git_blob": "9af52f1277204ee3d67167d395ed11eec831cd05",
+      "commit_git_blob": "9af52f1277204ee3d67167d395ed11eec831cd05",
+      "match": true,
+      "server_sha256": "8d1440149cf0aea242392b42dff9f93a7082652bba8b518f8b3be04b132560a9"
+    },
+    "code/geometry.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/geometry.py",
+      "server_git_blob": "3ea755a94baade1c78c4046673a57197393a96b0",
+      "commit_git_blob": "3ea755a94baade1c78c4046673a57197393a96b0",
+      "match": true,
+      "server_sha256": "60cd5d432c8fc8843e7b9be64218b48ee93cf8667f75fb18bf71451b0b541a5a"
+    },
+    "code/model.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/model.py",
+      "server_git_blob": "a997aa3aa629c139406e22d89b12d0eaeecf5c3b",
+      "commit_git_blob": "a997aa3aa629c139406e22d89b12d0eaeecf5c3b",
+      "match": true,
+      "server_sha256": "bb20e187bdb1b4459fa46f0538ce9ff776e4aa10efbef82f0edae721f7ca24a4"
+    },
+    "code/train.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/train.py",
+      "server_git_blob": "f44e7355eb81d75fad129f463945c7e5575fc402",
+      "commit_git_blob": "f44e7355eb81d75fad129f463945c7e5575fc402",
+      "match": true,
+      "server_sha256": "a9a7217e6594f7b7c9b88c94b416edfc9fd35e604255ee39d6398b5387ba83ff"
+    },
+    "code/prediction.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/prediction.py",
+      "server_git_blob": "d456951ab1f3ebd2cbee864b34e833d2ee447c6f",
+      "commit_git_blob": "d456951ab1f3ebd2cbee864b34e833d2ee447c6f",
+      "match": true,
+      "server_sha256": "3f74980f4b5daaa110589809bcd3521ba688636093eda1fb4a0bb03e3f157621"
+    },
+    "code/analysis.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/analysis.py",
+      "server_git_blob": "78086c4144ad350d2a917aad969d325c0edb7fd7",
+      "commit_git_blob": "78086c4144ad350d2a917aad969d325c0edb7fd7",
+      "match": true,
+      "server_sha256": "85d3626a5ac5e0f0c9daa7021418b27aaf8412510e3af96e81146f9040d1ac8e"
+    },
+    "code/inference.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/inference.py",
+      "server_git_blob": "1b351f608a03b4d9f1c0d8e4fece6206c9b309d1",
+      "commit_git_blob": "1b351f608a03b4d9f1c0d8e4fece6206c9b309d1",
+      "match": true,
+      "server_sha256": "763ad09ba37ab11e6acd5695ccd992e4d9531c2f876699e94165894488280b9c"
+    },
+    "code/v5_bridge.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/v5_bridge.py",
+      "server_git_blob": "0306b662a94105d66da411b9fa0f17ca8472e8d3",
+      "commit_git_blob": "0306b662a94105d66da411b9fa0f17ca8472e8d3",
+      "match": true,
+      "server_sha256": "e281386a6a3be2e12d11248f8d8e6b236eac39e87bcb2137b99ca8723c877224"
+    },
+    "code/deployment_audit.py": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/deployment_audit.py",
+      "server_git_blob": "0b55c5cd22c0f8ef6e5d619fe3d7c228af4562d0",
+      "commit_git_blob": "0b55c5cd22c0f8ef6e5d619fe3d7c228af4562d0",
+      "match": true,
+      "server_sha256": "3370e9283af9ed030824575d5be55160ff6997c840d6ebae79c8f1d3f0488d3f"
+    },
+    "configs/protocol.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/configs/protocol.json",
+      "server_git_blob": "2d9611ceec5273d9f5f731085e6c3604a89629e0",
+      "commit_git_blob": "c59cf30c557811581c52923d4356f11b24aefa25",
+      "match": false,
+      "server_sha256": "89db9d6b4bf86ebeadfca863801cec650840d28df12a36dd54e88b3d90da9eb7"
+    },
+    "configs/final_system.json": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/configs/final_system.json",
+      "server_git_blob": "17a701d1912175c606a0e2e03265856054125ff4",
+      "commit_git_blob": "17a701d1912175c606a0e2e03265856054125ff4",
+      "match": true,
+      "server_sha256": "a0ad7421c4bb9d5d80e39b616022202d27b28856f203926509de406ea8e77c7e"
+    }
+  },
+  "protocol_json_differences": {},
+  "server_digest_matches_frozen_g4": true,
+  "protocol_byte_check": {
+    "server_size": 3457,
+    "remote_size": 3454,
+    "remote_sha256": "ad8c05e4feb99842cf0eb5761782dfe679b027770a85f69bf4f16df49ea3935d",
+    "normalized_endlines_identical": false,
+    "format_only_difference": true
+  },
+  "public_task_source": {
+    "path": "https://www.imagecomputing.org/isicdm2026/#/Challenge/Four",
+    "asset": "https://www.imagecomputing.org/isicdm2026/assets/index-DgUASQuY.js",
+    "asset_sha256": "93cfabc1bfda65515e1457747361e3512d9a06911170c25e20e45a79f2e4b6a1",
+    "read_at": "2026-12-05T20:32:05+08:00",
+    "classification_input": "generated CTA, optional original NCCT and aorta-segmentation prior",
+    "official_scoring": "site lists generation metrics incl. SSIM and diagnostic AUROC, sensitivity and specificity, and mentions a combined evaluation without specifying an equation in the task description"
+  }
+}

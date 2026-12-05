@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "weight_sha256": "66c38d4adc39a32907cd908dedb97bc839ac1321b578852efcd7675ad4eeee0d",
+  "config_sha256": "19eeed7ebb5b07ad676ad6b35e3010657c66e602da22b495ea8b21d3938ee342",
+  "strict_load": true,
+  "step": 480,
+  "max_absolute_reloaded_logit_difference": 0.0,
+  "reloaded_n": 32,
+  "resume_verifications": [],
+  "predictions_sha256": "1e0aa79fa7eb1f6a24fb1ac53a2b9db125d5197ccc91fa7fd831548282090f33"
+}

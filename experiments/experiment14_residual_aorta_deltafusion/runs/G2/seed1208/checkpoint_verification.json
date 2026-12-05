@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "weight_sha256": "90f02f79e93f3b865d2910b3f60311df4a3577a2dc79cd58aea1374ff14e7ebf",
+  "config_sha256": "14d7605b57c55539ea62941287971ec5aa399580c8fbde94cc77306ee8474cc5",
+  "strict_load": true,
+  "step": 600,
+  "max_absolute_reloaded_logit_difference": 0.0,
+  "reloaded_n": 40,
+  "resume_verifications": [],
+  "predictions_sha256": "a55d24f792d423cf607d302210dc951b5589740e092a24aaf7ab553a03257657",
+  "independent_val_after_all_runs": {
+    "status": "PASS",
+    "n": 40,
+    "max_abs_logit_diff": 0.0
+  }
+}

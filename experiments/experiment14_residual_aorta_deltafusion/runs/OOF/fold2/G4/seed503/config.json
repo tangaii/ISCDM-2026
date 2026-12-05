@@ -1,0 +1,102 @@
+{
+  "architecture": "e14-residual-aorta-deltafusion-v1",
+  "group": "G4",
+  "seed": 503,
+  "physical_ppu": 0,
+  "fold": 2,
+  "scope": "CLASSIFIER_LEVEL_OOF_WITH_FIXED_GENERATOR",
+  "features": [
+    "aorta",
+    "absolute_delta",
+    "teacher"
+  ],
+  "train_n": 126,
+  "held_n": 32,
+  "fit_case_ids_sha256": "ff1e9dbe7cce03dd8811e0275c56330b155b916fb2cf7b064f31b4a23619007f",
+  "fit_patient_groups_sha256": "ff1e9dbe7cce03dd8811e0275c56330b155b916fb2cf7b064f31b4a23619007f",
+  "held_ids_sha256": "5e383dcd228735b92d1d67753688974bbea2d2505a3818f32c02cebcc14364ee",
+  "folds_sha256": "2d54d3b1fd32174320d8516e10623b3b6502b39db46eab07ee972e65d9f75cd8",
+  "sample_augmentation_stream_sha256": "b823837612a25bf89be5b1bef9118484ff715cf757e3182400228f99869476cd",
+  "preprocess": "e14-e10-hu-delta-full-grid-xy-v1",
+  "input_dhw": [
+    224,
+    160,
+    160
+  ],
+  "patch_grid": [
+    14,
+    10,
+    10
+  ],
+  "patch_size": 16,
+  "protocol_sha256": "81139536749403317a90574d3ff1460316abe9a507d2d48774ccf02618e3a311",
+  "e14_data_audit_sha256": "51f814086678ee03fef4e875913af20f669f5d75920a51d8aab0848b1d89cf87",
+  "cache_lineage_sha256": "a740bc761096b3b89a0a071cba06171ab7215381581e0bd609e65f00e0f6b868",
+  "token_sha256": "c8007132540a54590f80399f8719e96dc7c7c459acf71c551d9b7c919244d3df",
+  "backbone_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+  "backbone_path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+  "code_sha256": {
+    "settings.py": "2223984c34a29ff9cab9f39518a19b066fa72e96377c343eba172bbe218811e0",
+    "audit.py": "cd3b3bfc395fd74f7ab406a360c4cae52e6fe4a071354ae5416b6f13e69ff182",
+    "data.py": "adf24544702427d8bbddc1924f1ae651af3742ff29387116d5401d261b129dee",
+    "model.py": "880115c2450ede8021345833e24c62277f7c84fd99d97008d692d87e40821815",
+    "metrics.py": "970cb410eee7de2c7b64c86ac8265e35463eb0da84effafb64d7639ace17fbcd",
+    "prediction.py": "12fbe621a0c6d318f081992f0801c046a5dd2c6d4cf407333e25cfae24942c8d",
+    "train.py": "860220024f98e9e2ae8cc5e6135e86200c1a424caebfcff1f64919a693e07e29",
+    "teacher.py": "0f460e41b3f9af33834ea119110626abaa8f738d8f26de9d8a210147df489cb8",
+    "preflight.py": "bf10084d0e52b3344c2f28dd2d05f7f328e6bf9a860b9d0eb5ea38a6c6f1f83d"
+  },
+  "teacher_targets": {
+    "status": "COMPLETE",
+    "seed": 503,
+    "fold": 2,
+    "created": "2026-12-05T20:13:58+08:00",
+    "ordered_fit_ids_sha256": "ff1e9dbe7cce03dd8811e0275c56330b155b916fb2cf7b064f31b4a23619007f",
+    "n_unique": 126,
+    "protocol_sha256": "81139536749403317a90574d3ff1460316abe9a507d2d48774ccf02618e3a311",
+    "teacher": {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/OOF/fold2/Teacher/seed503/best.pt",
+      "sha256": "6d555a744c31703ca56ff7fefc77cfafe81e9611245748f0f43c54b155fef396",
+      "config_sha256": "41e89544e954e4eeb8c2d6ffe879b98a93cfd1baa38d89ca6a2ef8bfb9973ac0",
+      "step": 480,
+      "source": "E14 official initialization outer-train only"
+    },
+    "sha256": "a4ef1abd057030d746b776dcd2b22de9f619f5476cb1458bd2b3b456c820968c",
+    "flip_axes": [
+      [],
+      [
+        -2
+      ],
+      [
+        -1
+      ],
+      [
+        -1,
+        -2
+      ]
+    ],
+    "target_shape": [
+      126,
+      4,
+      864
+    ],
+    "teacher_eval_mode": true,
+    "teacher_parameters_frozen": true,
+    "teacher_has_gradients": false
+  },
+  "cta_audit_sha256": null,
+  "updates": 480,
+  "step_rule": "fixed_final_epoch",
+  "epochs": 15,
+  "effective_batch": 4,
+  "microbatch": 2,
+  "monitor_at": [],
+  "optimizer": "AdamW",
+  "backbone_lr": 8e-06,
+  "head_lr": 0.0002,
+  "weight_decay": 0.05,
+  "gradient_clip": 1.0,
+  "scheduler": "constant",
+  "precision": "BF16 autocast, FP32 parameters and optimizer",
+  "threshold": 0.5
+}

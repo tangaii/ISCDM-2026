@@ -1,0 +1,72 @@
+{
+  "name": "Residual Aorta-Aware DeltaFusion (R-DeltaFusion)",
+  "status": "PRESPECIFIED",
+  "cohorts": {"train": "Train158", "val": "Val40", "historical": "old_Test200 after deployment freeze", "excluded": "new_Test80"},
+  "seeds": [503, 1208],
+  "groups": {
+    "G1": [],
+    "G2": ["aorta"],
+    "G3": ["aorta", "absolute_delta"],
+    "G4": ["aorta", "absolute_delta", "teacher"],
+    "G5": ["aorta", "absolute_delta", "consistency"],
+    "G6": ["aorta", "absolute_delta", "teacher", "consistency"]
+  },
+  "shape_dhw": [224, 160, 160],
+  "spacing_mm": 1.5,
+  "patch_size": 16,
+  "global_path": {"widths": [864, 864, 64], "head": [1792, 256, 1], "delta": "E10 float32 (sCTA-NCCT)/2000 clamped to [-2,2]"},
+  "local_path": {"projection": [864, 128], "head": [384, 128, 1], "dropout": 0.15, "scale": 1, "last_linear_init": "zero", "pool": "FP32 normalized NCCT-derived soft patch occupancy", "delta": "weighted mean of absolute paired token differences"},
+  "training": {
+    "optimizer": "AdamW", "backbone_lr": 0.000008, "head_lr": 0.0002, "weight_decay": 0.05, "clip_grad_norm": 1.0,
+    "precision": "BF16 autocast, FP32 parameters and optimizer", "epochs": 15,
+    "full_updates": 600, "monitor_at": [200, 400, 600], "scheduler": "constant",
+    "effective_batch": 4, "microbatch": 2, "workers": 0, "cpu_threads": 2,
+    "tail": "Each epoch permutes all patients. Fill the final batch from the beginning of that epoch's permutation.",
+    "augmentation": "E13 acquisition effects within valid bounds. E10 HU processing before assembling the full grid. Full-grid synchronized XY flips. View 1 uses E13 per-case seed. View 2 adds 9000013 and shares view 1 flips.",
+    "kd_weight": 0.05, "js_weight": 0.05,
+    "js": "Symmetric BCE over two views. JS reuses both views' features and bypasses head and HU projection dropout. Both views reuse the same official backbone stochastic-depth draws. KD is also symmetric in G6.",
+    "selected_checkpoint": "Final fixed epoch only. Full step 600. OOF step 15*ceil(outer_train_n/4)."
+  },
+  "oof": {
+    "scope": "CLASSIFIER_LEVEL_OOF_WITH_FIXED_GENERATOR",
+    "first": "G1",
+    "top_local_candidates": 2,
+    "val_order": ["auroc descending", "ba descending", "acc descending", "logloss ascending", "group ascending"],
+    "fold_source": "E05 protocol: E03 fixed seed 0 folds with the two audited duplicate pairs excluded",
+    "fallback_fold_seed": 1405,
+    "teacher": "Use matching seed E13 Teacher for full training. Fit a separate official-init Teacher per required outer-fold and seed, with exactly the outer-train IDs, then share its four-flip targets."
+  },
+  "calibration": {
+    "kind": "positive_platt",
+    "fit_source": "Complete 158 double-seed OOF patients, one row per patient",
+    "loss": "Mean FP64 Bernoulli logistic loss plus 0.01/2*((a-1)^2+b^2)",
+    "l2": 0.01, "optimizer": "L-BFGS-B with analytic gradient", "slope_bounds": [0.001, 20.0], "intercept_bounds": [-20.0, 20.0],
+    "input_logit_clip": 40.0, "gtol": 1e-9, "ftol": 1e-13, "maxiter": 400,
+    "reject_boundary": true,
+    "confirm": {"max_sen_spe_drop": 0.05, "acc_ba_brier_logloss_no_worse": true},
+    "meaningful": {"brier": 0.001, "logloss": 0.005, "ece": 0.005, "threshold_metric": 0.025},
+    "epsilon": 1e-12,
+    "threshold": 0.5
+  },
+  "selection": {
+    "oof_max_drop": {"auroc": 0.005, "ba": 0.025},
+    "val_reference": "System C",
+    "val_max_drop": {"auroc": 0.005, "acc": 0.025, "sen": 0.05, "spe": 0.05, "brier": 0.01, "logloss": 0.05},
+    "promotion": {"oof_auroc_gain": 0.005, "oof_ba_gain": 0.025, "or_val": "Compared with System C, all of AUROC, BA, ACC, SEN, SPE, F1, Brier and LogLoss must be no worse and Brier must improve >= 0.001 or LogLoss >= 0.005"},
+    "simplicity": "Prefer otherwise eligible G1 over a local candidate when both absolute OOF differences from G1 are below the OOF tolerances and the candidate does not improve Val AUROC by .005, BA or ACC by .025, Brier by .001, or LogLoss by .005.",
+    "rank": ["raw OOF AUROC desc", "raw OOF BA desc", "deployment Val AUROC desc", "deployment Val BA desc", "deployment Val ACC desc", "deployment Val minimum(SEN,SPE) desc", "deployment Val Brier asc", "deployment Val LogLoss asc", "G1 before local", "group number asc"],
+    "deployment_gate": "Both preselected fresh V5 cases, approved NCCT-only prior, classification replay, ROI fallback where applicable, resume and two-shard merge with identity checks.",
+    "otherwise": "NO_GO_REPLACEMENT; retain frozen E13 G4 and E12 System C"
+  },
+  "deployment": {
+    "cold_fixtures": "Use Val40 case with fewest native voxels per label, ties by lexical ID, before training",
+    "generation_attempts": 2,
+    "probability_ensemble": "arithmetic mean of both raw sigmoid probabilities",
+    "fallback": "For an invalid classification ROI on valid V5, use same model base logits with raw 0.5 only if its Val40 ensemble meets the System C numerical margins, else use independently accepted G1 if its frozen deployment mode meets those margins, else System C with its own raw probability contract.",
+    "cold_logit_tolerance": 0.0,
+    "cold_probability_tolerance": 1e-12
+  },
+  "metrics": {"auc_rank": "stable FP64 probability log-odds when available", "ece_bins": 10, "historical_logloss": "FP64 probability logloss with machine epsilon clipping, plus exact log-space loss when available", "bootstrap_draws": 2000, "bootstrap_seed": 20261205},
+  "deadline_bjt": {"no_large_launch": "2026-12-06T08:00:00+08:00", "freeze": "2026-12-06T08:30:00+08:00", "end": "2026-12-06T09:00:00+08:00"},
+  "resource": {"memory_hard_gib": 130, "begin_stop_gib": 120, "emergency_gib": 128, "free_disk_gib": 50, "monitor_seconds": 2.5, "max_jobs": 4, "max_per_device": 2}
+}

@@ -1,0 +1,608 @@
+{
+  "status": "SEALED_BEFORE_DEPLOYMENT",
+  "at": "2026-12-05T20:50:31+08:00",
+  "numeric": {
+    "G1": {
+      "status": "NO_GO_NUMERIC",
+      "oof_margins": {
+        "auroc": true,
+        "ba": true
+      },
+      "val_margins": {
+        "auroc": false,
+        "acc": false,
+        "sen": false,
+        "spe": true,
+        "brier": false,
+        "logloss": false
+      },
+      "promotion_oof": false,
+      "promotion_val": false,
+      "oof_delta_vs_g1": {
+        "auroc": 0.0,
+        "ba": 0.0,
+        "acc": 0.0,
+        "sen": 0.0,
+        "spe": 0.0,
+        "f1": 0.0,
+        "brier": 0.0,
+        "logloss": 0.0,
+        "ece": 0.0
+      },
+      "val_delta_vs_c": {
+        "auroc": -0.012500000000000067,
+        "ba": -0.04999999999999993,
+        "acc": -0.04999999999999993,
+        "sen": -0.15000000000000002,
+        "spe": 0.050000000000000044,
+        "f1": -0.056690837178641984,
+        "brier": 0.03281810902795816,
+        "logloss": 0.10187245528900102,
+        "ece": 0.03741456138185913
+      },
+      "oof_paired_vs_g1": null,
+      "val_delta_vs_e13_g4": {
+        "auroc": -0.010000000000000009,
+        "ba": -0.04999999999999993,
+        "acc": -0.04999999999999993,
+        "sen": -0.15000000000000002,
+        "spe": 0.050000000000000044,
+        "f1": -0.056690837178641984,
+        "brier": 0.025300572152858528,
+        "logloss": 0.07982919501082025,
+        "ece": 0.021292816198897016
+      },
+      "oof": {
+        "n": 158,
+        "positive": 78,
+        "negative": 80,
+        "auroc": 0.8793269230769231,
+        "auroc_probability_fp64": 0.8793269230769231,
+        "auprc": 0.8814612071609284,
+        "acc": 0.810126582278481,
+        "sen": 0.8205128205128205,
+        "spe": 0.8,
+        "f1": 0.810126582278481,
+        "ba": 0.8102564102564103,
+        "brier": 0.1465250383907972,
+        "logloss": 0.47192295999405764,
+        "ece": 0.09465807253094576,
+        "tn": 64,
+        "fp": 16,
+        "fn": 14,
+        "tp": 64,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.4719229599940577
+      },
+      "val": {
+        "n": 40,
+        "positive": 20,
+        "negative": 20,
+        "auroc": 0.9874999999999999,
+        "auroc_probability_fp64": 0.9874999999999999,
+        "auprc": 0.9883466819221968,
+        "acc": 0.925,
+        "sen": 0.85,
+        "spe": 1.0,
+        "f1": 0.918918918918919,
+        "ba": 0.925,
+        "brier": 0.05042644172316298,
+        "logloss": 0.1589178831433251,
+        "ece": 0.06237797531848553,
+        "tn": 20,
+        "fp": 0,
+        "fn": 3,
+        "tp": 17,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.1589178831433251
+      },
+      "mode": "raw",
+      "calibration": {
+        "kind": "raw"
+      },
+      "global_only_val": {
+        "n": 40,
+        "positive": 20,
+        "negative": 20,
+        "auroc": 0.9874999999999999,
+        "auroc_probability_fp64": 0.9874999999999999,
+        "auprc": 0.9883466819221968,
+        "acc": 0.925,
+        "sen": 0.85,
+        "spe": 1.0,
+        "f1": 0.918918918918919,
+        "ba": 0.925,
+        "brier": 0.05042644172316298,
+        "logloss": 0.1589178831433251,
+        "ece": 0.06237797531848553,
+        "tn": 20,
+        "fp": 0,
+        "fn": 3,
+        "tp": 17,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.1589178831433251
+      }
+    },
+    "G4": {
+      "status": "ELIGIBLE_FOR_DEPLOYMENT_PROBE",
+      "oof_margins": {
+        "auroc": true,
+        "ba": true
+      },
+      "val_margins": {
+        "auroc": true,
+        "acc": true,
+        "sen": true,
+        "spe": true,
+        "brier": true,
+        "logloss": true
+      },
+      "promotion_oof": true,
+      "promotion_val": false,
+      "oof_delta_vs_g1": {
+        "auroc": 0.03974358974358971,
+        "ba": 0.012980769230769185,
+        "acc": 0.012658227848101333,
+        "sen": 0.038461538461538436,
+        "spe": -0.012500000000000067,
+        "f1": 0.017033911548679503,
+        "brier": -0.03125697175732939,
+        "logloss": -0.01852579418053224,
+        "ece": 0.00034860237703593366
+      },
+      "val_delta_vs_c": {
+        "auroc": 0.0,
+        "ba": 0.025000000000000022,
+        "acc": 0.025000000000000022,
+        "sen": 0.0,
+        "spe": 0.050000000000000044,
+        "f1": 0.024390243902439046,
+        "brier": 0.0036696902945866743,
+        "logloss": 0.023470238779805697,
+        "ece": 0.04118334506511588
+      },
+      "oof_paired_vs_g1": {
+        "delta": {
+          "auroc": 0.03974358974358971,
+          "ba": 0.012980769230769185,
+          "acc": 0.012658227848101333,
+          "sen": 0.038461538461538436,
+          "spe": -0.012500000000000067,
+          "brier": -0.03125697175732939,
+          "logloss": -0.01852579418053224
+        },
+        "bootstrap": {
+          "patient": {
+            "auroc": {
+              "ci95_percentile": [
+                0.004639561938382526,
+                0.07856647403522399
+              ],
+              "valid_replicates": 2000
+            },
+            "ba": {
+              "ci95_percentile": [
+                -0.051125801282051325,
+                0.07542304593070104
+              ],
+              "valid_replicates": 2000
+            },
+            "acc": {
+              "ci95_percentile": [
+                -0.05063291139240511,
+                0.07594936708860756
+              ],
+              "valid_replicates": 2000
+            },
+            "sen": {
+              "ci95_percentile": [
+                -0.04761904761904756,
+                0.12676056338028163
+              ],
+              "valid_replicates": 2000
+            },
+            "spe": {
+              "ci95_percentile": [
+                -0.10667857142857134,
+                0.0810889377749843
+              ],
+              "valid_replicates": 2000
+            },
+            "brier": {
+              "ci95_percentile": [
+                -0.06658570939386134,
+                0.002532276958154521
+              ],
+              "valid_replicates": 2000
+            },
+            "logloss": {
+              "ci95_percentile": [
+                -0.1528554618842672,
+                0.11438232285673176
+              ],
+              "valid_replicates": 2000
+            }
+          },
+          "hospital": {
+            "auroc": null,
+            "ba": null,
+            "acc": null,
+            "sen": null,
+            "spe": null,
+            "brier": null,
+            "logloss": null
+          }
+        },
+        "left_only_correct": 14,
+        "right_only_correct": 12,
+        "both_incorrect": 16,
+        "both_correct": 116,
+        "probability_correlation": {
+          "pearson": 0.8073669051429179,
+          "spearman": 0.8844345327286915
+        },
+        "mcnemar_exact_p": 0.8450189828872681
+      },
+      "val_delta_vs_e13_g4": {
+        "auroc": 0.0025000000000000577,
+        "ba": 0.025000000000000022,
+        "acc": 0.025000000000000022,
+        "sen": 0.0,
+        "spe": 0.050000000000000044,
+        "f1": 0.024390243902439046,
+        "brier": -0.0038478465805129557,
+        "logloss": 0.0014269785016249315,
+        "ece": 0.02506159988215377
+      },
+      "oof": {
+        "n": 158,
+        "positive": 78,
+        "negative": 80,
+        "auroc": 0.9190705128205128,
+        "auroc_probability_fp64": 0.9190705128205128,
+        "auprc": 0.9082902639459449,
+        "acc": 0.8227848101265823,
+        "sen": 0.8589743589743589,
+        "spe": 0.7875,
+        "f1": 0.8271604938271605,
+        "ba": 0.8232371794871794,
+        "brier": 0.11526806663346781,
+        "logloss": 0.4533971658135254,
+        "ece": 0.09500667490798169,
+        "tn": 63,
+        "fp": 17,
+        "fn": 11,
+        "tp": 67,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.4533971658135254
+      },
+      "val": {
+        "n": 40,
+        "positive": 20,
+        "negative": 20,
+        "auroc": 1.0,
+        "auroc_probability_fp64": 1.0,
+        "auprc": 1.0,
+        "acc": 1.0,
+        "sen": 1.0,
+        "spe": 1.0,
+        "f1": 1.0,
+        "ba": 1.0,
+        "brier": 0.0212780229897915,
+        "logloss": 0.08051566663412979,
+        "ece": 0.06614675900174229,
+        "tn": 20,
+        "fp": 0,
+        "fn": 0,
+        "tp": 20,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.08051566663412978
+      },
+      "mode": "raw",
+      "calibration": {
+        "kind": "raw"
+      },
+      "global_only_val": {
+        "n": 40,
+        "positive": 20,
+        "negative": 20,
+        "auroc": 0.9325000000000001,
+        "auroc_probability_fp64": 0.9325000000000001,
+        "auprc": 0.9385018975354236,
+        "acc": 0.875,
+        "sen": 0.85,
+        "spe": 0.9,
+        "f1": 0.8717948717948718,
+        "ba": 0.875,
+        "brier": 0.1092968887403302,
+        "logloss": 0.3334210658891803,
+        "ece": 0.13413295206294037,
+        "tn": 18,
+        "fp": 2,
+        "fn": 3,
+        "tp": 17,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.3334210658891803
+      }
+    },
+    "G6": {
+      "status": "NO_GO_NUMERIC",
+      "oof_margins": {
+        "auroc": true,
+        "ba": true
+      },
+      "val_margins": {
+        "auroc": true,
+        "acc": true,
+        "sen": true,
+        "spe": true,
+        "brier": false,
+        "logloss": true
+      },
+      "promotion_oof": true,
+      "promotion_val": false,
+      "oof_delta_vs_g1": {
+        "auroc": 0.039262820512820595,
+        "ba": 0.019551282051281982,
+        "acc": 0.01898734177215189,
+        "sen": 0.0641025641025641,
+        "spe": -0.025000000000000022,
+        "f1": 0.02623705408515531,
+        "brier": -0.025291179389931515,
+        "logloss": -0.004352202095863289,
+        "ece": -0.005926486829114841
+      },
+      "val_delta_vs_c": {
+        "auroc": -0.0050000000000000044,
+        "ba": 0.0,
+        "acc": 0.0,
+        "sen": 0.0,
+        "spe": 0.0,
+        "f1": 0.0,
+        "brier": 0.010399750011730973,
+        "logloss": 0.03507319025327468,
+        "ece": 0.026060600039339053
+      },
+      "oof_paired_vs_g1": {
+        "delta": {
+          "auroc": 0.039262820512820595,
+          "ba": 0.019551282051281982,
+          "acc": 0.01898734177215189,
+          "sen": 0.0641025641025641,
+          "spe": -0.025000000000000022,
+          "brier": -0.025291179389931515,
+          "logloss": -0.004352202095863289
+        },
+        "bootstrap": {
+          "patient": {
+            "auroc": {
+              "ci95_percentile": [
+                0.00624491827616831,
+                0.0765564597150767
+              ],
+              "valid_replicates": 2000
+            },
+            "ba": {
+              "ci95_percentile": [
+                -0.03590775019962603,
+                0.07510436776261874
+              ],
+              "valid_replicates": 2000
+            },
+            "acc": {
+              "ci95_percentile": [
+                -0.03797468354430378,
+                0.07594936708860756
+              ],
+              "valid_replicates": 2000
+            },
+            "sen": {
+              "ci95_percentile": [
+                0.0,
+                0.13159829721362226
+              ],
+              "valid_replicates": 2000
+            },
+            "spe": {
+              "ci95_percentile": [
+                -0.11394951258547935,
+                0.06493506493506485
+              ],
+              "valid_replicates": 2000
+            },
+            "brier": {
+              "ci95_percentile": [
+                -0.05840208507632297,
+                0.006819074181642053
+              ],
+              "valid_replicates": 2000
+            },
+            "logloss": {
+              "ci95_percentile": [
+                -0.12894733032390154,
+                0.11878493869337314
+              ],
+              "valid_replicates": 2000
+            }
+          },
+          "hospital": {
+            "auroc": null,
+            "ba": null,
+            "acc": null,
+            "sen": null,
+            "spe": null,
+            "brier": null,
+            "logloss": null
+          }
+        },
+        "left_only_correct": 12,
+        "right_only_correct": 9,
+        "both_incorrect": 18,
+        "both_correct": 119,
+        "probability_correlation": {
+          "pearson": 0.8368933324160089,
+          "spearman": 0.9123127545222625
+        },
+        "mcnemar_exact_p": 0.6636238098144531
+      },
+      "val_delta_vs_e13_g4": {
+        "auroc": -0.0024999999999999467,
+        "ba": 0.0,
+        "acc": 0.0,
+        "sen": 0.0,
+        "spe": 0.0,
+        "f1": 0.0,
+        "brier": 0.002882213136631343,
+        "logloss": 0.013029929975093918,
+        "ece": 0.009938854856376939
+      },
+      "oof": {
+        "n": 158,
+        "positive": 78,
+        "negative": 80,
+        "auroc": 0.9185897435897437,
+        "auroc_probability_fp64": 0.9185897435897437,
+        "auprc": 0.914785374415053,
+        "acc": 0.8291139240506329,
+        "sen": 0.8846153846153846,
+        "spe": 0.775,
+        "f1": 0.8363636363636363,
+        "ba": 0.8298076923076922,
+        "brier": 0.12123385900086568,
+        "logloss": 0.46757075789819436,
+        "ece": 0.08873158570183091,
+        "tn": 62,
+        "fp": 18,
+        "fn": 9,
+        "tp": 69,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.4675707578981945
+      },
+      "val": {
+        "n": 40,
+        "positive": 20,
+        "negative": 20,
+        "auroc": 0.995,
+        "auroc_probability_fp64": 0.995,
+        "auprc": 0.9951190476190477,
+        "acc": 0.975,
+        "sen": 1.0,
+        "spe": 0.95,
+        "f1": 0.975609756097561,
+        "ba": 0.975,
+        "brier": 0.028008082706935798,
+        "logloss": 0.09211861810759878,
+        "ece": 0.051024013975965454,
+        "tn": 19,
+        "fp": 1,
+        "fn": 0,
+        "tp": 20,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.09211861810759876
+      },
+      "mode": "raw",
+      "calibration": {
+        "kind": "raw"
+      },
+      "global_only_val": {
+        "n": 40,
+        "positive": 20,
+        "negative": 20,
+        "auroc": 0.9225,
+        "auroc_probability_fp64": 0.9225,
+        "auprc": 0.9327508675534992,
+        "acc": 0.85,
+        "sen": 0.85,
+        "spe": 0.85,
+        "f1": 0.85,
+        "ba": 0.85,
+        "brier": 0.11515563348894493,
+        "logloss": 0.3405890307606799,
+        "ece": 0.10764848760591335,
+        "tn": 17,
+        "fp": 3,
+        "fn": 3,
+        "tp": 17,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.3405890307606799
+      }
+    }
+  },
+  "ranked_eligible": [
+    "G4"
+  ],
+  "simpler_g1_priority_over": [],
+  "probe_groups": [
+    "G4",
+    "G1"
+  ],
+  "reference": "System C",
+  "val_metrics_sha256": "ec4e0309f3a0307013c3290e2af6c16e0b452005722d39f373f54588a3373dd6",
+  "oof_metrics_sha256": "6ea5cf8b8f2f147754cecec6ae996a57914686971c86a7d0c5816257e59114b2",
+  "development_pairs_sha256": "740ba1163a31cb6818ab73ab80532d54f7e1a79ca828fc98494c98864d482fd2",
+  "calibration_sha256": "44ec775cc887ee4de5cad44628f1af1b9359f2d47fd7e4f3b33ceeff8c290c2e",
+  "protocol_sha256": "81139536749403317a90574d3ff1460316abe9a507d2d48774ccf02618e3a311"
+}

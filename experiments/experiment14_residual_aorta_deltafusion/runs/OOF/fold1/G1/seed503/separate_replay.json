@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "at": "2026-12-05T20:48:41+08:00",
+  "n_unique": 31,
+  "max_abs_logit_difference": 0.0,
+  "weight_sha256": "6ca9985e24d7fa143d2f0d8987fe9512910728d8880c95e7f413b14b851e0ec8",
+  "predictions_sha256": "79ab22a5f1ad764c8b68ef56acf6e16fa45221e0510e81adff4df42066a64f8a"
+}

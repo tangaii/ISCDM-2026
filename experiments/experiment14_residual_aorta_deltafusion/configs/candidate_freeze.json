@@ -1,0 +1,272 @@
+{
+  "status": "FROZEN",
+  "frozen_at": "2026-12-05T19:56:28+08:00",
+  "used_cohort": "Val40",
+  "protocol_sha256": "81139536749403317a90574d3ff1460316abe9a507d2d48774ccf02618e3a311",
+  "val_metrics_sha256": "ec4e0309f3a0307013c3290e2af6c16e0b452005722d39f373f54588a3373dd6",
+  "folds_sha256": "2d54d3b1fd32174320d8516e10623b3b6502b39db46eab07ee972e65d9f75cd8",
+  "candidates": [
+    "G1",
+    "G4",
+    "G6"
+  ],
+  "local_ranking": [
+    "G4",
+    "G6",
+    "G2",
+    "G5",
+    "G3"
+  ],
+  "rank_rule": [
+    "auroc descending",
+    "ba descending",
+    "acc descending",
+    "logloss ascending",
+    "group ascending"
+  ],
+  "rank_metrics": {
+    "G1": {
+      "n": 40,
+      "positive": 20,
+      "negative": 20,
+      "auroc": 0.9874999999999999,
+      "auroc_probability_fp64": 0.9874999999999999,
+      "auprc": 0.9883466819221968,
+      "acc": 0.925,
+      "sen": 0.85,
+      "spe": 1.0,
+      "f1": 0.918918918918919,
+      "ba": 0.925,
+      "brier": 0.05042644172316298,
+      "logloss": 0.1589178831433251,
+      "ece": 0.06237797531848553,
+      "tn": 20,
+      "fp": 0,
+      "fn": 3,
+      "tp": 17,
+      "threshold": 0.5,
+      "numeric": {
+        "p_exact_zero": 0,
+        "p_exact_one": 0,
+        "logloss_clipped": 0,
+        "probability_ties": 0,
+        "ranking_ties": 0
+      },
+      "logloss_logspace": 0.1589178831433251
+    },
+    "G2": {
+      "n": 40,
+      "positive": 20,
+      "negative": 20,
+      "auroc": 0.995,
+      "auroc_probability_fp64": 0.995,
+      "auprc": 0.9951190476190477,
+      "acc": 0.975,
+      "sen": 1.0,
+      "spe": 0.95,
+      "f1": 0.975609756097561,
+      "ba": 0.975,
+      "brier": 0.03563734422589495,
+      "logloss": 0.11620961484806425,
+      "ece": 0.05450005944450428,
+      "tn": 19,
+      "fp": 1,
+      "fn": 0,
+      "tp": 20,
+      "threshold": 0.5,
+      "numeric": {
+        "p_exact_zero": 0,
+        "p_exact_one": 0,
+        "logloss_clipped": 0,
+        "probability_ties": 0,
+        "ranking_ties": 0
+      },
+      "logloss_logspace": 0.11620961484806429
+    },
+    "G3": {
+      "n": 40,
+      "positive": 20,
+      "negative": 20,
+      "auroc": 0.9874999999999999,
+      "auroc_probability_fp64": 0.9874999999999999,
+      "auprc": 0.9867685144233131,
+      "acc": 0.925,
+      "sen": 0.9,
+      "spe": 0.95,
+      "f1": 0.9230769230769231,
+      "ba": 0.925,
+      "brier": 0.04379067189386695,
+      "logloss": 0.1361607241213862,
+      "ece": 0.06429527837966197,
+      "tn": 19,
+      "fp": 1,
+      "fn": 2,
+      "tp": 18,
+      "threshold": 0.5,
+      "numeric": {
+        "p_exact_zero": 0,
+        "p_exact_one": 0,
+        "logloss_clipped": 0,
+        "probability_ties": 0,
+        "ranking_ties": 0
+      },
+      "logloss_logspace": 0.1361607241213862
+    },
+    "G4": {
+      "n": 40,
+      "positive": 20,
+      "negative": 20,
+      "auroc": 1.0,
+      "auroc_probability_fp64": 1.0,
+      "auprc": 1.0,
+      "acc": 1.0,
+      "sen": 1.0,
+      "spe": 1.0,
+      "f1": 1.0,
+      "ba": 1.0,
+      "brier": 0.0212780229897915,
+      "logloss": 0.08051566663412979,
+      "ece": 0.06614675900174229,
+      "tn": 20,
+      "fp": 0,
+      "fn": 0,
+      "tp": 20,
+      "threshold": 0.5,
+      "numeric": {
+        "p_exact_zero": 0,
+        "p_exact_one": 0,
+        "logloss_clipped": 0,
+        "probability_ties": 0,
+        "ranking_ties": 0
+      },
+      "logloss_logspace": 0.08051566663412978
+    },
+    "G5": {
+      "n": 40,
+      "positive": 20,
+      "negative": 20,
+      "auroc": 0.995,
+      "auroc_probability_fp64": 0.995,
+      "auprc": 0.9954545454545454,
+      "acc": 0.925,
+      "sen": 0.95,
+      "spe": 0.9,
+      "f1": 0.926829268292683,
+      "ba": 0.925,
+      "brier": 0.04038212291576558,
+      "logloss": 0.12507759250431824,
+      "ece": 0.03499125532783223,
+      "tn": 18,
+      "fp": 2,
+      "fn": 1,
+      "tp": 19,
+      "threshold": 0.5,
+      "numeric": {
+        "p_exact_zero": 0,
+        "p_exact_one": 0,
+        "logloss_clipped": 0,
+        "probability_ties": 0,
+        "ranking_ties": 0
+      },
+      "logloss_logspace": 0.12507759250431824
+    },
+    "G6": {
+      "n": 40,
+      "positive": 20,
+      "negative": 20,
+      "auroc": 0.995,
+      "auroc_probability_fp64": 0.995,
+      "auprc": 0.9951190476190477,
+      "acc": 0.975,
+      "sen": 1.0,
+      "spe": 0.95,
+      "f1": 0.975609756097561,
+      "ba": 0.975,
+      "brier": 0.028008082706935798,
+      "logloss": 0.09211861810759878,
+      "ece": 0.051024013975965454,
+      "tn": 19,
+      "fp": 1,
+      "fn": 0,
+      "tp": 20,
+      "threshold": 0.5,
+      "numeric": {
+        "p_exact_zero": 0,
+        "p_exact_one": 0,
+        "logloss_clipped": 0,
+        "probability_ties": 0,
+        "ranking_ties": 0
+      },
+      "logloss_logspace": 0.09211861810759876
+    }
+  },
+  "fold_teacher_required": true,
+  "members": {
+    "G1": {
+      "503": {
+        "group": "G1",
+        "seed": 503,
+        "fold": null,
+        "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G1/seed503/best.pt",
+        "step": 600,
+        "sha256": "ac2679666280a9c19d3ae8bd381b8ad6a69a2c8bde2065f401bb5264d2274f2b",
+        "config_sha256": "99566665a474d95d321faa99e6b2574ef7cf2d99bb8e058059a5d6222a3c2a00",
+        "predictions_sha256": "b89457a33446d1c7fca1bb25b39b1b19f203e86ff3502f2c24435bc4090fec04"
+      },
+      "1208": {
+        "group": "G1",
+        "seed": 1208,
+        "fold": null,
+        "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G1/seed1208/best.pt",
+        "step": 600,
+        "sha256": "0b83deed76331971dc7cc670e923703006e82669af80ed72fdd72b4ad65d32cb",
+        "config_sha256": "a36878e6ca1fb7b4cf15f7131c038c752f4c16e8cc7f13d8c1cf6631998ec8e2",
+        "predictions_sha256": "f491a962ee68374a1b57c34d41ac34e1282ea375f5182b8123ca63b20e35c947"
+      }
+    },
+    "G4": {
+      "503": {
+        "group": "G4",
+        "seed": 503,
+        "fold": null,
+        "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G4/seed503/best.pt",
+        "step": 600,
+        "sha256": "0d51307294e59a88f6656e03e024c1db400bcf06c0056df4db149dc060138ada",
+        "config_sha256": "1aea69d5b5e6ae47d9f5a65ffb6440fc8bc3779fe799622b7620e6a3062a134c",
+        "predictions_sha256": "c881b0354a9b29d613c91fccc4e47e390cc51e19ded0ead2567000b44bc00aff"
+      },
+      "1208": {
+        "group": "G4",
+        "seed": 1208,
+        "fold": null,
+        "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G4/seed1208/best.pt",
+        "step": 600,
+        "sha256": "4f5795034464cdd41490b10bb4e7d68fa2b01fc4f2c9667ae4704afc4b4d72ce",
+        "config_sha256": "ad645ddaf1e2ea48313736e220679d4ec16677cef3bb8e926f0b12d79ac95e84",
+        "predictions_sha256": "bbcd468a4891ccbb858b224167b8788f35aa5dee8f4073cecd28aee2cded67c2"
+      }
+    },
+    "G6": {
+      "503": {
+        "group": "G6",
+        "seed": 503,
+        "fold": null,
+        "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G6/seed503/best.pt",
+        "step": 600,
+        "sha256": "fa7f0b4440875d64d2b3d5595d0a3de29b4b39fe617a20b3040860d88d0f029b",
+        "config_sha256": "87d25519717657b567fe8531b1742c59f89a0f2129bad1b838348b556703cfde",
+        "predictions_sha256": "52533c27e472d2276ce5da285ba3b0f12f72ab8dd978899a19ecaf8ca9f2d6e2"
+      },
+      "1208": {
+        "group": "G6",
+        "seed": 1208,
+        "fold": null,
+        "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G6/seed1208/best.pt",
+        "step": 600,
+        "sha256": "0e2856b2c3dd1d9bb4aa6afbac0fcbbda4a360e1cd57542e9117af938b463c8e",
+        "config_sha256": "1beee7b9f6c8a69a8635eb7b44168faeb598c4ad644d0cee4cac67d573dafb3a",
+        "predictions_sha256": "ce78761d2389b555af7769dfa8d9d01a9252708bebc54af6476518a77cb9823d"
+      }
+    }
+  }
+}

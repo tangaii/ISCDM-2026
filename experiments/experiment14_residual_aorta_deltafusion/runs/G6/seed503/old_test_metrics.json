@@ -1,0 +1,37 @@
+{
+  "status": "COMPLETE",
+  "metrics": {
+    "n": 200,
+    "positive": 100,
+    "negative": 100,
+    "auroc": 0.9407000000000001,
+    "auroc_probability_fp64": 0.9407000000000001,
+    "auprc": 0.9419903468466825,
+    "acc": 0.865,
+    "sen": 0.8,
+    "spe": 0.93,
+    "f1": 0.8556149732620321,
+    "ba": 0.865,
+    "brier": 0.12519012125617868,
+    "logloss": 0.6426347954628809,
+    "ece": 0.12736468034999315,
+    "tn": 93,
+    "fp": 7,
+    "fn": 20,
+    "tp": 80,
+    "threshold": 0.5,
+    "numeric": {
+      "p_exact_zero": 0,
+      "p_exact_one": 0,
+      "logloss_clipped": 0,
+      "probability_ties": 11,
+      "ranking_ties": 11
+    },
+    "logloss_logspace": 0.6426347954628809
+  },
+  "source": "test",
+  "weight_sha256": "fa7f0b4440875d64d2b3d5595d0a3de29b4b39fe617a20b3040860d88d0f029b",
+  "step": 600,
+  "predictions_sha256": "e275e2020a4dd783231b10a7d975244dc34b81de1c4aa85d62723df9899fea6e",
+  "cohort_freeze_sha256": "43eb3ef66b01a7beb21bc27387fdd6f49f9fe97677f1920dff3ffaa8fe98704c"
+}
