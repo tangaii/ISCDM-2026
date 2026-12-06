@@ -1,0 +1,144 @@
+{
+  "status": "FROZEN",
+  "at": "2026-12-06T12:27:44+08:00",
+  "decision": "NO_GO_REPLACEMENT",
+  "recommended_submission": "System C",
+  "research_candidate": "G2",
+  "research_status": "UNIQUE_RESEARCH_CANDIDATE",
+  "historical_gate": {
+    "status": "HISTORICAL_SAFETY_GATE_NOT_AUTHORIZED",
+    "development_gate_authorized": false,
+    "reason": "frozen E14/E15 permissions permit descriptive old_Test200 use after configuration freeze only",
+    "candidate_evaluation": "not run"
+  },
+  "production_acceptance_status": "PASS",
+  "formula_acceptance": {
+    "status": "PASS",
+    "systems": {},
+    "checks": [
+      {
+        "p_c": 0.0,
+        "p_r1": 0.0,
+        "p_g6": 0.0,
+        "bound": true
+      },
+      {
+        "p_c": 0.0,
+        "p_r1": 0.3,
+        "p_g6": 0.09999999999999999,
+        "bound": true
+      },
+      {
+        "p_c": 0.0,
+        "p_r1": 0.8,
+        "p_g6": 0.15,
+        "bound": true
+      },
+      {
+        "p_c": 0.0,
+        "p_r1": 1.0,
+        "p_g6": 0.15,
+        "bound": true
+      },
+      {
+        "p_c": 0.2,
+        "p_r1": 0.0,
+        "p_g6": 0.13333333333333336,
+        "bound": true
+      },
+      {
+        "p_c": 0.2,
+        "p_r1": 0.3,
+        "p_g6": 0.23333333333333334,
+        "bound": true
+      },
+      {
+        "p_c": 0.2,
+        "p_r1": 0.8,
+        "p_g6": 0.35,
+        "bound": true
+      },
+      {
+        "p_c": 0.2,
+        "p_r1": 1.0,
+        "p_g6": 0.35,
+        "bound": true
+      },
+      {
+        "p_c": 0.5,
+        "p_r1": 0.0,
+        "p_g6": 0.35,
+        "bound": true
+      },
+      {
+        "p_c": 0.5,
+        "p_r1": 0.3,
+        "p_g6": 0.43333333333333335,
+        "bound": true
+      },
+      {
+        "p_c": 0.5,
+        "p_r1": 0.8,
+        "p_g6": 0.6,
+        "bound": true
+      },
+      {
+        "p_c": 0.5,
+        "p_r1": 1.0,
+        "p_g6": 0.65,
+        "bound": true
+      },
+      {
+        "p_c": 0.9,
+        "p_r1": 0.0,
+        "p_g6": 0.75,
+        "bound": true
+      },
+      {
+        "p_c": 0.9,
+        "p_r1": 0.3,
+        "p_g6": 0.75,
+        "bound": true
+      },
+      {
+        "p_c": 0.9,
+        "p_r1": 0.8,
+        "p_g6": 0.8666666666666667,
+        "bound": true
+      },
+      {
+        "p_c": 0.9,
+        "p_r1": 1.0,
+        "p_g6": 0.9333333333333333,
+        "bound": true
+      },
+      {
+        "p_c": 1.0,
+        "p_r1": 0.0,
+        "p_g6": 0.85,
+        "bound": true
+      },
+      {
+        "p_c": 1.0,
+        "p_r1": 0.3,
+        "p_g6": 0.85,
+        "bound": true
+      },
+      {
+        "p_c": 1.0,
+        "p_r1": 0.8,
+        "p_g6": 0.9333333333333333,
+        "bound": true
+      },
+      {
+        "p_c": 1.0,
+        "p_r1": 1.0,
+        "p_g6": 1.0,
+        "bound": true
+      }
+    ],
+    "new_Test80_access": false
+  },
+  "final_system_sha256": "a2534fdf84c058913e0502194cf60e30bbb7a7cc35fb8f89cd60255df05a7e60",
+  "new_Test80_access": false
+}

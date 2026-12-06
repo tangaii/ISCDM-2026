@@ -1,0 +1,19 @@
+{
+  "status": "HISTORICAL_SAFETY_GATE_NOT_AUTHORIZED",
+  "development_gate_authorized": false,
+  "mode": "HISTORICAL_DESCRIPTIVE_ONLY",
+  "purpose": "old_Test200 may be used only for descriptive evaluation after research and deployment configuration freeze",
+  "old_Test200_access": false,
+  "candidate_evaluation": "NOT_RUN",
+  "reason": "E14 and E15 frozen permissions do not authorize E16 development selection or deployment veto",
+  "source_permissions": {
+    "E14": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/historical_evaluation_freeze.json",
+    "E15": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/historical_evaluation_freeze.json"
+  },
+  "source_permission_sha256": {
+    "E14": "43eb3ef66b01a7beb21bc27387fdd6f49f9fe97677f1920dff3ffaa8fe98704c",
+    "E15": "cdf3f0f92e18b21b955285e9affc77c7e8efa304bd61ea13cb6b6b3addfac2d9"
+  },
+  "new_Test80_access": false,
+  "frozen_at": "2026-12-06T12:35:08+08:00"
+}

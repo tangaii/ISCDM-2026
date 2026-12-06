@@ -1,0 +1,227 @@
+{
+  "name": "Global-Anchored Complementary Ensemble (GACE)",
+  "experiment": "ISICDM-2026 Challenge 4 Experiment 16",
+  "status": "FROZEN_BEFORE_E16_RESULTS",
+  "frozen_at": "2026-12-06T11:31:47+08:00",
+  "scope": "CLASSIFIER_LEVEL_OOF_WITH_FIXED_GENERATOR",
+  "cohorts": {
+    "train": "Train158; five exact E14/E15 patient-group folds with two audited duplicate pairs excluded",
+    "validation": "Val40; frozen full-cohort weights only",
+    "historical": "old_Test200 descriptive after research and deployment configuration freeze only",
+    "excluded": "new_Test80; no file, label, manifest, metadata, or directory access"
+  },
+  "historical_authorization": {
+    "mode": "HISTORICAL_DESCRIPTIVE_ONLY",
+    "development_gate_authorized": false,
+    "reason": "E14 and E15 frozen permissions limit old_Test200 to descriptive use after configuration freeze; no permission for E16 development selection or veto",
+    "source": "E14 and E15 historical_evaluation_freeze.json, frozen purposes recorded before E16"
+  },
+  "generator": {
+    "name": "V5",
+    "action": "reuse audited generated V5 cache; no generator training or regeneration",
+    "lineage_from": "E10 formal DeltaFusion signatures and E12 System C configuration"
+  },
+  "fold_source": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/folds.json",
+  "folds_sha256": "2d54d3b1fd32174320d8516e10623b3b6502b39db46eab07ee972e65d9f75cd8",
+  "fold_count": 5,
+  "train_n": 158,
+  "validation_n": 40,
+  "system_c": {
+    "reuse_full_weights": true,
+    "members": [
+      {
+        "seed": 503,
+        "historical_selected_epoch": 15,
+        "historical_steps": 600,
+        "oof_epochs": 15,
+        "oof_updates_per_epoch": "ceil(fold_train_n/4)",
+        "oof_total_updates": 480
+      },
+      {
+        "seed": 1208,
+        "historical_selected_epoch": 20,
+        "historical_steps": 800,
+        "oof_epochs": 20,
+        "oof_updates_per_epoch": "ceil(fold_train_n/4)",
+        "oof_total_updates": 640
+      },
+      {
+        "seed": 2026,
+        "historical_selected_epoch": 10,
+        "historical_steps": 400,
+        "oof_epochs": 10,
+        "oof_updates_per_epoch": "ceil(fold_train_n/4)",
+        "oof_total_updates": 320
+      }
+    ],
+    "oof_tasks": 15,
+    "oof_update_total": 7200,
+    "oof_scope": "recipe-matched reconstruction, not original full-weight OOF",
+    "training": {
+      "backbone": "Official FlexiCT-3D",
+      "input_dhw": [
+        224,
+        160,
+        160
+      ],
+      "spacing_mm": 1.5,
+      "architecture": "E10 DeltaFusion, paired NCCT and V5 sCTA CLS features, 64-D HU-delta gate, 1792→256→1 head",
+      "optimizer": "AdamW",
+      "backbone_lr": 8e-06,
+      "head_lr": 0.0002,
+      "weight_decay": 0.05,
+      "gradient_clip": 1.0,
+      "effective_batch": 4,
+      "microbatch": 4,
+      "precision": "BF16",
+      "scheduler": "constant",
+      "augmentation": "original E10 synchronized paired physical augmentation",
+      "tail": "actual final batch cardinality, no padding or repeated patients",
+      "selection": "fixed seed-specific final epoch, no held-label checkpoint choice"
+    }
+  },
+  "member_sources": {
+    "local_r1": "E15 G1 exact OOF/full weights, equal mean of seeds 503 and 1208",
+    "local_r3": "E15 G3 exact OOF/full weights, equal mean of seeds 503 and 1208",
+    "local_r4": "E14 G4 exact OOF/full weights, equal mean of seeds 503 and 1208"
+  },
+  "groups": {
+    "G1": "p_c=(p_503+p_1208+p_2026)/3",
+    "G2": "0.5*p_c+0.5*p_r1",
+    "G3": "(2*p_c+p_r1)/3",
+    "G4": "(2*p_c+p_r3)/3",
+    "G5": "(2*p_c+p_r4)/3",
+    "G6": "p_c+clip((p_r1-p_c)/3,-0.15,0.15)"
+  },
+  "probability": {
+    "member_sigmoid": "FP64 sigmoid per member followed by arithmetic mean",
+    "threshold": 0.5,
+    "g6_max_probability_correction": 0.15,
+    "calibration": "none",
+    "ranking": "actual final FP64 output probabilities; report any logit-ranking discrepancy"
+  },
+  "selection": {
+    "candidates": [
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6"
+    ],
+    "baseline": "G1 matched System C",
+    "oof_max_drop_vs_g1": {
+      "auroc": 0.0025,
+      "ba": 0.0125,
+      "sen": 0.025,
+      "spe": 0.025,
+      "brier_increase": 0.005,
+      "logloss_increase": 0.03
+    },
+    "oof_min_vs_e14_g4": {
+      "auroc": 0.9140705,
+      "ba": 0.8107372
+    },
+    "required_gain_any_of": [
+      {
+        "auroc_increase": 0.005
+      },
+      {
+        "ba_increase": 0.02,
+        "auroc_must_not_decrease": true
+      },
+      {
+        "auroc_ba_sen_spe_non_decrease": true,
+        "brier_decrease": 0.005,
+        "logloss_decrease": 0.02
+      }
+    ],
+    "val40_vs_g1_min": {
+      "auroc": 0.995,
+      "acc": 0.975,
+      "sen": 0.95,
+      "spe": 0.95,
+      "brier_max_increase": 0.01,
+      "logloss_max_increase": 0.05
+    },
+    "stress_vs_g1": {
+      "worst_stress_ba_max_drop": 0.025,
+      "worst_stress_sen_max_drop": 0.05,
+      "per_stress_ba_max_drop": 0.05,
+      "per_stress_sen_max_drop": 0.1
+    },
+    "rank": [
+      "oof_internal_score_desc",
+      "worst_stress_ba_desc",
+      "oof_auroc_desc",
+      "oof_brier_asc",
+      "oof_logloss_asc",
+      "deployment_complexity_asc",
+      "fixed_group_id_asc"
+    ],
+    "internal_score": "0.60*AUROC+0.15*ACC+0.15*F1+0.10*min(SEN,SPE)",
+    "official_score": "none verified; internal score is not an official metric"
+  },
+  "stress": {
+    "source": "E13 data.py image_effects, referenced by E14 audited data pipeline",
+    "types": {
+      "thickness": {
+        "target_spacing_mm": 3.5,
+        "operation": "replicate-pad 3-slice z average, linear downsample to physical 3.5 mm depth, linear restore"
+      },
+      "blur": {
+        "operation": "3x3x3 replicate-padded average pool, blend weight 0.35"
+      },
+      "noise_gain": {
+        "gain": 1.07,
+        "bias_hu": 45,
+        "noise_sd_hu": 22,
+        "correlated_noise_weight": 0.8,
+        "independent_noise_weight": 0.6
+      }
+    },
+    "seed": "942801 + sorted Train158 index, as E14; identical patient-level input perturbation across models and folds",
+    "raw_hu_delta": "recomputed after physical perturbation",
+    "scope": "classifier-level simulated acquisition robustness only"
+  },
+  "statistics": {
+    "paired_bootstrap_draws": 2000,
+    "seed": 240615,
+    "bootstrap": "patient-level paired; fold-stratified sensitivity analysis for candidates",
+    "mcnemar": "exact two-sided",
+    "interpretation": "fixed-prediction case-resampling intervals do not include training or model-selection uncertainty"
+  },
+  "resource": {
+    "memory_budget_gib": 130,
+    "container_limit_gib": 168,
+    "max_jobs": 4,
+    "max_jobs_per_ppu": 2,
+    "start_jobs": "launch one per PPU, sample resources, then grow to two per PPU only below cgroup and PPU admission limits",
+    "memory_monitor_seconds": 2,
+    "memory_warning_gib": 110,
+    "no_growth_gib": 115,
+    "pause_new_gib": 120,
+    "reduce_gib": 125,
+    "safety_stop_gib": 128,
+    "hard_ceiling_gib": 130,
+    "ppu_warning_gib": 70,
+    "ppu_no_growth_gib": 75,
+    "ppu_reduce_gib": 80,
+    "disk_min_gib": 50,
+    "cpu_threads_per_job": 2,
+    "data_workers": 0,
+    "cache_policy": "E10 per-case fadvise is retained; only known inactive files may receive POSIX_FADV_DONTNEED; never drop global caches"
+  },
+  "deployment": {
+    "fallback": "complete frozen System C only if local ROI or local member inference invalid; preserve all System C members",
+    "threshold": 0.5,
+    "old_test_gate": "NOT_AUTHORIZED",
+    "new_Test80_access": false
+  },
+  "known_limitations": [
+    "V5 generator was trained on Train160, so classifier OOF is not generator-independent.",
+    "Train158 and Val40 belong to one hospital.",
+    "Val40 is development evidence, not independent confirmation.",
+    "old_Test200 cannot authorize model selection or deployment replacement.",
+    "Simulation does not verify actual external-site generalization."
+  ]
+}

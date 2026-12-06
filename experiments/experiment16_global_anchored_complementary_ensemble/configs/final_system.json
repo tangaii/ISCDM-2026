@@ -1,0 +1,108 @@
+{
+  "schema": "e16.gace.production.v1",
+  "status": "FROZEN",
+  "phase": "FROZEN",
+  "frozen_at": "2026-12-06T12:27:44+08:00",
+  "recommendation": "System C",
+  "decision": "NO_GO_REPLACEMENT",
+  "research_candidate": "G2",
+  "historical_safety_gate": {
+    "status": "HISTORICAL_SAFETY_GATE_NOT_AUTHORIZED",
+    "development_gate_authorized": false,
+    "reason": "frozen E14/E15 permissions permit descriptive old_Test200 use after configuration freeze only",
+    "candidate_evaluation": "not run"
+  },
+  "historical_development_gate_authorized": false,
+  "protocol_sha256": "6db35168c903cf9104b4f59f15dcb81e16596e83ef7b771b195ebe823719137d",
+  "candidate_rules_sha256": "9866268d8a7511d79956a7f8a9330560ea3a121aae16cd2340bff12a7f69a329",
+  "generator": {
+    "domain": "V5",
+    "action": "one fixed V5 generation per NCCT, shared by all classifier members",
+    "frozen_source_config": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+    "frozen_source_sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc",
+    "refiner_path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+    "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+  },
+  "system_c_members": [
+    {
+      "seed": 503,
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed503/best.pt",
+      "sha256": "3912315a506d3e33fe285c3e851418cba3fc337c86fa5b189abebef2b6371353",
+      "config_sha256": "fc61cfe9a2e7897af38bf951ee627d84d1cfae0f514761ed475db628932b4b4b",
+      "source_config_sha256": "fc61cfe9a2e7897af38bf951ee627d84d1cfae0f514761ed475db628932b4b4b",
+      "role": "classifier_0",
+      "lineage": "E10 V5 DeltaFusion System C",
+      "full_checkpoint_steps": 600
+    },
+    {
+      "seed": 1208,
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed1208/best.pt",
+      "sha256": "492a5c07e7d02a9f96effe2bb21d017a25151ead00df025f6fa453cc0e8b8603",
+      "config_sha256": "6027211117591a03ff537ba2b3bc9c4c0e19c1ba729043543ca5ec071305dd77",
+      "source_config_sha256": "6027211117591a03ff537ba2b3bc9c4c0e19c1ba729043543ca5ec071305dd77",
+      "role": "classifier_1",
+      "lineage": "E10 V5 DeltaFusion System C",
+      "full_checkpoint_steps": 800
+    },
+    {
+      "seed": 2026,
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed2026/best.pt",
+      "sha256": "a0f03ca61d466290fadb79602bf8e4c9ed04171e0ae06a8b4ce7bb7906b18597",
+      "config_sha256": "06e528b938856842964a837c32b47443dab367b841a1d4ffb41e6421bcca4907",
+      "source_config_sha256": "06e528b938856842964a837c32b47443dab367b841a1d4ffb41e6421bcca4907",
+      "role": "classifier_2",
+      "lineage": "E10 V5 DeltaFusion System C",
+      "full_checkpoint_steps": 400
+    }
+  ],
+  "system_c_probability": "mean(FP64 sigmoid of three E10 formal member logits)",
+  "fixed_systems": {
+    "G2": "0.5*SystemC+0.5*E15_G1",
+    "G3": "(2*SystemC+E15_G1)/3",
+    "G4": "(2*SystemC+E15_G3)/3",
+    "G5": "(2*SystemC+E14_G4)/3",
+    "G6": "SystemC+clip((E15_G1-SystemC)/3,-0.15,0.15)"
+  },
+  "classification_threshold": 0.5,
+  "g6_max_probability_correction": 0.15,
+  "calibration": "raw; no learned calibration",
+  "supported_systems": [
+    "System C",
+    "E14 G4",
+    "E15 G6A",
+    "E16 G2",
+    "E16 G3",
+    "E16 G4",
+    "E16 G5",
+    "E16 G6"
+  ],
+  "fallback_strategy": "If ROI or any local member is invalid, use complete System C. Never renormalize an incomplete local ensemble.",
+  "input_authorization": {
+    "allowlist": "explicit approved NCCT queue and trusted real path plus SHA256 identity",
+    "symlink_policy": "inspect original path and resolved target, permit only approved target root",
+    "automatic_directory_enumeration": false
+  },
+  "production_entrypoint": "/model/ISCDM-2026/experiments/experiment16_global_anchored_complementary_ensemble/code/production_inference.py",
+  "production_acceptance": {
+    "status": "PASS",
+    "system_c_acceptance": {
+      "status": "PASS",
+      "at": "2026-12-06T12:12:06+08:00",
+      "system": "System C",
+      "mode": "FRESH_FULL_PIPELINE_VERIFIED_UPSTREAM",
+      "source": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/results/inference_acceptance.json",
+      "source_sha256": "ba91f9c461efa5ba33e9fa762122ba6c26401423683bc45e5eebc43f72e15d3a",
+      "new_Test80_access": false,
+      "fresh_pipeline_scope": "The two Val40 fixtures were freshly generated and accepted upstream in E14. E16 revalidated all source, V5 artifact, receipt, probability, and threshold identities. No E16 candidate was selected from this replay."
+    },
+    "candidate_status": "NOT_RUN_DUE_TO_HISTORICAL_GATE_NOT_AUTHORIZED",
+    "new_Test80_access": false
+  },
+  "new_Test80_access": false,
+  "old_Test200_access": "descriptive only after final freeze; not used for selection or veto",
+  "retained_historical_systems": {
+    "E14_G4": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/final_system.json",
+    "E15_G6A": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/final_system.json",
+    "System_C": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json"
+  }
+}

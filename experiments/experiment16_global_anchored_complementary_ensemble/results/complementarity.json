@@ -1,0 +1,737 @@
+{
+  "status": "COMPLETE",
+  "pairs": {
+    "OOF": [
+      {
+        "left": "G1",
+        "right": "G2",
+        "n": 158,
+        "pearson": 0.9677524409062547,
+        "spearman": 0.9648654692489188,
+        "left_only_correct": 1,
+        "right_only_correct": 5,
+        "both_correct": 130,
+        "both_wrong": 22,
+        "disagreement": 6
+      },
+      {
+        "left": "G1",
+        "right": "G3",
+        "n": 158,
+        "pearson": 0.9861759143089891,
+        "spearman": 0.9725020879002187,
+        "left_only_correct": 0,
+        "right_only_correct": 2,
+        "both_correct": 131,
+        "both_wrong": 25,
+        "disagreement": 2
+      },
+      {
+        "left": "G1",
+        "right": "G4",
+        "n": 158,
+        "pearson": 0.9911039565600706,
+        "spearman": 0.9748113283609109,
+        "left_only_correct": 0,
+        "right_only_correct": 0,
+        "both_correct": 131,
+        "both_wrong": 27,
+        "disagreement": 0
+      },
+      {
+        "left": "G1",
+        "right": "G5",
+        "n": 158,
+        "pearson": 0.9853373163171255,
+        "spearman": 0.9747413513772535,
+        "left_only_correct": 1,
+        "right_only_correct": 4,
+        "both_correct": 130,
+        "both_wrong": 23,
+        "disagreement": 5
+      }
+    ],
+    "Val40": [
+      {
+        "left": "G1",
+        "right": "G2",
+        "n": 40,
+        "pearson": 0.9800194780748194,
+        "spearman": 0.9664165103189495,
+        "left_only_correct": 0,
+        "right_only_correct": 1,
+        "both_correct": 39,
+        "both_wrong": 0,
+        "disagreement": 1
+      },
+      {
+        "left": "G1",
+        "right": "G3",
+        "n": 40,
+        "pearson": 0.9914070706196341,
+        "spearman": 0.977485928705441,
+        "left_only_correct": 0,
+        "right_only_correct": 0,
+        "both_correct": 39,
+        "both_wrong": 1,
+        "disagreement": 0
+      },
+      {
+        "left": "G1",
+        "right": "G4",
+        "n": 40,
+        "pearson": 0.9955675924237529,
+        "spearman": 0.9879924953095687,
+        "left_only_correct": 0,
+        "right_only_correct": 0,
+        "both_correct": 39,
+        "both_wrong": 1,
+        "disagreement": 0
+      },
+      {
+        "left": "G1",
+        "right": "G5",
+        "n": 40,
+        "pearson": 0.9964066043311408,
+        "spearman": 0.9846153846153848,
+        "left_only_correct": 0,
+        "right_only_correct": 0,
+        "both_correct": 39,
+        "both_wrong": 1,
+        "disagreement": 0
+      }
+    ]
+  },
+  "fusion_changes": {
+    "OOF": [
+      {
+        "candidate": "G2",
+        "baseline": "G1",
+        "global_wrong_fusion_correct": 5,
+        "global_correct_fusion_wrong": 1,
+        "net_corrected": 4,
+        "both_correct": 130,
+        "both_wrong": 22,
+        "positive": {
+          "corrected_false_negative": 3,
+          "new_false_negative": 0
+        },
+        "negative": {
+          "corrected_false_positive": 2,
+          "new_false_positive": 1
+        }
+      },
+      {
+        "candidate": "G3",
+        "baseline": "G1",
+        "global_wrong_fusion_correct": 2,
+        "global_correct_fusion_wrong": 0,
+        "net_corrected": 2,
+        "both_correct": 131,
+        "both_wrong": 25,
+        "positive": {
+          "corrected_false_negative": 1,
+          "new_false_negative": 0
+        },
+        "negative": {
+          "corrected_false_positive": 1,
+          "new_false_positive": 0
+        }
+      },
+      {
+        "candidate": "G4",
+        "baseline": "G1",
+        "global_wrong_fusion_correct": 0,
+        "global_correct_fusion_wrong": 0,
+        "net_corrected": 0,
+        "both_correct": 131,
+        "both_wrong": 27,
+        "positive": {
+          "corrected_false_negative": 0,
+          "new_false_negative": 0
+        },
+        "negative": {
+          "corrected_false_positive": 0,
+          "new_false_positive": 0
+        }
+      },
+      {
+        "candidate": "G5",
+        "baseline": "G1",
+        "global_wrong_fusion_correct": 4,
+        "global_correct_fusion_wrong": 1,
+        "net_corrected": 3,
+        "both_correct": 130,
+        "both_wrong": 23,
+        "positive": {
+          "corrected_false_negative": 1,
+          "new_false_negative": 0
+        },
+        "negative": {
+          "corrected_false_positive": 3,
+          "new_false_positive": 1
+        }
+      },
+      {
+        "candidate": "G6",
+        "baseline": "G1",
+        "global_wrong_fusion_correct": 1,
+        "global_correct_fusion_wrong": 0,
+        "net_corrected": 1,
+        "both_correct": 131,
+        "both_wrong": 26,
+        "positive": {
+          "corrected_false_negative": 0,
+          "new_false_negative": 0
+        },
+        "negative": {
+          "corrected_false_positive": 1,
+          "new_false_positive": 0
+        }
+      }
+    ],
+    "Val40": [
+      {
+        "candidate": "G2",
+        "baseline": "G1",
+        "global_wrong_fusion_correct": 1,
+        "global_correct_fusion_wrong": 0,
+        "net_corrected": 1,
+        "both_correct": 39,
+        "both_wrong": 0,
+        "positive": {
+          "corrected_false_negative": 0,
+          "new_false_negative": 0
+        },
+        "negative": {
+          "corrected_false_positive": 1,
+          "new_false_positive": 0
+        }
+      },
+      {
+        "candidate": "G3",
+        "baseline": "G1",
+        "global_wrong_fusion_correct": 0,
+        "global_correct_fusion_wrong": 0,
+        "net_corrected": 0,
+        "both_correct": 39,
+        "both_wrong": 1,
+        "positive": {
+          "corrected_false_negative": 0,
+          "new_false_negative": 0
+        },
+        "negative": {
+          "corrected_false_positive": 0,
+          "new_false_positive": 0
+        }
+      },
+      {
+        "candidate": "G4",
+        "baseline": "G1",
+        "global_wrong_fusion_correct": 0,
+        "global_correct_fusion_wrong": 0,
+        "net_corrected": 0,
+        "both_correct": 39,
+        "both_wrong": 1,
+        "positive": {
+          "corrected_false_negative": 0,
+          "new_false_negative": 0
+        },
+        "negative": {
+          "corrected_false_positive": 0,
+          "new_false_positive": 0
+        }
+      },
+      {
+        "candidate": "G5",
+        "baseline": "G1",
+        "global_wrong_fusion_correct": 0,
+        "global_correct_fusion_wrong": 0,
+        "net_corrected": 0,
+        "both_correct": 39,
+        "both_wrong": 1,
+        "positive": {
+          "corrected_false_negative": 0,
+          "new_false_negative": 0
+        },
+        "negative": {
+          "corrected_false_positive": 0,
+          "new_false_positive": 0
+        }
+      },
+      {
+        "candidate": "G6",
+        "baseline": "G1",
+        "global_wrong_fusion_correct": 0,
+        "global_correct_fusion_wrong": 0,
+        "net_corrected": 0,
+        "both_correct": 39,
+        "both_wrong": 1,
+        "positive": {
+          "corrected_false_negative": 0,
+          "new_false_negative": 0
+        },
+        "negative": {
+          "corrected_false_positive": 0,
+          "new_false_positive": 0
+        }
+      }
+    ]
+  },
+  "g6": {
+    "OOF": {
+      "mean_abs_probability_shift": 0.03495142501573161,
+      "quantiles_p50_p90_p95_max": [
+        0.004658224629307373,
+        0.14192592947736618,
+        0.15,
+        0.15000000000000002
+      ],
+      "positive_correction_n": 82,
+      "negative_correction_n": 76,
+      "zero_correction_n": 0,
+      "triggered_limit_n": 16,
+      "max_abs_correction": 0.15000000000000002,
+      "bound_verified": true,
+      "changes_vs_g1": {
+        "candidate": "G6",
+        "baseline": "G1",
+        "global_wrong_fusion_correct": 1,
+        "global_correct_fusion_wrong": 0,
+        "net_corrected": 1,
+        "both_correct": 131,
+        "both_wrong": 26,
+        "positive": {
+          "corrected_false_negative": 0,
+          "new_false_negative": 0
+        },
+        "negative": {
+          "corrected_false_positive": 1,
+          "new_false_positive": 0
+        }
+      },
+      "changes_vs_g3": {
+        "candidate": "G6",
+        "baseline": "G3",
+        "global_wrong_fusion_correct": 0,
+        "global_correct_fusion_wrong": 1,
+        "net_corrected": -1,
+        "both_correct": 132,
+        "both_wrong": 25,
+        "positive": {
+          "corrected_false_negative": 0,
+          "new_false_negative": 1
+        },
+        "negative": {
+          "corrected_false_positive": 0,
+          "new_false_positive": 0
+        }
+      }
+    },
+    "Val40": {
+      "mean_abs_probability_shift": 0.02728717886063144,
+      "quantiles_p50_p90_p95_max": [
+        0.0005908728742573254,
+        0.11328716882167372,
+        0.15,
+        0.15000000000000002
+      ],
+      "positive_correction_n": 12,
+      "negative_correction_n": 28,
+      "zero_correction_n": 0,
+      "triggered_limit_n": 3,
+      "max_abs_correction": 0.15000000000000002,
+      "bound_verified": true,
+      "changes_vs_g1": {
+        "candidate": "G6",
+        "baseline": "G1",
+        "global_wrong_fusion_correct": 0,
+        "global_correct_fusion_wrong": 0,
+        "net_corrected": 0,
+        "both_correct": 39,
+        "both_wrong": 1,
+        "positive": {
+          "corrected_false_negative": 0,
+          "new_false_negative": 0
+        },
+        "negative": {
+          "corrected_false_positive": 0,
+          "new_false_positive": 0
+        }
+      },
+      "changes_vs_g3": {
+        "candidate": "G6",
+        "baseline": "G3",
+        "global_wrong_fusion_correct": 0,
+        "global_correct_fusion_wrong": 0,
+        "net_corrected": 0,
+        "both_correct": 39,
+        "both_wrong": 1,
+        "positive": {
+          "corrected_false_negative": 0,
+          "new_false_negative": 0
+        },
+        "negative": {
+          "corrected_false_positive": 0,
+          "new_false_positive": 0
+        }
+      }
+    }
+  },
+  "high_confidence": {
+    "OOF": {
+      "G1": {
+        "errors": 27,
+        "high_confidence_errors": 16,
+        "high_confidence_error_case_fraction": 0.10126582278481013,
+        "high_confidence_error_fraction_of_errors": 0.5925925925925926,
+        "high_confidence_false_negative": 7,
+        "high_confidence_false_positive": 9
+      },
+      "G2": {
+        "errors": 23,
+        "high_confidence_errors": 8,
+        "high_confidence_error_case_fraction": 0.05063291139240506,
+        "high_confidence_error_fraction_of_errors": 0.34782608695652173,
+        "high_confidence_false_negative": 3,
+        "high_confidence_false_positive": 5
+      },
+      "G3": {
+        "errors": 25,
+        "high_confidence_errors": 8,
+        "high_confidence_error_case_fraction": 0.05063291139240506,
+        "high_confidence_error_fraction_of_errors": 0.32,
+        "high_confidence_false_negative": 3,
+        "high_confidence_false_positive": 5
+      },
+      "G4": {
+        "errors": 27,
+        "high_confidence_errors": 10,
+        "high_confidence_error_case_fraction": 0.06329113924050633,
+        "high_confidence_error_fraction_of_errors": 0.37037037037037035,
+        "high_confidence_false_negative": 3,
+        "high_confidence_false_positive": 7
+      },
+      "G5": {
+        "errors": 24,
+        "high_confidence_errors": 9,
+        "high_confidence_error_case_fraction": 0.056962025316455694,
+        "high_confidence_error_fraction_of_errors": 0.375,
+        "high_confidence_false_negative": 4,
+        "high_confidence_false_positive": 5
+      },
+      "G6": {
+        "errors": 26,
+        "high_confidence_errors": 8,
+        "high_confidence_error_case_fraction": 0.05063291139240506,
+        "high_confidence_error_fraction_of_errors": 0.3076923076923077,
+        "high_confidence_false_negative": 3,
+        "high_confidence_false_positive": 5
+      }
+    },
+    "Val40": {
+      "G1": {
+        "errors": 1,
+        "high_confidence_errors": 0,
+        "high_confidence_error_case_fraction": 0.0,
+        "high_confidence_error_fraction_of_errors": 0.0,
+        "high_confidence_false_negative": 0,
+        "high_confidence_false_positive": 0
+      },
+      "G2": {
+        "errors": 0,
+        "high_confidence_errors": 0,
+        "high_confidence_error_case_fraction": 0.0,
+        "high_confidence_error_fraction_of_errors": 0.0,
+        "high_confidence_false_negative": 0,
+        "high_confidence_false_positive": 0
+      },
+      "G3": {
+        "errors": 1,
+        "high_confidence_errors": 0,
+        "high_confidence_error_case_fraction": 0.0,
+        "high_confidence_error_fraction_of_errors": 0.0,
+        "high_confidence_false_negative": 0,
+        "high_confidence_false_positive": 0
+      },
+      "G4": {
+        "errors": 1,
+        "high_confidence_errors": 0,
+        "high_confidence_error_case_fraction": 0.0,
+        "high_confidence_error_fraction_of_errors": 0.0,
+        "high_confidence_false_negative": 0,
+        "high_confidence_false_positive": 0
+      },
+      "G5": {
+        "errors": 1,
+        "high_confidence_errors": 0,
+        "high_confidence_error_case_fraction": 0.0,
+        "high_confidence_error_fraction_of_errors": 0.0,
+        "high_confidence_false_negative": 0,
+        "high_confidence_false_positive": 0
+      },
+      "G6": {
+        "errors": 1,
+        "high_confidence_errors": 0,
+        "high_confidence_error_case_fraction": 0.0,
+        "high_confidence_error_fraction_of_errors": 0.0,
+        "high_confidence_false_negative": 0,
+        "high_confidence_false_positive": 0
+      }
+    }
+  },
+  "work_points": {
+    "OOF": {
+      "G1": {
+        "sen_at_spe_85": {
+          "threshold": 0.6047782450297428,
+          "sen": 0.8205128205128205,
+          "spe": 0.8625
+        },
+        "spe_at_sen_89": {
+          "threshold": 0.1754041728143324,
+          "sen": 0.8974358974358975,
+          "spe": 0.725
+        },
+        "convention": "discrete sklearn roc_curve thresholds including boundary; research description only"
+      },
+      "G2": {
+        "sen_at_spe_85": {
+          "threshold": 0.5389374156700368,
+          "sen": 0.8589743589743589,
+          "spe": 0.875
+        },
+        "spe_at_sen_89": {
+          "threshold": 0.41965330922513683,
+          "sen": 0.8974358974358975,
+          "spe": 0.7875
+        },
+        "convention": "discrete sklearn roc_curve thresholds including boundary; research description only"
+      },
+      "G3": {
+        "sen_at_spe_85": {
+          "threshold": 0.526244247580754,
+          "sen": 0.8333333333333334,
+          "spe": 0.85
+        },
+        "spe_at_sen_89": {
+          "threshold": 0.3007283589549236,
+          "sen": 0.8974358974358975,
+          "spe": 0.7375
+        },
+        "convention": "discrete sklearn roc_curve thresholds including boundary; research description only"
+      },
+      "G4": {
+        "sen_at_spe_85": {
+          "threshold": 0.6325059884676819,
+          "sen": 0.8205128205128205,
+          "spe": 0.875
+        },
+        "spe_at_sen_89": {
+          "threshold": 0.26610052313273475,
+          "sen": 0.8974358974358975,
+          "spe": 0.7375
+        },
+        "convention": "discrete sklearn roc_curve thresholds including boundary; research description only"
+      },
+      "G5": {
+        "sen_at_spe_85": {
+          "threshold": 0.5263250425008553,
+          "sen": 0.8333333333333334,
+          "spe": 0.875
+        },
+        "spe_at_sen_89": {
+          "threshold": 0.2912968172234888,
+          "sen": 0.8974358974358975,
+          "spe": 0.7625
+        },
+        "convention": "discrete sklearn roc_curve thresholds including boundary; research description only"
+      },
+      "G6": {
+        "sen_at_spe_85": {
+          "threshold": 0.6255961587601859,
+          "sen": 0.8205128205128205,
+          "spe": 0.875
+        },
+        "spe_at_sen_89": {
+          "threshold": 0.2904626759197609,
+          "sen": 0.8974358974358975,
+          "spe": 0.75
+        },
+        "convention": "discrete sklearn roc_curve thresholds including boundary; research description only"
+      }
+    },
+    "Val40": {
+      "G1": {
+        "sen_at_spe_85": {
+          "threshold": 0.644691656033198,
+          "sen": 1.0,
+          "spe": 1.0
+        },
+        "spe_at_sen_89": {
+          "threshold": 0.8814426859219869,
+          "sen": 0.9,
+          "spe": 1.0
+        },
+        "convention": "discrete sklearn roc_curve thresholds including boundary; research description only"
+      },
+      "G2": {
+        "sen_at_spe_85": {
+          "threshold": 0.7512703486939376,
+          "sen": 1.0,
+          "spe": 1.0
+        },
+        "spe_at_sen_89": {
+          "threshold": 0.8168437478000715,
+          "sen": 0.9,
+          "spe": 1.0
+        },
+        "convention": "discrete sklearn roc_curve thresholds including boundary; research description only"
+      },
+      "G3": {
+        "sen_at_spe_85": {
+          "threshold": 0.7570007006268588,
+          "sen": 1.0,
+          "spe": 1.0
+        },
+        "spe_at_sen_89": {
+          "threshold": 0.8645427778571194,
+          "sen": 0.9,
+          "spe": 1.0
+        },
+        "convention": "discrete sklearn roc_curve thresholds including boundary; research description only"
+      },
+      "G4": {
+        "sen_at_spe_85": {
+          "threshold": 0.7477202920918824,
+          "sen": 1.0,
+          "spe": 1.0
+        },
+        "spe_at_sen_89": {
+          "threshold": 0.8554556637410071,
+          "sen": 0.9,
+          "spe": 1.0
+        },
+        "convention": "discrete sklearn roc_curve thresholds including boundary; research description only"
+      },
+      "G5": {
+        "sen_at_spe_85": {
+          "threshold": 0.7097791366393239,
+          "sen": 1.0,
+          "spe": 1.0
+        },
+        "spe_at_sen_89": {
+          "threshold": 0.8772356250870007,
+          "sen": 0.9,
+          "spe": 1.0
+        },
+        "convention": "discrete sklearn roc_curve thresholds including boundary; research description only"
+      },
+      "G6": {
+        "sen_at_spe_85": {
+          "threshold": 0.7570007006268586,
+          "sen": 1.0,
+          "spe": 1.0
+        },
+        "spe_at_sen_89": {
+          "threshold": 0.8645427778571194,
+          "sen": 0.9,
+          "spe": 1.0
+        },
+        "convention": "discrete sklearn roc_curve thresholds including boundary; research description only"
+      }
+    }
+  },
+  "new_Test80_access": false,
+  "raw_system_pairs": {
+    "OOF": [
+      {
+        "global": "System C",
+        "local": "E15 G1",
+        "n": 158,
+        "pearson": 0.8660208949737521,
+        "spearman": 0.9168277912069357,
+        "global_only_correct": 8,
+        "local_only_correct": 10,
+        "both_correct": 123,
+        "both_wrong": 17,
+        "disagreement": 18,
+        "global_wrong_local_correct": 10,
+        "global_correct_local_wrong": 8
+      },
+      {
+        "global": "System C",
+        "local": "E15 G3",
+        "n": 158,
+        "pearson": 0.9061202313696158,
+        "spearman": 0.932645631991043,
+        "global_only_correct": 6,
+        "local_only_correct": 9,
+        "both_correct": 125,
+        "both_wrong": 18,
+        "disagreement": 15,
+        "global_wrong_local_correct": 9,
+        "global_correct_local_wrong": 6
+      },
+      {
+        "global": "System C",
+        "local": "E14 G4",
+        "n": 158,
+        "pearson": 0.8616796696927239,
+        "spearman": 0.909912239735061,
+        "global_only_correct": 10,
+        "local_only_correct": 9,
+        "both_correct": 121,
+        "both_wrong": 18,
+        "disagreement": 19,
+        "global_wrong_local_correct": 9,
+        "global_correct_local_wrong": 10
+      }
+    ],
+    "Val40": [
+      {
+        "global": "System C",
+        "local": "E15 G1",
+        "n": 40,
+        "pearson": 0.9154959814971696,
+        "spearman": 0.9472795497185741,
+        "global_only_correct": 1,
+        "local_only_correct": 1,
+        "both_correct": 38,
+        "both_wrong": 0,
+        "disagreement": 2,
+        "global_wrong_local_correct": 1,
+        "global_correct_local_wrong": 1
+      },
+      {
+        "global": "System C",
+        "local": "E15 G3",
+        "n": 40,
+        "pearson": 0.9570312982087819,
+        "spearman": 0.976923076923077,
+        "global_only_correct": 1,
+        "local_only_correct": 0,
+        "both_correct": 38,
+        "both_wrong": 1,
+        "disagreement": 1,
+        "global_wrong_local_correct": 0,
+        "global_correct_local_wrong": 1
+      },
+      {
+        "global": "System C",
+        "local": "E14 G4",
+        "n": 40,
+        "pearson": 0.9655825197590575,
+        "spearman": 0.9688555347091935,
+        "global_only_correct": 0,
+        "local_only_correct": 1,
+        "both_correct": 39,
+        "both_wrong": 0,
+        "disagreement": 1,
+        "global_wrong_local_correct": 1,
+        "global_correct_local_wrong": 0
+      }
+    ]
+  },
+  "analysis_note": "Raw pairs compare System C probability directly with reused local system probability before G2-G6 fusion."
+}

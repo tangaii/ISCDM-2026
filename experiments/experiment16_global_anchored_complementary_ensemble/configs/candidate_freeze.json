@@ -1,0 +1,83 @@
+{
+  "status": "CANDIDATE_RULES_FROZEN_BEFORE_E16_RESULTS",
+  "at": "2026-12-06T11:31:47+08:00",
+  "protocol_sha256": "6db35168c903cf9104b4f59f15dcb81e16596e83ef7b771b195ebe823719137d",
+  "candidates": [
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6"
+  ],
+  "formulas": {
+    "G1": "p_c=(p_503+p_1208+p_2026)/3",
+    "G2": "0.5*p_c+0.5*p_r1",
+    "G3": "(2*p_c+p_r1)/3",
+    "G4": "(2*p_c+p_r3)/3",
+    "G5": "(2*p_c+p_r4)/3",
+    "G6": "p_c+clip((p_r1-p_c)/3,-0.15,0.15)"
+  },
+  "threshold": 0.5,
+  "selection": {
+    "candidates": [
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6"
+    ],
+    "baseline": "G1 matched System C",
+    "oof_max_drop_vs_g1": {
+      "auroc": 0.0025,
+      "ba": 0.0125,
+      "sen": 0.025,
+      "spe": 0.025,
+      "brier_increase": 0.005,
+      "logloss_increase": 0.03
+    },
+    "oof_min_vs_e14_g4": {
+      "auroc": 0.9140705,
+      "ba": 0.8107372
+    },
+    "required_gain_any_of": [
+      {
+        "auroc_increase": 0.005
+      },
+      {
+        "ba_increase": 0.02,
+        "auroc_must_not_decrease": true
+      },
+      {
+        "auroc_ba_sen_spe_non_decrease": true,
+        "brier_decrease": 0.005,
+        "logloss_decrease": 0.02
+      }
+    ],
+    "val40_vs_g1_min": {
+      "auroc": 0.995,
+      "acc": 0.975,
+      "sen": 0.95,
+      "spe": 0.95,
+      "brier_max_increase": 0.01,
+      "logloss_max_increase": 0.05
+    },
+    "stress_vs_g1": {
+      "worst_stress_ba_max_drop": 0.025,
+      "worst_stress_sen_max_drop": 0.05,
+      "per_stress_ba_max_drop": 0.05,
+      "per_stress_sen_max_drop": 0.1
+    },
+    "rank": [
+      "oof_internal_score_desc",
+      "worst_stress_ba_desc",
+      "oof_auroc_desc",
+      "oof_brier_asc",
+      "oof_logloss_asc",
+      "deployment_complexity_asc",
+      "fixed_group_id_asc"
+    ],
+    "internal_score": "0.60*AUROC+0.15*ACC+0.15*F1+0.10*min(SEN,SPE)",
+    "official_score": "none verified; internal score is not an official metric"
+  },
+  "historical_development_gate": "NOT_AUTHORIZED"
+}

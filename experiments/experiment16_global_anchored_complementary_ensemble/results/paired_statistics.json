@@ -1,0 +1,947 @@
+{
+  "status": "COMPLETE",
+  "bootstrap_draws": 2000,
+  "pairs": {
+    "OOF": [
+      {
+        "candidate": "G2",
+        "baseline": "G1",
+        "bootstrap": {
+          "draws_requested": 2000,
+          "draws_used": 2000,
+          "seed": 240615,
+          "metrics": {
+            "auroc": {
+              "point": 0.02083333333333326,
+              "ci95_percentile": [
+                0.0029215481335746864,
+                0.040548691860465065
+              ]
+            },
+            "acc": {
+              "point": 0.025316455696202556,
+              "ci95_percentile": [
+                0.0,
+                0.05696202531645578
+              ]
+            },
+            "ba": {
+              "point": 0.02548076923076914,
+              "ci95_percentile": [
+                -0.00032853334936668266,
+                0.05749201944696123
+              ]
+            },
+            "sen": {
+              "point": 0.038461538461538436,
+              "ci95_percentile": [
+                0.0,
+                0.08750000000000002
+              ]
+            },
+            "spe": {
+              "point": 0.012499999999999956,
+              "ci95_percentile": [
+                -0.025974025974025983,
+                0.05747126436781602
+              ]
+            },
+            "brier": {
+              "point": -0.028797475514669726,
+              "ci95_percentile": [
+                -0.048853596311078315,
+                -0.010308251061804595
+              ]
+            },
+            "logloss": {
+              "point": -0.3107996510525016,
+              "ci95_percentile": [
+                -0.48841838030366486,
+                -0.1546916433987554
+              ]
+            }
+          }
+        },
+        "mcnemar_exact_p": 0.21875,
+        "candidate_only_correct": 5,
+        "baseline_only_correct": 1,
+        "both_correct": 130,
+        "both_incorrect": 22
+      },
+      {
+        "candidate": "G3",
+        "baseline": "G1",
+        "bootstrap": {
+          "draws_requested": 2000,
+          "draws_used": 2000,
+          "seed": 240615,
+          "metrics": {
+            "auroc": {
+              "point": 0.017147435897435948,
+              "ci95_percentile": [
+                0.0017906349383856963,
+                0.034910542513154376
+              ]
+            },
+            "acc": {
+              "point": 0.012658227848101333,
+              "ci95_percentile": [
+                0.0,
+                0.03164556962025322
+              ]
+            },
+            "ba": {
+              "point": 0.012660256410256365,
+              "ci95_percentile": [
+                0.0,
+                0.03214686548019874
+              ]
+            },
+            "sen": {
+              "point": 0.012820512820512886,
+              "ci95_percentile": [
+                0.0,
+                0.044117647058823595
+              ]
+            },
+            "spe": {
+              "point": 0.012499999999999956,
+              "ci95_percentile": [
+                0.0,
+                0.04054054054054057
+              ]
+            },
+            "brier": {
+              "point": -0.02225742424415325,
+              "ci95_percentile": [
+                -0.036600375922157626,
+                -0.009701268669888241
+              ]
+            },
+            "logloss": {
+              "point": -0.27926914765314537,
+              "ci95_percentile": [
+                -0.43542989512025615,
+                -0.14105914458651353
+              ]
+            }
+          }
+        },
+        "mcnemar_exact_p": 0.5,
+        "candidate_only_correct": 2,
+        "baseline_only_correct": 0,
+        "both_correct": 131,
+        "both_incorrect": 25
+      },
+      {
+        "candidate": "G4",
+        "baseline": "G1",
+        "bootstrap": {
+          "draws_requested": 2000,
+          "draws_used": 2000,
+          "seed": 240615,
+          "metrics": {
+            "auroc": {
+              "point": 0.013782051282051233,
+              "ci95_percentile": [
+                -0.0004826722486605928,
+                0.031248789735916514
+              ]
+            },
+            "acc": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "ba": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "sen": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "spe": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "point": -0.01795126083260956,
+              "ci95_percentile": [
+                -0.029467239534660503,
+                -0.0072001089222347055
+              ]
+            },
+            "logloss": {
+              "point": -0.30565268402588053,
+              "ci95_percentile": [
+                -0.4772988301577019,
+                -0.15011657235389497
+              ]
+            }
+          }
+        },
+        "mcnemar_exact_p": 1.0,
+        "candidate_only_correct": 0,
+        "baseline_only_correct": 0,
+        "both_correct": 131,
+        "both_incorrect": 27
+      },
+      {
+        "candidate": "G5",
+        "baseline": "G1",
+        "bootstrap": {
+          "draws_requested": 2000,
+          "draws_used": 2000,
+          "seed": 240615,
+          "metrics": {
+            "auroc": {
+              "point": 0.016506410256410198,
+              "ci95_percentile": [
+                0.000954122340425748,
+                0.03432102492976153
+              ]
+            },
+            "acc": {
+              "point": 0.01898734177215189,
+              "ci95_percentile": [
+                -0.006329113924050667,
+                0.050632911392405
+              ]
+            },
+            "ba": {
+              "point": 0.018910256410256343,
+              "ci95_percentile": [
+                -0.006329113924050667,
+                0.04857259621649146
+              ]
+            },
+            "sen": {
+              "point": 0.012820512820512886,
+              "ci95_percentile": [
+                0.0,
+                0.044117647058823595
+              ]
+            },
+            "spe": {
+              "point": 0.025000000000000022,
+              "ci95_percentile": [
+                -0.02299518845228546,
+                0.07692307692307698
+              ]
+            },
+            "brier": {
+              "point": -0.022507741382122207,
+              "ci95_percentile": [
+                -0.037119415223813235,
+                -0.009766340189511872
+              ]
+            },
+            "logloss": {
+              "point": -0.2734058508253462,
+              "ci95_percentile": [
+                -0.43059301550709206,
+                -0.13562165000238666
+              ]
+            }
+          }
+        },
+        "mcnemar_exact_p": 0.375,
+        "candidate_only_correct": 4,
+        "baseline_only_correct": 1,
+        "both_correct": 130,
+        "both_incorrect": 23
+      },
+      {
+        "candidate": "G6",
+        "baseline": "G1",
+        "bootstrap": {
+          "draws_requested": 2000,
+          "draws_used": 2000,
+          "seed": 240615,
+          "metrics": {
+            "auroc": {
+              "point": 0.014903846153846212,
+              "ci95_percentile": [
+                0.00047706117021265336,
+                0.0317527907496422
+              ]
+            },
+            "acc": {
+              "point": 0.006329113924050667,
+              "ci95_percentile": [
+                0.0,
+                0.01898734177215189
+              ]
+            },
+            "ba": {
+              "point": 0.006249999999999867,
+              "ci95_percentile": [
+                0.0,
+                0.02027027027027029
+              ]
+            },
+            "sen": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "spe": {
+              "point": 0.012499999999999956,
+              "ci95_percentile": [
+                0.0,
+                0.04054054054054057
+              ]
+            },
+            "brier": {
+              "point": -0.01878514896489003,
+              "ci95_percentile": [
+                -0.029983901060127296,
+                -0.008759208754607898
+              ]
+            },
+            "logloss": {
+              "point": -0.2706992824648909,
+              "ci95_percentile": [
+                -0.4259377069532711,
+                -0.13601460577753513
+              ]
+            }
+          }
+        },
+        "mcnemar_exact_p": 1.0,
+        "candidate_only_correct": 1,
+        "baseline_only_correct": 0,
+        "both_correct": 131,
+        "both_incorrect": 26
+      }
+    ],
+    "Val40": [
+      {
+        "candidate": "G2",
+        "baseline": "G1",
+        "bootstrap": {
+          "draws_requested": 2000,
+          "draws_used": 2000,
+          "seed": 240615,
+          "metrics": {
+            "auroc": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "acc": {
+              "point": 0.025000000000000022,
+              "ci95_percentile": [
+                0.0,
+                0.07499999999999996
+              ]
+            },
+            "ba": {
+              "point": 0.025000000000000022,
+              "ci95_percentile": [
+                0.0,
+                0.08333333333333326
+              ]
+            },
+            "sen": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "spe": {
+              "point": 0.050000000000000044,
+              "ci95_percentile": [
+                0.0,
+                0.16666666666666663
+              ]
+            },
+            "brier": {
+              "point": -0.00016141421648294477,
+              "ci95_percentile": [
+                -0.013123204634119574,
+                0.011653973530916484
+              ]
+            },
+            "logloss": {
+              "point": 0.01986311519882354,
+              "ci95_percentile": [
+                -0.018270808285397525,
+                0.05841480143446354
+              ]
+            }
+          }
+        },
+        "mcnemar_exact_p": 1.0,
+        "candidate_only_correct": 1,
+        "baseline_only_correct": 0,
+        "both_correct": 39,
+        "both_incorrect": 0
+      },
+      {
+        "candidate": "G3",
+        "baseline": "G1",
+        "bootstrap": {
+          "draws_requested": 2000,
+          "draws_used": 2000,
+          "seed": 240615,
+          "metrics": {
+            "auroc": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "acc": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "ba": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "sen": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "spe": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "point": -0.0021467028506858294,
+              "ci95_percentile": [
+                -0.010471861106228936,
+                0.004719901721063912
+              ]
+            },
+            "logloss": {
+              "point": 0.011521989052064127,
+              "ci95_percentile": [
+                -0.013418560926899253,
+                0.03666107653941339
+              ]
+            }
+          }
+        },
+        "mcnemar_exact_p": 1.0,
+        "candidate_only_correct": 0,
+        "baseline_only_correct": 0,
+        "both_correct": 39,
+        "both_incorrect": 1
+      },
+      {
+        "candidate": "G4",
+        "baseline": "G1",
+        "bootstrap": {
+          "draws_requested": 2000,
+          "draws_used": 2000,
+          "seed": 240615,
+          "metrics": {
+            "auroc": {
+              "point": 0.0,
+              "ci95_percentile": [
+                -1.1102230246251565e-16,
+                0.0
+              ]
+            },
+            "acc": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "ba": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "sen": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "spe": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "point": -0.00015068924294119393,
+              "ci95_percentile": [
+                -0.0049521190657271855,
+                0.004003237183382436
+              ]
+            },
+            "logloss": {
+              "point": 0.010626632970046221,
+              "ci95_percentile": [
+                -0.0056235850406441065,
+                0.028285559621217773
+              ]
+            }
+          }
+        },
+        "mcnemar_exact_p": 1.0,
+        "candidate_only_correct": 0,
+        "baseline_only_correct": 0,
+        "both_correct": 39,
+        "both_incorrect": 1
+      },
+      {
+        "candidate": "G5",
+        "baseline": "G1",
+        "bootstrap": {
+          "draws_requested": 2000,
+          "draws_used": 2000,
+          "seed": 240615,
+          "metrics": {
+            "auroc": {
+              "point": 0.0,
+              "ci95_percentile": [
+                -1.1102230246251565e-16,
+                0.0
+              ]
+            },
+            "acc": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "ba": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "sen": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "spe": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "point": -0.0021612265179144045,
+              "ci95_percentile": [
+                -0.009436965454097095,
+                0.002843058778619353
+              ]
+            },
+            "logloss": {
+              "point": 0.004494830170677734,
+              "ci95_percentile": [
+                -0.014321640841247579,
+                0.021770683163583007
+              ]
+            }
+          }
+        },
+        "mcnemar_exact_p": 1.0,
+        "candidate_only_correct": 0,
+        "baseline_only_correct": 0,
+        "both_correct": 39,
+        "both_incorrect": 1
+      },
+      {
+        "candidate": "G6",
+        "baseline": "G1",
+        "bootstrap": {
+          "draws_requested": 2000,
+          "draws_used": 2000,
+          "seed": 240615,
+          "metrics": {
+            "auroc": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "acc": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "ba": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "sen": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "spe": {
+              "point": 0.0,
+              "ci95_percentile": [
+                0.0,
+                0.0
+              ]
+            },
+            "brier": {
+              "point": -0.0030086235547299688,
+              "ci95_percentile": [
+                -0.010995315495865982,
+                0.0033114640134170297
+              ]
+            },
+            "logloss": {
+              "point": 0.008705583528800395,
+              "ci95_percentile": [
+                -0.014133108234683637,
+                0.03174042877133004
+              ]
+            }
+          }
+        },
+        "mcnemar_exact_p": 1.0,
+        "candidate_only_correct": 0,
+        "baseline_only_correct": 0,
+        "both_correct": 39,
+        "both_incorrect": 1
+      }
+    ]
+  },
+  "new_Test80_access": false,
+  "fold_stratified_sensitivity": {
+    "OOF": {
+      "G2": {
+        "draws": 2000,
+        "seed": 240615,
+        "resampling": "within each frozen outer fold with replacement, preserving fold cardinality",
+        "metrics": {
+          "auroc": {
+            "point": 0.02083333333333326,
+            "ci95_percentile": [
+              0.0025669007197620416,
+              0.041828245166528825
+            ]
+          },
+          "acc": {
+            "point": 0.025316455696202556,
+            "ci95_percentile": [
+              0.0,
+              0.05696202531645567
+            ]
+          },
+          "ba": {
+            "point": 0.02548076923076914,
+            "ci95_percentile": [
+              -0.0012853902253013362,
+              0.05705128205128207
+            ]
+          },
+          "sen": {
+            "point": 0.038461538461538436,
+            "ci95_percentile": [
+              0.0,
+              0.08333333333333337
+            ]
+          },
+          "spe": {
+            "point": 0.012499999999999956,
+            "ci95_percentile": [
+              -0.02632456140350874,
+              0.059523809523809534
+            ]
+          },
+          "brier": {
+            "point": -0.028797475514669726,
+            "ci95_percentile": [
+              -0.04846065442729642,
+              -0.010260998797862726
+            ]
+          },
+          "logloss": {
+            "point": -0.3107996510525016,
+            "ci95_percentile": [
+              -0.489300632572731,
+              -0.15423757953840683
+            ]
+          }
+        }
+      },
+      "G3": {
+        "draws": 2000,
+        "seed": 240615,
+        "resampling": "within each frozen outer fold with replacement, preserving fold cardinality",
+        "metrics": {
+          "auroc": {
+            "point": 0.017147435897435948,
+            "ci95_percentile": [
+              0.0014423019147572435,
+              0.03376851566277101
+            ]
+          },
+          "acc": {
+            "point": 0.012658227848101333,
+            "ci95_percentile": [
+              0.0,
+              0.03164556962025322
+            ]
+          },
+          "ba": {
+            "point": 0.012660256410256365,
+            "ci95_percentile": [
+              0.0,
+              0.032322103886941796
+            ]
+          },
+          "sen": {
+            "point": 0.012820512820512886,
+            "ci95_percentile": [
+              0.0,
+              0.04225352112676051
+            ]
+          },
+          "spe": {
+            "point": 0.012499999999999956,
+            "ci95_percentile": [
+              0.0,
+              0.041095890410958846
+            ]
+          },
+          "brier": {
+            "point": -0.02225742424415325,
+            "ci95_percentile": [
+              -0.03706591657627692,
+              -0.009933261433150434
+            ]
+          },
+          "logloss": {
+            "point": -0.27926914765314537,
+            "ci95_percentile": [
+              -0.4472996397656594,
+              -0.12800629440968628
+            ]
+          }
+        }
+      },
+      "G4": {
+        "draws": 2000,
+        "seed": 240615,
+        "resampling": "within each frozen outer fold with replacement, preserving fold cardinality",
+        "metrics": {
+          "auroc": {
+            "point": 0.013782051282051233,
+            "ci95_percentile": [
+              -0.0004849150492511417,
+              0.031211789567855055
+            ]
+          },
+          "acc": {
+            "point": 0.0,
+            "ci95_percentile": [
+              0.0,
+              0.0
+            ]
+          },
+          "ba": {
+            "point": 0.0,
+            "ci95_percentile": [
+              0.0,
+              0.0
+            ]
+          },
+          "sen": {
+            "point": 0.0,
+            "ci95_percentile": [
+              0.0,
+              0.0
+            ]
+          },
+          "spe": {
+            "point": 0.0,
+            "ci95_percentile": [
+              0.0,
+              0.0
+            ]
+          },
+          "brier": {
+            "point": -0.01795126083260956,
+            "ci95_percentile": [
+              -0.029530994421038407,
+              -0.008304880058250246
+            ]
+          },
+          "logloss": {
+            "point": -0.30565268402588053,
+            "ci95_percentile": [
+              -0.4748054320798588,
+              -0.15252973569846637
+            ]
+          }
+        }
+      },
+      "G5": {
+        "draws": 2000,
+        "seed": 240615,
+        "resampling": "within each frozen outer fold with replacement, preserving fold cardinality",
+        "metrics": {
+          "auroc": {
+            "point": 0.016506410256410198,
+            "ci95_percentile": [
+              0.0006445587321224827,
+              0.03445581896551733
+            ]
+          },
+          "acc": {
+            "point": 0.01898734177215189,
+            "ci95_percentile": [
+              -0.006329113924050667,
+              0.050632911392405
+            ]
+          },
+          "ba": {
+            "point": 0.018910256410256343,
+            "ci95_percentile": [
+              -0.006251977848101353,
+              0.049477911646586326
+            ]
+          },
+          "sen": {
+            "point": 0.012820512820512886,
+            "ci95_percentile": [
+              0.0,
+              0.045467607105538134
+            ]
+          },
+          "spe": {
+            "point": 0.025000000000000022,
+            "ci95_percentile": [
+              -0.022727272727272707,
+              0.07500672043010756
+            ]
+          },
+          "brier": {
+            "point": -0.022507741382122207,
+            "ci95_percentile": [
+              -0.036755446633087586,
+              -0.009335866404674023
+            ]
+          },
+          "logloss": {
+            "point": -0.2734058508253462,
+            "ci95_percentile": [
+              -0.43473963964441575,
+              -0.13280441829733994
+            ]
+          }
+        }
+      },
+      "G6": {
+        "draws": 2000,
+        "seed": 240615,
+        "resampling": "within each frozen outer fold with replacement, preserving fold cardinality",
+        "metrics": {
+          "auroc": {
+            "point": 0.014903846153846212,
+            "ci95_percentile": [
+              0.0003177440314068055,
+              0.032863962676169166
+            ]
+          },
+          "acc": {
+            "point": 0.006329113924050667,
+            "ci95_percentile": [
+              0.0,
+              0.01898734177215189
+            ]
+          },
+          "ba": {
+            "point": 0.006249999999999867,
+            "ci95_percentile": [
+              0.0,
+              0.020006756756756734
+            ]
+          },
+          "sen": {
+            "point": 0.0,
+            "ci95_percentile": [
+              0.0,
+              0.0
+            ]
+          },
+          "spe": {
+            "point": 0.012499999999999956,
+            "ci95_percentile": [
+              0.0,
+              0.040013513513513475
+            ]
+          },
+          "brier": {
+            "point": -0.01878514896489003,
+            "ci95_percentile": [
+              -0.029673862826465103,
+              -0.009124059490063398
+            ]
+          },
+          "logloss": {
+            "point": -0.2706992824648909,
+            "ci95_percentile": [
+              -0.44142205696250586,
+              -0.13557873473177368
+            ]
+          }
+        }
+      }
+    },
+    "scope": "formal candidates G2-G6 versus matched G1",
+    "interpretation": "case-resampling intervals preserving the five frozen outer-fold sizes; training and candidate-selection uncertainty are not included"
+  }
+}

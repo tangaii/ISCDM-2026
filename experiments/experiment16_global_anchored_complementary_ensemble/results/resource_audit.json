@@ -1,0 +1,273 @@
+{
+  "status": "COMPLETE",
+  "started": "2026-12-06T11:53:40+08:00",
+  "finished": "2026-12-06T12:11:42+08:00",
+  "elapsed_seconds": 1082.3629636056721,
+  "planned_tasks": 15,
+  "completed_tasks": [
+    "F1-S1208",
+    "F1-S2026",
+    "F1-S503",
+    "F2-S1208",
+    "F2-S2026",
+    "F2-S503",
+    "F3-S1208",
+    "F3-S2026",
+    "F3-S503",
+    "F4-S1208",
+    "F4-S2026",
+    "F4-S503",
+    "F5-S1208",
+    "F5-S2026",
+    "F5-S503"
+  ],
+  "failed_tasks": [],
+  "completed_count": 15,
+  "task_count": 15,
+  "planned_updates": 7200,
+  "completed_updates": 7200,
+  "task_elapsed_seconds": {
+    "F1-S1208": 334.937,
+    "F1-S503": 263.553,
+    "F1-S2026": 184.147,
+    "F2-S1208": 345.912,
+    "F2-S503": 265.329,
+    "F2-S2026": 183.315,
+    "F3-S1208": 349.484,
+    "F3-S503": 265.435,
+    "F3-S2026": 184.923,
+    "F4-S1208": 346.15,
+    "F4-S503": 259.896,
+    "F4-S2026": 190.558,
+    "F5-S1208": 342.426,
+    "F5-S503": 255.103,
+    "F5-S2026": 157.443
+  },
+  "tasks": [
+    {
+      "id": "F1-S1208",
+      "fold": 1,
+      "seed": 1208,
+      "updates": 640,
+      "ppu": 0,
+      "elapsed_seconds": 334.937,
+      "weight_sha256": "8c442e676a7fc7e37daa2340383568a72cb82a539d2f5b9ed66f1b17e9d9dc52"
+    },
+    {
+      "id": "F1-S503",
+      "fold": 1,
+      "seed": 503,
+      "updates": 480,
+      "ppu": 1,
+      "elapsed_seconds": 263.553,
+      "weight_sha256": "5d2dae00c34d4c1124cb8940fa5b01a943adbcd7e0008b15db17c04e79c54b64"
+    },
+    {
+      "id": "F1-S2026",
+      "fold": 1,
+      "seed": 2026,
+      "updates": 320,
+      "ppu": 0,
+      "elapsed_seconds": 184.147,
+      "weight_sha256": "d44bc0cb11abd50e48d72d4d461a6388628ead0557d0d66780eca52fd54d895c"
+    },
+    {
+      "id": "F2-S1208",
+      "fold": 2,
+      "seed": 1208,
+      "updates": 640,
+      "ppu": 1,
+      "elapsed_seconds": 345.912,
+      "weight_sha256": "221cc864dd1706eee2779b1ec2b186014d8b0510f5ac2ba3a3aa1d255eced109"
+    },
+    {
+      "id": "F2-S503",
+      "fold": 2,
+      "seed": 503,
+      "updates": 480,
+      "ppu": 0,
+      "elapsed_seconds": 265.329,
+      "weight_sha256": "aa50c29300e8e0773f959770c23b17dcad4ce7eaba984298a7f2dc05fb5bd06a"
+    },
+    {
+      "id": "F2-S2026",
+      "fold": 2,
+      "seed": 2026,
+      "updates": 320,
+      "ppu": 1,
+      "elapsed_seconds": 183.315,
+      "weight_sha256": "185817fe8727213642cb833c8ac55ab3eb92309e8ecc58d7dd1ce21541fe1c72"
+    },
+    {
+      "id": "F3-S1208",
+      "fold": 3,
+      "seed": 1208,
+      "updates": 640,
+      "ppu": 0,
+      "elapsed_seconds": 349.484,
+      "weight_sha256": "5c4482155670b60c96cbb0643e3a92e291c75284e9cc8984b8ae16c2469be10e"
+    },
+    {
+      "id": "F3-S503",
+      "fold": 3,
+      "seed": 503,
+      "updates": 480,
+      "ppu": 1,
+      "elapsed_seconds": 265.435,
+      "weight_sha256": "f11a1f242f9d57fc0262a123eafcfd9b8a32c2d057ebb52e67dae26e5fab764f"
+    },
+    {
+      "id": "F3-S2026",
+      "fold": 3,
+      "seed": 2026,
+      "updates": 320,
+      "ppu": 1,
+      "elapsed_seconds": 184.923,
+      "weight_sha256": "27b26de88c24307803c2e60099b86dff0f0a68566a08ee314aebdab41e90a310"
+    },
+    {
+      "id": "F4-S1208",
+      "fold": 4,
+      "seed": 1208,
+      "updates": 640,
+      "ppu": 0,
+      "elapsed_seconds": 346.15,
+      "weight_sha256": "5789872da6b8c5e94b34fa0bdd4b5b12715a474af4fc5e740cdf239c3c84e3b7"
+    },
+    {
+      "id": "F4-S503",
+      "fold": 4,
+      "seed": 503,
+      "updates": 480,
+      "ppu": 1,
+      "elapsed_seconds": 259.896,
+      "weight_sha256": "893a6c664f3ffbfc4655d985c717ca16e0cd19a20e56a08c98a98b815fdaef76"
+    },
+    {
+      "id": "F4-S2026",
+      "fold": 4,
+      "seed": 2026,
+      "updates": 320,
+      "ppu": 1,
+      "elapsed_seconds": 190.558,
+      "weight_sha256": "184e93aa33a8f8a69d86706f1c299bf80497e191f12d2ece019bd1bae42edc0a"
+    },
+    {
+      "id": "F5-S1208",
+      "fold": 5,
+      "seed": 1208,
+      "updates": 640,
+      "ppu": 0,
+      "elapsed_seconds": 342.426,
+      "weight_sha256": "eb7a9f6b0062d5bdc06594b6efdd6899b2a560f0c04a7d46383c1cfc51880b73"
+    },
+    {
+      "id": "F5-S503",
+      "fold": 5,
+      "seed": 503,
+      "updates": 480,
+      "ppu": 0,
+      "elapsed_seconds": 255.103,
+      "weight_sha256": "8524a5371c51855646acd1ef4464f0b9207ae97d1eceab419313220ccc645893"
+    },
+    {
+      "id": "F5-S2026",
+      "fold": 5,
+      "seed": 2026,
+      "updates": 320,
+      "ppu": 1,
+      "elapsed_seconds": 157.443,
+      "weight_sha256": "ef7626f1b781a65f34bd6c92ee98dd450f58aea24a74dffe237a954110e5a685"
+    }
+  ],
+  "max_concurrent": 4,
+  "max_jobs_per_ppu": {
+    "0": 2,
+    "1": 2
+  },
+  "initial_cgroup": {
+    "current": 105615220736,
+    "limit": 180388626432,
+    "peak": 180388630528,
+    "anon": 2323394560,
+    "file": 103118315520,
+    "inactive_file": 62456152064,
+    "active_file": 40678236160,
+    "oom_kill": 0,
+    "under_oom": 0,
+    "failcnt": 0
+  },
+  "final_cgroup": {
+    "current": 114299326464,
+    "limit": 180388626432,
+    "peak": 180388630528,
+    "anon": 2320809984,
+    "file": 111803805696,
+    "inactive_file": 62461018112,
+    "active_file": 49360076800,
+    "oom_kill": 0,
+    "under_oom": 0,
+    "failcnt": 0
+  },
+  "peak_cgroup": {
+    "current": 124896182272,
+    "anon": 13245140992,
+    "file": 113551122432
+  },
+  "initial_ppu": {
+    "0": {
+      "memory_mib": 2,
+      "util_percent": 0
+    },
+    "1": {
+      "memory_mib": 2,
+      "util_percent": 0
+    }
+  },
+  "final_ppu": {
+    "0": {
+      "memory_mib": 2,
+      "util_percent": 0
+    },
+    "1": {
+      "memory_mib": 2,
+      "util_percent": 0
+    }
+  },
+  "peak_ppu_memory_mib": {
+    "0": 20143,
+    "1": 20129
+  },
+  "oom_kill_delta": 0,
+  "failcnt_delta": 0,
+  "minimum_disk_free_bytes": 794666938368,
+  "concurrency_windows": {
+    "2_jobs": {
+      "seconds": 56.155,
+      "updates": 162,
+      "updates_per_second": 2.8848702368934096,
+      "status": "MEASURED"
+    },
+    "4_jobs": {
+      "seconds": 831.865,
+      "updates": 6132,
+      "updates_per_second": 7.371387240215096,
+      "status": "MEASURED"
+    },
+    "6_jobs": {
+      "seconds": 0.0,
+      "updates": 0,
+      "updates_per_second": null,
+      "status": "NOT_RUN"
+    }
+  },
+  "six_job_probe": false,
+  "six_jobs": {
+    "status": "NOT_RUN",
+    "reason": "four jobs remained within the frozen memory and PPU envelope"
+  },
+  "new_Test80_access": false,
+  "e16_protocol_sha256": "6db35168c903cf9104b4f59f15dcb81e16596e83ef7b771b195ebe823719137d",
+  "monitor_csv": "/model/ISCDM-2026/experiments/experiment16_global_anchored_complementary_ensemble/runs/G1/OOF/resource_monitor.csv",
+  "events_jsonl": "/model/ISCDM-2026/experiments/experiment16_global_anchored_complementary_ensemble/runs/G1/OOF/task_events.jsonl"
+}

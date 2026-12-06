@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "system_c_acceptance": {
+    "status": "PASS",
+    "at": "2026-12-06T12:12:06+08:00",
+    "system": "System C",
+    "mode": "FRESH_FULL_PIPELINE_VERIFIED_UPSTREAM",
+    "source": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/results/inference_acceptance.json",
+    "source_sha256": "ba91f9c461efa5ba33e9fa762122ba6c26401423683bc45e5eebc43f72e15d3a",
+    "new_Test80_access": false,
+    "fresh_pipeline_scope": "The two Val40 fixtures were freshly generated and accepted upstream in E14. E16 revalidated all source, V5 artifact, receipt, probability, and threshold identities. No E16 candidate was selected from this replay."
+  },
+  "candidate_status": "NOT_RUN_DUE_TO_HISTORICAL_GATE_NOT_AUTHORIZED",
+  "new_Test80_access": false
+}

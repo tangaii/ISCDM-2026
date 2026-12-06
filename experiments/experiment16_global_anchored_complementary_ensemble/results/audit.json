@@ -1,0 +1,233 @@
+{
+  "status": "PASS",
+  "audited_at": "2026-12-06T12:47:51+08:00",
+  "scope": "minimum E16 dependency, lineage, cohort, and access audit",
+  "protocol_sha256": "6db35168c903cf9104b4f59f15dcb81e16596e83ef7b771b195ebe823719137d",
+  "candidate_rules_sha256": "9866268d8a7511d79956a7f8a9330560ea3a121aae16cd2340bff12a7f69a329",
+  "folds": {
+    "path": "/model/ISCDM-2026/experiments/experiment16_global_anchored_complementary_ensemble/configs/folds.json",
+    "sha256": "2d54d3b1fd32174320d8516e10623b3b6502b39db46eab07ee972e65d9f75cd8",
+    "n_folds": 5,
+    "train_n": 158,
+    "held_unique_n": 158
+  },
+  "system_c_members": {
+    "503": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed503/best.pt",
+      "weight_sha256": "3912315a506d3e33fe285c3e851418cba3fc337c86fa5b189abebef2b6371353",
+      "config_sha256": "fc61cfe9a2e7897af38bf951ee627d84d1cfae0f514761ed475db628932b4b4b",
+      "training_sha256": "8e70df9b59114abf465294033cfe5e04f61bd370dae798e7d0143776f3992aaf",
+      "checkpoint_signature": {
+        "lineage": {
+          "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+          "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+          "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+          "inference_batch_size": 96,
+          "restoration": "full"
+        },
+        "input_dhw": [
+          224,
+          160,
+          160
+        ],
+        "spacing_mm": 1.5,
+        "pretrained": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+        "pretrained_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+        "refiner": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+        "backbone_lr": 8e-06,
+        "head_lr": 0.0002,
+        "weight_decay": 0.05,
+        "epochs": 20,
+        "seed": 503,
+        "effective_batch": 4,
+        "microbatch": 4,
+        "training_cohort": "Train158",
+        "checkpoint_steps": [
+          200,
+          400,
+          600,
+          800
+        ],
+        "num_workers": 0,
+        "precision": "bf16"
+      },
+      "selected_checkpoint_steps": 600,
+      "full_run_steps": 800,
+      "full_epochs": 20,
+      "microbatch": 4,
+      "precision": "bf16",
+      "fixed_oof_epochs": 15,
+      "fixed_oof_updates": 480,
+      "initial_backbone_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+    },
+    "1208": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed1208/best.pt",
+      "weight_sha256": "492a5c07e7d02a9f96effe2bb21d017a25151ead00df025f6fa453cc0e8b8603",
+      "config_sha256": "6027211117591a03ff537ba2b3bc9c4c0e19c1ba729043543ca5ec071305dd77",
+      "training_sha256": "80e1287ef9882421031a7f67388ec0d18605a68b6287508123b29c4ecd6fec04",
+      "checkpoint_signature": {
+        "lineage": {
+          "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+          "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+          "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+          "inference_batch_size": 96,
+          "restoration": "full"
+        },
+        "input_dhw": [
+          224,
+          160,
+          160
+        ],
+        "spacing_mm": 1.5,
+        "pretrained": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+        "pretrained_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+        "refiner": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+        "backbone_lr": 8e-06,
+        "head_lr": 0.0002,
+        "weight_decay": 0.05,
+        "epochs": 20,
+        "seed": 1208,
+        "effective_batch": 4,
+        "microbatch": 4,
+        "training_cohort": "Train158",
+        "checkpoint_steps": [
+          200,
+          400,
+          600,
+          800
+        ],
+        "num_workers": 0,
+        "precision": "bf16"
+      },
+      "selected_checkpoint_steps": 800,
+      "full_run_steps": 800,
+      "full_epochs": 20,
+      "microbatch": 4,
+      "precision": "bf16",
+      "fixed_oof_epochs": 20,
+      "fixed_oof_updates": 640,
+      "initial_backbone_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+    },
+    "2026": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed2026/best.pt",
+      "weight_sha256": "a0f03ca61d466290fadb79602bf8e4c9ed04171e0ae06a8b4ce7bb7906b18597",
+      "config_sha256": "06e528b938856842964a837c32b47443dab367b841a1d4ffb41e6421bcca4907",
+      "training_sha256": "391bb48b47ec20dfb3e2e2760c7522e706c10700f1dff800cb428a43066ed883",
+      "checkpoint_signature": {
+        "lineage": {
+          "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+          "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+          "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+          "inference_batch_size": 96,
+          "restoration": "full"
+        },
+        "input_dhw": [
+          224,
+          160,
+          160
+        ],
+        "spacing_mm": 1.5,
+        "pretrained": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+        "pretrained_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+        "refiner": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+        "backbone_lr": 8e-06,
+        "head_lr": 0.0002,
+        "weight_decay": 0.05,
+        "epochs": 20,
+        "seed": 2026,
+        "effective_batch": 4,
+        "microbatch": 4,
+        "training_cohort": "Train158",
+        "checkpoint_steps": [
+          200,
+          400,
+          600,
+          800
+        ],
+        "num_workers": 0,
+        "precision": "bf16"
+      },
+      "selected_checkpoint_steps": 400,
+      "full_run_steps": 800,
+      "full_epochs": 20,
+      "microbatch": 4,
+      "precision": "bf16",
+      "fixed_oof_epochs": 10,
+      "fixed_oof_updates": 320,
+      "initial_backbone_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+    }
+  },
+  "system_c_original_combination": "mean of three FP64 member sigmoid probabilities",
+  "v5_generator": {
+    "status": "fixed cache and signature verified",
+    "lineage": {
+      "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+      "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+      "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+      "inference_batch_size": 96,
+      "restoration": "full"
+    },
+    "train_cache_pairs": 158,
+    "val_cache_pairs": 40,
+    "generator_training": "not run"
+  },
+  "reused_oof_predictions": {
+    "E14_G4": {
+      "n": 158,
+      "case_ids_sha256": "4e1263d8883c7c1b31182f6a6403a553e9a06d7da040c42f179b4a360e59bfe2",
+      "file": {
+        "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/OOF/G4/oof_predictions.csv",
+        "size_bytes": 25892,
+        "sha256": "7ed4dd4cf569fd7014d48a7497df6b3b09e21b124695e9c7db59c930337d38c7"
+      }
+    },
+    "E15_G1": {
+      "n": 158,
+      "case_ids_sha256": "4e1263d8883c7c1b31182f6a6403a553e9a06d7da040c42f179b4a360e59bfe2",
+      "file": {
+        "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/OOF/G1/oof_predictions.csv",
+        "size_bytes": 25860,
+        "sha256": "4a82049871bd100ba080a7b267bd89dbfaef1383f7efa8655656a972a633f9e0"
+      }
+    },
+    "E15_G3": {
+      "n": 158,
+      "case_ids_sha256": "4e1263d8883c7c1b31182f6a6403a553e9a06d7da040c42f179b4a360e59bfe2",
+      "file": {
+        "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/OOF/G3/oof_predictions.csv",
+        "size_bytes": 25802,
+        "sha256": "153581cb3e6d1f622dd4d15df1e98236e7d6c6cfa743df1caeb5ebd68398465c"
+      }
+    },
+    "E15_G5": {
+      "n": 158,
+      "case_ids_sha256": "4e1263d8883c7c1b31182f6a6403a553e9a06d7da040c42f179b4a360e59bfe2",
+      "file": {
+        "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/OOF/G5/oof_predictions.csv",
+        "size_bytes": 28632,
+        "sha256": "d1e3a066aa39c0250e8b9e1edda65ae582a4d86a1a3c667345ea82036eed6275"
+      }
+    }
+  },
+  "historical_permissions": {
+    "status": "HISTORICAL_DESCRIPTIVE_ONLY",
+    "development_gate_authorized": false,
+    "E14_permission_sha256": "43eb3ef66b01a7beb21bc27387fdd6f49f9fe97677f1920dff3ffaa8fe98704c",
+    "E15_permission_sha256": "cdf3f0f92e18b21b955285e9affc77c7e8efa304bd61ea13cb6b6b3addfac2d9",
+    "decision": "No old_Test200 data or predictions will be used for candidate selection or deployment veto."
+  },
+  "official_rule_audit": {
+    "source": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/official_rules.json",
+    "sha256": "e6cec26ed578f1c2c765f4bd20453104b8da3d0ef67d523e7e15be9150d0e05d",
+    "independent_ncct_or_decoupled_system_authority": "RULE_NOT_VERIFIED"
+  },
+  "new_Test80_access": false,
+  "cohort_access": {
+    "Train158": "read for audited cache-pair verification and planned OOF training",
+    "Val40": "read for audited cache-pair verification and frozen-model evaluation",
+    "old_Test200": "not opened",
+    "new_Test80": "not opened, enumerated, or accessed"
+  },
+  "local_git_metadata": "absent",
+  "remote_repository_head": "949b571b50b9be29c81e3d57d4cf10ff43d08bdc"
+}
