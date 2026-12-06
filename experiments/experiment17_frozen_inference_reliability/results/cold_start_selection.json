@@ -1,0 +1,107 @@
+{
+  "status": "FROZEN",
+  "cohort": "Val40",
+  "fresh_case_count": 4,
+  "selection_criteria": [
+    {
+      "criterion": "Case_A_small_native_spacing",
+      "selection_value": {
+        "spacing_xyz_mm": [
+          0.7129999995231628,
+          0.7129999995231628,
+          0.30000001192092896
+        ],
+        "spacing_z_mm": 0.30000001192092896,
+        "shape_xyz": [
+          512,
+          512,
+          921
+        ],
+        "physical_volume_mm3": 36821364.924375854,
+        "compressed_source_bytes": 257118764,
+        "coverage": 1.0
+      },
+      "selected_without_label_or_prediction": true
+    },
+    {
+      "criterion": "Case_B_large_native_spacing",
+      "selection_value": {
+        "spacing_xyz_mm": [
+          0.7049999833106995,
+          0.7049999833106995,
+          1.0
+        ],
+        "spacing_z_mm": 1.0,
+        "shape_xyz": [
+          512,
+          512,
+          418
+        ],
+        "physical_volume_mm3": 54462104.25026253,
+        "compressed_source_bytes": 110651837,
+        "coverage": 0.914331686013102
+      },
+      "selected_without_label_or_prediction": true
+    },
+    {
+      "criterion": "Case_C_largest_physical_volume",
+      "selection_value": {
+        "spacing_xyz_mm": [
+          0.9765625,
+          0.9765625,
+          0.44999998807907104
+        ],
+        "spacing_z_mm": 0.44999998807907104,
+        "shape_xyz": [
+          512,
+          512,
+          801
+        ],
+        "physical_volume_mm3": 90112497.61283398,
+        "compressed_source_bytes": 203593671,
+        "coverage": 0.9761351095696043
+      },
+      "selected_without_label_or_prediction": true
+    },
+    {
+      "criterion": "Case_D_lowest_classifier_crop_coverage",
+      "selection_value": {
+        "spacing_xyz_mm": [
+          0.7820000052452087,
+          0.7820000052452087,
+          0.800000011920929
+        ],
+        "spacing_z_mm": 0.800000011920929,
+        "shape_xyz": [
+          512,
+          512,
+          499
+        ],
+        "physical_volume_mm3": 63994694.91651005,
+        "compressed_source_bytes": 128238235,
+        "coverage": 0.8161440212949774
+      },
+      "selected_without_label_or_prediction": true
+    }
+  ],
+  "excluded_prior_complete_cold_cases": [
+    "[redacted]",
+    "[redacted]"
+  ],
+  "selection_used_diagnostic_labels": false,
+  "selection_used_historical_prediction_correctness": false,
+  "selection_used_confidence_or_generation_quality": false,
+  "cold_start_manifest": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/configs/cold_start_manifest.json",
+  "cold_start_manifest_sha256": "935ff712ee0f8506661b21fe1c1482aee54f4e485be74865e52372e9c883b03c",
+  "queue_sha256": "a3ddd4971bb6c44f2f5c641e7af8d9a953c11f371382b053648e9b68f9d7b1f5",
+  "coverage_summary": {
+    "mean": 0.9587783678181683,
+    "min": 0.8161440212949774,
+    "p10": 0.8881700329426994,
+    "p25": 0.9364653126751896,
+    "median": 0.9741650641744422,
+    "p75": 1.0,
+    "p90": 1.0,
+    "max": 1.0
+  }
+}

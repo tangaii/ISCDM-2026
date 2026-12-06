@@ -1,0 +1,26 @@
+{
+  "schema": "e17.fire.final_config_verification.v1",
+  "status": "PASS",
+  "verified_at": "2026-12-06T21:17:29+0800",
+  "command": "python -c \"from pathlib import Path; import sys; sys.path.insert(0, \\\"code\\\"); import production_inference as p; p.verify_freeze(Path(\\\"configs/final_system.json\\\")); print(\\\"final freeze PASS\\\")\"",
+  "config_path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/configs/final_system.json",
+  "config_sha256": "3b3040604155a7c4775b049f64373853e5676bb254ddf328116cad79d63ae6ff",
+  "dependencies_sha256": "9f12fda9989258199ea1016e66192c9ad20628fbed0ba4fcd92e48a759b5b789",
+  "deployment": "System C",
+  "generator": "V5",
+  "classifier_members": [
+    "E10-503",
+    "E10-1208",
+    "E10-2026"
+  ],
+  "competition_mode_enabled": false,
+  "new_Test80_access": false,
+  "old_Test200_new_access": false,
+  "forward_result_path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/final_config_forward.json",
+  "forward_result_sha256": "0a7115704ab1531fccb4afa9c5dd17832e5d80a00d8212009da20d0ff2afe955",
+  "forward_run_directory": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/final_system_forward7",
+  "forward_predictions_csv_sha256": "2b7d35a7f396d88e7b2ca5b7ac942cde5c904203d3bc78e655dc923d2feb4c13",
+  "forward_probability": 0.9985436319407164,
+  "failure_retry_policy_verified": true,
+  "current_control_val40_replay": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G2_val40_final_retry"
+}

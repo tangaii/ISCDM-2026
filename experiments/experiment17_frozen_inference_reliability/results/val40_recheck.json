@@ -1,0 +1,335 @@
+{
+  "status": "PASS",
+  "cohort": "Val40",
+  "actual_forward_count": {
+    "system_c_member_case_forwards": 120,
+    "case_level_ensembles": 40
+  },
+  "e17": {
+    "n": 40,
+    "positive": 20,
+    "negative": 20,
+    "auroc": 1.0,
+    "acc": 0.975,
+    "ba": 0.975,
+    "sensitivity": 1.0,
+    "specificity": 0.95,
+    "f1": 0.975609756097561,
+    "brier": 0.017608332695204825,
+    "logloss": 0.05704542785432409,
+    "ece_10_equal_width": 0.024963413936626398,
+    "tn": 19,
+    "fp": 1,
+    "fn": 0,
+    "tp": 20
+  },
+  "historical_system_c": {
+    "n": 40,
+    "positive": 20,
+    "negative": 20,
+    "auroc": 1.0,
+    "acc": 0.975,
+    "ba": 0.975,
+    "sensitivity": 1.0,
+    "specificity": 0.95,
+    "f1": 0.975609756097561,
+    "brier": 0.017608332301586035,
+    "logloss": 0.05704542591043664,
+    "ece_10_equal_width": 0.024963411013097646,
+    "tn": 19,
+    "fp": 1,
+    "fn": 0,
+    "tp": 20
+  },
+  "comparison": {
+    "per_case_probability_max_abs_difference": 3.480370258657217e-08,
+    "per_case_probability_mean_abs_difference": 7.70578691767075e-09,
+    "p95_abs_difference": 2.834825881259384e-08,
+    "classification_changes": 0,
+    "cases_over_preregistered_tolerance_1e-4": [],
+    "per_case": [
+      {
+        "e17_probability": 0.9999895875037378,
+        "historical_probability": 0.9999895890553793,
+        "absolute_difference": 1.5516414819671809e-09,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.9999966052925164,
+        "historical_probability": 0.9999966224034628,
+        "absolute_difference": 1.7110946326504006e-08,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.6381372755935849,
+        "historical_probability": 0.6381372660398483,
+        "absolute_difference": 9.553736579626104e-09,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.6446916843807643,
+        "historical_probability": 0.644691656033198,
+        "absolute_difference": 2.8347566294328885e-08,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.9999978075830883,
+        "historical_probability": 0.9999978144963583,
+        "absolute_difference": 6.91326995649888e-09,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.9999947686153612,
+        "historical_probability": 0.9999947547912598,
+        "absolute_difference": 1.3824101419146473e-08,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.8673632549394998,
+        "historical_probability": 0.8673632740974426,
+        "absolute_difference": 1.9157942787728643e-08,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.37055712478062297,
+        "historical_probability": 0.3705571082731088,
+        "absolute_difference": 1.650751418891261e-08,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 0.005853258345532843,
+        "historical_probability": 0.005853258541227054,
+        "absolute_difference": 1.9569421083609484e-10,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 0.9999716748911839,
+        "historical_probability": 0.9999716679255167,
+        "absolute_difference": 6.965667154190669e-09,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.9999862868199719,
+        "historical_probability": 0.9999862909317017,
+        "absolute_difference": 4.111729734468383e-09,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.013393610679483303,
+        "historical_probability": 0.01339361072647686,
+        "absolute_difference": 4.699355661552662e-11,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 0.0010319636727360866,
+        "historical_probability": 0.0010319636855911085,
+        "absolute_difference": 1.2855021951432843e-11,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 0.9997471920875939,
+        "historical_probability": 0.9997471769650778,
+        "absolute_difference": 1.512251612822979e-08,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 2.974283012210567e-07,
+        "historical_probability": 2.974283056511595e-07,
+        "absolute_difference": 4.430102804576738e-15,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 0.9999847866812152,
+        "historical_probability": 0.9999847809473673,
+        "absolute_difference": 5.733847840971862e-09,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.9997837791496971,
+        "historical_probability": 0.9997838139533997,
+        "absolute_difference": 3.480370258657217e-08,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.00332585202105201,
+        "historical_probability": 0.0033258522550264993,
+        "absolute_difference": 2.3397448908890617e-10,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 0.9985436319407164,
+        "historical_probability": 0.9985436598459879,
+        "absolute_difference": 2.7905271537953524e-08,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.001904598916907756,
+        "historical_probability": 0.0019045988483412657,
+        "absolute_difference": 6.856649037607909e-11,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 0.0068730687630768365,
+        "historical_probability": 0.006873068722294799,
+        "absolute_difference": 4.0782037469266896e-11,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 0.8814426575605703,
+        "historical_probability": 0.8814426859219869,
+        "absolute_difference": 2.836141665962799e-08,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.9999961708913291,
+        "historical_probability": 0.9999961853027344,
+        "absolute_difference": 1.441140529134799e-08,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.9999791995773016,
+        "historical_probability": 0.9999791781107584,
+        "absolute_difference": 2.1466543209669453e-08,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.0076438142439276486,
+        "historical_probability": 0.00764381455678631,
+        "absolute_difference": 3.1285866172042764e-10,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 0.9866490462214994,
+        "historical_probability": 0.9866490364074707,
+        "absolute_difference": 9.81402870081638e-09,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 5.495101336027235e-05,
+        "historical_probability": 5.495101356700616e-05,
+        "absolute_difference": 2.0673380677705203e-13,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 9.740721288443765e-07,
+        "historical_probability": 9.740721210368026e-07,
+        "absolute_difference": 7.807573836919796e-15,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 2.5081538835761474e-05,
+        "historical_probability": 2.5081538399973624e-05,
+        "absolute_difference": 4.357878498979697e-13,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 0.9999572853199156,
+        "historical_probability": 0.999957283337911,
+        "absolute_difference": 1.982004560474593e-09,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 2.9864680674794597e-07,
+        "historical_probability": 2.986468182752944e-07,
+        "absolute_difference": 1.1527348406242414e-14,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 6.787183673502202e-05,
+        "historical_probability": 6.787183737640608e-05,
+        "absolute_difference": 6.413840541574095e-13,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 1.0430538340699311e-05,
+        "historical_probability": 1.0430538221806174e-05,
+        "absolute_difference": 1.1889313759037585e-13,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 0.999027745162581,
+        "historical_probability": 0.9990277489026388,
+        "absolute_difference": 3.740057819001663e-09,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 0.9999989034022619,
+        "historical_probability": 0.9999988873799642,
+        "absolute_difference": 1.6022297710804878e-08,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 1.5139289140419385e-05,
+        "historical_probability": 1.5139289340974452e-05,
+        "absolute_difference": 2.0055506734506512e-13,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 0.03731870583597067,
+        "historical_probability": 0.03731870809375929,
+        "absolute_difference": 2.257788622728185e-09,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 9.436817299218221e-06,
+        "historical_probability": 9.436817099602498e-06,
+        "absolute_difference": 1.9961572305315315e-13,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      },
+      {
+        "e17_probability": 0.9999928490953901,
+        "historical_probability": 0.999992847442627,
+        "absolute_difference": 1.6527631485629968e-09,
+        "e17_prediction": 1,
+        "historical_prediction": 1
+      },
+      {
+        "e17_probability": 2.435178587552017e-05,
+        "historical_probability": 2.4351786041284147e-05,
+        "absolute_difference": 1.6576397508316978e-13,
+        "e17_prediction": 0,
+        "historical_prediction": 0
+      }
+    ]
+  },
+  "source_reference": "/model/ISCDM-2026/experiments/experiment16_global_anchored_complementary_ensemble/runs/ensembles/val_predictions.csv",
+  "threshold": 0.5
+}

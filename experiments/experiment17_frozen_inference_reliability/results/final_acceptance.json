@@ -1,0 +1,128 @@
+{
+  "schema": "e17.fire.final_acceptance.v1",
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "created_at": "2026-12-06T21:21:53+0800",
+  "internal_pipeline_status": "INTERNAL_PIPELINE_READY",
+  "submission_status": "SUBMISSION_NOT_READY",
+  "official_submission_contract": "NOT_CONFIRMED",
+  "training_jobs": 0,
+  "deployment": "System C",
+  "generator": "V5",
+  "calibration": "raw",
+  "threshold": 0.5,
+  "config_sha256": "3b3040604155a7c4775b049f64373853e5676bb254ddf328116cad79d63ae6ff",
+  "dependencies_sha256": "9f12fda9989258199ea1016e66192c9ad20628fbed0ba4fcd92e48a759b5b789",
+  "queue_sha256": "08f26efe1ab6e49190dee81dd39e7de1e74d36a99adbb5c5785d89d715183f6a",
+  "groups": {
+    "G0": "PASS",
+    "G1": "PASS",
+    "G2": "PASS",
+    "coverage": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "PASS",
+    "G4_failure_injection": "PASS"
+  },
+  "core_conditions": {
+    "formal_weights_verified": true,
+    "v5_dependencies_verified": true,
+    "real_production_entrypoint": true,
+    "g1_parity": true,
+    "val40_real_classification_40_of_40": true,
+    "cold_start_4_of_4": true,
+    "native_space_validation": true,
+    "dual_gpu_shards": true,
+    "interruption_recovery": true,
+    "fault_controls": true,
+    "simulated_submission": true,
+    "independent_archive_validation": true,
+    "oom_kill": 0,
+    "new_Test80_access": false,
+    "old_Test200_new_access": false
+  },
+  "result_statuses": {
+    "audit.json": "PASS",
+    "parity.json": "PASS",
+    "val40_recheck.json": "PASS",
+    "coverage.json": "PASS",
+    "cold_start.json": "PASS",
+    "recovery_acceptance.json": "PASS",
+    "recovery_run.json": "PASS",
+    "submission_acceptance.json": "PASS",
+    "final_config_verification.json": "PASS",
+    "final_config_forward.json": "PASS",
+    "research_candidate_replay.json": "PASS",
+    "failure_injection.json": "PASS",
+    "G2_current_control_inference_record": "PASS"
+  },
+  "resource_peak_bytes": 132584325120,
+  "resource_budget_bytes": 139586437120,
+  "resource_budget_pass": true,
+  "resource_evidence": {
+    "runs/G2_val40_final_dependency/resource_audit.json": {
+      "sha256": "f105c61df4f3b9f2257bbbd549bea900477710a3d2e508fbfb5f260a12890eeb",
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G2_val40_final_dependency/resource_audit.json"
+    },
+    "runs/G3_cold_start_current_identity/resource_audit.json": {
+      "sha256": "fcb5f2ab10f8d7632fec19a342a70b30268b6ac2b398c18da892791d2f24c5ac",
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G3_cold_start_current_identity/resource_audit.json"
+    },
+    "runs/G4_recovery_current_identity/resource_audit.json": {
+      "sha256": "265f610b48fb7b2f1dc8596a723e00d06e5aea0e8f407fad707b66a787f7ab72",
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G4_recovery_current_identity/resource_audit.json"
+    },
+    "runs/G5_package_final/resource_audit.json": {
+      "sha256": "78776243dd43a697cf33d5057f14073e29a9a9c9475247de2c750e86df843d76",
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G5_package_final/resource_audit.json"
+    },
+    "runs/G2_val40_final_retry/resource_audit.json": {
+      "sha256": "56087c267bc33dc623435b21edd3f62c1a744c416b4c6b95bca2847764c243e1",
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G2_val40_final_retry/resource_audit.json"
+    }
+  },
+  "research_candidate": {
+    "name": "E16 G2",
+    "status": "RESEARCH_CANDIDATE",
+    "decision": "NO_GO_REPLACEMENT",
+    "G6": "PASS",
+    "evidence_path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/research_candidate_replay.json",
+    "evidence_sha256": "cbf2d89ec03d82c004e938f13f6e0873851c06a20b68cabf112853046299126e",
+    "val40_local_member_forwards": 80,
+    "oof_cases_audited": 158,
+    "deployment_decision": "NO_GO_REPLACEMENT"
+  },
+  "limitations": [
+    "official submission contract not confirmed",
+    "competition queue not authorized",
+    "four-worker expansion not run due memory headroom",
+    "actual nnUNet inference-kernel and internal V5 operator fault injection not run",
+    "real TotalSegmentator empty-prior output not produced",
+    "G6 perturbation stress conditions were not rerun"
+  ],
+  "final_configuration_evidence": {
+    "config_path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/configs/final_system.json",
+    "config_sha256": "3b3040604155a7c4775b049f64373853e5676bb254ddf328116cad79d63ae6ff",
+    "verification_path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/final_config_verification.json",
+    "verification_sha256": "041fa2941f65d055c162285cec972d5248bb485c31f812f4fbdacfb944d48bba",
+    "forward_path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/final_config_forward.json",
+    "forward_sha256": "0a7115704ab1531fccb4afa9c5dd17832e5d80a00d8212009da20d0ff2afe955",
+    "forward_run_directory": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/final_system_forward7",
+    "forward_probability": 0.9985436319407164,
+    "forward_prediction": 1
+  },
+  "report_path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/report.md",
+  "report_sha256": "c122b10658cb7b173c34af7f714b4c09018d94033a960aea7b7b1310024a629b",
+  "current_control_val40_replay": {
+    "status": "PASS",
+    "run_directory": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G2_val40_final_retry",
+    "inference_record_sha256": "5ad06d9a98600a40b37a1dde32cea4e61bc7efb916d083603c39353de2dc6e7d",
+    "predictions_csv_sha256": "2550d619429cdb0a275f3595f9b13c528d5584e0f663773ad7298a77e0ad81d6",
+    "result_path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/val40_recheck.json",
+    "result_sha256": "2839be7746b69ee16d82b86b43cf87ee777a3d669728200f22ec8f1c8b5f37f9",
+    "dependencies_sha256": "9f12fda9989258199ea1016e66192c9ad20628fbed0ba4fcd92e48a759b5b789",
+    "case_count": 40,
+    "member_case_forwards": 120,
+    "resource_audit_sha256": "56087c267bc33dc623435b21edd3f62c1a744c416b4c6b95bca2847764c243e1"
+  }
+}

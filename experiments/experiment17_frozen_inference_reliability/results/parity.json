@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "case_count": 2,
+  "tolerance_frozen_before_measurement": {
+    "member_logit_atol": 1e-06,
+    "probability_atol": 1e-06
+  },
+  "engine": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/final_inference.py",
+  "new_entry": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py",
+  "used_historical_probabilities_as_inputs": false,
+  "used_precomputed_probability_for_direct_e11": false,
+  "new_Test80_accessed": false
+}

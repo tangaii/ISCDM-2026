@@ -1,0 +1,98 @@
+{
+  "schema": "e17.fire.failure_injection.v1",
+  "status": "PASS",
+  "created_at": "2026-12-06T20:56:27+0800",
+  "scope": "authorized Val40-derived isolated test runs; production source, formal weights and historical images are read-only",
+  "run_root": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G4_failure_probes_20261206T205438",
+  "checks": [
+    {
+      "name": "totalsegmentator_failure",
+      "injected_boundary": "totalsegmentator_call",
+      "returncode": 1,
+      "injected_calls": 2,
+      "error": "RuntimeError: FAILED_GENERATION after 2 attempts for [redacted]",
+      "case_receipt_written": false,
+      "artifact_written": false,
+      "csv_published": false,
+      "cgroup_peak_bytes": 114840215552,
+      "stderr_tail": "/usr/local/lib/python3.12/site-packages/torch/__init__.py:1617: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at ../aten/src/ATen/Context.cpp:80.)   _C._set_float32_matmul_precision(precision) RuntimeError: FAILED_GENERATION after 2 attempts for [redacted] ",
+      "pass": true
+    },
+    {
+      "name": "v5_generation_failure",
+      "injected_boundary": "v5_components",
+      "returncode": 1,
+      "injected_calls": 2,
+      "error": "RuntimeError: FAILED_GENERATION after 2 attempts for [redacted]",
+      "case_receipt_written": false,
+      "artifact_written": false,
+      "csv_published": false,
+      "cgroup_peak_bytes": 115163275264,
+      "stderr_tail": "/usr/local/lib/python3.12/site-packages/torch/__init__.py:1617: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at ../aten/src/ATen/Context.cpp:80.)   _C._set_float32_matmul_precision(precision) RuntimeError: FAILED_GENERATION after 2 attempts for [redacted] ",
+      "pass": true
+    },
+    {
+      "name": "third_system_c_member_weight_load_failure",
+      "attempted_member_loads": 3,
+      "returncode": 1,
+      "error": "FileNotFoundError: injected missing third System C member weight",
+      "case_receipt_written": false,
+      "csv_published": false,
+      "cgroup_peak_bytes": 114813771776,
+      "stderr_tail": "FileNotFoundError: injected missing third System C member weight ",
+      "pass": true
+    },
+    {
+      "name": "persistent_classifier_forward_failure",
+      "injected_calls": 2,
+      "returncode": 1,
+      "error": "RuntimeError: FAILED_CLASSIFICATION after 2 attempts for [redacted]",
+      "case_receipt_written": false,
+      "csv_published": false,
+      "cgroup_peak_bytes": 115239718912,
+      "stderr_tail": "RuntimeError: FAILED_CLASSIFICATION after 2 attempts for [redacted] ",
+      "pass": true
+    },
+    {
+      "name": "transient_classifier_forward_retry",
+      "injected_calls": 2,
+      "first_attempt_error": null,
+      "production_returncode": 0,
+      "merge_returncode": 0,
+      "classification_attempts": 2,
+      "classification_attempt_errors": [
+        "RuntimeError: injected transient classifier forward failure"
+      ],
+      "probability": 0.9985436319407164,
+      "csv_published": true,
+      "cgroup_peak_bytes": 115334008832,
+      "stderr_tail": "",
+      "pass": true
+    },
+    {
+      "name": "tampered_generated_nifti_rejected_on_resume",
+      "returncode": 1,
+      "case_receipt_preserved": true,
+      "tampered_artifact_sha256": "6aa19dbc6aaca72cc18e208354aa950a8db5bcc52f015ab009ab62534da34b7e",
+      "artifact_sha_changed_from_receipt": true,
+      "csv_published": false,
+      "stderr_tail": "rated/replayed sCTA changed after inference  The above exception was the direct cause of the following exception:  Traceback (most recent call last):   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 565, in <module>     main()   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 543, in main     records, assigned, exit_code = run_shard(args, queue, config, upstream_cfg, weights, identity)                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 375, in run_shard     raise ValueError(f'existing case output failed integrity verification: {case_id}: {error}') from error ValueError: existing case output failed integrity verification: [redacted]: source or generated/replayed sCTA changed after inference ",
+      "pass": true
+    },
+    {
+      "name": "corrupted_zip_member_crc_rejected",
+      "pre_corruption_testzip": null,
+      "post_corruption_testzip": "small-entry.bin",
+      "archive_sha256": "ed450183bbf88be10807da0f247e69a78898d0c03c8e81927062bf74a1d6ca08",
+      "archive_bytes": 156,
+      "pass": true
+    }
+  ],
+  "maximum_cgroup_bytes": 115334008832,
+  "training_jobs": 0,
+  "formal_weights_modified": false,
+  "historical_images_modified": false,
+  "new_Test80_access": false,
+  "old_Test200_new_access": false,
+  "competition_queue_access": false
+}

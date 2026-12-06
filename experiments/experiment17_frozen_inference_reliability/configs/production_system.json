@@ -1,0 +1,126 @@
+{
+  "schema": "e17.fire.production.v1",
+  "status": "FROZEN_UPSTREAMS_PENDING_E17_ACCEPTANCE",
+  "deployment": "System C",
+  "generator": "V5",
+  "calibration": "raw",
+  "threshold": 0.5,
+  "combination": "mean(FP64 sigmoid of the three formal member logits)",
+  "upstream_system_config": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+  "upstream_system_config_sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc",
+  "frozen_deployment_decision": {
+    "path": "/model/ISCDM-2026/experiments/experiment16_global_anchored_complementary_ensemble/configs/final_system.json",
+    "sha256": "a2534fdf84c058913e0502194cf60e30bbb7a7cc35fb8f89cd60255df05a7e60",
+    "decision": "NO_GO_REPLACEMENT",
+    "recommendation": "System C"
+  },
+  "upstream_inference_entrypoint": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/final_inference.py",
+  "weight_roles": {
+    "classifier_0": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed503/best.pt",
+      "sha256": "3912315a506d3e33fe285c3e851418cba3fc337c86fa5b189abebef2b6371353",
+      "size_bytes": 578396896
+    },
+    "classifier_1": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed1208/best.pt",
+      "sha256": "492a5c07e7d02a9f96effe2bb21d017a25151ead00df025f6fa453cc0e8b8603",
+      "size_bytes": 578396896
+    },
+    "classifier_2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed2026/best.pt",
+      "sha256": "a0f03ca61d466290fadb79602bf8e4c9ed04171e0ae06a8b4ce7bb7906b18597",
+      "size_bytes": 578396896
+    },
+    "flexict": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+      "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+      "size_bytes": 576020060
+    },
+    "totalseg_crop": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270",
+      "size_bytes": 164951587
+    },
+    "totalseg_fast": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac",
+      "size_bytes": 164939235
+    },
+    "v2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+      "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce",
+      "size_bytes": 1064701
+    },
+    "v4": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+      "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233",
+      "size_bytes": 3192741
+    },
+    "v5_refiner": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+      "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+      "size_bytes": 96405
+    }
+  },
+  "classifier_members": [
+    {
+      "name": "E10-503",
+      "role": "classifier_0",
+      "domain": "V5",
+      "checkpoint_signature_sha256": "91f8342f8065f73246430e38714fad9e3355ccd650dfba2e5ab8bdc14ff63c8b",
+      "train_lineages": {
+        "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+        "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+        "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+        "inference_batch_size": 96,
+        "restoration": "full"
+      },
+      "training_cohort": "Train158",
+      "allowed_inference_domains": [
+        "V5"
+      ],
+      "initial_flexict_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+      "seed": 503
+    },
+    {
+      "name": "E10-1208",
+      "role": "classifier_1",
+      "domain": "V5",
+      "checkpoint_signature_sha256": "8ef7e03df3a508a36fb1b2a244129802b58a9738448bd9f5947d4a0ad3f898d5",
+      "train_lineages": {
+        "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+        "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+        "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+        "inference_batch_size": 96,
+        "restoration": "full"
+      },
+      "training_cohort": "Train158",
+      "allowed_inference_domains": [
+        "V5"
+      ],
+      "initial_flexict_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+      "seed": 1208
+    },
+    {
+      "name": "E10-2026",
+      "role": "classifier_2",
+      "domain": "V5",
+      "checkpoint_signature_sha256": "a44daaba0a418aee5195e92b19aa2b9ff2b80836f5cf9618acce7771e3873204",
+      "train_lineages": {
+        "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+        "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+        "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+        "inference_batch_size": 96,
+        "restoration": "full"
+      },
+      "training_cohort": "Train158",
+      "allowed_inference_domains": [
+        "V5"
+      ],
+      "initial_flexict_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+      "seed": 2026
+    }
+  ],
+  "e17_mode": "DEVELOPMENT_ACCEPTANCE only; competition mode disabled pending authorization",
+  "authorization_manifest": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/configs/acceptance_manifest.json"
+}

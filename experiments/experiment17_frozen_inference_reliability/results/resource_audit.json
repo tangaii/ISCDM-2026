@@ -1,0 +1,32 @@
+{
+  "schema": "e17.fire.resource_audit.v1",
+  "status": "PASS",
+  "created_at": "2026-12-06T19:35:00+08:00",
+  "budget_bytes": 139586437120,
+  "maximum_observed_cgroup_bytes": 132584325120,
+  "maximum_observed_cgroup_gib": 123.47877502441406,
+  "oom_kill": 0,
+  "failcnt": 0,
+  "minimum_disk_free_bytes": 775058485248,
+  "dual_gpu_used": true,
+  "maximum_workers_used_total": 2,
+  "runs": {
+    "runs/G2_val40_final_dependency/resource_audit.json": {
+      "sha256": "f105c61df4f3b9f2257bbbd549bea900477710a3d2e508fbfb5f260a12890eeb",
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G2_val40_final_dependency/resource_audit.json"
+    },
+    "runs/G3_cold_start_current_identity/resource_audit.json": {
+      "sha256": "fcb5f2ab10f8d7632fec19a342a70b30268b6ac2b398c18da892791d2f24c5ac",
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G3_cold_start_current_identity/resource_audit.json"
+    },
+    "runs/G4_recovery_current_identity/resource_audit.json": {
+      "sha256": "265f610b48fb7b2f1dc8596a723e00d06e5aea0e8f407fad707b66a787f7ab72",
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G4_recovery_current_identity/resource_audit.json"
+    },
+    "runs/G5_package_final/resource_audit.json": {
+      "sha256": "78776243dd43a697cf33d5057f14073e29a9a9c9475247de2c750e86df843d76",
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G5_package_final/resource_audit.json"
+    }
+  },
+  "budget_pass": true
+}

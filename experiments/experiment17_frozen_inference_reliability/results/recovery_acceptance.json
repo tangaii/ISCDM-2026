@@ -1,0 +1,138 @@
+{
+  "schema": "e17.fire.integrity.v1",
+  "status": "PASS",
+  "created_at": "2026-12-06T19:03:34+0800",
+  "scope": "single authorized Val40 case, JSON/shard publication controls",
+  "checks": [
+    {
+      "name": "ok",
+      "returncode": 0,
+      "rejected": false,
+      "published_csv": true,
+      "pass": true,
+      "stderr_tail": ""
+    },
+    {
+      "name": "tampered_receipt",
+      "returncode": 1,
+      "rejected": true,
+      "published_csv": false,
+      "pass": true,
+      "stderr_tail": "nference_reliability/code/production_inference.py\", line 517, in main     records = merge_run(args.output_dir, queue, identity, upstream_cfg)               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 308, in merge_run     raise ValueError(f'case receipt changed after shard completion: {case_id}') ValueError: case receipt changed after shard completion: [redacted] "
+    },
+    {
+      "name": "missing_member",
+      "returncode": 1,
+      "rejected": true,
+      "published_csv": false,
+      "pass": true,
+      "stderr_tail": "ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 255, in validate_case_record     probability = verify_prediction(record)                   ^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 149, in verify_prediction     raise ValueError('the complete frozen System C member set is required') ValueError: the complete frozen System C member set is required "
+    },
+    {
+      "name": "nonfinite_logit",
+      "returncode": 1,
+      "rejected": true,
+      "published_csv": false,
+      "pass": true,
+      "stderr_tail": "], output_dir, run_identity, upstream_cfg)   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 255, in validate_case_record     probability = verify_prediction(record)                   ^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 152, in verify_prediction     raise ValueError('nonfinite member logit') ValueError: nonfinite member logit "
+    },
+    {
+      "name": "partial_shard",
+      "returncode": 1,
+      "rejected": true,
+      "published_csv": false,
+      "pass": true,
+      "stderr_tail": " File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 517, in main     records = merge_run(args.output_dir, queue, identity, upstream_cfg)               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 296, in merge_run     raise ValueError(f'shard {shard_id} is not complete') ValueError: shard 0 is not complete "
+    },
+    {
+      "name": "missing_shard",
+      "returncode": 1,
+      "rejected": true,
+      "published_csv": false,
+      "pass": true,
+      "stderr_tail": "ile \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 517, in main     records = merge_run(args.output_dir, queue, identity, upstream_cfg)               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 293, in merge_run     raise ValueError(f'missing required shard {shard_id}') ValueError: missing required shard 0 "
+    },
+    {
+      "name": "assignment_mismatch",
+      "returncode": 1,
+      "rejected": true,
+      "published_csv": false,
+      "pass": true,
+      "stderr_tail": "eriments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 517, in main     records = merge_run(args.output_dir, queue, identity, upstream_cfg)               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 301, in merge_run     raise ValueError(f'shard {shard_id} case assignment is incomplete') ValueError: shard 0 case assignment is incomplete "
+    },
+    {
+      "name": "overlapping_shards",
+      "returncode": 1,
+      "rejected": true,
+      "published_csv": false,
+      "pass": true,
+      "stderr_tail": "eriments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 517, in main     records = merge_run(args.output_dir, queue, identity, upstream_cfg)               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 301, in merge_run     raise ValueError(f'shard {shard_id} case assignment is incomplete') ValueError: shard 0 case assignment is incomplete "
+    },
+    {
+      "name": "stale_csv",
+      "returncode": 1,
+      "rejected": true,
+      "published_csv": false,
+      "pass": true,
+      "stderr_tail": "_inference_reliability/code/production_inference.py\", line 517, in main     records = merge_run(args.output_dir, queue, identity, upstream_cfg)               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 281, in merge_run     raise ValueError('pre-existing predictions.csv has no E17 inference record') ValueError: pre-existing predictions.csv has no E17 inference record ",
+      "preexisting_csv_sha256": "6dd583825bd0b988d76bed7f5bc5d9cd9f026e421f1afc8ead73573b47e904f5",
+      "post_csv_sha256": "6dd583825bd0b988d76bed7f5bc5d9cd9f026e421f1afc8ead73573b47e904f5"
+    },
+    {
+      "name": "job_mismatch",
+      "returncode": 1,
+      "rejected": true,
+      "published_csv": false,
+      "pass": true,
+      "stderr_tail": "Traceback (most recent call last):   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 544, in <module>     main()   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 503, in main     raise ValueError('output directory belongs to another queue, config, dependency set or mode') ValueError: output directory belongs to another queue, config, dependency set or mode "
+    },
+    {
+      "name": "input_sha_mismatch",
+      "rejected": true,
+      "published_csv": false,
+      "pass": true
+    },
+    {
+      "name": "unauthorized_queue",
+      "returncode": 1,
+      "rejected": true,
+      "published_csv": false,
+      "pass": true,
+      "stderr_tail": "_frozen_inference_reliability/code/production_inference.py\", line 487, in main     queue = load_authorized_queue(args.manifest)             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 85, in load_authorized_queue     raise PermissionError('only the explicitly authorized Val40 development queue is enabled') PermissionError: only the explicitly authorized Val40 development queue is enabled "
+    },
+    {
+      "name": "empty_prior_blocks_publication",
+      "rejected": true,
+      "published_csv": false,
+      "pass": true
+    },
+    {
+      "name": "verify_only_is_read_only",
+      "returncode": 0,
+      "rejected": false,
+      "published_csv": false,
+      "before_sha256": {
+        "predictions.csv": "8e0de9c3e2e50579794da8981d90727da16db25695ecd8085f45a5af1b79640a",
+        "inference_record.json": "ab6fef8820dd6f4e2e92d89de16a126669e37985062c138c7452a6321f469351"
+      },
+      "after_sha256": {
+        "predictions.csv": "8e0de9c3e2e50579794da8981d90727da16db25695ecd8085f45a5af1b79640a",
+        "inference_record.json": "ab6fef8820dd6f4e2e92d89de16a126669e37985062c138c7452a6321f469351"
+      },
+      "pass": true,
+      "stderr_tail": ""
+    },
+    {
+      "name": "injection_disabled_by_default",
+      "returncode": 1,
+      "rejected": true,
+      "published_csv": false,
+      "pass": true,
+      "stderr_tail": "Traceback (most recent call last):   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 544, in <module>     main()   File \"/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py\", line 483, in main     raise PermissionError('failure injection is disabled unless E17_ENABLE_TEST_INJECTION=1') PermissionError: failure injection is disabled unless E17_ENABLE_TEST_INJECTION=1 "
+    }
+  ],
+  "formal_weights_modified": false,
+  "upstream_images_modified": false,
+  "new_Test80_access": false,
+  "old_Test200_new_access": false
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "e17.fire.authorized_queue.v1",
+  "authorization": {
+    "status": "AUTHORIZED_FOR_DEVELOPMENT_ACCEPTANCE",
+    "scope": "Val40 only",
+    "basis": "explicit caller authorization in this execution request",
+    "competition_inference": false,
+    "automatic_directory_enumeration": false,
+    "input_roots": [
+      "/model/ISCDM-2026/训练验证/val/plain",
+      "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G1_generation/output_dev"
+    ],
+    "case_count": 4
+  },
+  "parent_queue_sha256": "66247417ba92a41862c0ff41cae4ce3b049be549ae1be9f2c7fbc7ce7d0dc900",
+  "selection_rule": "Four unique cases chosen by sorted physical attributes and lexical case ID; previously cold E14 cases excluded when possible; labels and predictions not consulted.",
+  "queue_sha256": "a3ddd4971bb6c44f2f5c641e7af8d9a953c11f371382b053648e9b68f9d7b1f5"
+}

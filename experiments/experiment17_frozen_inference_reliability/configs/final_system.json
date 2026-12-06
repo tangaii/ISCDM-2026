@@ -1,0 +1,307 @@
+{
+  "schema": "e17.fire.production.v1",
+  "status": "FROZEN",
+  "deployment": "System C",
+  "generator": "V5",
+  "calibration": "raw",
+  "threshold": 0.5,
+  "combination": "mean(FP64 sigmoid of the three formal member logits)",
+  "upstream_system_config": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+  "upstream_system_config_sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc",
+  "frozen_deployment_decision": {
+    "path": "/model/ISCDM-2026/experiments/experiment16_global_anchored_complementary_ensemble/configs/final_system.json",
+    "sha256": "a2534fdf84c058913e0502194cf60e30bbb7a7cc35fb8f89cd60255df05a7e60",
+    "decision": "NO_GO_REPLACEMENT",
+    "recommendation": "System C"
+  },
+  "upstream_inference_entrypoint": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/final_inference.py",
+  "weight_roles": {
+    "classifier_0": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed503/best.pt",
+      "sha256": "3912315a506d3e33fe285c3e851418cba3fc337c86fa5b189abebef2b6371353",
+      "size_bytes": 578396896
+    },
+    "classifier_1": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed1208/best.pt",
+      "sha256": "492a5c07e7d02a9f96effe2bb21d017a25151ead00df025f6fa453cc0e8b8603",
+      "size_bytes": 578396896
+    },
+    "classifier_2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed2026/best.pt",
+      "sha256": "a0f03ca61d466290fadb79602bf8e4c9ed04171e0ae06a8b4ce7bb7906b18597",
+      "size_bytes": 578396896
+    },
+    "flexict": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+      "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+      "size_bytes": 576020060
+    },
+    "totalseg_crop": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270",
+      "size_bytes": 164951587
+    },
+    "totalseg_fast": {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac",
+      "size_bytes": 164939235
+    },
+    "v2": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+      "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce",
+      "size_bytes": 1064701
+    },
+    "v4": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+      "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233",
+      "size_bytes": 3192741
+    },
+    "v5_refiner": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+      "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+      "size_bytes": 96405
+    }
+  },
+  "classifier_members": [
+    {
+      "name": "E10-503",
+      "role": "classifier_0",
+      "domain": "V5",
+      "checkpoint_signature_sha256": "91f8342f8065f73246430e38714fad9e3355ccd650dfba2e5ab8bdc14ff63c8b",
+      "train_lineages": {
+        "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+        "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+        "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+        "inference_batch_size": 96,
+        "restoration": "full"
+      },
+      "training_cohort": "Train158",
+      "allowed_inference_domains": [
+        "V5"
+      ],
+      "initial_flexict_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+      "seed": 503
+    },
+    {
+      "name": "E10-1208",
+      "role": "classifier_1",
+      "domain": "V5",
+      "checkpoint_signature_sha256": "8ef7e03df3a508a36fb1b2a244129802b58a9738448bd9f5947d4a0ad3f898d5",
+      "train_lineages": {
+        "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+        "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+        "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+        "inference_batch_size": 96,
+        "restoration": "full"
+      },
+      "training_cohort": "Train158",
+      "allowed_inference_domains": [
+        "V5"
+      ],
+      "initial_flexict_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+      "seed": 1208
+    },
+    {
+      "name": "E10-2026",
+      "role": "classifier_2",
+      "domain": "V5",
+      "checkpoint_signature_sha256": "a44daaba0a418aee5195e92b19aa2b9ff2b80836f5cf9618acce7771e3873204",
+      "train_lineages": {
+        "protocol": "e09-native-crop-then-resample-1p5mm-center-hu-f32-v2",
+        "generator_sha256": "bffd43113b1820cd07339968446d7b272f3eedceada7012e29eef5d6bea845dd",
+        "refiner_sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+        "inference_batch_size": 96,
+        "restoration": "full"
+      },
+      "training_cohort": "Train158",
+      "allowed_inference_domains": [
+        "V5"
+      ],
+      "initial_flexict_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+      "seed": 2026
+    }
+  ],
+  "e17_mode": "DEVELOPMENT_ACCEPTANCE only; competition mode disabled pending authorization",
+  "authorization_manifest": {
+    "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/configs/acceptance_manifest.json",
+    "sha256": "08f26efe1ab6e49190dee81dd39e7de1e74d36a99adbb5c5785d89d715183f6a"
+  },
+  "freeze_scope": "E17 FIRE final production system",
+  "engineering_status": "COMPLETE_WITH_LIMITATIONS",
+  "internal_pipeline_status": "INTERNAL_PIPELINE_READY",
+  "submission_status": "SUBMISSION_NOT_READY",
+  "finalized_at": "2026-12-06T21:15:45+08:00",
+  "training_jobs": 0,
+  "protocol": {
+    "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/configs/protocol.json",
+    "sha256": "47c99fde59d1d34e755ed13aa8c8007c2e016544fbc44e088defaf6520456287"
+  },
+  "dependencies_manifest": {
+    "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/configs/dependencies.json",
+    "sha256": "9f12fda9989258199ea1016e66192c9ad20628fbed0ba4fcd92e48a759b5b789"
+  },
+  "cold_start_manifest": {
+    "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/configs/cold_start_manifest.json",
+    "sha256": "935ff712ee0f8506661b21fe1c1482aee54f4e485be74865e52372e9c883b03c"
+  },
+  "production_entrypoint": {
+    "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py",
+    "sha256": "b3ddd588adb29d9c5180829143e9418ce30777b66b8db38c3cc0494bb049127c",
+    "supports": [
+      "fresh",
+      "classification",
+      "full",
+      "verify-only",
+      "resume",
+      "merge"
+    ],
+    "upstream_kernel": "E11 Generator, load_classifiers, classify"
+  },
+  "control_layer": {
+    "model_initialization": "one initialization per GPU worker, resident across assigned cases",
+    "probability_reconstruction": "FP64 mean(expit(member_logits)) over E10-503, E10-1208, E10-2026",
+    "threshold": 0.5,
+    "atomic_publication": "complete identity-matched shards only",
+    "resume": "verified native NIfTI and receipt reuse after interruption",
+    "authorization": "exact Val40 manifest, exact regular paths, source SHA256, no directory enumeration"
+  },
+  "failure_policy": {
+    "missing_or_nonfinite_member": "reject complete diagnosis publication",
+    "modified_input_or_output": "reject stale record and require recomputation",
+    "empty_prior": "record GENERATION_DEGRADED_EMPTY_PRIOR and block final publication for fresh case",
+    "true_generation_failure": "bounded retry then FAILED_GENERATION",
+    "partial_or_overlapping_shards": "reject merge and do not publish predictions.csv",
+    "stale_csv": "reject and leave prior artifact unchanged",
+    "classifier_forward_failure": "retry once with the same resident frozen ensemble; then FAILED_CLASSIFICATION without publishing a case result"
+  },
+  "output_contract": {
+    "internal": "INTERNAL_SUBMISSION_CONTRACT_VERIFIED",
+    "csv_fields": [
+      "case_id",
+      "predicted_label",
+      "probability"
+    ],
+    "image_filename": "{case_id}_enhance.nii.gz",
+    "official_submission_contract": "NOT_CONFIRMED",
+    "competition_queue_authorized": false
+  },
+  "acceptance_evidence": {
+    "G0_audit": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/audit.json",
+      "sha256": "c6a322966a2f2b01d017fe55dceffcdfff47fdc58d59dedb2df11896c0373b68"
+    },
+    "G1_parity": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/parity.json",
+      "sha256": "30e921127bfc4106fac3ef67b04f728f8e207a6e5c3338938eb6450994d4a7c1"
+    },
+    "G2_val40": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/val40_recheck.json",
+      "sha256": "2839be7746b69ee16d82b86b43cf87ee777a3d669728200f22ec8f1c8b5f37f9",
+      "run_path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G2_val40_final_retry/inference_record.json",
+      "run_sha256": "5ad06d9a98600a40b37a1dde32cea4e61bc7efb916d083603c39353de2dc6e7d",
+      "predictions_csv_sha256": "2550d619429cdb0a275f3595f9b13c528d5584e0f663773ad7298a77e0ad81d6",
+      "resource_audit_path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G2_val40_final_retry/resource_audit.json",
+      "resource_audit_sha256": "56087c267bc33dc623435b21edd3f62c1a744c416b4c6b95bca2847764c243e1"
+    },
+    "coverage": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/coverage.json",
+      "sha256": "978037fd69f0e06714e8eedabd0c5c33151575d627271f79c56ec1b4cb3bc8f2"
+    },
+    "G3_cold_start": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/cold_start.json",
+      "sha256": "4a6ffba5e17d14eb1927e8e4a37244a2d3292845bb30304a91cb62c5eec789e3"
+    },
+    "G4_recovery": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/recovery_acceptance.json",
+      "sha256": "ae19235b1717ef8a52fb20bc18b46a745e82fce92d6f8153c7c7c44e53f889ff"
+    },
+    "G4_recovery_run": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/recovery_run.json",
+      "sha256": "1a26691366bc0b0b3a1a6db52c2b92eca5cdd9dd9261900b181f4ae785d52a26"
+    },
+    "G5_submission": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/submission_acceptance.json",
+      "sha256": "153219978bb59fb150f31b13e19435eb6626068c8fa2cc43e52cab6516260a38"
+    },
+    "G6_research_candidate_replay": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/research_candidate_replay.json",
+      "sha256": "cbf2d89ec03d82c004e938f13f6e0873851c06a20b68cabf112853046299126e"
+    },
+    "G2_resource": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G2_val40_final_dependency/resource_audit.json",
+      "sha256": "f105c61df4f3b9f2257bbbd549bea900477710a3d2e508fbfb5f260a12890eeb"
+    },
+    "G3_resource": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G3_cold_start_current_identity/resource_audit.json",
+      "sha256": "fcb5f2ab10f8d7632fec19a342a70b30268b6ac2b398c18da892791d2f24c5ac"
+    },
+    "G4_resource": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G4_recovery_current_identity/resource_audit.json",
+      "sha256": "265f610b48fb7b2f1dc8596a723e00d06e5aea0e8f407fad707b66a787f7ab72"
+    },
+    "G5_resource": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G5_package_final/resource_audit.json",
+      "sha256": "78776243dd43a697cf33d5057f14073e29a9a9c9475247de2c750e86df843d76"
+    },
+    "cold_start_selection": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/cold_start_selection.json",
+      "sha256": "c925f497da3276106f43c5df9eaa130d26c92a347b8a98b2b2206fb0c5ae06f4"
+    },
+    "G4_failure_injection": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/failure_injection.json",
+      "sha256": "351047e4b0d2b76ddef87c0dedd2b1774222aadd823fae68129ac780f82e8fa8"
+    }
+  },
+  "acceptance_status": {
+    "G0": "PASS",
+    "G1": "PASS",
+    "G2": "PASS",
+    "coverage": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "PASS",
+    "new_Test80_access": false,
+    "old_Test200_new_access": false
+  },
+  "resource_summary": {
+    "global_memory_budget_bytes": 139586437120,
+    "maximum_observed_cgroup_bytes": 132584325120,
+    "maximum_observed_cgroup_gib": 123.47877502441406,
+    "oom_kill": 0,
+    "initial_workers": 2,
+    "maximum_workers_used_total": 2,
+    "dual_gpu_used": true,
+    "four_worker_expansion": "NOT_RUN because observed file-backed peaks were close to the 130 GiB budget",
+    "minimum_disk_free_bytes": 775058485248,
+    "latest_full_val40_cgroup_peak_bytes": 127795736576
+  },
+  "research_candidate": {
+    "name": "E16 G2",
+    "status": "RESEARCH_CANDIDATE",
+    "deployment_decision": "NO_GO_REPLACEMENT",
+    "G6": "PASS, Val40 replay and read-only OOF/clean-forward audit",
+    "not_used_for_formal_deployment": true
+  },
+  "competition_authorization": {
+    "status": "NOT_AUTHORIZED",
+    "mode_disabled": true,
+    "official_submission_contract": "NOT_CONFIRMED",
+    "required_before_future_run": [
+      "new explicit queue authorization",
+      "confirmed official submission template/rules",
+      "new queue-bound manifest"
+    ]
+  },
+  "unverified_fault_scenarios": [
+    "real nnUNet inference-kernel fault (failure was injected at the TotalSegmentator call boundary)",
+    "empty prior produced by a real TotalSegmentator output",
+    "four-worker global resource stress",
+    "G6 perturbation stress conditions"
+  ],
+  "isolation_declaration": {
+    "old_Test200_new_access": false,
+    "new_Test80_access": false,
+    "competition_queue_access": false
+  }
+}

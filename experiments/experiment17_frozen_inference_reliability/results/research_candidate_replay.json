@@ -1,0 +1,236 @@
+{
+  "schema": "e17.fire.research_candidate_replay.v1",
+  "status": "PASS",
+  "candidate": "E16 G2",
+  "candidate_status": "RESEARCH_CANDIDATE",
+  "deployment_decision": "NO_GO_REPLACEMENT",
+  "deployment_model": "System C",
+  "started_at": "2026-12-06T20:11:41+08:00",
+  "scope": "Val40 actual E14 G2 member forwards plus read-only E16 OOF identity and clean-stress audit",
+  "training_jobs": 0,
+  "generator_calls": 0,
+  "system_c_forwards_reused_from_E17_G2": 40,
+  "local_member_forwards": 80,
+  "system_c_probability_source": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/results/val40_recheck.json",
+  "v5_and_ncct_input_cache_identity": {
+    "cases_checked": 40,
+    "ncct_and_v5_preprocessed_arrays_match_E17_G2_receipts": true,
+    "cache_lineage": "E14 audited Val40 cache, exact array SHA256 equals each E17 G2 NCCT/V5 input view"
+  },
+  "local_member_identities": {
+    "503": {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G2/seed503/best.pt",
+      "sha256": "c808b5073e4f484d54bcd062f50d27e8984edd1f12334a919b16d848c1d7121c",
+      "config_sha256": "cd9349d2f4fee15953e5d4da408691ef08850ca6cfcc7a126a625339fceba0ca"
+    },
+    "1208": {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G2/seed1208/best.pt",
+      "sha256": "90f02f79e93f3b865d2910b3f60311df4a3577a2dc79cd58aea1374ff14e7ebf",
+      "config_sha256": "14d7605b57c55539ea62941287971ec5aa399580c8fbde94cc77306ee8474cc5"
+    }
+  },
+  "local_member_replay": {
+    "503": {
+      "upstream_experiment": "E14 G2 full weights, replayed as E15 G1",
+      "weight_path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G2/seed503/best.pt",
+      "weight_sha256": "c808b5073e4f484d54bcd062f50d27e8984edd1f12334a919b16d848c1d7121c",
+      "config_sha256": "cd9349d2f4fee15953e5d4da408691ef08850ca6cfcc7a126a625339fceba0ca",
+      "actual_case_forwards": 40,
+      "max_probability_difference_from_E15": 0.0,
+      "mean_probability_difference_from_E15": 0.0
+    },
+    "1208": {
+      "upstream_experiment": "E14 G2 full weights, replayed as E15 G1",
+      "weight_path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G2/seed1208/best.pt",
+      "weight_sha256": "90f02f79e93f3b865d2910b3f60311df4a3577a2dc79cd58aea1374ff14e7ebf",
+      "config_sha256": "14d7605b57c55539ea62941287971ec5aa399580c8fbde94cc77306ee8474cc5",
+      "actual_case_forwards": 40,
+      "max_probability_difference_from_E15": 0.0,
+      "mean_probability_difference_from_E15": 0.0
+    }
+  },
+  "val40": {
+    "metrics": {
+      "n": 40,
+      "positive": 20,
+      "negative": 20,
+      "auroc": 1.0,
+      "acc": 1.0,
+      "ba": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "brier": 0.01744691812562395,
+      "logloss": 0.0769085419249971,
+      "ece_10_equal_width": 0.06544396149060598,
+      "tn": 20,
+      "fp": 0,
+      "fn": 0,
+      "tp": 20
+    },
+    "historical_e16_g2_metrics": {
+      "n": 40,
+      "positive": 20,
+      "negative": 20,
+      "auroc": 1.0,
+      "auprc": 1.0,
+      "acc": 1.0,
+      "ba": 1.0,
+      "sen": 1.0,
+      "spe": 1.0,
+      "f1": 1.0,
+      "brier": 0.01744691808510309,
+      "logloss": 0.07690854110926018,
+      "ece": 0.0654439607375308,
+      "tn": 20,
+      "fp": 0,
+      "fn": 0,
+      "tp": 20,
+      "threshold": 0.5,
+      "numeric": {
+        "p_exact_zero": 0,
+        "p_exact_one": 0,
+        "probability_ties": 0
+      },
+      "internal_score": 1.0
+    },
+    "metric_max_abs_differences": {
+      "auroc": 0.0,
+      "acc": 0.0,
+      "ba": 0.0,
+      "sensitivity": 0.0,
+      "specificity": 0.0,
+      "f1": 0.0,
+      "brier": 4.052086097217078e-11,
+      "logloss": 8.157369224548461e-10,
+      "ece_10_equal_width": 7.530751855444606e-10
+    },
+    "max_case_probability_differences": {
+      "system_c": 3.480370258657217e-08,
+      "local_r1": 0.0,
+      "g2": 1.7401851293286086e-08
+    },
+    "threshold": 0.5
+  },
+  "oof_audit": {
+    "status": "PASS",
+    "folds": 5,
+    "case_fold_patient_and_label_identities_match": true,
+    "e15_member_rows": 316,
+    "e15_member_checkpoints_verified": [
+      {
+        "fold": 1,
+        "seed": 503,
+        "weight_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/OOF/fold1/G1/seed503/best.pt",
+        "weight_sha256": "8ebb35de6f1b54379c42d23304acb77969a8d81f61327aa163917ca507eeb58e",
+        "config_sha256": "bc3896f2ac8f58d59a8ef23ace7299dea8085a97c08906abe91aa753c32b225f",
+        "fit_ids_sha256": "ca5aec8309e03b44971dae5840f9e311461948c08f99940cca1689db48855fb3",
+        "held_ids_sha256": "117510638a64de2978375401185a8d1d0f0539ce8d9b2a80bd30a6c8bc77d482"
+      },
+      {
+        "fold": 1,
+        "seed": 1208,
+        "weight_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/OOF/fold1/G1/seed1208/best.pt",
+        "weight_sha256": "205e5f3a02c99c314da964f6a5f5dcbfd839ba31471db81aa0c51e50851e69c0",
+        "config_sha256": "d71263395be7ebd9aa7013a63bdfb1b465e1c60ccf6932e6c3636e903d503853",
+        "fit_ids_sha256": "ca5aec8309e03b44971dae5840f9e311461948c08f99940cca1689db48855fb3",
+        "held_ids_sha256": "117510638a64de2978375401185a8d1d0f0539ce8d9b2a80bd30a6c8bc77d482"
+      },
+      {
+        "fold": 2,
+        "seed": 503,
+        "weight_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/OOF/fold2/G1/seed503/best.pt",
+        "weight_sha256": "c50111d65dcade7c77f431705c045d75504deb6b4ceb172637b8a282d06b216f",
+        "config_sha256": "09a034d73f7ee31d87988c6b6f3ce69f1512ebd8b4f621d0240955060a0e87f9",
+        "fit_ids_sha256": "ff1e9dbe7cce03dd8811e0275c56330b155b916fb2cf7b064f31b4a23619007f",
+        "held_ids_sha256": "5e383dcd228735b92d1d67753688974bbea2d2505a3818f32c02cebcc14364ee"
+      },
+      {
+        "fold": 2,
+        "seed": 1208,
+        "weight_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/OOF/fold2/G1/seed1208/best.pt",
+        "weight_sha256": "b8341a7fd4898bc0ef2a82860b13c0e67c905146408ad9ebf5787430effcd732",
+        "config_sha256": "911efd65b66027f96cacc4bdb213b277978ee615039bf0bee3a51ad9b497d76b",
+        "fit_ids_sha256": "ff1e9dbe7cce03dd8811e0275c56330b155b916fb2cf7b064f31b4a23619007f",
+        "held_ids_sha256": "5e383dcd228735b92d1d67753688974bbea2d2505a3818f32c02cebcc14364ee"
+      },
+      {
+        "fold": 3,
+        "seed": 503,
+        "weight_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/OOF/fold3/G1/seed503/best.pt",
+        "weight_sha256": "574e1c4e8268e95da8c6f6a5338a6c2022e4a4d7da7a215e2bc0b0baafb241c5",
+        "config_sha256": "7d2a3298813476960752141ecd7bc487cf14c492471181746a4fd1e9f43fdfc2",
+        "fit_ids_sha256": "099a921c826d98f12d8017ca3ecdbf34adbc97f48ac697beeb0c1e0e2eae3c37",
+        "held_ids_sha256": "f8e85f77665f0c5de0cd5d639763765622a0fc95e0fa315ad4d238aaa900ab06"
+      },
+      {
+        "fold": 3,
+        "seed": 1208,
+        "weight_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/OOF/fold3/G1/seed1208/best.pt",
+        "weight_sha256": "150cbd8061a64248e49ec094400136bdb973c7a4631ba829a39e8bcd7e93ab0c",
+        "config_sha256": "26afef97dd5694e2d66682fd3809cc835953080f714270b07a583812ac7e79dd",
+        "fit_ids_sha256": "099a921c826d98f12d8017ca3ecdbf34adbc97f48ac697beeb0c1e0e2eae3c37",
+        "held_ids_sha256": "f8e85f77665f0c5de0cd5d639763765622a0fc95e0fa315ad4d238aaa900ab06"
+      },
+      {
+        "fold": 4,
+        "seed": 503,
+        "weight_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/OOF/fold4/G1/seed503/best.pt",
+        "weight_sha256": "db6b91c4f76993539e3a9810de643030e5335898a0311aa8cf2473e9909a5892",
+        "config_sha256": "21f09300d494618d296fb66f94a31013e7634d4f5ae618bf83aad0db627eaa55",
+        "fit_ids_sha256": "d8ca443c24adc23d7839814d3e858427ef1fc37035fa4546264e51ba64a155d6",
+        "held_ids_sha256": "a126ecbc6b81d72be69d99f26e8b07494ed947d7c9f57f46717d5f1b0e2d790c"
+      },
+      {
+        "fold": 4,
+        "seed": 1208,
+        "weight_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/OOF/fold4/G1/seed1208/best.pt",
+        "weight_sha256": "97672539d10aafc1b5ee1d2fa8a8816d0350f9e5293ea6d6040a41e2bbd6970e",
+        "config_sha256": "202ae0561bc9a1505a5159e68f7c607f110f96acb6517ae9467c2198fe7a5a90",
+        "fit_ids_sha256": "d8ca443c24adc23d7839814d3e858427ef1fc37035fa4546264e51ba64a155d6",
+        "held_ids_sha256": "a126ecbc6b81d72be69d99f26e8b07494ed947d7c9f57f46717d5f1b0e2d790c"
+      },
+      {
+        "fold": 5,
+        "seed": 503,
+        "weight_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/OOF/fold5/G1/seed503/best.pt",
+        "weight_sha256": "a53b2e0388be1c3b7235042f3d9f5f6beba66089259d4eac4ee446da150ba3bd",
+        "config_sha256": "4c2a71b928d05155b4f3f7cce6e5311de6ec7a10d5bf12f5a2d0e9c3aa2c2b6e",
+        "fit_ids_sha256": "a54d9455caa4b556cd25c1d0ec94183de377bd1ebe9b510da046bf2fe95f2629",
+        "held_ids_sha256": "a169920aebf0f89341b56310461643fc53f2761797bfea3b15727513117f7734"
+      },
+      {
+        "fold": 5,
+        "seed": 1208,
+        "weight_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/OOF/fold5/G1/seed1208/best.pt",
+        "weight_sha256": "2e36b155c6c7556bfd5222f836fdf91f8b67c0652f8455248fbe59c015aaa63b",
+        "config_sha256": "6e2261a21ef420e749cefd94a1a5e48bb53993c059fa786b6235b63fa3c55eb5",
+        "fit_ids_sha256": "a54d9455caa4b556cd25c1d0ec94183de377bd1ebe9b510da046bf2fe95f2629",
+        "held_ids_sha256": "a169920aebf0f89341b56310461643fc53f2761797bfea3b15727513117f7734"
+      }
+    ],
+    "e16_g2_oof_formula_max_abs_difference": 0.0,
+    "clean_perturbation": {
+      "e15_member_rows_verified": 316,
+      "e15_max_probability_difference": 0.0,
+      "system_c_member_rows_verified": 474,
+      "system_c_max_probability_difference": 0.0,
+      "stress_protocol_sha256": "6db35168c903cf9104b4f59f15dcb81e16596e83ef7b771b195ebe823719137d",
+      "stress_implementation_sha256": "91c51f991ac04b9a00731b6146cc1b53caa2012d19ff529e196682591886b66d",
+      "all_stress_conditions_replayed": false,
+      "limitation": "Only existing clean forwards were matched to formal OOF predictions; no stress-condition forward was rerun."
+    },
+    "folds_sha256": "2d54d3b1fd32174320d8516e10623b3b6502b39db46eab07ee972e65d9f75cd8",
+    "e15_oof_predictions_sha256": "4a82049871bd100ba080a7b267bd89dbfaef1383f7efa8655656a972a633f9e0",
+    "e16_oof_predictions_sha256": "cf47a71fbc31e691d90e3898e46b759cca6451c93cfa2941b0c458559e47395c",
+    "e15_oof_member_predictions_sha256": "c5b8e57550c1088d062208d4dc6100e05499c338d8959228ce2d114ce11d7a48"
+  },
+  "limitations": [
+    "No E16 G2 fold model was retrained or re-forwarded on Train158.",
+    "Only existing clean forwards were matched. No perturbation stress condition was rerun.",
+    "Successful replay does not change the frozen NO_GO_REPLACEMENT decision."
+  ],
+  "old_Test200_new_access": false,
+  "new_Test80_accessed": false,
+  "competition_queue_access": false
+}

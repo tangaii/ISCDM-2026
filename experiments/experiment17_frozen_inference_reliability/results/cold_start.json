@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "cohort": "Val40",
+  "generation_is_independent_of_labels_and_predictions": true,
+  "fresh_total_segmentator_calls_proven": 4,
+  "fresh_v5_generation_calls_proven": 4,
+  "new_Test80_accessed": false
+}

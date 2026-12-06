@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "cohort": "Val40",
+  "effective_prior_count": 40,
+  "coverage_definition": "2 mm NCCT aorta-prior voxel centers inside the valid classifier support",
+  "coverage": {
+    "mean": 0.9587783678181683,
+    "min": 0.8161440212949774,
+    "p10": 0.8881700329426994,
+    "p25": 0.9364653126751896,
+    "median": 0.9741650641744422,
+    "p75": 1.0,
+    "p90": 1.0,
+    "max": 1.0
+  },
+  "outside_fraction_max": 0.18385597870502257,
+  "prior_source": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/results/coverage_cases.csv",
+  "rows_read": 40,
+  "old_Test200_rows_read": 0,
+  "new_Test80_accessed": false
+}

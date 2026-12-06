@@ -1,0 +1,31 @@
+{
+  "schema": "e17.fire.final_config_forward.v1",
+  "status": "PASS",
+  "mode": "classification",
+  "config_path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/configs/final_system.json",
+  "config_sha256": "3b3040604155a7c4775b049f64373853e5676bb254ddf328116cad79d63ae6ff",
+  "dependencies_sha256": "9f12fda9989258199ea1016e66192c9ad20628fbed0ba4fcd92e48a759b5b789",
+  "member_logits": {
+    "E10-503": 13.375,
+    "E10-1208": 6.09375,
+    "E10-2026": 6.15625
+  },
+  "member_probabilities": {
+    "E10-503": 0.9999984465022453,
+    "E10-1208": 0.997748152720497,
+    "E10-2026": 0.9978842965994068
+  },
+  "probability": 0.9985436319407164,
+  "prediction": 1,
+  "classification_attempts": 1,
+  "classification_attempt_errors": [],
+  "entrypoint": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/code/production_inference.py",
+  "run_directory": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/final_system_forward7",
+  "predictions_csv_sha256": "2b7d35a7f396d88e7b2ca5b7ac942cde5c904203d3bc78e655dc923d2feb4c13",
+  "case_receipt_hash": "f7d754ac21e67f4b014f64ab2497299f0136eb605fb801e9d6c6cf17f137a4bc",
+  "competition_mode": false,
+  "new_Test80_access": false,
+  "old_Test200_new_access": false,
+  "verify_only_pass": true,
+  "verify_only_artifacts_unchanged": true
+}

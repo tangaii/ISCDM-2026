@@ -1,0 +1,56 @@
+{
+  "schema": "e17.fire.protocol.v1",
+  "name": "Frozen Inference Reliability Evaluation",
+  "frozen_at": "2026-12-06T14:53:00+08:00",
+  "training_jobs": 0,
+  "official_deployment": "System C",
+  "generator": "V5",
+  "calibration": "raw",
+  "classification_threshold": 0.5,
+  "probability_formula": "mean(fp64(sigmoid(member_logit))) for seed503, seed1208, seed2026",
+  "source_config": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+  "upstream_inference_engine": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/final_inference.py",
+  "allowed_mode": "DEVELOPMENT_ACCEPTANCE",
+  "official_competition_authorized": false,
+  "automatic_directory_enumeration": false,
+  "fresh_generation_cases": 4,
+  "full_val40_classifier_forward": true,
+  "parity_case_ids": [
+    "[redacted]",
+    "[redacted]"
+  ],
+  "parity_tolerance": {
+    "logit_atol": 1e-06,
+    "probability_atol": 1e-06
+  },
+  "historical_probability_tolerance": {
+    "probability_atol": 0.0001
+  },
+  "native_hu_contract": {
+    "dtype": "int16",
+    "slope": 1.0,
+    "intercept": 0.0,
+    "same_shape_affine_qform_sform_as_ncct": true
+  },
+  "v5_contract": {
+    "recipe": "aorta-v5-residual-3d-2mm-v1",
+    "precision": "bf16",
+    "compact_batch_size": 96,
+    "native_reconstruction_batch_size": 24,
+    "channels_last_3d": true,
+    "residual_projection": "upstream patch_change in native V4 HU, linear, half-to-even int16",
+    "gain": 1.0
+  },
+  "resources": {
+    "global_memory_budget_bytes": 139586437120,
+    "initial_workers": 2,
+    "maximum_workers": 4,
+    "minimum_disk_free_bytes": 53687091200,
+    "cgroup_stop_bytes": 137438953472
+  },
+  "data_isolation": {
+    "old_Test200_new_access": false,
+    "new_Test80_access": false,
+    "competition_queue_access": false
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "case_count": 40,
+  "nifti_count": 40,
+  "prediction_rows": 40,
+  "nonfinite_probability_count": 0,
+  "probability_out_of_range_count": 0,
+  "threshold_errors": 0,
+  "csv_fields": [
+    "case_id",
+    "predicted_label",
+    "probability"
+  ],
+  "zip_testzip_bad_member": null,
+  "archive_sha256": "ce9548208d192ce3ea216cf6b556c2d4251882b44f85f78d313dbcb0913ce134",
+  "archive_bytes": 7410511839,
+  "independent_nifti_checks": {},
+  "contract": {
+    "status": "INTERNAL_SUBMISSION_CONTRACT_VERIFIED",
+    "csv_fields": [
+      "case_id",
+      "predicted_label",
+      "probability"
+    ],
+    "filename_pattern": "{case_id}_enhance.nii.gz",
+    "official_submission_contract": "NOT_CONFIRMED"
+  }
+}

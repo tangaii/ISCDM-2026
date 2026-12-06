@@ -1,0 +1,51 @@
+{
+  "schema": "e17.fire.recovery_run.v1",
+  "status": "PASS",
+  "scope": "one explicitly authorized Val40 case, full raw-NCCT pipeline",
+  "queue_sha256": "2fd03bbfcb2162a87e7a20ae882d67c8989064682d00263e98b5740c65510750",
+  "config_sha256": "7601cbaaf80069cb10a2799964385440119795c8c6e81494240a79cd55ecf9de",
+  "dependencies_sha256": "a455952689f0a0094efc573a02c7c333daf227c5b71c125f575dfb6c94bf2177",
+  "controlled_interruption_exit_code": 75,
+  "interruption_point": "after TotalSegmentator and V5 native NIfTI plus generation receipt were written, before System C classification",
+  "before_resume": {
+    "artifact": {
+      "sha256": "d09ebc767f9556249f79c1985d8c3a28bd4bdae9919c034282de0599ddf5f9b5",
+      "inode": 422879944,
+      "mtime_ns": 1796554777481904447,
+      "size_bytes": 113015865
+    },
+    "generation_receipt": {
+      "sha256": "120e1b212af2d523d1ddbf67b746ace13862f2eabf90cb78b0f5c9156f4265de",
+      "inode": 422879945,
+      "mtime_ns": 1796554777832902874,
+      "size_bytes": 5451
+    },
+    "shard_status": "PARTIAL",
+    "case_classification_record_present": false
+  },
+  "after_resume": {
+    "scta/CT202204071447_enhance.nii.gz": {
+      "sha256": "d09ebc767f9556249f79c1985d8c3a28bd4bdae9919c034282de0599ddf5f9b5",
+      "inode": 422879944,
+      "mtime_ns": 1796554777481904447,
+      "size_bytes": 113015865
+    },
+    "scta/CT202204071447_enhance.nii.gz.json": {
+      "sha256": "120e1b212af2d523d1ddbf67b746ace13862f2eabf90cb78b0f5c9156f4265de",
+      "inode": 422879945,
+      "mtime_ns": 1796554777832902874,
+      "size_bytes": 5451
+    }
+  },
+  "artifact_and_receipt_unchanged": true,
+  "resumed_generation_seconds": 0.13754982873797417,
+  "resumed_total_segmentator_or_v5_recompute": false,
+  "classification_probability": 0.9985436319407164,
+  "predicted_label": 1,
+  "case_status": "COMPLETE",
+  "shard_status_after_resume": "COMPLETE",
+  "final_csv_sha256": "2b7d35a7f396d88e7b2ca5b7ac942cde5c904203d3bc78e655dc923d2feb4c13",
+  "model_initialization_count_resume_process": 1,
+  "new_Test80_access": false,
+  "old_Test200_new_access": false
+}

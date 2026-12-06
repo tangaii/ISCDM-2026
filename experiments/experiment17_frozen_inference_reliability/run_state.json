@@ -1,0 +1,43 @@
+{
+  "schema": "e17.fire.run_state.v1",
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "phase": "FINAL_SYSTEM_FROZEN",
+  "updated_at": "2026-12-06T21:24:11+0800",
+  "training_jobs": 0,
+  "results": {
+    "G0": "PASS",
+    "G1": "PASS",
+    "G2": "PASS",
+    "coverage": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "PASS",
+    "final_config_verification": "PASS",
+    "final_config_forward": "PASS",
+    "research_candidate_replay": "PASS",
+    "G2_current_control_replay": "PASS",
+    "G4_failure_injection": "PASS"
+  },
+  "queue_sha256": "08f26efe1ab6e49190dee81dd39e7de1e74d36a99adbb5c5785d89d715183f6a",
+  "dependencies_sha256": "9f12fda9989258199ea1016e66192c9ad20628fbed0ba4fcd92e48a759b5b789",
+  "final_system_sha256": "3b3040604155a7c4775b049f64373853e5676bb254ddf328116cad79d63ae6ff",
+  "report_sha256": "c122b10658cb7b173c34af7f714b4c09018d94033a960aea7b7b1310024a629b",
+  "internal_pipeline_status": "INTERNAL_PIPELINE_READY",
+  "submission_status": "SUBMISSION_NOT_READY",
+  "official_submission_contract": "NOT_CONFIRMED",
+  "new_Test80_access": false,
+  "old_Test200_new_access": false,
+  "competition_queue_access": false,
+  "resource_budget_bytes": 139586437120,
+  "maximum_observed_cgroup_bytes": 132584325120,
+  "oom_kill": 0,
+  "research_candidate": {
+    "name": "E16 G2",
+    "status": "RESEARCH_CANDIDATE",
+    "decision": "NO_GO_REPLACEMENT",
+    "G6": "PASS",
+    "evidence_sha256": "cbf2d89ec03d82c004e938f13f6e0873851c06a20b68cabf112853046299126e"
+  },
+  "acceptance_sha256": "122e28147e51881a7164f8df935c574af67823fdf4fb3b9cbf4c7b1d200852ab"
+}
