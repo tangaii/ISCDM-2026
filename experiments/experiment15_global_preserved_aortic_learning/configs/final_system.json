@@ -1,0 +1,120 @@
+{
+  "schema": "e15.gpal.production.v1",
+  "phase": "FROZEN",
+  "status": "FROZEN",
+  "recommendation": "G6A",
+  "protocol_sha256": "a5dbef093a533ffe16dd69ceb27a5b178f2a2ddbc64dd28f4e8006365ee909f6",
+  "backbone_sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+  "generator": {
+    "domain": "V5",
+    "protocol": {
+      "recipe": "aorta-v5-residual-3d-2mm-v1",
+      "precision": "bf16",
+      "compact_batch_size": 96,
+      "native_reconstruction_batch_size": 24,
+      "channels_last_3d": true,
+      "residual_projection": "upstream patch_change in native V4 HU, linear, half-to-even int16"
+    },
+    "weights": {
+      "flexict": {
+        "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+        "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47"
+      },
+      "v2": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_improved_v2/generator_best.pt",
+        "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+      },
+      "v4": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_structure_v4/generator_blend.pt",
+        "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+      },
+      "v5_refiner": {
+        "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+        "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+      },
+      "totalseg_crop": {
+        "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+      },
+      "totalseg_fast": {
+        "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+        "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+      }
+    },
+    "entrypoint": "/model/ISCDM-2026/experiments/experiment11_v5_refinement_domain_robust_diagnosis/code/generation_v5.py"
+  },
+  "generation_attempts": 2,
+  "classification_threshold": 0.5,
+  "members": [
+    {
+      "seed": 503,
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G6A/seed503/best.pt",
+      "sha256": "f9a0e6d83f7b75a456edd9428a5f2eb217c75749728e31a23321aeb1ea403d3b",
+      "config_sha256": "e450d3b93ded4f20ef7b229a230b839461eae7fffb10e72c79690050ce8d8ed3",
+      "frozen_base": {
+        "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G1/seed503/best.pt",
+        "sha256": "ac2679666280a9c19d3ae8bd381b8ad6a69a2c8bde2065f401bb5264d2274f2b",
+        "config_sha256": "99566665a474d95d321faa99e6b2574ef7cf2d99bb8e058059a5d6222a3c2a00",
+        "step": 600,
+        "fold": null,
+        "seed": 503,
+        "group": "G1",
+        "fit_ids_sha256": "40ccee97c0ee8b28554acb2a72aeed4ace34cfbe78ebc9cae1e6516e5f4c3370",
+        "held_ids_sha256": "60b3b7513a345d4306d2bf57793a69591061432ed3f4cbce59aff0cec0031fcb",
+        "predictions_sha256": "b89457a33446d1c7fca1bb25b39b1b19f203e86ff3502f2c24435bc4090fec04"
+      }
+    },
+    {
+      "seed": 1208,
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G6A/seed1208/best.pt",
+      "sha256": "38631a286c4242beec821c8243cf363387cc8656e54e836f61cf5070525518c7",
+      "config_sha256": "c80c63ee7f3cd88b70db8b21afbb19c2185cf5e6ecb491c67d378bcb860e5b10",
+      "frozen_base": {
+        "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G1/seed1208/best.pt",
+        "sha256": "0b83deed76331971dc7cc670e923703006e82669af80ed72fdd72b4ad65d32cb",
+        "config_sha256": "a36878e6ca1fb7b4cf15f7131c038c752f4c16e8cc7f13d8c1cf6631998ec8e2",
+        "step": 600,
+        "fold": null,
+        "seed": 1208,
+        "group": "G1",
+        "fit_ids_sha256": "40ccee97c0ee8b28554acb2a72aeed4ace34cfbe78ebc9cae1e6516e5f4c3370",
+        "held_ids_sha256": "60b3b7513a345d4306d2bf57793a69591061432ed3f4cbce59aff0cec0031fcb",
+        "predictions_sha256": "f491a962ee68374a1b57c34d41ac34e1282ea375f5182b8123ca63b20e35c947"
+      }
+    }
+  ],
+  "fallback_strategy": "System C",
+  "fallback": {
+    "System C": {
+      "members": [
+        {
+          "seed": 503,
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed503/best.pt",
+          "sha256": "3912315a506d3e33fe285c3e851418cba3fc337c86fa5b189abebef2b6371353"
+        },
+        {
+          "seed": 1208,
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed1208/best.pt",
+          "sha256": "492a5c07e7d02a9f96effe2bb21d017a25151ead00df025f6fa453cc0e8b8603"
+        },
+        {
+          "seed": 2026,
+          "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed2026/best.pt",
+          "sha256": "a0f03ca61d466290fadb79602bf8e4c9ed04171e0ae06a8b4ce7bb7906b18597"
+        }
+      ],
+      "configuration": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+      "config_sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc"
+    },
+    "same_model_global": {
+      "criteria": "Val40 global-only path satisfies E15 G4 diagnostic tolerances and System C Brier/LogLoss tolerances"
+    }
+  },
+  "probability": "arithmetic mean of member sigmoid probabilities in FP64",
+  "fixed_threshold": 0.5,
+  "selection_scope": "Val40 and complete classifier-level OOF only",
+  "new_Test80_access": false,
+  "frozen_at": "2026-12-06T02:58:50+08:00",
+  "selection": "GO_REPLACEMENT",
+  "acceptance_sha256": "74694915a5f835c93dc879b2a279921322a446c1adadef9ee4b396466441b82b"
+}

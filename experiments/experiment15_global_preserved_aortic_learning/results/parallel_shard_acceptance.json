@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "at": "2026-12-06T03:13:31+08:00",
+  "candidate": "G6A",
+  "final_system_sha256": "e2f0935740c721c74235424bbd64244322ac4add7056555382a88dbd0409f499",
+  "shard_count": 2,
+  "concurrent_processes": true,
+  "overlapping_execution_verified": true,
+  "shards": [
+    {
+      "shard_index": 0,
+      "exit_code": 0,
+      "started_monotonic": 23712038.993436024,
+      "finished_monotonic": 23712062.738125503,
+      "elapsed_seconds": 23.744689479470253,
+      "visible_ppu": 0
+    },
+    {
+      "shard_index": 1,
+      "exit_code": 0,
+      "started_monotonic": 23712039.02003216,
+      "finished_monotonic": 23712062.738765944,
+      "elapsed_seconds": 23.71873378381133,
+      "visible_ppu": 1
+    }
+  ],
+  "merge": {
+    "status": "PASS",
+    "output": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/production/parallel_shard_G6A",
+    "manifest_sha256": "5e17788e0a0d7a9636b1cd0f145fc4e0595d9a67e249589b36cbf7e1cee81d52",
+    "config_sha256": "e2f0935740c721c74235424bbd64244322ac4add7056555382a88dbd0409f499",
+    "queue_sha256": "7085ddedc11df662a664f22c38d222710d8f9e81a6917786b956664539905e3d",
+    "mode": "verified E14 V5 artifact replay"
+  },
+  "new_Test80_access": false
+}

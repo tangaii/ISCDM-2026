@@ -1,0 +1,1907 @@
+{
+  "status": "COMPLETE",
+  "cohort": "old_Test200",
+  "freeze_sha256": "cdf3f0f92e18b21b955285e9affc77c7e8efa304bd61ea13cb6b6b3addfac2d9",
+  "draws": 2000,
+  "seed": 240615,
+  "hospital_clusters": 9,
+  "hospital_ci_status": "ESTIMATED_DESCRIPTIVE",
+  "comparisons": {
+    "G1 vs System C": {
+      "candidate": "G1",
+      "reference": "System C",
+      "delta": {
+        "auroc": 0.014399999999999968,
+        "acc": -0.015000000000000013,
+        "sen": -0.10999999999999999,
+        "spe": 0.08000000000000007,
+        "ba": -0.015000000000000013,
+        "brier": 0.0018247097040574034,
+        "logloss": -0.07830815631493893
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.005400216346153808,
+              0.03663187474909668
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.06000000000000005,
+              0.030000000000000027
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.17544823597455175,
+              -0.04310113088616986
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.030303030303030387,
+              0.1376317587351161
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.05833489974937345,
+              0.030000000000000027
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.030980819822101997,
+              0.03405852087273753
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.27374914243432613,
+              0.10968214219154014
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.01149977377759104,
+              0.03499530439378107
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.0468795955882353,
+              0.0091324200913242
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.2889035087719299,
+              -0.05732029117379437
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.0326064863909509,
+              0.13139166346523246
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.10146944060119034,
+              0.015584854631507716
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.023075559406025792,
+              0.04014818653188863
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.23788165612594936,
+              0.1595512664464738
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 9,
+      "reference_only_correct": 12,
+      "both_correct": 162,
+      "both_incorrect": 17,
+      "mcnemar_exact_p": 0.6636238098144531,
+      "probability_correlation": {
+        "pearson": 0.8770353322267285,
+        "spearman": 0.9289297232430812
+      }
+    },
+    "G1 vs E14 G4": {
+      "candidate": "G1",
+      "reference": "E14 G4",
+      "delta": {
+        "auroc": 0.005699999999999927,
+        "acc": -0.015000000000000013,
+        "sen": -0.039999999999999925,
+        "spe": 0.010000000000000009,
+        "ba": -0.015000000000000013,
+        "brier": -0.003541642018634175,
+        "logloss": -0.08507282053360454
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.003514066087449139,
+              0.01647878823100656
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.039999999999999925,
+              0.0050000000000000044
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.08256880733944949,
+              -0.009433962264150941
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.0,
+              0.03296703296703296
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.037735849056603765,
+              0.004764216366158085
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.013706918936408602,
+              0.005300115890616008
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.16053874320588732,
+              -0.026962547056970966
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.0020421612915657527,
+              0.020635618813810225
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.025534642662302272,
+              -0.00454494035376386
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.09525440313111545,
+              -0.017543859649122858
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.0,
+              0.02586206896551724
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.04167720323218227,
+              -0.005550967910167571
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.013413199326435974,
+              0.007318819559344555
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.18384688134191543,
+              0.0029584968355866417
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 1,
+      "reference_only_correct": 4,
+      "both_correct": 170,
+      "both_incorrect": 25,
+      "mcnemar_exact_p": 0.375,
+      "probability_correlation": {
+        "pearson": 0.9815013551144428,
+        "spearman": 0.9842496062401562
+      }
+    },
+    "G2 vs System C": {
+      "candidate": "G2",
+      "reference": "System C",
+      "delta": {
+        "auroc": 0.011099999999999999,
+        "acc": -0.010000000000000009,
+        "sen": -0.07000000000000006,
+        "spe": 0.050000000000000044,
+        "ba": -0.010000000000000009,
+        "brier": 9.000941967110543e-06,
+        "logloss": -0.07099635512547253
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.00934744365035734,
+              0.03263067487555837
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.050000000000000044,
+              0.030000000000000027
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.12941721132897602,
+              -0.01110507246376811
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.0,
+              0.10205988937631118
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.04847476673600706,
+              0.02959030326557502
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.02971856772095795,
+              0.030397745991886427
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.2553976769871238,
+              0.10493184129662772
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.020472792149866213,
+              0.035218082689686424
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.043209876543209846,
+              0.011631326949384409
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.2272926634768739,
+              -0.019980769230769246
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.01052088985349976,
+              0.10812279670975315
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.08764135525502764,
+              0.021027789546360403
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.018362310398003425,
+              0.03190230029559789
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.22010236892272494,
+              0.18189151107018184
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 7,
+      "reference_only_correct": 9,
+      "both_correct": 165,
+      "both_incorrect": 19,
+      "mcnemar_exact_p": 0.803619384765625,
+      "probability_correlation": {
+        "pearson": 0.8957690998639314,
+        "spearman": 0.940915022875572
+      }
+    },
+    "G2 vs E14 G4": {
+      "candidate": "G2",
+      "reference": "E14 G4",
+      "delta": {
+        "auroc": 0.0023999999999999577,
+        "acc": -0.010000000000000009,
+        "sen": 0.0,
+        "spe": -0.020000000000000018,
+        "ba": -0.010000000000000009,
+        "brier": -0.005357350780724468,
+        "logloss": -0.07776101934413815
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.005052061973114635,
+              0.010817551691729337
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.025000000000000022,
+              0.0
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              0.0,
+              0.0
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              -0.05102040816326525,
+              0.0
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.025510204081632626,
+              0.0
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.015091405544137898,
+              0.004622953239553016
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.15451374153404246,
+              -0.006498175787246109
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.0042414276215805595,
+              0.009406652760819463
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.03201081081081073,
+              0.0
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              0.0,
+              0.0
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              -0.051724137931034475,
+              0.0
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.02586206896551724,
+              0.0
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.015330796305317258,
+              0.005370722586434232
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.1738295226867969,
+              0.020407926342458593
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 0,
+      "reference_only_correct": 2,
+      "both_correct": 172,
+      "both_incorrect": 26,
+      "mcnemar_exact_p": 0.5,
+      "probability_correlation": {
+        "pearson": 0.9859743441676055,
+        "spearman": 0.990180754518863
+      }
+    },
+    "G3 vs System C": {
+      "candidate": "G3",
+      "reference": "System C",
+      "delta": {
+        "auroc": 0.006899999999999906,
+        "acc": -0.020000000000000018,
+        "sen": -0.07000000000000006,
+        "spe": 0.030000000000000027,
+        "ba": -0.020000000000000018,
+        "brier": -0.0063281888432844685,
+        "logloss": -0.15380654786411513
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.007501893939393894,
+              0.022110843131343594
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.050000000000000044,
+              0.010000000000000009
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.12248053860719547,
+              -0.022714646464646514
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.0,
+              0.0666826923076922
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.05052772625721106,
+              0.009211113188149567
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.02382819890362044,
+              0.010976828606831114
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.2943948875073793,
+              -0.031265988695078704
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.0035477224378550193,
+              0.015571079144051
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.04166666666666663,
+              -0.006021422969986432
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.20000000000000007,
+              -0.023622047244094557
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.008053742920462934,
+              0.0641025641025641
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.08437518210955709,
+              -0.00047589266206814635
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.01304861507031143,
+              0.0060843107718955595
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.26026787034262644,
+              -0.012450903733127244
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 3,
+      "reference_only_correct": 7,
+      "both_correct": 167,
+      "both_incorrect": 23,
+      "mcnemar_exact_p": 0.34375,
+      "probability_correlation": {
+        "pearson": 0.95831481314403,
+        "spearman": 0.9671476786919674
+      }
+    },
+    "G3 vs E14 G4": {
+      "candidate": "G3",
+      "reference": "E14 G4",
+      "delta": {
+        "auroc": -0.0018000000000001348,
+        "acc": -0.020000000000000018,
+        "sen": 0.0,
+        "spe": -0.040000000000000036,
+        "ba": -0.020000000000000018,
+        "brier": -0.011694540565976047,
+        "logloss": -0.16057121208278075
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.0149059623849539,
+              0.011997247706422073
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.050000000000000044,
+              0.0050000000000000044
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.03809523809523807,
+              0.03883495145631066
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              -0.08163265306122447,
+              -0.00925925925925919
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.049446310254108075,
+              0.005155515551555191
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.032961258590104854,
+              0.00863636602487598
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.27950088047785915,
+              -0.05516707532350677
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.017387296799061536,
+              0.020844655797101423
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.04349020544672726,
+              0.005525629220380583
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.03636917960088693,
+              0.04761904761904756
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              -0.07058823529411762,
+              -0.012654272151898715
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.04211205811543592,
+              0.010072379808390647
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.03932395473724181,
+              0.008100029999789342
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.3391645498966011,
+              -0.01829986071789691
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 2,
+      "reference_only_correct": 6,
+      "both_correct": 168,
+      "both_incorrect": 24,
+      "mcnemar_exact_p": 0.2890625,
+      "probability_correlation": {
+        "pearson": 0.9559779643932479,
+        "spearman": 0.981083027075677
+      }
+    },
+    "G4 vs System C": {
+      "candidate": "G4",
+      "reference": "System C",
+      "delta": {
+        "auroc": 0.0039000000000000146,
+        "acc": -0.020000000000000018,
+        "sen": -0.07000000000000006,
+        "spe": 0.030000000000000027,
+        "ba": -0.020000000000000018,
+        "brier": -0.0001843349997804472,
+        "logloss": -0.11139031085526785
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.012812630922441,
+              0.021106365097644984
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.05500000000000005,
+              0.015000000000000013
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.13265306122448983,
+              -0.018867924528301883
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.0,
+              0.0666826923076922
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.05405608616134932,
+              0.012804130120643856
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.02378122594767087,
+              0.022422444043712762
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.26934561676210766,
+              0.026113123677553196
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.008363322561692121,
+              0.016632860040567854
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.05032471971561399,
+              -0.0043437329452428565
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.22858630952380948,
+              -0.024382897443432326
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.008053742920462934,
+              0.0641025641025641
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.09740408284525931,
+              0.004862356996909854
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.012567800104103266,
+              0.02036252881251348
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.2320588938799911,
+              0.058418668986244204
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 4,
+      "reference_only_correct": 8,
+      "both_correct": 166,
+      "both_incorrect": 22,
+      "mcnemar_exact_p": 0.3876953125,
+      "probability_correlation": {
+        "pearson": 0.9352835326758481,
+        "spearman": 0.9585749643741095
+      }
+    },
+    "G4 vs E14 G4": {
+      "candidate": "G4",
+      "reference": "E14 G4",
+      "delta": {
+        "auroc": -0.0048000000000000265,
+        "acc": -0.020000000000000018,
+        "sen": 0.0,
+        "spe": -0.040000000000000036,
+        "ba": -0.020000000000000018,
+        "brier": -0.005550686722472026,
+        "logloss": -0.11815497507393347
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.016581758417023456,
+              0.006419466096433644
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.05499999999999994,
+              0.010000000000000009
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.04716981132075482,
+              0.04807692307692313
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              -0.08163265306122447,
+              -0.00925925925925919
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.05197886975409913,
+              0.009606599734797779
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.023057748145158853,
+              0.011827419756252
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.21602839428508497,
+              -0.026698827103254375
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.013643701504973182,
+              0.014945652173913082
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.05128205128205121,
+              0.004166666666666652
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.06897749042145597,
+              0.04082684620239837
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              -0.07058823529411762,
+              -0.012654272151898715
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.055352701780232834,
+              0.00273162669497668
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.02655744122174101,
+              0.009517617552968016
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.2613829532472253,
+              -0.004219642430152683
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 3,
+      "reference_only_correct": 7,
+      "both_correct": 167,
+      "both_incorrect": 23,
+      "mcnemar_exact_p": 0.34375,
+      "probability_correlation": {
+        "pearson": 0.9632663963810401,
+        "spearman": 0.9842391059776495
+      }
+    },
+    "G5 vs System C": {
+      "candidate": "G5",
+      "reference": "System C",
+      "delta": {
+        "auroc": 0.0035999999999999366,
+        "acc": -0.010000000000000009,
+        "sen": -0.050000000000000044,
+        "spe": 0.030000000000000027,
+        "ba": -0.010000000000000009,
+        "brier": -0.0071511970951048665,
+        "logloss": -0.12424885644933636
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.013536397812713614,
+              0.02156452359043364
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.03500000000000003,
+              0.020000000000000018
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.09525075987841945,
+              -0.010204081632653073
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.0,
+              0.0666826923076922
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.035917407503541804,
+              0.017921332894158915
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.02632412294724888,
+              0.010510983022119696
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.2720697924107783,
+              0.006519531184567496
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.01626625877572057,
+              0.018601721938775496
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.025000000000000022,
+              0.0
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.1399999999999999,
+              -0.010000000000000009
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.008053742920462934,
+              0.0641025641025641
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.04931393060137927,
+              0.0016648223811144489
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.020175554506941903,
+              0.009011766393362574
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.25027779373597786,
+              0.0462544443599822
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 3,
+      "reference_only_correct": 5,
+      "both_correct": 169,
+      "both_incorrect": 23,
+      "mcnemar_exact_p": 0.7265625,
+      "probability_correlation": {
+        "pearson": 0.9528965270845876,
+        "spearman": 0.962476561914048
+      }
+    },
+    "G5 vs E14 G4": {
+      "candidate": "G5",
+      "reference": "E14 G4",
+      "delta": {
+        "auroc": -0.0051000000000001044,
+        "acc": -0.010000000000000009,
+        "sen": 0.020000000000000018,
+        "spe": -0.040000000000000036,
+        "ba": -0.010000000000000009,
+        "brier": -0.012517548817796445,
+        "logloss": -0.13101352066800198
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.01758669400832389,
+              0.005905551587907863
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.040000000000000036,
+              0.020000000000000018
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.02777777777777779,
+              0.06742936620486525
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              -0.08163265306122447,
+              -0.00925925925925919
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.04124785001720001,
+              0.019806930693069293
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.03383143082244615,
+              0.008487896144689578
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.23984619567917775,
+              -0.026089188695418097
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.01578811796559259,
+              0.014281515960341298
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.024243159752868535,
+              0.012424301242236035
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              0.0,
+              0.1001315789473678
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              -0.07058823529411762,
+              -0.012654272151898715
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.02508610422268221,
+              0.028874765698219052
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.04050185383570013,
+              0.005342645011577668
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.2894348770881073,
+              -0.012751953325460055
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 4,
+      "reference_only_correct": 6,
+      "both_correct": 168,
+      "both_incorrect": 22,
+      "mcnemar_exact_p": 0.75390625,
+      "probability_correlation": {
+        "pearson": 0.9523160563847729,
+        "spearman": 0.9823235580889524
+      }
+    },
+    "G6A vs System C": {
+      "candidate": "G6A",
+      "reference": "System C",
+      "delta": {
+        "auroc": -0.010300000000000087,
+        "acc": -0.06499999999999995,
+        "sen": -0.17000000000000004,
+        "spe": 0.040000000000000036,
+        "ba": -0.06500000000000006,
+        "brier": 0.008133942559076679,
+        "logloss": -0.1559686448338896
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.02707634278099041,
+              0.006208340137702902
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.10999999999999999,
+              -0.024875000000000595
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.24528301886792458,
+              -0.09909909909909909
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.009345794392523366,
+              0.08080808080808077
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.1072439905914058,
+              -0.02405745649752951
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.016416704050745495,
+              0.03181933268481626
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.3218807554284255,
+              -0.009905649641324432
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.03999676793794438,
+              0.00048096327103964027
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.12,
+              -0.03332938388625594
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.42857142857142855,
+              -0.09599361702127661
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.0090050227218369,
+              0.07792207792207784
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.194510033592645,
+              -0.031575082303126376
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.011540004496884236,
+              0.02979152479276823
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.2892231802294235,
+              0.032741856572289126
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 4,
+      "reference_only_correct": 17,
+      "both_correct": 157,
+      "both_incorrect": 22,
+      "mcnemar_exact_p": 0.007197380065917969,
+      "probability_correlation": {
+        "pearson": 0.9323499558976323,
+        "spearman": 0.9520393009825245
+      }
+    },
+    "G6A vs E14 G4": {
+      "candidate": "G6A",
+      "reference": "E14 G4",
+      "delta": {
+        "auroc": -0.019000000000000128,
+        "acc": -0.06499999999999995,
+        "sen": -0.09999999999999998,
+        "spe": -0.030000000000000027,
+        "ba": -0.06500000000000006,
+        "brier": 0.0027675908363851004,
+        "logloss": -0.16273330905255523
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.03643485430072621,
+              -0.00333028904054595
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.1050000000000001,
+              -0.029999999999999916
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.17821782178217815,
+              -0.03259992987377276
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              -0.06796116504854377,
+              0.0
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.10859714877737785,
+              -0.02950422893651252
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.01806003957216808,
+              0.023817353975672438
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.304637625121632,
+              -0.03564004077744281
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.04621848739495793,
+              0.005585280269558596
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.11111111111111105,
+              -0.03471623563218393
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.23529411764705882,
+              -0.060183287795992656
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              -0.06666666666666665,
+              -0.006988249845392823
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.13644997546313334,
+              -0.03727075471749834
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.024040840907985483,
+              0.021788221581706006
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.3380229749409205,
+              -0.0059328630039418295
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 2,
+      "reference_only_correct": 15,
+      "both_correct": 159,
+      "both_incorrect": 24,
+      "mcnemar_exact_p": 0.002349853515625,
+      "probability_correlation": {
+        "pearson": 0.9469164684394862,
+        "spearman": 0.9559918997974951
+      }
+    },
+    "G6B vs System C": {
+      "candidate": "G6B",
+      "reference": "System C",
+      "delta": {
+        "auroc": -0.0007000000000000339,
+        "acc": -0.030000000000000027,
+        "sen": -0.09999999999999998,
+        "spe": 0.040000000000000036,
+        "ba": -0.029999999999999916,
+        "brier": 0.0003180942281189869,
+        "logloss": -0.09763390828365215
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.014413428367364246,
+              0.013125768269567607
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.06999999999999995,
+              0.0050000000000000044
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.16517584097859328,
+              -0.045454545454545525
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.009345794392523366,
+              0.08080808080808077
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.0671717171717171,
+              0.0050000000000000044
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.01799798471159612,
+              0.018263096179749288
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.22111509630090964,
+              0.00598650068090327
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.010238296089935104,
+              0.010226659080447188
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.07407407407407407,
+              0.0
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.2879186602870813,
+              -0.03471623563218404
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.0090050227218369,
+              0.07792207792207784
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.12259250809873612,
+              -0.004634948125752851
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.01741349598483226,
+              0.01531739676553364
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.1800407492464308,
+              -0.004332552962375827
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 4,
+      "reference_only_correct": 10,
+      "both_correct": 164,
+      "both_incorrect": 22,
+      "mcnemar_exact_p": 0.1795654296875,
+      "probability_correlation": {
+        "pearson": 0.9587690567898742,
+        "spearman": 0.965668641716043
+      }
+    },
+    "G6B vs E14 G4": {
+      "candidate": "G6B",
+      "reference": "E14 G4",
+      "delta": {
+        "auroc": -0.009400000000000075,
+        "acc": -0.030000000000000027,
+        "sen": -0.029999999999999916,
+        "spe": -0.030000000000000027,
+        "ba": -0.029999999999999916,
+        "brier": -0.005048257494572592,
+        "logloss": -0.10439857250231777
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.028200070507050708,
+              0.008503580548645008
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.06499999999999995,
+              0.0
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.08571428571428574,
+              0.020000000000000018
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              -0.06796116504854377,
+              0.0
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.0632356753953851,
+              -0.00060212712115319
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.02747518386609138,
+              0.01833371786297217
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.2554591218395053,
+              0.04833439989484314
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              -0.03669727744872873,
+              0.02556069476971113
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.060403606460653465,
+              -0.00961309523809522
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.08697010869565222,
+              0.0
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              -0.06666666666666665,
+              -0.006988249845392823
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.06734073013600564,
+              -0.009448204246786279
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.03474218534045994,
+              0.012438165814851099
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.34952450139935737,
+              0.045805886482799214
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 2,
+      "reference_only_correct": 8,
+      "both_correct": 166,
+      "both_incorrect": 24,
+      "mcnemar_exact_p": 0.109375,
+      "probability_correlation": {
+        "pearson": 0.9405019278266481,
+        "spearman": 0.9431230780769521
+      }
+    },
+    "G1 vs E14 G1": {
+      "candidate": "G1",
+      "reference": "E14 G1",
+      "delta": {
+        "auroc": 0.03310000000000002,
+        "acc": 0.040000000000000036,
+        "sen": -0.020000000000000018,
+        "spe": 0.10000000000000009,
+        "ba": 0.040000000000000036,
+        "brier": -0.0066565991789737655,
+        "logloss": 0.06417035381164382
+      },
+      "bootstrap": {
+        "patient": {
+          "auroc": {
+            "ci95_percentile": [
+              0.005756651217108849,
+              0.062729200487013
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.010000000000000009,
+              0.08999999999999997
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.09900990099009899,
+              0.0625
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.04629629629629628,
+              0.1612984685565331
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.01003417419625317,
+              0.09031140614061402
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.038691668538226844,
+              0.025662839075230034
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.08256683859615457,
+              0.2142716124887107
+            ],
+            "valid_replicates": 2000
+          }
+        },
+        "hospital": {
+          "auroc": {
+            "ci95_percentile": [
+              0.0003014823934282486,
+              0.06448772774154529
+            ],
+            "valid_replicates": 2000
+          },
+          "acc": {
+            "ci95_percentile": [
+              -0.012991285030758611,
+              0.10286147186147185
+            ],
+            "valid_replicates": 2000
+          },
+          "sen": {
+            "ci95_percentile": [
+              -0.15094888108819665,
+              0.07017543859649122
+            ],
+            "valid_replicates": 2000
+          },
+          "spe": {
+            "ci95_percentile": [
+              0.0361418647563226,
+              0.17105263157894735
+            ],
+            "valid_replicates": 2000
+          },
+          "ba": {
+            "ci95_percentile": [
+              -0.0351465850795583,
+              0.09954198473282433
+            ],
+            "valid_replicates": 2000
+          },
+          "brier": {
+            "ci95_percentile": [
+              -0.03646567157148288,
+              0.03468549448746715
+            ],
+            "valid_replicates": 2000
+          },
+          "logloss": {
+            "ci95_percentile": [
+              -0.07530193226761575,
+              0.22531362850884412
+            ],
+            "valid_replicates": 2000
+          }
+        }
+      },
+      "candidate_only_correct": 18,
+      "reference_only_correct": 10,
+      "both_correct": 153,
+      "both_incorrect": 19,
+      "mcnemar_exact_p": 0.1849333420395851,
+      "probability_correlation": {
+        "pearson": 0.8453381022283808,
+        "spearman": 0.9047566189154731
+      }
+    }
+  },
+  "limitations": [
+    "Intervals resample fixed predictions and do not capture retraining or selection uncertainty.",
+    "Hospital clusters are few and intervals are descriptive.",
+    "Historical data were consulted only after the deployment freeze."
+  ],
+  "new_Test80_access": false
+}

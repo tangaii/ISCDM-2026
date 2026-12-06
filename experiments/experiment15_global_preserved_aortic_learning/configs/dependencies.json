@@ -1,0 +1,86 @@
+{
+  "audit": {
+    "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/results/audit.json",
+    "size": 49778,
+    "mtime_ns": 1796486251281535203,
+    "sha256": "55159243e824d1694f4e3685621fef566f079f9412126f7f065cdfc6a01c0e57"
+  },
+  "e15_code_manifest": {
+    "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/code_manifest.json",
+    "size": 2286,
+    "mtime_ns": 1796486214059669257,
+    "sha256": "e26c91c84ba54960c733e577682620cb816d954901cd743dadbb0fde6cfb4230"
+  },
+  "sources": {
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/protocol.json": "81139536749403317a90574d3ff1460316abe9a507d2d48774ccf02618e3a311",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/folds.json": "2d54d3b1fd32174320d8516e10623b3b6502b39db46eab07ee972e65d9f75cd8",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/final_system.json": "cd6405a811045596d4ac2833ee86fbe6af9e6dcb5ef733f0e4913b1bccd5126f",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/results/audit.json": "51f814086678ee03fef4e875913af20f669f5d75920a51d8aab0848b1d89cf87",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/results/model_preflight.json": "9afbf9d20516eb770e99b54c0d8f6dd19ffe9d9e22e1829e216f5c9d4e96a2dc",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/results/reference_checkpoints.json": "1b1afcd3b20bb11423e838f64b4253506ed0d57a1da294d86b97e85e0872b8d4",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/results/val_metrics.json": "ec4e0309f3a0307013c3290e2af6c16e0b452005722d39f373f54588a3373dd6",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/results/oof_metrics.json": "6ea5cf8b8f2f147754cecec6ae996a57914686971c86a7d0c5816257e59114b2",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/results/val_mechanisms.json": "87f82c19eec6fcd59ab6f86b5dbea22f1a3975738d2ae8f7d311b8971b5a31df",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/results/final_selection.json": "349861a963a54ced9883f901bd466b589c8515404bc26d3a6508c57ac4643395",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/results/cleanup.json": "51dabacccb41be41de2472bf0b485126c3563966aaa75bc3d55a01b57a2329e4",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/settings.py": "2223984c34a29ff9cab9f39518a19b066fa72e96377c343eba172bbe218811e0",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/audit.py": "cd3b3bfc395fd74f7ab406a360c4cae52e6fe4a071354ae5416b6f13e69ff182",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/model.py": "880115c2450ede8021345833e24c62277f7c84fd99d97008d692d87e40821815",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/data.py": "adf24544702427d8bbddc1924f1ae651af3742ff29387116d5401d261b129dee",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/train.py": "860220024f98e9e2ae8cc5e6135e86200c1a424caebfcff1f64919a693e07e29",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/prediction.py": "12fbe621a0c6d318f081992f0801c046a5dd2c6d4cf407333e25cfae24942c8d",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/teacher.py": "0f460e41b3f9af33834ea119110626abaa8f738d8f26de9d8a210147df489cb8",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/oof.py": "69ff0f0fcd050553e43d83df02bd36e4d614ed81bbdbc189b4af79adc6ea6f89",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/evaluate.py": "080bdcc55692157649147b053d6bb1f674780e15df0f3bb74f77ba3b0c8a2460",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/calibration.py": "a6b08f7d0b9b9d786bfa2435707ac021e3d66ad5a71dac5fa98c7652dff71261",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/selection.py": "bdf82de84009c435154f4d71c4cc310f57802fc3a680e9df032f858011c803c7",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/inference.py": "000c063bffaf30e8fa672f35e67977b763ba3bcf6b782b9fb575f3830df7d1d7",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/deployment_audit.py": "28f50e1d08449e8c2b3d492cbd5b6677fc8beff394ed22a434a4317e656ada9e",
+    "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/resource_runner.py": "9acec3723f76039c1a5210a0eeeb05407b2751a0686d422b5d8aa40240f176ac",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/delta_fusion.py": "3d5b4a57a630df52e6ec4f5083cd819475eca8e17446376393437094d7273504",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/train_classifier.py": "f6565cbffb20b9f586f3ef37c72304ea9ee3adf6973fe927634082ae80c202d9",
+    "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/views.py": "88f74281b1843ea6d2d4e518088741e344267d423b3941fed5becfac1eaa1446",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/settings.py": "ca496549f26052dd5d191165c4ad1f54b94d23828461c94f223b661d2c67fdb1",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/data.py": "8d1440149cf0aea242392b42dff9f93a7082652bba8b518f8b3be04b132560a9",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/model.py": "bb20e187bdb1b4459fa46f0538ce9ff776e4aa10efbef82f0edae721f7ca24a4",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/geometry.py": "60cd5d432c8fc8843e7b9be64218b48ee93cf8667f75fb18bf71451b0b541a5a",
+    "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/resources.py": "110047205e1d3fdf28a44a7c64f8b140885525ecd184bb8202f059acada0d2fc"
+  },
+  "protocol": {
+    "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/protocol.json",
+    "size": 6099,
+    "mtime_ns": 1796484807919735895,
+    "sha256": "a5dbef093a533ffe16dd69ceb27a5b178f2a2ddbc64dd28f4e8006365ee909f6"
+  },
+  "folds": {
+    "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/folds.json",
+    "size": 22425,
+    "mtime_ns": 1796469494524241887,
+    "sha256": "2d54d3b1fd32174320d8516e10623b3b6502b39db46eab07ee972e65d9f75cd8"
+  },
+  "read_only": true,
+  "reproduction_entrypoints": [
+    "code/preflight.py",
+    "code/resource_runner.py"
+  ],
+  "preserved_freezes": [
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+      "size": 14599,
+      "mtime_ns": 1796454107780645024,
+      "sha256": "a65667befddd38acd614f47b314a3a9e19ab84ab7e75928f57d8b75a209b78dc"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/configs/final_system.json",
+      "size": 4462,
+      "mtime_ns": 1796465144793875781,
+      "sha256": "a0ad7421c4bb9d5d80e39b616022202d27b28856f203926509de406ea8e77c7e"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/final_system.json",
+      "size": 18960,
+      "mtime_ns": 1796475215067598108,
+      "sha256": "cd6405a811045596d4ac2833ee86fbe6af9e6dcb5ef733f0e4913b1bccd5126f"
+    }
+  ]
+}

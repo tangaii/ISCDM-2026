@@ -1,0 +1,87 @@
+{
+  "name": "Global-Preserved Aortic Learning (GPAL)",
+  "status": "PRESPECIFIED",
+  "frozen_at": "2026-12-05T23:26:00+08:00",
+  "cohorts": {
+    "train": "Train158 from the E14 audit",
+    "validation": "Val40 from the E14 audit",
+    "historical": "old_Test200 only after every freeze is sealed",
+    "excluded": "new_Test80 is never opened or enumerated"
+  },
+  "upstream": {
+    "e14_commit": "8b94795b70d2d9c7a124d58f91c89f27782c182b",
+    "e14_protocol": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/protocol.json",
+    "e14_audit": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/results/audit.json",
+    "e14_folds": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/folds.json",
+    "generator": "V5 frozen, E14 NCCT and sCTA caches reused",
+    "token_cache": "E14 NCCT-derived Aorta soft-token weights",
+    "teachers": "E13 full Train158 Teacher and E14 fold-specific Teacher and target caches"
+  },
+  "seeds": [503, 1208],
+  "groups": {
+    "G1": {"method": "E14 G2 raw DeltaFusion plus Aorta ROI residual", "full_weights": "reuse E14 G2", "teacher": false, "global_bce": false, "bounded": false},
+    "G2": {"method": "G1 plus real CTA Teacher KD", "teacher": true, "global_bce": false, "bounded": false},
+    "G3": {"method": "G1 plus direct global-logit BCE", "teacher": false, "global_bce": true, "bounded": false},
+    "G4": {"method": "G1 plus real CTA Teacher KD and direct global-logit BCE", "teacher": true, "global_bce": true, "bounded": false},
+    "G5": {"method": "G4 with bounded local residual", "teacher": true, "global_bce": true, "bounded": true},
+    "G6A": {"method": "Freeze E14 G1 member and fit independent local head", "teacher": false, "global_bce": false, "bounded": false, "oof": true},
+    "G6B": {"method": "Freeze three System C members and fit independent local heads", "teacher": false, "global_bce": false, "bounded": false, "oof": false}
+  },
+  "architecture": {
+    "input_dhw": [224,160,160], "spacing_mm": 1.5, "patch_size": 16,
+    "patch_grid": [14,10,10], "tokens": 1400, "embedding": 864,
+    "global": {"cls": [864,864], "hu_delta_pool": [4,4,4], "hu_projection": [64,64], "head": [1792,256,1], "hu_delta": "(sCTA-NCCT)/2000 clamped [-2,2]"},
+    "local": {"roi_projection_each": [864,128], "features": 384, "head": [384,128,1], "dropout": 0.15, "third_slot": "zeros_like(local_ncct)", "last_linear_init": "zero"},
+    "absolute_feature_delta": false,
+    "teacher_target": "FP32 864-dim NCCT-aorta weighted CTA ROI token, cosine loss",
+    "global_and_final": "same single backbone forward and same global logit graph"
+  },
+  "loss": {
+    "final": "BCEWithLogits(logit_global + effective_logit_local, label)",
+    "global_aux": "BCEWithLogits(logit_global, label), without detach or extra head",
+    "lambda_global": 0.5,
+    "classification_with_global_aux": "(loss_final + 0.5*loss_global)/1.5",
+    "teacher_kd": "mean(1-cosine_similarity(student_scta_roi.float(), teacher_roi.detach().float(), dim=-1))",
+    "lambda_kd": 0.05,
+    "bounded": "effective_local = 2.0*tanh(raw_local.float()/2.0), tau fixed at 2",
+    "bounded_tau": 2.0
+  },
+  "training": {
+    "optimizer": "AdamW", "backbone_lr": 0.000008, "head_lr": 0.0002, "weight_decay": 0.05,
+    "gradient_clip": 1.0, "effective_batch": 4, "microbatch": 2,
+    "epochs": 15, "full_updates": 600, "oof_updates": 480,
+    "precision": "BF16 autocast, FP32 model parameters and optimizer states",
+    "scheduler": "constant", "workers": 0, "cpu_threads": 2,
+    "tail": "E14 deterministic per-epoch permutation with tail padding from same permutation",
+    "augmentation": "E14 physical HU perturbation and synchronized XY flips",
+    "checkpoint": "fixed epoch-15 final step, never selected by validation"
+  },
+  "oof": {
+    "scope": "CLASSIFIER_LEVEL_OOF_WITH_FIXED_GENERATOR",
+    "fold_source": "identical E14 fixed fold list and patient groups",
+    "groups_frozen_before_training": ["G1","G2","G3","G4","G5","G6A"],
+    "seeds": [503,1208],
+    "teacher": "reuse exact E14 full/fold target manifests with matching fold, seed, ordered outer-train IDs",
+    "required": "one out-of-fold prediction per Train158 patient and seed, then equal mean of sigmoid probabilities"
+  },
+  "ensemble": {"classification_probability": "arithmetic mean of per-seed FP64 sigmoid probabilities", "threshold": 0.5},
+  "selection": {
+    "primary_reference": "E14 G4",
+    "additional_references": ["E12 System C","E14 G6"],
+    "oof_max_drop": {"auroc": 0.005,"ba": 0.025,"sen": 0.025,"spe": 0.025,"brier": 0.01,"logloss": 0.05},
+    "val_max_drop_vs_e14_g4": {"auroc":0.005,"acc":0.025,"ba":0.025,"sen":0.05,"spe":0.05},
+    "val_probability_max_drop_vs_system_c": {"brier":0.01,"logloss":0.05},
+    "oof_gain": {"auroc":0.005,"ba":0.025,"sen_with_spe_floor":{"sen":0.025,"spe_drop_max":0.0125},"probability":{"brier":0.005,"logloss":0.02}},
+    "rank": ["OOF BA descending","OOF AUROC descending","OOF min(SEN,SPE) descending","OOF Brier ascending","OOF LogLoss ascending","Val40 BA descending","Val40 AUROC descending","Val40 Brier ascending","member count and complexity ascending","fixed group order"],
+    "otherwise": "NO_GO_REPLACEMENT, retain E14 G4"
+  },
+  "resource": {
+    "memory_budget_gib":130,"container_memory_gib":168,"start_parallel_jobs":1,
+    "max_parallel_jobs":4,"max_jobs_per_ppu":2,"memory_no_increase_gib":110,
+    "memory_pause_new_gib":115,"memory_reduce_gib":120,"memory_emergency_gib":128,
+    "memory_stop_budget_gib":130,"gpu_warning_mib":71680,"gpu_no_add_mib":76800,
+    "gpu_shrink_mib":81920,"monitor_seconds":2.5,"free_disk_min_gib":50,"lock":"one global cgroup admission lock"
+  },
+  "deadline_bjt": {"no_large_launch":"2026-12-06T08:00:00+08:00","freeze":"2026-12-06T08:30:00+08:00","end":"2026-12-06T09:00:00+08:00"},
+  "limitations": ["Train158 and Val40 are from one hospital","V5 upstream generator was fit on the larger Train160","Repeated development reuse means Val40 is not an external confirmatory set","old_Test200 is historical and must not alter selection"]
+}

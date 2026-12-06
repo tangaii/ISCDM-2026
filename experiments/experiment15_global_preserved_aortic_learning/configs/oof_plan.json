@@ -1,0 +1,26 @@
+{
+  "status": "FROZEN_BEFORE_TRAINING",
+  "at": "2026-12-05T23:26:00+08:00",
+  "protocol_sha256": "a5dbef093a533ffe16dd69ceb27a5b178f2a2ddbc64dd28f4e8006365ee909f6",
+  "folds_sha256": "2d54d3b1fd32174320d8516e10623b3b6502b39db46eab07ee972e65d9f75cd8",
+  "groups": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6A"
+  ],
+  "seeds": [
+    503,
+    1208
+  ],
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "units": 60
+}

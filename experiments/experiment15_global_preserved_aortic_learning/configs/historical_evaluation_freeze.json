@@ -1,0 +1,27 @@
+{
+  "status": "FROZEN",
+  "frozen_at": "2026-12-06T02:58:50+08:00",
+  "purpose": "old_Test200 descriptive only",
+  "sealed_files": {
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/protocol.json": "a5dbef093a533ffe16dd69ceb27a5b178f2a2ddbc64dd28f4e8006365ee909f6",
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/folds.json": "2d54d3b1fd32174320d8516e10623b3b6502b39db46eab07ee972e65d9f75cd8",
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/oof_plan.json": "7e550f1c74a6756bbdb58bec0965c1c98f8ba9cf507deeec997a071b4f5f9f38",
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/final_system.json": "e2f0935740c721c74235424bbd64244322ac4add7056555382a88dbd0409f499",
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/results/audit.json": "55159243e824d1694f4e3685621fef566f079f9412126f7f065cdfc6a01c0e57",
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/results/model_preflight.json": "35e7f02d9ec5c1c8e7ea2052bd4c16442d44c49a27ef7b2f7f9ad535425c5764",
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/results/val_metrics.json": "d233ac8eb220fdd3c56a16e3bf4f1145f70bcdaff8e8fba0b686173e4aaf8a99",
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/results/oof_metrics.json": "8234be13d4c467567c58423d182e1629950413d7ac1f12e56ddb7b2a34793786",
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/results/mechanism_analysis.json": "f0426902471ee2713d5655966aca31122346c4f09a99159cbd72fda1185fab89",
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/results/paired_statistics.json": "9b84a28a6e728bb0d560c39303b58d9f0e99bbfbeff974468635a257f6174cdf",
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/results/selection_predeployment.json": "cefdea43fb93bf30c8e41ee375d2542a50d9a801d6b7853c9f1f95ded6925ee7",
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/results/inference_acceptance.json": "74694915a5f835c93dc879b2a279921322a446c1adadef9ee4b396466441b82b",
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/results/final_selection.json": "00ddbd5dc84515f5a4aac93826238a19cec2d06314593bb22843cec612e26aeb",
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/results/resource_audit.json": "0e3b470bb3d069d7faa7df71a8254514e2c0f49545a822c8c244c8e5540ba960"
+  },
+  "decision": "GO_REPLACEMENT",
+  "recommendation": "G6A",
+  "threshold": 0.5,
+  "probability": "FP64 arithmetic mean of member probabilities",
+  "old_Test200_may_not_change_selection": true,
+  "new_Test80_access": false
+}

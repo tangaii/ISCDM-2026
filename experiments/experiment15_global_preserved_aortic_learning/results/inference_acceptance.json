@@ -1,0 +1,37 @@
+{
+  "status": "COMPLETE",
+  "at": "2026-12-06T02:54:31+08:00",
+  "candidate_config_hashes": {
+    "G6A": "0f79b9abe23b868f9671424b6db202460c7a5c4f42480ba5691c992c25976d1c",
+    "E14 G4": "dfbecae770ef8e21a6376a8be925e79a6434cd40254fc1a1ce1d1ee077ff46da"
+  },
+  "candidates": {
+    "G6A": {
+      "status": "PASS",
+      "output": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/production/replay_G6A",
+      "manifest_sha256": "61b43b35761f3f27f245016ce7bc260249d3181ea5caca4b3f2c5eadc3f2c0c8",
+      "config_sha256": "0f79b9abe23b868f9671424b6db202460c7a5c4f42480ba5691c992c25976d1c",
+      "queue_sha256": "89f3540b45a44a59a3c8a60765c4953df631f89cc07ba5804448e107106d084e",
+      "mode": "verified E14 V5 artifact replay",
+      "fresh_end_to_end": {
+        "status": "PASS",
+        "output": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/production/final_G6A",
+        "manifest_sha256": "633b505de44df2e228bf3f6deefd1e5a8b58c32de604acaf7ccd064f86d71cf0",
+        "config_sha256": "0f79b9abe23b868f9671424b6db202460c7a5c4f42480ba5691c992c25976d1c",
+        "queue_sha256": "386ec984ca9a93ad80c646999bb5be8f0281ff9dfbb0448e6d2a8fd3bec9a095",
+        "mode": "fresh raw-NCCT V5 generation with audited E14 NCCT prior plus verified V5 artifact replay"
+      }
+    },
+    "E14 G4": {
+      "status": "PASS",
+      "output": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/production/replay_E14G4",
+      "manifest_sha256": "3bf626f070abf3c33e9d739720f2cfd42ac1794a722ba20e9e14a5b79d92ce86",
+      "config_sha256": "dfbecae770ef8e21a6376a8be925e79a6434cd40254fc1a1ce1d1ee077ff46da",
+      "queue_sha256": "a043a01966a7095d3076f956fd7a33577423007c76fbcfc647cb24e600357a99",
+      "mode": "verified E14 V5 artifact replay"
+    }
+  },
+  "new_Test80_access": false,
+  "finished": "2026-12-06T02:55:40+08:00",
+  "updated_at": "2026-12-06T02:58:35+08:00"
+}

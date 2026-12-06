@@ -1,0 +1,78 @@
+{
+  "status": "FROZEN",
+  "frozen_at": "2026-12-06T01:17:47+08:00",
+  "protocol_sha256": "a5dbef093a533ffe16dd69ceb27a5b178f2a2ddbc64dd28f4e8006365ee909f6",
+  "files": [
+    {
+      "path": "code/audit.py",
+      "size": 14803,
+      "sha256": "b2348a292420c67427e111bda628f6d65db909a9997c37e238853f7ad4d5ca6f"
+    },
+    {
+      "path": "code/data.py",
+      "size": 6089,
+      "sha256": "3ddc0f62836d65cc72a2db6e789c7210e0dd537e2fcdc2029e264815c7ba3eb5"
+    },
+    {
+      "path": "code/frozen_local.py",
+      "size": 4084,
+      "sha256": "d553a4511734cb0678b3da29aa3f23d08f54b2c2925f42acb86d7669de7e48cb"
+    },
+    {
+      "path": "code/metrics.py",
+      "size": 5478,
+      "sha256": "970cb410eee7de2c7b64c86ac8265e35463eb0da84effafb64d7639ace17fbcd"
+    },
+    {
+      "path": "code/model.py",
+      "size": 4573,
+      "sha256": "23a655ec8806eede54da766ee6dacba76f8293eee22c8360602195018d871b32"
+    },
+    {
+      "path": "code/prediction.py",
+      "size": 5998,
+      "sha256": "09918dd5bf1437bcbf74ba6bca29b6b18ec3e96927963e8806793332c81bbbd6"
+    },
+    {
+      "path": "code/preflight.py",
+      "size": 6251,
+      "sha256": "651c6c014f3625513a1d372faf60ff64bbfbfd903c9aeb5442de860cc72f26af"
+    },
+    {
+      "path": "code/resource_runner.py",
+      "size": 16244,
+      "sha256": "14d51749b4246b6a6930b741de420641fba0bb00f03d59b2d1247ec85f9118fa"
+    },
+    {
+      "path": "code/resources.py",
+      "size": 3659,
+      "sha256": "110047205e1d3fdf28a44a7c64f8b140885525ecd184bb8202f059acada0d2fc"
+    },
+    {
+      "path": "code/settings.py",
+      "size": 5036,
+      "sha256": "63014c0206a353defa900ea1e17a4f91f4935d5a57d6169e0b1c17d1f03f15a5"
+    },
+    {
+      "path": "code/teacher.py",
+      "size": 1753,
+      "sha256": "a2e822a815ca2d1213e5bfa0b883dff639ea91834d5ec91cee02ea0650e4f2ce"
+    },
+    {
+      "path": "code/train.py",
+      "size": 16018,
+      "sha256": "e905c1bcd8f18bc22d8b3c94cd4204e73edc0db7bb4c80c423c43977be78242e"
+    },
+    {
+      "path": "code/train_frozen_local.py",
+      "size": 11924,
+      "sha256": "b4ce8c27e4f7904b6a92decefabf162ccda9ab31add8fae077c247aeb40fc929"
+    },
+    {
+      "path": "code/views.py",
+      "size": 4755,
+      "sha256": "88f74281b1843ea6d2d4e518088741e344267d423b3941fed5becfac1eaa1446"
+    }
+  ],
+  "post_fix_note": "train_frozen_local binds the frozen preprocessing identifier before G6 jobs"
+}

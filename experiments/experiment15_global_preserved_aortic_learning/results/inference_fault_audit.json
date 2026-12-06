@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "at": "2026-12-06T02:57:52+08:00",
+  "candidate": "G6A",
+  "checks": {
+    "input_identity_change": "PASS_REJECTED",
+    "old_config_mixture": "PASS_REJECTED",
+    "old_config_csv_removed": true,
+    "incomplete_shard_no_publish": true,
+    "invalid_roi_recognized": true,
+    "invalid_roi_fallback_executes": true,
+    "interrupted_recovery": true,
+    "overall": "PASS"
+  },
+  "scope": "JSON/shard fault injection and invalid-ROI classifier fallback path",
+  "new_Test80_access": false
+}

@@ -1,0 +1,1159 @@
+{
+  "status": "COMPLETE",
+  "cohort": "old_Test200",
+  "purpose": "frozen post-selection historical description only",
+  "freeze_sha256": "cdf3f0f92e18b21b955285e9affc77c7e8efa304bd61ea13cb6b6b3addfac2d9",
+  "groups": {
+    "System C": {
+      "status": "COMPLETE",
+      "method": "frozen upstream descriptive reference",
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9242,
+        "auroc_probability_fp64": 0.9242,
+        "auprc": 0.9222742448905477,
+        "acc": 0.87,
+        "sen": 0.89,
+        "spe": 0.85,
+        "f1": 0.8725490196078431,
+        "ba": 0.87,
+        "brier": 0.11920399416632735,
+        "logloss": 0.614618165163839,
+        "ece": 0.11167802403342177,
+        "tn": 85,
+        "fp": 15,
+        "fn": 11,
+        "tp": 89,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.6146181651638359
+      }
+    },
+    "E13 G4": {
+      "status": "COMPLETE",
+      "method": "E13 G4: Global + Aorta + Peri-aorta + Feature Delta",
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.92965,
+        "auroc_probability_fp64": 0.92965,
+        "auprc": 0.9240522677066003,
+        "acc": 0.83,
+        "sen": 0.74,
+        "spe": 0.92,
+        "f1": 0.8131868131868132,
+        "ba": 0.8300000000000001,
+        "brier": 0.14847875945585462,
+        "logloss": 1.0658166393171902,
+        "ece": 0.15457815387548152,
+        "tn": 92,
+        "fp": 8,
+        "fn": 26,
+        "tp": 74,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 6,
+          "ranking_ties": 6
+        },
+        "logloss_logspace": 1.065816639317188
+      }
+    },
+    "E13 G5": {
+      "status": "COMPLETE",
+      "method": "E13 G5: E13 G4 + Real CTA Teacher",
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9328,
+        "auroc_probability_fp64": 0.9328,
+        "auprc": 0.930214487522217,
+        "acc": 0.865,
+        "sen": 0.8,
+        "spe": 0.93,
+        "f1": 0.8556149732620321,
+        "ba": 0.865,
+        "brier": 0.12087079783826954,
+        "logloss": 0.9182994559177671,
+        "ece": 0.12237907315807162,
+        "tn": 93,
+        "fp": 7,
+        "fn": 20,
+        "tp": 80,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 3,
+          "ranking_ties": 3
+        },
+        "logloss_logspace": 0.9182994559177448
+      }
+    },
+    "E13 G6": {
+      "status": "COMPLETE",
+      "method": "E13 G6: E13 G5 + Acquisition Consistency",
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9359000000000001,
+        "auroc_probability_fp64": 0.9359000000000001,
+        "auprc": 0.9283682559829964,
+        "acc": 0.85,
+        "sen": 0.78,
+        "spe": 0.92,
+        "f1": 0.8387096774193549,
+        "ba": 0.8500000000000001,
+        "brier": 0.1207648475090491,
+        "logloss": 0.8557076985029652,
+        "ece": 0.1310735456819266,
+        "tn": 92,
+        "fp": 8,
+        "fn": 22,
+        "tp": 78,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 8,
+          "ranking_ties": 8
+        },
+        "logloss_logspace": 0.8557076985029513
+      }
+    },
+    "G1": {
+      "status": "COMPLETE",
+      "method": "equal arithmetic mean of member probabilities",
+      "seeds": [
+        503,
+        1208
+      ],
+      "seed_metrics": {
+        "503": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.9320499999999999,
+          "auroc_probability_fp64": 0.9320499999999999,
+          "auprc": 0.921179557764118,
+          "acc": 0.855,
+          "sen": 0.84,
+          "spe": 0.87,
+          "f1": 0.8527918781725888,
+          "ba": 0.855,
+          "brier": 0.12113964744304179,
+          "logloss": 0.535962276568996,
+          "ece": 0.11802238970964503,
+          "tn": 87,
+          "fp": 13,
+          "fn": 16,
+          "tp": 84,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 15,
+            "ranking_ties": 15
+          },
+          "logloss_logspace": 0.5359622765689956
+        },
+        "1208": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.9185500000000001,
+          "auroc_probability_fp64": 0.9185500000000001,
+          "auprc": 0.9257569770309679,
+          "acc": 0.825,
+          "sen": 0.69,
+          "spe": 0.96,
+          "f1": 0.7976878612716763,
+          "ba": 0.825,
+          "brier": 0.1598597509204803,
+          "logloss": 0.9538309613264359,
+          "ece": 0.16503017836730538,
+          "tn": 96,
+          "fp": 4,
+          "fn": 31,
+          "tp": 69,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 12,
+            "ranking_ties": 12
+          },
+          "logloss_logspace": 0.9538309613264359
+        }
+      },
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9386,
+        "auroc_probability_fp64": 0.9386,
+        "auprc": 0.9366393857256385,
+        "acc": 0.855,
+        "sen": 0.78,
+        "spe": 0.93,
+        "f1": 0.8432432432432433,
+        "ba": 0.855,
+        "brier": 0.12102870387038475,
+        "logloss": 0.5363100088489001,
+        "ece": 0.115882446732447,
+        "tn": 93,
+        "fp": 7,
+        "fn": 22,
+        "tp": 78,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.5363100088489002
+      },
+      "high_confidence_errors": 16,
+      "roc_workpoints": {
+        "sen_at_spe85": 0.88,
+        "spe_at_sen89": 0.84
+      },
+      "members": {
+        "503": {
+          "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G2/seed503/old_test_predictions.csv",
+          "sha256": "b01bacd078976b6682a01c16e974e19d648eb35d428c3fa570c2ea5c2cbf7961",
+          "weight_sha256": "c808b5073e4f484d54bcd062f50d27e8984edd1f12334a919b16d848c1d7121c"
+        },
+        "1208": {
+          "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G2/seed1208/old_test_predictions.csv",
+          "sha256": "d57928da8f86da346ba2dc14d64ab3ce5b8ec4a6ada59400e21affe57d402bd9",
+          "weight_sha256": "90f02f79e93f3b865d2910b3f60311df4a3577a2dc79cd58aea1374ff14e7ebf"
+        }
+      },
+      "predictions_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G1/old_test_predictions.csv",
+      "predictions_sha256": "01b59de9752e65475a37842c2cb42c1233e4c25d57eb33062b37292dafa46c84"
+    },
+    "G2": {
+      "status": "COMPLETE",
+      "method": "equal arithmetic mean of member probabilities",
+      "seeds": [
+        503,
+        1208
+      ],
+      "seed_metrics": {
+        "503": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.93625,
+          "auroc_probability_fp64": 0.93625,
+          "auprc": 0.9279328295085633,
+          "acc": 0.85,
+          "sen": 0.83,
+          "spe": 0.87,
+          "f1": 0.8469387755102041,
+          "ba": 0.85,
+          "brier": 0.11564543359915096,
+          "logloss": 0.5166842007376835,
+          "ece": 0.11314453343927625,
+          "tn": 87,
+          "fp": 13,
+          "fn": 17,
+          "tp": 83,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 5,
+            "ranking_ties": 5
+          },
+          "logloss_logspace": 0.5166842007376826
+        },
+        "1208": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.917,
+          "auroc_probability_fp64": 0.917,
+          "auprc": 0.9213620783770624,
+          "acc": 0.855,
+          "sen": 0.8,
+          "spe": 0.91,
+          "f1": 0.8465608465608465,
+          "ba": 0.855,
+          "brier": 0.13429650446278354,
+          "logloss": 0.7693131145444346,
+          "ece": 0.13291603988825412,
+          "tn": 91,
+          "fp": 9,
+          "fn": 20,
+          "tp": 80,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 15,
+            "ranking_ties": 15
+          },
+          "logloss_logspace": 0.7693131145444351
+        }
+      },
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9353,
+        "auroc_probability_fp64": 0.9353,
+        "auprc": 0.93718980459509,
+        "acc": 0.86,
+        "sen": 0.82,
+        "spe": 0.9,
+        "f1": 0.8541666666666666,
+        "ba": 0.86,
+        "brier": 0.11921299510829446,
+        "logloss": 0.5436218100383665,
+        "ece": 0.11049897304633484,
+        "tn": 90,
+        "fp": 10,
+        "fn": 18,
+        "tp": 82,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.5436218100383666
+      },
+      "high_confidence_errors": 17,
+      "roc_workpoints": {
+        "sen_at_spe85": 0.86,
+        "spe_at_sen89": 0.83
+      },
+      "members": {
+        "503": {
+          "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G2/seed503/old_test_predictions.csv",
+          "sha256": "50e3ec3de69aaafef59afc1784aa86bcc98977726c60428a79e3b163b4845a70",
+          "weight_sha256": "0231e9658dc0bc386245c830d20bdd8dd405a9f2808c2d837b0fa8944898040b"
+        },
+        "1208": {
+          "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G2/seed1208/old_test_predictions.csv",
+          "sha256": "969a2863814a94b36241dfdb640a0c9cdd1d3f22d65c10f6a750edb3fc43600f",
+          "weight_sha256": "4858451902b9847077c5b99352de32976d078aa9a084213b6998e8d11f8997d5"
+        }
+      },
+      "predictions_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G2/old_test_predictions.csv",
+      "predictions_sha256": "1051d10d70f58d78675399ab364d773570451e5791c1a47fa7efc4c74f47b1d5"
+    },
+    "G4": {
+      "status": "COMPLETE",
+      "method": "equal arithmetic mean of member probabilities",
+      "seeds": [
+        503,
+        1208
+      ],
+      "seed_metrics": {
+        "503": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.9281,
+          "auroc_probability_fp64": 0.9281,
+          "auprc": 0.9263519370036177,
+          "acc": 0.855,
+          "sen": 0.83,
+          "spe": 0.88,
+          "f1": 0.8512820512820513,
+          "ba": 0.855,
+          "brier": 0.12471182007621681,
+          "logloss": 0.5263278300701327,
+          "ece": 0.11673066000837776,
+          "tn": 88,
+          "fp": 12,
+          "fn": 17,
+          "tp": 83,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 9,
+            "ranking_ties": 9
+          },
+          "logloss_logspace": 0.5263278300701327
+        },
+        "1208": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.92755,
+          "auroc_probability_fp64": 0.92755,
+          "auprc": 0.9282280919338706,
+          "acc": 0.845,
+          "sen": 0.8,
+          "spe": 0.89,
+          "f1": 0.837696335078534,
+          "ba": 0.845,
+          "brier": 0.12150064957083337,
+          "logloss": 0.5338884359994952,
+          "ece": 0.1154344121425814,
+          "tn": 89,
+          "fp": 11,
+          "fn": 20,
+          "tp": 80,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 14,
+            "ranking_ties": 14
+          },
+          "logloss_logspace": 0.5338884359994952
+        }
+      },
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9281,
+        "auroc_probability_fp64": 0.9281,
+        "auprc": 0.9265192963794382,
+        "acc": 0.85,
+        "sen": 0.82,
+        "spe": 0.88,
+        "f1": 0.845360824742268,
+        "ba": 0.85,
+        "brier": 0.1190196591665469,
+        "logloss": 0.5032278543085712,
+        "ece": 0.10300476799505233,
+        "tn": 88,
+        "fp": 12,
+        "fn": 18,
+        "tp": 82,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.5032278543085711
+      },
+      "high_confidence_errors": 13,
+      "roc_workpoints": {
+        "sen_at_spe85": 0.91,
+        "spe_at_sen89": 0.85
+      },
+      "members": {
+        "503": {
+          "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G4/seed503/old_test_predictions.csv",
+          "sha256": "6438dc05694b06d4d8c633043aef1ecdf5386654d50d462925476953d663ac40",
+          "weight_sha256": "7a7db36996c004ccbeab77efd3edc094ac69be31aaac75272163a2c0bb7efc9b"
+        },
+        "1208": {
+          "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G4/seed1208/old_test_predictions.csv",
+          "sha256": "bd00062263685061428e7f67ecb913ea1f816e2ff368c51337cfcce929c7f9ab",
+          "weight_sha256": "e8fa8bee0b1e3d04557ca343a1568f156d8c4ec74234d31378fc2b786fb41a44"
+        }
+      },
+      "predictions_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G4/old_test_predictions.csv",
+      "predictions_sha256": "1762bfb90d40b051495a2a365cceff0087d2373c5efceb3fe0bcd8fa7cf574aa"
+    },
+    "G5": {
+      "status": "COMPLETE",
+      "method": "equal arithmetic mean of member probabilities",
+      "seeds": [
+        503,
+        1208
+      ],
+      "seed_metrics": {
+        "503": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.92785,
+          "auroc_probability_fp64": 0.92785,
+          "auprc": 0.9272342864401939,
+          "acc": 0.865,
+          "sen": 0.85,
+          "spe": 0.88,
+          "f1": 0.8629441624365483,
+          "ba": 0.865,
+          "brier": 0.11832467142757971,
+          "logloss": 0.5070287651628571,
+          "ece": 0.10475027553776106,
+          "tn": 88,
+          "fp": 12,
+          "fn": 15,
+          "tp": 85,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 9,
+            "ranking_ties": 9
+          },
+          "logloss_logspace": 0.5070287651628566
+        },
+        "1208": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.9283499999999999,
+          "auroc_probability_fp64": 0.9283499999999999,
+          "auprc": 0.9314698282371592,
+          "acc": 0.87,
+          "sen": 0.87,
+          "spe": 0.87,
+          "f1": 0.87,
+          "ba": 0.87,
+          "brier": 0.11180598047201752,
+          "logloss": 0.5077441287271757,
+          "ece": 0.09715038820873964,
+          "tn": 87,
+          "fp": 13,
+          "fn": 13,
+          "tp": 87,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 10,
+            "ranking_ties": 10
+          },
+          "logloss_logspace": 0.5077441287271757
+        }
+      },
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9278,
+        "auroc_probability_fp64": 0.9278,
+        "auprc": 0.929190210599934,
+        "acc": 0.86,
+        "sen": 0.84,
+        "spe": 0.88,
+        "f1": 0.8571428571428571,
+        "ba": 0.86,
+        "brier": 0.11205279707122248,
+        "logloss": 0.4903693087145027,
+        "ece": 0.09127655976091699,
+        "tn": 88,
+        "fp": 12,
+        "fn": 16,
+        "tp": 84,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.4903693087145024
+      },
+      "high_confidence_errors": 13,
+      "roc_workpoints": {
+        "sen_at_spe85": 0.89,
+        "spe_at_sen89": 0.86
+      },
+      "members": {
+        "503": {
+          "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G5/seed503/old_test_predictions.csv",
+          "sha256": "78795e867883828d59778fa1ef26277914042b6a7f8301eca56bffad2fd8f6e1",
+          "weight_sha256": "fbd5f8920bb3f513dab430337ef31f84a3002f0d792ffcf8647cf2730911cd0c"
+        },
+        "1208": {
+          "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G5/seed1208/old_test_predictions.csv",
+          "sha256": "f5ef929418d5d520242d35c90cc26a6153bcfc8cb7e88e9f3db8081337e53a11",
+          "weight_sha256": "e310dcf11f648869059b1559126ddef40aa5ef6fff33389961827f18555cd8a0"
+        }
+      },
+      "predictions_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G5/old_test_predictions.csv",
+      "predictions_sha256": "6f8b29e5f27269e0127568d13154546204ce000b046d54856b8016a44fdd6543"
+    },
+    "G6": {
+      "status": "COMPLETE",
+      "method": "frozen upstream descriptive reference",
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9353,
+        "auroc_probability_fp64": 0.9353,
+        "auprc": 0.9371677922295645,
+        "acc": 0.865,
+        "sen": 0.8,
+        "spe": 0.93,
+        "f1": 0.8556149732620321,
+        "ba": 0.865,
+        "brier": 0.12530319237009402,
+        "logloss": 0.6598029916911421,
+        "ece": 0.11981311572855535,
+        "tn": 93,
+        "fp": 7,
+        "fn": 20,
+        "tp": 80,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.6598029916911421
+      }
+    },
+    "E14 G1": {
+      "status": "COMPLETE",
+      "method": "frozen upstream descriptive reference",
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9055,
+        "auroc_probability_fp64": 0.9055,
+        "auprc": 0.9025888460707363,
+        "acc": 0.815,
+        "sen": 0.8,
+        "spe": 0.83,
+        "f1": 0.8121827411167513,
+        "ba": 0.815,
+        "brier": 0.12768530304935852,
+        "logloss": 0.4721396550372563,
+        "ece": 0.10596882146175597,
+        "tn": 83,
+        "fp": 17,
+        "fn": 20,
+        "tp": 80,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.47213965503725674
+      }
+    },
+    "E14 G2": {
+      "status": "COMPLETE",
+      "method": "frozen upstream descriptive reference",
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9386,
+        "auroc_probability_fp64": 0.9386,
+        "auprc": 0.9366393857256385,
+        "acc": 0.855,
+        "sen": 0.78,
+        "spe": 0.93,
+        "f1": 0.8432432432432433,
+        "ba": 0.855,
+        "brier": 0.12102870387038475,
+        "logloss": 0.5363100088489001,
+        "ece": 0.115882446732447,
+        "tn": 93,
+        "fp": 7,
+        "fn": 22,
+        "tp": 78,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.5363100088489002
+      }
+    },
+    "E14 G4": {
+      "status": "COMPLETE",
+      "method": "frozen upstream descriptive reference",
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9329000000000001,
+        "auroc_probability_fp64": 0.9329000000000001,
+        "auprc": 0.9362676990278391,
+        "acc": 0.87,
+        "sen": 0.82,
+        "spe": 0.92,
+        "f1": 0.8631578947368421,
+        "ba": 0.87,
+        "brier": 0.12457034588901893,
+        "logloss": 0.6213828293825047,
+        "ece": 0.1313064820026317,
+        "tn": 92,
+        "fp": 8,
+        "fn": 18,
+        "tp": 82,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.6213828293825046
+      }
+    },
+    "E14 G6": {
+      "status": "COMPLETE",
+      "method": "frozen upstream descriptive reference",
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9353,
+        "auroc_probability_fp64": 0.9353,
+        "auprc": 0.9371677922295645,
+        "acc": 0.865,
+        "sen": 0.8,
+        "spe": 0.93,
+        "f1": 0.8556149732620321,
+        "ba": 0.865,
+        "brier": 0.12530319237009402,
+        "logloss": 0.6598029916911421,
+        "ece": 0.11981311572855535,
+        "tn": 93,
+        "fp": 7,
+        "fn": 20,
+        "tp": 80,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.6598029916911421
+      }
+    },
+    "G3": {
+      "status": "COMPLETE",
+      "method": "equal arithmetic mean of member probabilities",
+      "seeds": [
+        503,
+        1208
+      ],
+      "seed_metrics": {
+        "503": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.9309499999999999,
+          "auroc_probability_fp64": 0.9309499999999999,
+          "auprc": 0.9207494808362815,
+          "acc": 0.865,
+          "sen": 0.85,
+          "spe": 0.88,
+          "f1": 0.8629441624365483,
+          "ba": 0.865,
+          "brier": 0.10947694080181707,
+          "logloss": 0.445004854541684,
+          "ece": 0.08954404154643705,
+          "tn": 88,
+          "fp": 12,
+          "fn": 15,
+          "tp": 85,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 11,
+            "ranking_ties": 11
+          },
+          "logloss_logspace": 0.44500485454168315
+        },
+        "1208": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.9208000000000001,
+          "auroc_probability_fp64": 0.9208000000000001,
+          "auprc": 0.9238083703995518,
+          "acc": 0.845,
+          "sen": 0.81,
+          "spe": 0.88,
+          "f1": 0.8393782383419689,
+          "ba": 0.845,
+          "brier": 0.12539272597102763,
+          "logloss": 0.6104230306824008,
+          "ece": 0.11414118062380493,
+          "tn": 88,
+          "fp": 12,
+          "fn": 19,
+          "tp": 81,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 11,
+            "ranking_ties": 11
+          },
+          "logloss_logspace": 0.6104230306824008
+        }
+      },
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9310999999999999,
+        "auroc_probability_fp64": 0.9310999999999999,
+        "auprc": 0.9293553158088039,
+        "acc": 0.85,
+        "sen": 0.82,
+        "spe": 0.88,
+        "f1": 0.845360824742268,
+        "ba": 0.85,
+        "brier": 0.11287580532304288,
+        "logloss": 0.4608116172997239,
+        "ece": 0.10312694444299349,
+        "tn": 88,
+        "fp": 12,
+        "fn": 18,
+        "tp": 82,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.46081161729972386
+      },
+      "high_confidence_errors": 12,
+      "roc_workpoints": {
+        "sen_at_spe85": 0.92,
+        "spe_at_sen89": 0.87
+      },
+      "members": {
+        "503": {
+          "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G3/seed503/old_test_predictions.csv",
+          "sha256": "e2ed1eb3293586fd5ee028bcaafa2624039ba5dbedfbbde8fa47010d04100aa8",
+          "weight_sha256": "4057920604be2b6abee624ef135603499d6ba31641eb84dfa9af1f424a556b36"
+        },
+        "1208": {
+          "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G3/seed1208/old_test_predictions.csv",
+          "sha256": "e6712575f15e1bb9974faf73345cf437c91aafe253b1a9165061d3548e1f43dc",
+          "weight_sha256": "fa0e412293b389739b64b91e8bb22dc7a8633c2948f7e99ed8776547e6e65461"
+        }
+      },
+      "predictions_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G3/old_test_predictions.csv",
+      "predictions_sha256": "0f43e942133bcdf48048da721437cca5c044f9c95719ed799ef2ffd51f10b188"
+    },
+    "G6A": {
+      "status": "COMPLETE",
+      "method": "equal arithmetic mean of member probabilities",
+      "seeds": [
+        503,
+        1208
+      ],
+      "seed_metrics": {
+        "503": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.9092,
+          "auroc_probability_fp64": 0.9092,
+          "auprc": 0.9062767957225992,
+          "acc": 0.795,
+          "sen": 0.67,
+          "spe": 0.92,
+          "f1": 0.7657142857142857,
+          "ba": 0.795,
+          "brier": 0.13889890185482634,
+          "logloss": 0.476602881920616,
+          "ece": 0.11816412452038318,
+          "tn": 92,
+          "fp": 8,
+          "fn": 33,
+          "tp": 67,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 1,
+            "ranking_ties": 1
+          },
+          "logloss_logspace": 0.476602881920616
+        },
+        "1208": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.9208000000000001,
+          "auroc_probability_fp64": 0.9208000000000001,
+          "auprc": 0.9207386401038292,
+          "acc": 0.835,
+          "sen": 0.78,
+          "spe": 0.89,
+          "f1": 0.8253968253968254,
+          "ba": 0.835,
+          "brier": 0.12270762631601347,
+          "logloss": 0.4806425592850995,
+          "ece": 0.1145775326231346,
+          "tn": 89,
+          "fp": 11,
+          "fn": 22,
+          "tp": 78,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 1,
+            "ranking_ties": 1
+          },
+          "logloss_logspace": 0.4806425592850996
+        }
+      },
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9138999999999999,
+        "auroc_probability_fp64": 0.9138999999999999,
+        "auprc": 0.9110499901650799,
+        "acc": 0.805,
+        "sen": 0.72,
+        "spe": 0.89,
+        "f1": 0.7868852459016393,
+        "ba": 0.8049999999999999,
+        "brier": 0.12733793672540403,
+        "logloss": 0.45864952032994943,
+        "ece": 0.09863441350709694,
+        "tn": 89,
+        "fp": 11,
+        "fn": 28,
+        "tp": 72,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.4586495203299495
+      },
+      "high_confidence_errors": 11,
+      "roc_workpoints": {
+        "sen_at_spe85": 0.89,
+        "spe_at_sen89": 0.85
+      },
+      "members": {
+        "503": {
+          "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G6A/seed503/old_test_predictions.csv",
+          "sha256": "a7d17e7b1c8db361efbe9a95e92932e2f081d45891e0838c9b8cb7860d6276ba",
+          "weight_sha256": "f9a0e6d83f7b75a456edd9428a5f2eb217c75749728e31a23321aeb1ea403d3b"
+        },
+        "1208": {
+          "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G6A/seed1208/old_test_predictions.csv",
+          "sha256": "eb4514f17e59204446f9ce6b07c1580de9261321f0ec9a1b75eb2a772f47c0c5",
+          "weight_sha256": "38631a286c4242beec821c8243cf363387cc8656e54e836f61cf5070525518c7"
+        }
+      },
+      "predictions_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G6A/old_test_predictions.csv",
+      "predictions_sha256": "565efac2392aad88586880cf14702c384a23576583809b732e8daa98a11c23c0"
+    },
+    "G6B": {
+      "status": "COMPLETE",
+      "method": "equal arithmetic mean of member probabilities",
+      "seeds": [
+        503,
+        1208,
+        2026
+      ],
+      "seed_metrics": {
+        "503": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.9231,
+          "auroc_probability_fp64": 0.9231,
+          "auprc": 0.8925414810201335,
+          "acc": 0.83,
+          "sen": 0.78,
+          "spe": 0.88,
+          "f1": 0.8210526315789474,
+          "ba": 0.8300000000000001,
+          "brier": 0.12820445284289694,
+          "logloss": 0.6345088992828211,
+          "ece": 0.14077180414664736,
+          "tn": 88,
+          "fp": 12,
+          "fn": 22,
+          "tp": 78,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 0,
+            "ranking_ties": 0
+          },
+          "logloss_logspace": 0.6345088992828244
+        },
+        "1208": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.9297000000000001,
+          "auroc_probability_fp64": 0.9297000000000001,
+          "auprc": 0.9127475476188579,
+          "acc": 0.85,
+          "sen": 0.81,
+          "spe": 0.89,
+          "f1": 0.84375,
+          "ba": 0.8500000000000001,
+          "brier": 0.1245030364930269,
+          "logloss": 0.6777342417239507,
+          "ece": 0.1271464454801818,
+          "tn": 89,
+          "fp": 11,
+          "fn": 19,
+          "tp": 81,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 1,
+            "ranking_ties": 1
+          },
+          "logloss_logspace": 0.6777342417239512
+        },
+        "2026": {
+          "n": 200,
+          "positive": 100,
+          "negative": 100,
+          "auroc": 0.9190999999999999,
+          "auroc_probability_fp64": 0.9190999999999999,
+          "auprc": 0.8997525593992212,
+          "acc": 0.865,
+          "sen": 0.84,
+          "spe": 0.89,
+          "f1": 0.8615384615384616,
+          "ba": 0.865,
+          "brier": 0.12270284880659528,
+          "logloss": 0.5337019144087697,
+          "ece": 0.10150992757026428,
+          "tn": 89,
+          "fp": 11,
+          "fn": 16,
+          "tp": 84,
+          "threshold": 0.5,
+          "numeric": {
+            "p_exact_zero": 0,
+            "p_exact_one": 0,
+            "logloss_clipped": 0,
+            "probability_ties": 1,
+            "ranking_ties": 1
+          },
+          "logloss_logspace": 0.5337019144087692
+        }
+      },
+      "ensemble": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "auroc": 0.9235,
+        "auroc_probability_fp64": 0.9235,
+        "auprc": 0.8989953018000801,
+        "acc": 0.84,
+        "sen": 0.79,
+        "spe": 0.89,
+        "f1": 0.8315789473684211,
+        "ba": 0.8400000000000001,
+        "brier": 0.11952208839444634,
+        "logloss": 0.5169842568801869,
+        "ece": 0.1124266308672556,
+        "tn": 89,
+        "fp": 11,
+        "fn": 21,
+        "tp": 79,
+        "threshold": 0.5,
+        "numeric": {
+          "p_exact_zero": 0,
+          "p_exact_one": 0,
+          "logloss_clipped": 0,
+          "probability_ties": 0,
+          "ranking_ties": 0
+        },
+        "logloss_logspace": 0.5169842568801831
+      },
+      "high_confidence_errors": 15,
+      "roc_workpoints": {
+        "sen_at_spe85": 0.91,
+        "spe_at_sen89": 0.85
+      },
+      "members": {
+        "503": {
+          "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G6B/seed503/old_test_predictions.csv",
+          "sha256": "faf814bd2c0a46a4d4ec1e24c913b77907e18769c388517526dd7f408321834c",
+          "weight_sha256": "75daee07e2062cd48e07377fb0d4ccd8318d7f900af45c54311ec89f7e87e19a"
+        },
+        "1208": {
+          "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G6B/seed1208/old_test_predictions.csv",
+          "sha256": "f282d85b53fb6182d31e8166b56b3965456f325964557376f228cb072985fbbd",
+          "weight_sha256": "861ad2f1d8d071aadcc00bf82202ecafdf95991d0e3b4c1794c280a61d5ae8bb"
+        },
+        "2026": {
+          "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G6B/seed2026/old_test_predictions.csv",
+          "sha256": "365a599e790a889e2c1df00ae203ae4e5bd98f98d8229018ab299552ff694df9",
+          "weight_sha256": "150925d7e46fba319e1c47849cf65835ea03d31ac1b27ce2f781b0a69bf1fab9"
+        }
+      },
+      "predictions_path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G6B/old_test_predictions.csv",
+      "predictions_sha256": "204ea52f763bc65e68f61cb0db4bfc7741deb9c60720d5c4157df74d53ece09e"
+    }
+  },
+  "generation": {
+    "source": "validated frozen V5 protocol results reused",
+    "roi_mae_hu": 107.742,
+    "roi_psnr_db": 30.837,
+    "roi_ssim": 0.76731
+  },
+  "new_Test80_access": false
+}

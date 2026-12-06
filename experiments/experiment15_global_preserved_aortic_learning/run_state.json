@@ -1,0 +1,37 @@
+{
+  "stage": "COMPLETE_WITH_LIMITATIONS",
+  "updated_at": "2026-12-06T03:36:40+08:00",
+  "status": "COMPLETE",
+  "protocol_sha256": "a5dbef093a533ffe16dd69ceb27a5b178f2a2ddbc64dd28f4e8006365ee909f6",
+  "model_preflight_sha256": "35e7f02d9ec5c1c8e7ea2052bd4c16442d44c49a27ef7b2f7f9ad535425c5764",
+  "active_tasks": [],
+  "memory_bytes": 106861854720,
+  "ppu_cards": {
+    "0": {
+      "used_mib": 2,
+      "total_mib": 98304,
+      "util_percent": 0
+    },
+    "1": {
+      "used_mib": 2,
+      "total_mib": 98304,
+      "util_percent": 0
+    }
+  },
+  "completed": 73,
+  "total_tasks": 73,
+  "resource_audit_sha256": "0e3b470bb3d069d7faa7df71a8254514e2c0f49545a822c8c244c8e5540ba960",
+  "ranked_numeric_candidates": [
+    "G6A"
+  ],
+  "selection_predeployment_sha256": "cefdea43fb93bf30c8e41ee375d2542a50d9a801d6b7853c9f1f95ded6925ee7",
+  "decision": "GO_REPLACEMENT",
+  "final_system_sha256": "e2f0935740c721c74235424bbd64244322ac4add7056555382a88dbd0409f499",
+  "historical_freeze_sha256": "cdf3f0f92e18b21b955285e9affc77c7e8efa304bd61ea13cb6b6b3addfac2d9",
+  "old_test_metrics_sha256": "f5d074587e633c8121c4f84f46c089ca844575a2ac4684c705b58485fe6c54c8",
+  "report_sha256": "b0b861902ee6c660837d6a7dd8236c2ba1e4080de52d051aa73cf49464d12fea",
+  "new_Test80_access": false,
+  "failed_tasks": [],
+  "pending_tasks": [],
+  "implementation_manifest_sha256": "d4b444bc02ba2de2fb036c84b280e0b513988ba461f740bc95849a33330b4edd"
+}

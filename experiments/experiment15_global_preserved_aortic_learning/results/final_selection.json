@@ -1,0 +1,20 @@
+{
+  "status": "FROZEN",
+  "at": "2026-12-06T02:58:50+08:00",
+  "decision": "GO_REPLACEMENT",
+  "recommended_submission": "G6A",
+  "retained_e14_g4": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/final_system.json",
+  "preserved_system_c": "/model/ISCDM-2026/experiments/experiment12_matched_domain_branch_audit_ncct_complement/configs/final_system.json",
+  "preserved_e13_g4": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/configs/final_system.json",
+  "numeric_selection_sha256": "cefdea43fb93bf30c8e41ee375d2542a50d9a801d6b7853c9f1f95ded6925ee7",
+  "ranked_numeric_candidates": [
+    "G6A"
+  ],
+  "production_accepted_candidates": [
+    "G6A"
+  ],
+  "acceptance_sha256": "74694915a5f835c93dc879b2a279921322a446c1adadef9ee4b396466441b82b",
+  "final_system_sha256": "e2f0935740c721c74235424bbd64244322ac4add7056555382a88dbd0409f499",
+  "old_Test200_used": false,
+  "new_Test80_access": false
+}
