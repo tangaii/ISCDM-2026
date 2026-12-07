@@ -1,0 +1,20 @@
+{
+  "status": "READ_ONLY_UPSTREAM_REUSE",
+  "new_Test80_access": false,
+  "historical_input_audit": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/results/historical_audit.json",
+  "historical_input_freeze": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/historical_evaluation_freeze.json",
+  "upstream_code": [
+    "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/code/data.py",
+    "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/code/e18_data.py",
+    "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/code/e18_prediction.py",
+    "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/code/arme_model.py"
+  ],
+  "upstream_assets": {
+    "system_c": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/results/G2_V5_ensemble/test_predictions.csv",
+    "e15_g1": "E14 G2 full members resolved by E15 frozen audit",
+    "e18_g5": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G5",
+    "e18_g8": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G8",
+    "roi_token_cache": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/cache/old_test_region_token_masks.npz"
+  },
+  "read_only": true
+}

@@ -1,0 +1,7 @@
+model,oof_scope,oof_auroc,oof_acc,oof_sen,oof_spe,val_scope,val_auroc,val_acc,val_sen,val_spe,old_Test200_auroc,old_Test200_acc,old_Test200_sen,old_Test200_spe
+System C,classifier-level fixed-generator OOF,0.8969551282051282,0.8291139240506329,0.8205128205128205,0.8375,"Val40, frozen candidate evaluation",1.0,0.975,1.0,0.95,0.9242,0.87,0.89,0.85
+E14 G4,classifier-level fixed-generator OOF,0.9190705128205128,0.8227848101265823,0.8589743589743589,0.7875,"Val40, frozen candidate evaluation",1.0,1.0,1.0,1.0,0.9329000000000001,0.87,0.82,0.92
+E15 G1,classifier-level fixed-generator OOF,0.9208333333333334,0.8417721518987342,0.8846153846153846,0.8,"Val40, frozen candidate evaluation",0.995,0.975,1.0,0.95,0.9386,0.855,0.78,0.93
+E16 G2,classifier-level fixed-generator OOF,0.9177884615384615,0.8544303797468354,0.8589743589743589,0.85,"Val40, frozen candidate evaluation",1.0,1.0,1.0,1.0,0.9337,0.86,0.86,0.86
+E18 G5,classifier-level fixed-generator OOF,0.9338141025641026,0.8417721518987342,0.8846153846153846,0.8,"Val40, frozen candidate evaluation",1.0,1.0,1.0,1.0,0.9282,0.83,0.78,0.88
+E18 G8,classifier-level fixed-generator OOF,0.9299679487179487,0.8544303797468354,0.9102564102564102,0.8,"Val40, frozen candidate evaluation",1.0,0.95,1.0,0.9,0.9240999999999999,0.845,0.8,0.89

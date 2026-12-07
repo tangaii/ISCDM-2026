@@ -1,0 +1,7 @@
+{
+  "experiment": "E19",
+  "status": "HISTORICAL_EVALUATION_BLOCKED_AUTHORIZATION",
+  "purpose": "Frozen descriptive evaluation of E16 G2, E18 G5, E18 G8 on old_Test200",
+  "new_training": false,
+  "new_Test80_access": false
+}

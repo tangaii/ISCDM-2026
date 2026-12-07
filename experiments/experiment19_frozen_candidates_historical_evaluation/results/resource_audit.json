@@ -1,0 +1,208 @@
+{
+  "status": "COMPLETE",
+  "tasks": {
+    "G5_seed503": {
+      "status": "COMPLETE",
+      "group": "G5",
+      "seed": 503,
+      "device": "cuda:0",
+      "weight_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G5/seed503/best.pt",
+      "weight_sha256": "c13d65cf9b0d804c13d836249fb58340e5985b8a09d5e5de7aae6fe049ebfeea",
+      "prediction_path": "/model/ISCDM-2026/experiments/experiment19_frozen_candidates_historical_evaluation/runs/members/G5_seed503.jsonl",
+      "prediction_sha256": "8245d590e6e468b9461b939c418ee7efb28976e3e6e241aeb60d8d174f98434f",
+      "cohort_identity": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "case_ids_sha256": "f6ac6ce10eb8cf154c8a6cc93b6049241e4b293de786c8d4d7c18c3d24f99a6f",
+        "labels_sha256": "14694b2493b856872c39c46aa00905f80139d9732fbf4abaf7b7b988faf4d97e",
+        "input_dhw": [
+          224,
+          160,
+          160
+        ],
+        "patch_grid": [
+          14,
+          10,
+          10
+        ],
+        "patch_tokens": [
+          1400,
+          864
+        ],
+        "source_views": "audited NCCT and V5 .npy caches plus old_Test200 ROI token cache"
+      },
+      "preflight_case_ids": [
+        "10308867",
+        "[redacted]",
+        "[redacted]"
+      ],
+      "preflight_forward_included_in_200": true,
+      "cases_completed": 200,
+      "elapsed_seconds": 18.436052083969116,
+      "bf16_autocast": true,
+      "training": false,
+      "new_Test80_access": false
+    },
+    "G5_seed1208": {
+      "status": "COMPLETE",
+      "group": "G5",
+      "seed": 1208,
+      "device": "cuda:0",
+      "weight_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G5/seed1208/best.pt",
+      "weight_sha256": "c657d324eaf2611b6e390292c5cff9ff644f37c591db0b245a8b647f6a8dda7f",
+      "prediction_path": "/model/ISCDM-2026/experiments/experiment19_frozen_candidates_historical_evaluation/runs/members/G5_seed1208.jsonl",
+      "prediction_sha256": "191ef480f5c9ae22280ac4ae1f26a2ed3eedac9c173d57196fbddb862c76a4f1",
+      "cohort_identity": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "case_ids_sha256": "f6ac6ce10eb8cf154c8a6cc93b6049241e4b293de786c8d4d7c18c3d24f99a6f",
+        "labels_sha256": "14694b2493b856872c39c46aa00905f80139d9732fbf4abaf7b7b988faf4d97e",
+        "input_dhw": [
+          224,
+          160,
+          160
+        ],
+        "patch_grid": [
+          14,
+          10,
+          10
+        ],
+        "patch_tokens": [
+          1400,
+          864
+        ],
+        "source_views": "audited NCCT and V5 .npy caches plus old_Test200 ROI token cache"
+      },
+      "preflight_case_ids": [
+        "10308867",
+        "[redacted]",
+        "[redacted]"
+      ],
+      "preflight_forward_included_in_200": true,
+      "cases_completed": 200,
+      "elapsed_seconds": 18.507290363311768,
+      "bf16_autocast": true,
+      "training": false,
+      "new_Test80_access": false
+    },
+    "G8_seed503": {
+      "status": "COMPLETE",
+      "group": "G8",
+      "seed": 503,
+      "device": "cuda:0",
+      "weight_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G8/seed503/best.pt",
+      "weight_sha256": "a308599fc0ae7bdad97a02938591671342cdefa73e0dc344a80ea002d9ecdf56",
+      "prediction_path": "/model/ISCDM-2026/experiments/experiment19_frozen_candidates_historical_evaluation/runs/members/G8_seed503.jsonl",
+      "prediction_sha256": "122965485a7b989a9343f58ec5e35d94d246290cb8bacf609858cf0d039f732c",
+      "cohort_identity": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "case_ids_sha256": "f6ac6ce10eb8cf154c8a6cc93b6049241e4b293de786c8d4d7c18c3d24f99a6f",
+        "labels_sha256": "14694b2493b856872c39c46aa00905f80139d9732fbf4abaf7b7b988faf4d97e",
+        "input_dhw": [
+          224,
+          160,
+          160
+        ],
+        "patch_grid": [
+          14,
+          10,
+          10
+        ],
+        "patch_tokens": [
+          1400,
+          864
+        ],
+        "source_views": "audited NCCT and V5 .npy caches plus old_Test200 ROI token cache"
+      },
+      "preflight_case_ids": [
+        "10308867",
+        "[redacted]",
+        "[redacted]"
+      ],
+      "preflight_forward_included_in_200": true,
+      "cases_completed": 200,
+      "elapsed_seconds": 18.42353367805481,
+      "bf16_autocast": true,
+      "training": false,
+      "new_Test80_access": false
+    },
+    "G8_seed1208": {
+      "status": "COMPLETE",
+      "group": "G8",
+      "seed": 1208,
+      "device": "cuda:0",
+      "weight_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G8/seed1208/best.pt",
+      "weight_sha256": "4f360e49b6c2981c890221017a524545cb9bcf7f6361b56dfeb38b99a4b9dd2c",
+      "prediction_path": "/model/ISCDM-2026/experiments/experiment19_frozen_candidates_historical_evaluation/runs/members/G8_seed1208.jsonl",
+      "prediction_sha256": "1621f0bd4a93a7fbbc8eeddcf98c8f8a96fff3e55c5ff8481c7de3c9c66af0df",
+      "cohort_identity": {
+        "n": 200,
+        "positive": 100,
+        "negative": 100,
+        "case_ids_sha256": "f6ac6ce10eb8cf154c8a6cc93b6049241e4b293de786c8d4d7c18c3d24f99a6f",
+        "labels_sha256": "14694b2493b856872c39c46aa00905f80139d9732fbf4abaf7b7b988faf4d97e",
+        "input_dhw": [
+          224,
+          160,
+          160
+        ],
+        "patch_grid": [
+          14,
+          10,
+          10
+        ],
+        "patch_tokens": [
+          1400,
+          864
+        ],
+        "source_views": "audited NCCT and V5 .npy caches plus old_Test200 ROI token cache"
+      },
+      "preflight_case_ids": [
+        "10308867",
+        "[redacted]",
+        "[redacted]"
+      ],
+      "preflight_forward_included_in_200": true,
+      "cases_completed": 200,
+      "elapsed_seconds": 18.19707679748535,
+      "bf16_autocast": true,
+      "training": false,
+      "new_Test80_access": false
+    }
+  },
+  "resource_monitor": "/model/ISCDM-2026/experiments/experiment19_frozen_candidates_historical_evaluation/runs/resource_monitor.jsonl",
+  "monitor_events": 20,
+  "sample_count": 11,
+  "resource_summary": {
+    "source": "SAMPLE and FINISH rows in runs/resource_monitor.jsonl",
+    "sampled_peak_cgroup_current_bytes": 92790153216,
+    "sampled_peak_anon_bytes": 8463855616,
+    "sampled_peak_file_bytes": 84205068288,
+    "peak_concurrent_tasks": 4,
+    "oom_kill_max": 0,
+    "failcnt_max": 0,
+    "peak_gpu_used_mib": {
+      "0": 1452.0,
+      "1": 1452.0
+    },
+    "peak_gpu_utilization_percent": {
+      "0": 100.0,
+      "1": 100.0
+    },
+    "minimum_disk_available_bytes": 762431987712,
+    "elapsed_seconds": 55.480475425720215,
+    "task_returncodes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "all_tasks_completed": true
+  },
+  "new_Test80_access": false,
+  "training": false
+}

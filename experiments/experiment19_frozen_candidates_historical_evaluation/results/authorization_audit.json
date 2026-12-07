@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-12-07T06:27:32Z",
+  "request_scope": "E19 descriptive old_Test200 evaluation of frozen E16 G2, E18 G5 and E18 G8 only",
+  "user_instruction_authorization": true,
+  "historical_queue": "old_Test200",
+  "historical_queue_expected_cases": 200,
+  "historical_queue_expected_labels": {
+    "positive": 100,
+    "negative": 100
+  },
+  "current_competition_queue": "new_Test80",
+  "new_Test80_access": false,
+  "source_records": {
+    "E13_historical_audit": null,
+    "E14_historical_freeze": {
+      "status": "FROZEN",
+      "purpose": "historical descriptive evaluation only"
+    },
+    "E15_historical_freeze": {
+      "status": "FROZEN",
+      "purpose": "old_Test200 descriptive only"
+    },
+    "E16_historical_safety_gate": {
+      "status": "HISTORICAL_SAFETY_GATE_NOT_AUTHORIZED",
+      "development_gate_authorized": false,
+      "mode": "HISTORICAL_DESCRIPTIVE_ONLY",
+      "purpose": "old_Test200 may be used only for descriptive evaluation after research and deployment configuration freeze",
+      "old_Test200_access": false,
+      "candidate_evaluation": "NOT_RUN",
+      "reason": "E14 and E15 frozen permissions do not authorize E16 development selection or deployment veto",
+      "source_permissions": {
+        "E14": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/historical_evaluation_freeze.json",
+        "E15": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/historical_evaluation_freeze.json"
+      },
+      "source_permission_sha256": {
+        "E14": "43eb3ef66b01a7beb21bc27387fdd6f49f9fe97677f1920dff3ffaa8fe98704c",
+        "E15": "cdf3f0f92e18b21b955285e9affc77c7e8efa304bd61ea13cb6b6b3addfac2d9"
+      },
+      "new_Test80_access": false,
+      "frozen_at": "2026-12-06T12:35:08+08:00"
+    },
+    "E18_protocol_authorization": {
+      "allowed_splits": [
+        "train",
+        "val"
+      ],
+      "real_CTA_in_classifier": false,
+      "new_Test80_access": false,
+      "new_old_Test200_access": false,
+      "V5_generator_retrained": false,
+      "training_inputs": "existing audited NCCT and fixed V5 caches"
+    }
+  },
+  "interpretation": {
+    "allowed": "descriptive evaluation after configuration freeze, using existing authorized old_Test200 assets and fixed candidate formulas",
+    "not_allowed": [
+      "selection or deployment veto",
+      "threshold/fusion/architecture changes",
+      "training",
+      "new_Test80 access"
+    ]
+  },
+  "decision": "AUTHORIZED_DESCRIPTIVE_EVALUATION_BY_CURRENT_REQUEST"
+}

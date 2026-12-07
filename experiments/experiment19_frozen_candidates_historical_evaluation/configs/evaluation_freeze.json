@@ -1,0 +1,58 @@
+{
+  "status": "FROZEN_FOR_DESCRIPTIVE_EVALUATION",
+  "frozen_at_bjt": "2026-12-07",
+  "cohort": "old_Test200",
+  "expected_n": 200,
+  "expected_labels": {"positive": 100, "negative": 100},
+  "purpose": "Post-freeze descriptive replay of fixed candidates",
+  "selection_or_deployment_veto": false,
+  "new_Test80_access": false,
+  "threshold": 0.5,
+  "probability_dtype": "float64",
+  "probability_fusion": "arithmetic mean of member probabilities after sigmoid",
+  "groups": {
+    "G0_System_C": {
+      "label": "System C",
+      "source": "E10 G2_V5_DeltaFusion",
+      "members": ["seed503", "seed1208", "seed2026"],
+      "formula": "p_c=(p503+p1208+p2026)/3"
+    },
+    "G1_E16_G2": {
+      "label": "E16 G2",
+      "source": "System C plus E15 G1",
+      "e15_g1_resolution": "E14 G2 full seed503 and seed1208",
+      "formula": "p_g1=0.5*p_c+0.5*((p_e14g2_503+p_e14g2_1208)/2)",
+      "effective_member_weights": {"System_C_seed503": 0.16666666666666666, "System_C_seed1208": 0.16666666666666666, "System_C_seed2026": 0.16666666666666666, "E15_G1_seed503": 0.25, "E15_G1_seed1208": 0.25}
+    },
+    "G2_E18_G5": {
+      "label": "E18 G5",
+      "source": "E18 aorta-aware Patch Gated MIL",
+      "members": ["seed503", "seed1208"],
+      "formula": "p_g5=(sigmoid(z503)+sigmoid(z1208))/2"
+    },
+    "G3_E18_G8": {
+      "label": "E18 G8",
+      "source": "E18 two-level hierarchical MIL",
+      "members": ["seed503", "seed1208"],
+      "formula": "p_g8=(sigmoid(z503)+sigmoid(z1208))/2"
+    }
+  },
+  "input_identity": {
+    "views": ["audited NCCT classifier cache", "audited V5 classifier cache", "audited HU delta path", "audited old_Test200 ROI token cache"],
+    "dhw": [224, 160, 160],
+    "patch_grid": [14, 10, 10],
+    "patch_tokens": [1400, 864],
+    "regenerate_v5": false,
+    "duplicate_3d_cache": false
+  },
+  "inference_policy": {
+    "training": false,
+    "tta": false,
+    "threshold_search": false,
+    "fusion_search": false,
+    "save_intermediate_features": false,
+    "expected_member_case_forwards": 800,
+    "expected_final_predictions": 200
+  },
+  "authorization_basis": "Current user request explicitly authorizes this fixed descriptive evaluation while preserving E16 HISTORICAL_SAFETY_GATE_NOT_AUTHORIZED for selection or deployment veto."
+}

@@ -1,0 +1,81 @@
+{
+  "cohort": "old_Test200",
+  "n": 200,
+  "positive": 100,
+  "negative": 100,
+  "case_ids_sha256": "f6ac6ce10eb8cf154c8a6cc93b6049241e4b293de786c8d4d7c18c3d24f99a6f",
+  "label_sha256": "14694b2493b856872c39c46aa00905f80139d9732fbf4abaf7b7b988faf4d97e",
+  "input_audit": {
+    "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/results/historical_audit.json",
+    "role": "E13 historical cohort and input audit",
+    "sha256": "a7a45f97ba8d7ef2da80df05deccbea9dfc0a5d95607412bce8e2879f142ebda",
+    "size_bytes": 943381
+  },
+  "input_views": "E13 audit NCCT/V5 .npy cache references and old_Test200 ROI token cache, loaded read-only through the E18/E15 adapter",
+  "new_Test80_access": false,
+  "replayed_sources": {
+    "System C": {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/results/G2_V5_ensemble/test_predictions.csv",
+      "sha256": "c828f5e2408cb8550bd9fadf4d9d400bff0ab45c9e1d20930b775aa61e9a88c8",
+      "source_type": "VERIFIED_HISTORICAL_PREDICTION_REPLAY"
+    },
+    "E14 G4": {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G4/old_test_predictions.csv",
+      "sha256": "40285a4a8e351534111fe3d4d73f916dec9518a81c6f5da02cc4a0a9fe110e50",
+      "source_type": "VERIFIED_HISTORICAL_PREDICTION_REPLAY"
+    },
+    "E15 G1": {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G1/old_test_predictions.csv",
+      "sha256": "01b59de9752e65475a37842c2cb42c1233e4c25d57eb33062b37292dafa46c84",
+      "source_type": "VERIFIED_HISTORICAL_PREDICTION_REPLAY"
+    },
+    "E15 G3": {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G3/old_test_predictions.csv",
+      "sha256": "0f43e942133bcdf48048da721437cca5c044f9c95719ed799ef2ffd51f10b188",
+      "source_type": "VERIFIED_HISTORICAL_PREDICTION_REPLAY"
+    },
+    "E15 G6A": {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G6A/old_test_predictions.csv",
+      "sha256": "565efac2392aad88586880cf14702c384a23576583809b732e8daa98a11c23c0",
+      "source_type": "VERIFIED_HISTORICAL_PREDICTION_REPLAY"
+    }
+  },
+  "member_predictions": {
+    "G5_seed503": {
+      "weight_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G5/seed503/best.pt",
+      "weight_sha256": "c13d65cf9b0d804c13d836249fb58340e5985b8a09d5e5de7aae6fe049ebfeea",
+      "prediction_path": "/model/ISCDM-2026/experiments/experiment19_frozen_candidates_historical_evaluation/runs/members/G5_seed503.jsonl",
+      "prediction_sha256": "8245d590e6e468b9461b939c418ee7efb28976e3e6e241aeb60d8d174f98434f",
+      "device": "cuda:0"
+    },
+    "G5_seed1208": {
+      "weight_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G5/seed1208/best.pt",
+      "weight_sha256": "c657d324eaf2611b6e390292c5cff9ff644f37c591db0b245a8b647f6a8dda7f",
+      "prediction_path": "/model/ISCDM-2026/experiments/experiment19_frozen_candidates_historical_evaluation/runs/members/G5_seed1208.jsonl",
+      "prediction_sha256": "191ef480f5c9ae22280ac4ae1f26a2ed3eedac9c173d57196fbddb862c76a4f1",
+      "device": "cuda:0"
+    },
+    "G8_seed503": {
+      "weight_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G8/seed503/best.pt",
+      "weight_sha256": "a308599fc0ae7bdad97a02938591671342cdefa73e0dc344a80ea002d9ecdf56",
+      "prediction_path": "/model/ISCDM-2026/experiments/experiment19_frozen_candidates_historical_evaluation/runs/members/G8_seed503.jsonl",
+      "prediction_sha256": "122965485a7b989a9343f58ec5e35d94d246290cb8bacf609858cf0d039f732c",
+      "device": "cuda:0"
+    },
+    "G8_seed1208": {
+      "weight_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G8/seed1208/best.pt",
+      "weight_sha256": "4f360e49b6c2981c890221017a524545cb9bcf7f6361b56dfeb38b99a4b9dd2c",
+      "prediction_path": "/model/ISCDM-2026/experiments/experiment19_frozen_candidates_historical_evaluation/runs/members/G8_seed1208.jsonl",
+      "prediction_sha256": "1621f0bd4a93a7fbbc8eeddcf98c8f8a96fff3e55c5ff8481c7de3c9c66af0df",
+      "device": "cuda:0"
+    }
+  },
+  "source_types": {
+    "System C": "VERIFIED_HISTORICAL_PREDICTION_REPLAY",
+    "E15 G1": "VERIFIED_HISTORICAL_PREDICTION_REPLAY",
+    "E14 G4": "VERIFIED_HISTORICAL_PREDICTION_REPLAY",
+    "E15 G3": "VERIFIED_HISTORICAL_PREDICTION_REPLAY",
+    "E15 G6A": "VERIFIED_HISTORICAL_PREDICTION_REPLAY",
+    "E18 G5/G8": "ACTUAL_FROZEN_MODEL_INFERENCE"
+  }
+}

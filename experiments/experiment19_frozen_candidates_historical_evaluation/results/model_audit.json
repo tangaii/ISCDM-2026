@@ -1,0 +1,353 @@
+{
+  "timestamp": "2026-12-07T06:27:32Z",
+  "scope": "E13-E18 plus explicitly referenced upstream formal assets",
+  "assets": [
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed503/best.pt",
+      "role": "System C seed503",
+      "exists": true,
+      "sha256": "3912315a506d3e33fe285c3e851418cba3fc337c86fa5b189abebef2b6371353",
+      "size_bytes": 578396896,
+      "mtime_ns": 1796369679667901113
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed1208/best.pt",
+      "role": "System C seed1208",
+      "exists": true,
+      "sha256": "492a5c07e7d02a9f96effe2bb21d017a25151ead00df025f6fa453cc0e8b8603",
+      "size_bytes": 578396896,
+      "mtime_ns": 1796369754787609109
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G2_V5_DeltaFusion/seed2026/best.pt",
+      "role": "System C seed2026",
+      "exists": true,
+      "sha256": "a0f03ca61d466290fadb79602bf8e4c9ed04171e0ae06a8b4ce7bb7906b18597",
+      "size_bytes": 578396896,
+      "mtime_ns": 1796370563847350871
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G4/seed503/best.pt",
+      "role": "E13 G4 seed503",
+      "exists": true,
+      "sha256": "5f01ea94c7b459bae02840ab7f49afabb87611227733bfef243caa76dd77b074",
+      "size_bytes": 580807193,
+      "mtime_ns": 1796463527457995148
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/runs/G4/seed1208/best.pt",
+      "role": "E13 G4 seed1208",
+      "exists": true,
+      "sha256": "4996d6d83f49b9623e467e4f7e718d562251ef107bc255c7a84b66a4113c66a9",
+      "size_bytes": 580807193,
+      "mtime_ns": 1796463523920008605
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G1/seed503/best.pt",
+      "role": "E14 G1 seed503 dependency",
+      "exists": true,
+      "sha256": "ac2679666280a9c19d3ae8bd381b8ad6a69a2c8bde2065f401bb5264d2274f2b",
+      "size_bytes": 578397429,
+      "mtime_ns": 1796470482920637047
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G1/seed1208/best.pt",
+      "role": "E14 G1 seed1208 dependency",
+      "exists": true,
+      "sha256": "0b83deed76331971dc7cc670e923703006e82669af80ed72fdd72b4ad65d32cb",
+      "size_bytes": 578397429,
+      "mtime_ns": 1796470475637663705
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G2/seed503/best.pt",
+      "role": "E14 G2 and E15 G1 seed503 full member",
+      "exists": true,
+      "sha256": "c808b5073e4f484d54bcd062f50d27e8984edd1f12334a919b16d848c1d7121c",
+      "size_bytes": 579490713,
+      "mtime_ns": 1796470500466572825,
+      "aliases": [
+        "E15 G1 seed503"
+      ]
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G2/seed1208/best.pt",
+      "role": "E14 G2 and E15 G1 seed1208 full member",
+      "exists": true,
+      "sha256": "90f02f79e93f3b865d2910b3f60311df4a3577a2dc79cd58aea1374ff14e7ebf",
+      "size_bytes": 579490713,
+      "mtime_ns": 1796470501022570790,
+      "aliases": [
+        "E15 G1 seed1208"
+      ]
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G4/seed503/best.pt",
+      "role": "E14 G4 seed503",
+      "exists": true,
+      "sha256": "0d51307294e59a88f6656e03e024c1db400bcf06c0056df4db149dc060138ada",
+      "size_bytes": 579937041,
+      "mtime_ns": 1796471259474793984
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/runs/G4/seed1208/best.pt",
+      "role": "E14 G4 seed1208",
+      "exists": true,
+      "sha256": "4f5795034464cdd41490b10bb4e7d68fa2b01fc4f2c9667ae4704afc4b4d72ce",
+      "size_bytes": 579937041,
+      "mtime_ns": 1796471271927748392
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G3/seed503/best.pt",
+      "role": "E15 G3 seed503 reference",
+      "exists": true,
+      "sha256": "4057920604be2b6abee624ef135603499d6ba31641eb84dfa9af1f424a556b36",
+      "size_bytes": 579489945,
+      "mtime_ns": 1796486998771870088
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G3/seed1208/best.pt",
+      "role": "E15 G3 seed1208 reference",
+      "exists": true,
+      "sha256": "fa0e412293b389739b64b91e8bb22dc7a8633c2948f7e99ed8776547e6e65461",
+      "size_bytes": 579489945,
+      "mtime_ns": 1796486988714905974
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G6A/seed503/best.pt",
+      "role": "E15 G6A seed503 reference",
+      "exists": true,
+      "sha256": "f9a0e6d83f7b75a456edd9428a5f2eb217c75749728e31a23321aeb1ea403d3b",
+      "size_bytes": 1095673,
+      "mtime_ns": 1796495975697360458
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/runs/G6A/seed1208/best.pt",
+      "role": "E15 G6A seed1208 reference",
+      "exists": true,
+      "sha256": "38631a286c4242beec821c8243cf363387cc8656e54e836f61cf5070525518c7",
+      "size_bytes": 1095673,
+      "mtime_ns": 1796495916100576076
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G2/seed503/best.pt",
+      "role": "E18 G2 seed503",
+      "exists": true,
+      "sha256": "4a0f33fa483618d1d76ae110c66a3e969d8751b660244fc78abab33cf4edf9b4",
+      "size_bytes": 579490009,
+      "mtime_ns": 1796574196749134505
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G2/seed1208/best.pt",
+      "role": "E18 G2 seed1208",
+      "exists": true,
+      "sha256": "1b25196bf04b09b7ac4e4495ea5f68bf54c2774f0eb3e94f1afa93eb6cb5ff85",
+      "size_bytes": 579490009,
+      "mtime_ns": 1796574197565131117
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G5/seed503/best.pt",
+      "role": "E18 G5 seed503 E19",
+      "exists": true,
+      "sha256": "c13d65cf9b0d804c13d836249fb58340e5985b8a09d5e5de7aae6fe049ebfeea",
+      "size_bytes": 579558669,
+      "mtime_ns": 1796578408438552274
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G5/seed1208/best.pt",
+      "role": "E18 G5 seed1208 E19",
+      "exists": true,
+      "sha256": "c657d324eaf2611b6e390292c5cff9ff644f37c591db0b245a8b647f6a8dda7f",
+      "size_bytes": 579558669,
+      "mtime_ns": 1796578408874550540
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G8/seed503/best.pt",
+      "role": "E18 G8 seed503 E19",
+      "exists": true,
+      "sha256": "a308599fc0ae7bdad97a02938591671342cdefa73e0dc344a80ea002d9ecdf56",
+      "size_bytes": 579627393,
+      "mtime_ns": 1796574581551554370
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G8/seed1208/best.pt",
+      "role": "E18 G8 seed1208 E19",
+      "exists": true,
+      "sha256": "4f360e49b6c2981c890221017a524545cb9bcf7f6361b56dfeb38b99a4b9dd2c",
+      "size_bytes": 579627393,
+      "mtime_ns": 1796574574618582202
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+      "role": "official FlexiCT-3D",
+      "exists": true,
+      "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+      "size_bytes": 576020060,
+      "mtime_ns": 1796184901978665486
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/vendor/ISICDM-2026-Challenge-4/runs/cta_aorta_v5/refiner_best.pt",
+      "role": "V5 refiner",
+      "exists": true,
+      "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+      "size_bytes": 96405,
+      "mtime_ns": 1796362842786449276
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/cache/region_token_masks.npz",
+      "role": "E13 ROI token cache",
+      "exists": true,
+      "sha256": "c8007132540a54590f80399f8719e96dc7c7c459acf71c551d9b7c919244d3df",
+      "size_bytes": 167875,
+      "mtime_ns": 1796462432275162290
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/cache/old_test_region_token_masks.npz",
+      "role": "old_Test200 ROI token cache",
+      "exists": true,
+      "sha256": "61762f2c22a4cfc497186205c5ce434c3e4ab5e11df7d28524fba59373be9db7",
+      "size_bytes": 169944,
+      "mtime_ns": 1796465196724680748
+    }
+  ],
+  "configs": [
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/configs/final_system.json",
+      "role": "freeze/config/dependency",
+      "exists": true,
+      "sha256": "a0ad7421c4bb9d5d80e39b616022202d27b28856f203926509de406ea8e77c7e",
+      "size_bytes": 4462,
+      "mtime_ns": 1796465144793875781
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/configs/historical_evaluation_freeze.json",
+      "role": "freeze/config/dependency",
+      "exists": true,
+      "sha256": "3529488856524c253da217ef0b20b079fd101f71018237855a9a1f56b2fd8ac3",
+      "size_bytes": 1845,
+      "mtime_ns": 1796465144803875743
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/final_system.json",
+      "role": "freeze/config/dependency",
+      "exists": true,
+      "sha256": "cd6405a811045596d4ac2833ee86fbe6af9e6dcb5ef733f0e4913b1bccd5126f",
+      "size_bytes": 18960,
+      "mtime_ns": 1796475215067598108
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/candidate_freeze.json",
+      "role": "freeze/config/dependency",
+      "exists": true,
+      "sha256": "c8f14baaff972444769112667fd4c7065034b8e80193fe0cfb523933fe66fbfd",
+      "size_bytes": 7910,
+      "mtime_ns": 1796471788510858698
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/historical_evaluation_freeze.json",
+      "role": "freeze/config/dependency",
+      "exists": true,
+      "sha256": "43eb3ef66b01a7beb21bc27387fdd6f49f9fe97677f1920dff3ffaa8fe98704c",
+      "size_bytes": 8714,
+      "mtime_ns": 1796475215078598056
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/final_system.json",
+      "role": "freeze/config/dependency",
+      "exists": true,
+      "sha256": "e2f0935740c721c74235424bbd64244322ac4add7056555382a88dbd0409f499",
+      "size_bytes": 6458,
+      "mtime_ns": 1796497130790182350
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/historical_evaluation_freeze.json",
+      "role": "freeze/config/dependency",
+      "exists": true,
+      "sha256": "cdf3f0f92e18b21b955285e9affc77c7e8efa304bd61ea13cb6b6b3addfac2d9",
+      "size_bytes": 2852,
+      "mtime_ns": 1796497130847182144
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment16_global_anchored_complementary_ensemble/configs/final_system.json",
+      "role": "freeze/config/dependency",
+      "exists": true,
+      "sha256": "a2534fdf84c058913e0502194cf60e30bbb7a7cc35fb8f89cd60255df05a7e60",
+      "size_bytes": 7253,
+      "mtime_ns": 1796531266368100603
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment16_global_anchored_complementary_ensemble/configs/candidate_freeze.json",
+      "role": "freeze/config/dependency",
+      "exists": true,
+      "sha256": "9866268d8a7511d79956a7f8a9330560ea3a121aae16cd2340bff12a7f69a329",
+      "size_bytes": 1997,
+      "mtime_ns": 1796527907304295618
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment16_global_anchored_complementary_ensemble/results/historical_safety_gate.json",
+      "role": "freeze/config/dependency",
+      "exists": true,
+      "sha256": "68469f3082e2e6953bb6e37060a9a528858610a52a3b2d18f2dfba1b934160af",
+      "size_bytes": 992,
+      "mtime_ns": 1796531708480207600
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/configs/final_system.json",
+      "role": "freeze/config/dependency",
+      "exists": true,
+      "sha256": "3b3040604155a7c4775b049f64373853e5676bb254ddf328116cad79d63ae6ff",
+      "size_bytes": 15241,
+      "mtime_ns": 1796562945119388389
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/configs/final_system.json",
+      "role": "freeze/config/dependency",
+      "exists": true,
+      "sha256": "190df1bcd5160ba09006e85b8f94aaf3be8cad08865ff99680e8fcce37297ee4",
+      "size_bytes": 571,
+      "mtime_ns": 1796588048433273289
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/configs/protocol.json",
+      "role": "freeze/config/dependency",
+      "exists": true,
+      "sha256": "5cda039173715dd8999dc248b332f7c77fd6335900099a61f9c47ed9c459ffb5",
+      "size_bytes": 8100,
+      "mtime_ns": 1796570835606993329
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/configs/dependencies.json",
+      "role": "freeze/config/dependency",
+      "exists": true,
+      "sha256": "9ed9e70f88a09671351d7d21040c7b03a959eb258e30be7ef9384b86337fca7b",
+      "size_bytes": 18206,
+      "mtime_ns": 1796572981859098207
+    }
+  ],
+  "protected_group_policy": {
+    "E13": [
+      "G4"
+    ],
+    "E14": [
+      "G1",
+      "G2",
+      "G4"
+    ],
+    "E15": [
+      "G1 resolved to E14 G2 full members",
+      "G3",
+      "G6A"
+    ],
+    "E16": [
+      "System C and E15 G1 are upstream, no E16 checkpoint is a formal member"
+    ],
+    "E17": [
+      "frozen production system and acceptance artifacts"
+    ],
+    "E18": [
+      "G2",
+      "G5",
+      "G8"
+    ]
+  },
+  "new_Test80_access": false
+}

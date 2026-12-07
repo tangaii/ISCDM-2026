@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "cleanup": "COMPLETE",
+  "historical_evaluation": "COMPLETE",
+  "updated_at": "2026-12-07",
+  "authorization": "AUTHORIZED_DESCRIPTIVE_EVALUATION_BY_CURRENT_REQUEST",
+  "cohort": "old_Test200",
+  "cohort_cases": 200,
+  "cohort_positive": 100,
+  "cohort_negative": 100,
+  "member_forward_cases": 800,
+  "final_predictions": {
+    "E16 G2": 200,
+    "E18 G5": 200,
+    "E18 G8": 200
+  },
+  "new_Test80_access": false,
+  "training": false,
+  "deployment_changed": false,
+  "report": "report.md"
+}
