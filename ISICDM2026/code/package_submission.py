@@ -16,8 +16,15 @@ import infer
 CASE_ID = re.compile(r"[A-Za-z0-9_-]{1,96}")
 
 
-def load_complete_records(run_dir, manifest):
+def load_complete_records(run_dir, manifest, input_dir):
     run_dir = Path(run_dir)
+    input_dir = Path(input_dir).resolve(strict=True)
+    config, config_hash = infer.load_config()
+    protocol_hash = infer.sha256(infer.PROTOCOL_PATH)
+    code_hash = infer.source_snapshot_sha256()
+    if (manifest.get("config_sha256") != config_hash
+            or manifest.get("protocol_sha256") != protocol_hash):
+        raise ValueError("frozen input manifest differs from the model or protocol identity")
     rows = []
     for expected in manifest["records"]:
         case_id = expected["case_id"]
@@ -26,15 +33,16 @@ def load_complete_records(run_dir, manifest):
         if not receipt_path.is_file() or not image_path.is_file():
             raise ValueError(f"missing completed case artifact for {case_id}")
         receipt = infer.read_json(receipt_path)
-        if (receipt.get("status") != "COMPLETE"
-                or receipt.get("input_sha256") != expected["sha256"]
-                or receipt.get("config_sha256") != manifest["config_sha256"]
-                or receipt.get("generation_status") != "COMPLETE"
-                or receipt.get("classification_status") != "COMPLETE"
-                or receipt.get("fallback_status") != "NONE"):
-            raise ValueError(f"case receipt identity/status mismatch for {case_id}")
-        if infer.sha256(image_path) != receipt.get("scta_sha256"):
-            raise ValueError(f"NIfTI SHA256 mismatch for {case_id}")
+        input_path = input_dir / f"{case_id}{infer.INPUT_SUFFIX}"
+        if not input_path.is_file():
+            raise ValueError(f"missing input file for {case_id}")
+        actual_input = infer.inspect_input(input_path)
+        portable = {key:value for key,value in actual_input.items() if key not in ("path", "mtime_ns")}
+        if portable != expected:
+            raise ValueError(f"input identity differs from frozen manifest for {case_id}")
+        infer.validate_completed_case(receipt, {**expected,"path":str(input_path)}, run_dir,
+                                      config, config_hash, protocol_hash,
+                                      generated_path=image_path, code_hash=code_hash)
         infer.generation_backend.drop(image_path)
         if not CASE_ID.fullmatch(case_id):
             raise ValueError(f"invalid case ID {case_id}")
@@ -75,15 +83,20 @@ def make_zip(rows, destination):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--run-dir", type=Path, required=True)
-    parser.add_argument("--submission-dir", type=Path, default=PACKAGE_ROOT / "submission")
+    parser.add_argument("--input-dir", type=Path, required=True)
+    parser.add_argument("--submission-dir", type=Path, required=True)
     args = parser.parse_args()
     manifest = infer.read_json(PACKAGE_ROOT / "audit/input_manifest.json")
     if manifest.get("status") != "FROZEN_AUTHORIZED_TEST80":
         raise ValueError("frozen official Test80 manifest is unavailable")
-    rows = load_complete_records(args.run_dir, manifest)
+    rows = load_complete_records(args.run_dir, manifest, args.input_dir)
     args.submission_dir.mkdir(parents=True, exist_ok=True)
-    make_csv(rows, args.submission_dir / "predictions.csv")
-    make_zip(rows, args.submission_dir / "synthetic_CTA.zip")
+    zip_path = args.submission_dir / "synthetic_CTA.zip"
+    csv_path = args.submission_dir / "predictions.csv"
+    if zip_path.exists() or csv_path.exists():
+        raise FileExistsError("submission artifacts already exist; use a fresh output directory")
+    make_csv(rows, csv_path)
+    make_zip(rows, zip_path)
     print(json.dumps({"status":"PACKAGED","cases":len(rows),
                       "zip":str(args.submission_dir/"synthetic_CTA.zip"),
                       "csv":str(args.submission_dir/"predictions.csv")},ensure_ascii=False))

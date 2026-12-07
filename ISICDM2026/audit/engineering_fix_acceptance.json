@@ -1,0 +1,265 @@
+{
+  "status": "ENGINEERING_FIXES_COMPLETE_AUDITED",
+  "submission_state": "FINAL_SUBMISSION_ARTIFACTS_READY",
+  "audit_timestamp_utc": "2026-12-07",
+  "scope": {
+    "original_formal_code_version": "8fc7e32e912d58effbd89335613b5cc0754207e5",
+    "formal_test80_rerun": false,
+    "formal_prediction_files_changed": false,
+    "algorithm_or_model_changed": false,
+    "training_or_parameter_search": false
+  },
+  "original_frozen_source_manifest": {
+    "path": "audit/SHA256SUMS.inference_original",
+    "sha256": "552309baf1d8347d520b1ec2fc8f8c88d7a330a677a53d92767f12c48a261250"
+  },
+  "engineering_fix_source_snapshot_sha256": "c2e4554086d06bd52d998de7c07da4fe0b09694d02cf36cf6b7d96a28b93288c",
+  "modified_files": {
+    "code/infer.py": {
+      "size_bytes": 41422,
+      "sha256": "fcaf29efd5bb8bfc6518a10272e13f47bce0ec2d599e1785c7951fa850cb9032"
+    },
+    "code/package_submission.py": {
+      "size_bytes": 4768,
+      "sha256": "01b62ce434b28129234295009fea337a59c71bf521fe2655f88b74f820371be7"
+    },
+    "code/verify_submission.py": {
+      "size_bytes": 10206,
+      "sha256": "61ff24d1adb19174b8c5eb8646f8b7f1832131c2c579bd9a39a6ca5b8c00a7ca"
+    },
+    "code/shard_merge.py": {
+      "size_bytes": 7151,
+      "sha256": "d4e23abe7fe837ac3ca17e8a89a256d75adc04eff7426e557a4f5f76fe886780"
+    },
+    "scripts/run_inference.sh": {
+      "size_bytes": 3130,
+      "sha256": "15d9c25e985d6689ad2ec17ddef1858874b19e4f35158e999bdccbc125e2e3a1"
+    },
+    "scripts/run_dual_gpu.sh": {
+      "size_bytes": 4077,
+      "sha256": "7d58ef97f55d088c6255e2a8cfffd2061f8ec40db794d932e2f3733d06972871"
+    },
+    "scripts/verify.sh": {
+      "size_bytes": 1130,
+      "sha256": "c5ec0c9fdb7b355c18fb9b23719550568bc09deff20604bc5bc5eb96051f802c"
+    },
+    "README.md": {
+      "size_bytes": 5398,
+      "sha256": "5da87dad0633bc05f212dc2250a3cf1153b8ec6ec58025f9d5268f25050e3428"
+    },
+    "README_EN.md": {
+      "size_bytes": 5846,
+      "sha256": "465c2255ab906bfcdcab9aee62b5101698b052f8e43a3060fc8025b60fd80eb3"
+    },
+    "requirements.txt": {
+      "size_bytes": 534,
+      "sha256": "8ca2605575b1bddbec0bb5d125762f89cb436a02d8fd3e8f3d7819c675c84861"
+    },
+    "audit/SHA256SUMS": {
+      "size_bytes": 286450,
+      "sha256": "fa48ed3ad20a3fa1777cba36579655870166c2fd31cd24902fb1d83e2c5c22bc"
+    },
+    "audit/SHA256SUMS.inference_original": {
+      "size_bytes": 286046,
+      "sha256": "552309baf1d8347d520b1ec2fc8f8c88d7a330a677a53d92767f12c48a261250"
+    }
+  },
+  "protected_assets_after_fix": {
+    "submission/synthetic_CTA.zip": {
+      "size_bytes": 6786889866,
+      "sha256": "5e164b27dc7acfb806b3b064841b7997a62efb880d94595945e467b4decc0c22"
+    },
+    "submission/predictions.csv": {
+      "size_bytes": 3977,
+      "sha256": "71eff5a25cc2109bdda8e81e4c24fbcbd7ed023fdc449717049104eb03c99fc2"
+    },
+    "configs/final_system.json": {
+      "size_bytes": 5409,
+      "sha256": "428528c68b561601d7268332a82af82f1320715fefa69495d582f89d6430ab1c"
+    },
+    "configs/inference_protocol.json": {
+      "size_bytes": 895,
+      "sha256": "41094f25234e67f9c36585a0e5561abbf79a17927292df928a0e2376210273d5"
+    },
+    "audit/input_manifest.json": {
+      "size_bytes": 132843,
+      "sha256": "3bb5227b81c3a27cd1bfa7038f6b247d31681e27cfb0eed8e2f6eb4758439c1b"
+    },
+    "audit/model_manifest.json": {
+      "size_bytes": 13631,
+      "sha256": "dee9863c8d56d83ab2270e6646327268b17dbf0210851344001e21befea75804"
+    },
+    "audit/submission_acceptance.json": {
+      "size_bytes": 1376,
+      "sha256": "8af167809e0868af284684a751bf8657d127731046f13a9b1a7edde07854deea"
+    },
+    "audit/reproduction_acceptance.json": {
+      "size_bytes": 2339,
+      "sha256": "6daf9b76903e70b1f18b514ac5eaa5d1ab915a9ed43f56344bf1d34c6a2d4617"
+    },
+    "audit/resource_audit.json": {
+      "size_bytes": 1986,
+      "sha256": "5e1862084467e2e4f155118c18520900bc15ae6f7dba03eb844a6e0103cff69b"
+    },
+    "audit/formal_case_receipts_tree": {
+      "case_receipt_count": 80,
+      "sha256": "e5acf6413a4ee3c10e748fc3834ec398153817a926ef79ef0b69bf0a7c973d66"
+    }
+  },
+  "frozen_model_weights_after_fix": {
+    "generator_v2": {
+      "path": "weights/generation/generator_v2.pt",
+      "size_bytes": 1064701,
+      "sha256": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce"
+    },
+    "generator_v4": {
+      "path": "weights/generation/generator_v4.pt",
+      "size_bytes": 3192741,
+      "sha256": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233"
+    },
+    "generator_v5_refiner": {
+      "path": "weights/generation/refiner_v5.pt",
+      "size_bytes": 96405,
+      "sha256": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263"
+    },
+    "C-503": {
+      "path": "weights/classification/C-503.pt",
+      "size_bytes": 578396896,
+      "sha256": "3912315a506d3e33fe285c3e851418cba3fc337c86fa5b189abebef2b6371353"
+    },
+    "C-1208": {
+      "path": "weights/classification/C-1208.pt",
+      "size_bytes": 578396896,
+      "sha256": "492a5c07e7d02a9f96effe2bb21d017a25151ead00df025f6fa453cc0e8b8603"
+    },
+    "C-2026": {
+      "path": "weights/classification/C-2026.pt",
+      "size_bytes": 578396896,
+      "sha256": "a0f03ca61d466290fadb79602bf8e4c9ed04171e0ae06a8b4ce7bb7906b18597"
+    },
+    "R-503": {
+      "path": "weights/classification/R-503.pt",
+      "size_bytes": 579490713,
+      "sha256": "c808b5073e4f484d54bcd062f50d27e8984edd1f12334a919b16d848c1d7121c"
+    },
+    "R-1208": {
+      "path": "weights/classification/R-1208.pt",
+      "size_bytes": 579490713,
+      "sha256": "90f02f79e93f3b865d2910b3f60311df4a3577a2dc79cd58aea1374ff14e7ebf"
+    },
+    "TotalSegmentator-297": {
+      "path": "weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "size_bytes": 164939235,
+      "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+    },
+    "TotalSegmentator-298": {
+      "path": "weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+      "size_bytes": 164951587,
+      "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+    }
+  },
+  "tests": {
+    "python_syntax": {
+      "status": "PASS",
+      "files": [
+        "code/infer.py",
+        "code/package_submission.py",
+        "code/verify_submission.py",
+        "code/shard_merge.py"
+      ]
+    },
+    "shell_syntax": {
+      "status": "PASS",
+      "files": [
+        "scripts/run_inference.sh",
+        "scripts/run_dual_gpu.sh",
+        "scripts/verify.sh"
+      ]
+    },
+    "credential_validation_matrix": {
+      "status": "PASS",
+      "cases": [
+        "valid complete credential",
+        "NIfTI SHA mismatch",
+        "classifier weight SHA mismatch",
+        "missing classifier member",
+        "nonfinite logit",
+        "saved probability mismatch",
+        "fusion mismatch",
+        "threshold mismatch",
+        "config mismatch",
+        "protocol mismatch",
+        "aortic prior model identity mismatch",
+        "aortic prior content mismatch",
+        "aortic prior cache mismatch"
+      ]
+    },
+    "single_card_cli_simulation": {
+      "status": "PASS",
+      "formal_passes_formal_flag_and_package_verify": true,
+      "development_requires_dev_and_skips_package_verify": true,
+      "package_failure_nonzero": true
+    },
+    "dual_card_cli_simulation": {
+      "status": "PASS",
+      "child_failure_nonzero": true,
+      "global_summary_published_on_failure": false,
+      "submission_published_on_failure": false
+    },
+    "shard_merge_simulation": {
+      "status": "PASS",
+      "valid_40_plus_40": true,
+      "duplicate_case_rejected": true,
+      "missing_case_rejected": true,
+      "member_forward_and_reuse_accounting_checked": true
+    },
+    "archived_formal_submission_verification": {
+      "status": "PASS",
+      "cases": 80,
+      "zip_members": 80,
+      "archive_read_from_zip": true,
+      "member_logits_and_fixed_fusion_recomputed": true,
+      "allow_legacy": true,
+      "formal_gpu_forward_count": 0
+    },
+    "authorized_val40_real_model_check": {
+      "status": "PASS",
+      "case_id": "CT202204071447",
+      "elapsed_seconds": 31.009,
+      "member_forwards": 5,
+      "native_shape": [
+        512,
+        512,
+        418
+      ],
+      "generated_hu_array_equal_to_E17_reference": true,
+      "member_logits": {
+        "C-503": 13.375,
+        "C-1208": 6.09375,
+        "C-2026": 6.15625,
+        "R-503": 4.09375,
+        "R-1208": 4.76171875
+      },
+      "p_final": 0.9930514573576481,
+      "predicted_label": 1,
+      "receipt_identity_validation": "PASS"
+    }
+  },
+  "reproduction_scope": {
+    "official_test80_new_generation": false,
+    "official_test80_new_classification": false,
+    "official_test80_labels_used": false,
+    "test_set_tuning": false,
+    "test_set_calibration": false
+  },
+  "deferred_by_user": [
+    "GitHub formal Test80 per-case privacy protection",
+    "130 GiB memory active protection",
+    "third-party model-weight redistribution licensing"
+  ],
+  "notes": [
+    "Original formal receipts and acceptance records were not overwritten.",
+    "The legacy archive remains verifiable directly from synthetic_CTA.zip without restoring extracted NIfTI or prior caches.",
+    "New runs record protocol, source snapshot, full model identity, prior identity, output hash, logits, probabilities, and separate new/reused member counts."
+  ]
+}

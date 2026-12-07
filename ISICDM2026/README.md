@@ -1,30 +1,51 @@
-# ISICDM-2026 Challenge 4
+# ISICDM-2026 Challenge 4 复现说明
 
-## System
+## 一、方法简介
 
-The frozen submission is **V5 + E16 G2**, an aorta-aware coarse-to-fine CTA synthesis pipeline with global and local complementary diagnosis.
+最终系统为 **V5＋E16 G2：主动脉解剖先验引导的增强CTA生成与全局—局部互补诊断系统**。
 
-V5 uses the original V2 auxiliary generator, V4 blended generator, and a four-channel 3D aortic refiner. The refiner adds a prior-weighted residual to the V4 image. The output retains the NCCT native three-dimensional grid and int16 Hounsfield units.
+V5先以2.5D模型生成全局增强CTA，再用主动脉先验引导的3D网络进行局部残差精修。诊断分支包括三个FlexiCT DeltaFusion全局成员（System C）和两个主动脉ROI局部残差成员（E15 G1）。各成员分别将Logit转换为概率，System C内部取三成员平均，E15 G1内部取两成员平均，两个分支再固定各占50%融合。分类阈值为0.5。
 
-System C runs three full E10 FlexiCT DeltaFusion members on paired NCCT and generated sCTA. E15 G1 runs two full E14 `RDeltaFusion(features=["aorta"])` members using physical aortic ROI patch occupancy. The final probability is the fixed average of the System C and E15 G1 probabilities. Each member applies sigmoid to its own logit before averaging. The final label uses `p_final >= 0.5`.
+## 二、目录结构
 
-No calibration, temperature scaling, test-time augmentation, or test-set tuning is used. V5 was trained on the Train160 generation lineage. The five diagnosis checkpoints were trained on Train158. The official final Test80 is used only for inference. No test labels were accessed, and no test metrics are reported.
+```text
+code/          生成、分类、几何预处理、分片合并、打包及验收源码
+weights/       10份正式模型文件
+configs/       冻结系统与推理协议
+environment/   已验证运行时信息及离线TotalSegmentator依赖
+scripts/       单卡、双卡及结果核验入口
+audit/         权重、输入、复现和提交验收记录
+submission/    本目录保存的官方提交文件
+runtime/       每次复现的病例凭证、日志和资源记录
+```
 
-## Runtime
+10份模型文件包括3份生成器权重、5份分类器权重，以及TotalSegmentator 3 mm和6 mm两个任务模型。分类器完整Checkpoint包含FlexiCT主干，可严格加载，无需额外的初始预训练权重。
 
-The validated environment is Python 3.12.3, PyTorch 2.9.0+ppu2.0.0, CUDA runtime 12.9, NumPy 1.26.0, SciPy 1.11.3, and NiBabel 5.5.0 on dual PPU-ZW810E accelerators. The included offline TotalSegmentator runtime is version 2.11.0 with nnU-Net v2 2.6.2 and SimpleITK 2.5.2. The runtime and its package metadata are included under `environment/totalsegmentator_pkgs`.
+## 三、运行环境
 
-Install the PPU SDK build of PyTorch 2.9.0+ppu2.0.0 with CUDA runtime 12.9 first, then install the standard Python dependencies with:
+| 依赖 | 已验证版本 |
+|---|---|
+| Python | 3.12.3 |
+| PyTorch | 2.9.0+ppu2.0.0 |
+| CUDA Runtime | 12.9 |
+| NumPy | 1.26.0 |
+| SciPy | 1.11.3 |
+| NiBabel | 5.5.0 |
+| TotalSegmentator | 2.11.0 |
+| nnUNetv2 | 2.6.2 |
+| SimpleITK | 2.5.2 |
+
+实际验证环境为双卡 PPU-ZW810E。请先安装与设备驱动匹配的PPU SDK及其PyTorch 2.9.0+ppu2.0.0运行时，再安装其余Python依赖：
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-The supplied scripts add the package's offline TotalSegmentator dependencies and weight paths automatically. Both TotalSegmentator model directories are included. No model download is needed. Only the validated PPU-ZW810E runtime has been exercised. Other accelerators and operating systems are unverified.
+TotalSegmentator及nnU-Net推理依赖已随包提供，两个任务模型及必要配置也已包含。推理脚本使用包内离线依赖，不需要下载模型。普通NVIDIA GPU和其他操作系统尚未实测。代码运行还要求PyTorch加速器接口、CUDA兼容运行时及BF16支持，不能据此视作已通过这些环境的验证。
 
-## Inputs
+## 四、输入数据
 
-Pass a directory of 3D NIfTI NCCT files named with the `_plain_0000.nii.gz` suffix.
+输入为三维平扫CT NIfTI文件，文件名以`_plain_0000.nii.gz`结尾。病例编号保留该后缀之前的原始字符串。
 
 ```text
 test-main/
@@ -33,34 +54,81 @@ test-main/
 └── ...
 ```
 
-Case IDs are the exact filename prefix before `_plain_0000.nii.gz`. Input identity, spatial metadata, dtype, NIfTI scaling, and finite HU values are checked before inference. The input files are not copied into this reproduction package. Supply the input directory explicitly when running or verifying the model.
+正式复现会逐例核对冻结Test80清单中的SHA256、图像尺寸、affine、qform、sform、间距、数据类型和NIfTI缩放信息。不需要真实增强CTA、诊断标签或人工分割标注。
 
-## Run
+## 五、单卡正式复现
 
-Single accelerator:
-
-```bash
-bash scripts/run_inference.sh /path/to/test-main /path/to/output cuda:0
-```
-
-Dual accelerators for the frozen official Test80 queue:
+从本目录运行以下命令，输入病例必须与冻结Test80清单完全一致：
 
 ```bash
-bash scripts/run_dual_gpu.sh /path/to/test-main runtime/formal80
+bash scripts/run_inference.sh \
+    /path/to/test-main \
+    runtime/reproduction_single \
+    cuda:0
 ```
 
-The dual-GPU script uses the frozen case manifest, creates two deterministic shards, runs one persistent process per PPU, preserves completed case receipts for resumption, merges the completed outputs, builds the CSV and ZIP64 archive, then verifies both files. Any failed shard or verification exits with a nonzero status. The inference entrypoint can also resume completed per-case generation and classification records without regenerating verified sCTA files.
+脚本执行80例V5生成、五成员分类、固定E16 G2融合、打包和完整验收。结果写入`runtime/reproduction_single/`，不会覆盖本目录的既有`submission/`正式结果。中断后可使用相同命令恢复经过身份核验的病例。
 
-The official filenames are `submission/synthetic_CTA.zip` and `submission/predictions.csv`. The ZIP contains only 80 native-space `{case_id}_enhance.nii.gz` files. The CSV contains the columns `case_id,predicted_label,probability`, one row per case, with no true labels or auxiliary columns.
-
-Verify an existing official output with:
+最多4例的开发冷启动需显式指定`--dev`。此模式只运行推理，不生成正式ZIP和CSV：
 
 ```bash
-bash scripts/verify.sh runtime/formal80 /path/to/test-main
+bash scripts/run_inference.sh \
+    /path/to/dev-ncct \
+    runtime/development_check \
+    cuda:0 \
+    --dev
 ```
 
-## Package Contents
+## 六、双卡正式复现
 
-`code/` contains the V5 generator, TotalSegmentator aortic prior construction, FlexiCT-based classifiers, E15 geometry projection and preprocessing, fixed E16 G2 fusion, packaging, and verification code. `weights/` contains ten required model files: three generation weights, five diagnosis weights, and two TotalSegmentator task checkpoints. The standalone FlexiCT pretrained weight is not included because every full diagnosis checkpoint contains the complete backbone and strict `pretrained=False` loading has been verified.
+```bash
+bash scripts/run_dual_gpu.sh \
+    /path/to/test-main \
+    runtime/reproduction_dual
+```
 
-`configs/final_system.json` and `configs/inference_protocol.json` freeze model identity, precision, threshold, probability formula, output format, and failure behavior. `audit/` records model and input identities, resource samples, reproduction acceptance, and submission acceptance. Third-party attribution and licensing notes are in `THIRD_PARTY_NOTICES.md`.
+脚本按冻结清单将病例确定性地分为两个不重叠分片，各由一张卡上的持久进程处理。两个进程分别写入分片汇总。只有两个进程均成功退出后，主进程才会核对两片病例ID、完整病例凭证及分片CSV，并确认病例集合恰好等于Test80清单，再生成全局汇总、ZIP和CSV。分片失败时不会发布成功汇总，已通过核验的病例制品可供后续恢复。
+
+## 七、输出文件
+
+每次正式运行的结果位于其输出目录下的`submission/`：
+
+```text
+synthetic_CTA.zip
+predictions.csv
+```
+
+ZIP内含80份`{case_id}_enhance.nii.gz`。影像保留原始NCCT的空间几何及实际int16 HU值。CSV包含一行表头和80条病例记录：
+
+```csv
+case_id,predicted_label,probability
+```
+
+其中`predicted_label`为0或1，`probability`为主动脉夹层预测概率。
+
+## 八、结果核验
+
+核验一次新复现的输出：
+
+```bash
+bash scripts/verify.sh \
+    runtime/reproduction_dual \
+    /path/to/test-main \
+    runtime/reproduction_dual/submission
+```
+
+核验本次正式归档结果时，原始凭证采用早期版本格式，需显式允许兼容模式：
+
+```bash
+bash scripts/verify.sh \
+    runtime/formal80 \
+    /path/to/test-main \
+    submission \
+    --allow-legacy
+```
+
+验收会核对冻结模型及协议身份、病例和输入身份、五个成员权重SHA256、成员Logit及概率、FP64固定融合公式、类别阈值、ZIP中影像SHA256与空间/HU信息，以及CSV和ZIP病例集合。归档状态下可直接从ZIP读取影像验收，无需恢复解压NIfTI、先验缓存或再次运行分类器。
+
+## 九、复现范围
+
+Test80仅用于本次冻结系统推理，未使用测试标签，未进行测试集调参或校准。官方测试指标由主办方统一计算。本包已经在双卡PPU-ZW810E环境完成验证，普通NVIDIA GPU及其他操作系统尚未实际验证。
