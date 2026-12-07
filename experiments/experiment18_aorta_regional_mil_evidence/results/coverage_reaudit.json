@@ -1,0 +1,126 @@
+{
+  "status": "COMPLETE",
+  "at_bjt": "2026-12-07T04:20:35+08:00",
+  "cohort": "authorized Val40 only",
+  "method": "recomputed NCCT aortic-prior voxel centers against classifier physical support from source NIfTI geometry and verified V5 bounds_dhw",
+  "coverage_summary": {
+    "n": 40,
+    "mean": 0.9587783678181683,
+    "min": 0.8161440212949774,
+    "p10": 0.8881700329426994,
+    "median": 0.9741650641744422,
+    "p90": 1.0,
+    "max": 1.0,
+    "below_0_90": 6,
+    "touching_classifier_boundary": 34
+  },
+  "reused_intersection_count_match": true,
+  "groups": {
+    "G2": {
+      "n": 40,
+      "errors": 2,
+      "coverage_vs_error_spearman": 0.035546736688229046,
+      "coverage_vs_normalized_effective_n_spearman": {
+        "region_attention": -0.17392106088087408
+      },
+      "error_by_case": {},
+      "normalized_effective_n_by_case": {
+        "region_attention": {}
+      }
+    },
+    "G3": {
+      "n": 40,
+      "errors": 2,
+      "coverage_vs_error_spearman": -0.015234315723526733,
+      "coverage_vs_normalized_effective_n_spearman": {
+        "region_attention": -0.03192707457184733
+      },
+      "error_by_case": {},
+      "normalized_effective_n_by_case": {
+        "region_attention": {}
+      }
+    },
+    "G4": {
+      "n": 40,
+      "errors": 2,
+      "coverage_vs_error_spearman": -0.015234315723526733,
+      "coverage_vs_normalized_effective_n_spearman": {
+        "region_attention": -0.016874369743679073
+      },
+      "error_by_case": {},
+      "normalized_effective_n_by_case": {
+        "region_attention": {}
+      }
+    },
+    "G5": {
+      "n": 40,
+      "errors": 0,
+      "coverage_vs_error_spearman": null,
+      "coverage_vs_normalized_effective_n_spearman": {
+        "patch_attention": -0.07679755775390305
+      },
+      "error_by_case": {},
+      "normalized_effective_n_by_case": {
+        "patch_attention": {}
+      }
+    },
+    "G6": {
+      "n": 40,
+      "errors": 2,
+      "coverage_vs_error_spearman": -0.1828117886823208,
+      "coverage_vs_normalized_effective_n_spearman": {
+        "region_attention": -0.17392106088087408
+      },
+      "error_by_case": {},
+      "normalized_effective_n_by_case": {
+        "region_attention": {}
+      }
+    },
+    "G7": {
+      "n": 40,
+      "errors": 2,
+      "coverage_vs_error_spearman": -0.015234315723526733,
+      "coverage_vs_normalized_effective_n_spearman": {
+        "region_attention": 0.16136116067393114
+      },
+      "error_by_case": {},
+      "normalized_effective_n_by_case": {
+        "region_attention": {}
+      }
+    },
+    "G8": {
+      "n": 40,
+      "errors": 2,
+      "coverage_vs_error_spearman": -0.015234315723526733,
+      "coverage_vs_normalized_effective_n_spearman": {
+        "outer_attention": 0.024832169111436816,
+        "inner_attention": -0.19319235814496208
+      },
+      "error_by_case": {},
+      "normalized_effective_n_by_case": {
+        "outer_attention": {},
+        "inner_attention": {}
+      }
+    },
+    "G9": {
+      "n": 40,
+      "errors": 2,
+      "coverage_vs_error_spearman": -0.015234315723526733,
+      "coverage_vs_normalized_effective_n_spearman": {
+        "outer_attention": -0.023681643901640514,
+        "inner_attention": -0.1989449841939436
+      },
+      "error_by_case": {},
+      "normalized_effective_n_by_case": {
+        "outer_attention": {},
+        "inner_attention": {}
+      }
+    }
+  },
+  "authorization": {
+    "queue_sha256": "66247417ba92a41862c0ff41cae4ce3b049be549ae1be9f2c7fbc7ce7d0dc900",
+    "old_Test200_accessed": false,
+    "new_Test80_accessed": false
+  },
+  "limitation": "Val40 coverage and attention correlations are descriptive only and use a small single development cohort."
+}

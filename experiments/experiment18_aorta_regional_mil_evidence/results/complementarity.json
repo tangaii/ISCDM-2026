@@ -1,0 +1,13 @@
+{
+  "status": "NOT_RUN",
+  "reason": "The unique OOF and robustness ranked G8 candidate failed the frozen Val40 confirmation thresholds. The protocol does not permit substituting G5 after Val40 results are observed.",
+  "predeclared_formula": "p_arme_c = (p_system_c + p_arme) / 2.0",
+  "system_c_oof_source": "E16 three-member matched-lineage OOF",
+  "system_c_full_source": "E10 original three full-fit production members",
+  "arme_candidate": "G8",
+  "val40_confirmation_pass": false,
+  "blend_predictions_generated": false,
+  "metrics": "NOT_RUN",
+  "new_Test80_access": false,
+  "old_Test200_new_access": false
+}

@@ -1,0 +1,316 @@
+{
+  "status": "COMPLETE",
+  "group": "G8",
+  "at_bjt": "2026-12-07T04:06:46+08:00",
+  "robustness_protocol_sha256": "a743e5df5b693f7dd935de66c6c76debe2cd285942e2200c30c9cf94b99a66ce",
+  "stressors": {
+    "oof158/clean": {
+      "n": 158,
+      "positive": 78,
+      "negative": 80,
+      "auroc": 0.9299679487179487,
+      "acc": 0.8544303797468354,
+      "ba": 0.8551282051282052,
+      "sen": 0.9102564102564102,
+      "spe": 0.8,
+      "f1": 0.8606060606060606,
+      "brier": 0.11850297109819678,
+      "logloss": 0.4400096788872227,
+      "ece": 0.10692179695807477,
+      "tn": 64,
+      "fp": 16,
+      "fn": 7,
+      "tp": 71,
+      "threshold": 0.5
+    },
+    "oof158/thickness": {
+      "n": 158,
+      "positive": 78,
+      "negative": 80,
+      "auroc": 0.9278846153846153,
+      "acc": 0.8544303797468354,
+      "ba": 0.8548076923076923,
+      "sen": 0.8846153846153846,
+      "spe": 0.825,
+      "f1": 0.8571428571428571,
+      "brier": 0.1196516944283186,
+      "logloss": 0.43743265441210827,
+      "ece": 0.0935333673929511,
+      "tn": 66,
+      "fp": 14,
+      "fn": 9,
+      "tp": 69,
+      "threshold": 0.5
+    },
+    "oof158/blur": {
+      "n": 158,
+      "positive": 78,
+      "negative": 80,
+      "auroc": 0.9278846153846153,
+      "acc": 0.8544303797468354,
+      "ba": 0.8551282051282052,
+      "sen": 0.9102564102564102,
+      "spe": 0.8,
+      "f1": 0.8606060606060606,
+      "brier": 0.12099769467735048,
+      "logloss": 0.4542978774130952,
+      "ece": 0.10452343760188476,
+      "tn": 64,
+      "fp": 16,
+      "fn": 7,
+      "tp": 71,
+      "threshold": 0.5
+    },
+    "oof158/noise_gain": {
+      "n": 158,
+      "positive": 78,
+      "negative": 80,
+      "auroc": 0.9264423076923077,
+      "acc": 0.8544303797468354,
+      "ba": 0.8551282051282052,
+      "sen": 0.9102564102564102,
+      "spe": 0.8,
+      "f1": 0.8606060606060606,
+      "brier": 0.12127494686537775,
+      "logloss": 0.45531123902576515,
+      "ece": 0.11266537923687776,
+      "tn": 64,
+      "fp": 16,
+      "fn": 7,
+      "tp": 71,
+      "threshold": 0.5
+    },
+    "val40/clean": {
+      "n": 40,
+      "positive": 20,
+      "negative": 20,
+      "auroc": 1.0,
+      "acc": 0.95,
+      "ba": 0.95,
+      "sen": 1.0,
+      "spe": 0.9,
+      "f1": 0.9523809523809523,
+      "brier": 0.024864899971810222,
+      "logloss": 0.0820257685420444,
+      "ece": 0.061912765549663074,
+      "tn": 18,
+      "fp": 2,
+      "fn": 0,
+      "tp": 20,
+      "threshold": 0.5
+    },
+    "val40/thickness": {
+      "n": 40,
+      "positive": 20,
+      "negative": 20,
+      "auroc": 1.0,
+      "acc": 0.95,
+      "ba": 0.95,
+      "sen": 1.0,
+      "spe": 0.9,
+      "f1": 0.9523809523809523,
+      "brier": 0.024669922157400978,
+      "logloss": 0.081034915265831,
+      "ece": 0.06115494301962319,
+      "tn": 18,
+      "fp": 2,
+      "fn": 0,
+      "tp": 20,
+      "threshold": 0.5
+    },
+    "val40/blur": {
+      "n": 40,
+      "positive": 20,
+      "negative": 20,
+      "auroc": 1.0,
+      "acc": 0.925,
+      "ba": 0.925,
+      "sen": 1.0,
+      "spe": 0.85,
+      "f1": 0.9302325581395349,
+      "brier": 0.02769843839919628,
+      "logloss": 0.08474596460953127,
+      "ece": 0.061229997126455625,
+      "tn": 17,
+      "fp": 3,
+      "fn": 0,
+      "tp": 20,
+      "threshold": 0.5
+    },
+    "val40/noise_gain": {
+      "n": 40,
+      "positive": 20,
+      "negative": 20,
+      "auroc": 1.0,
+      "acc": 0.95,
+      "ba": 0.95,
+      "sen": 1.0,
+      "spe": 0.9,
+      "f1": 0.9523809523809523,
+      "brier": 0.02151262131138012,
+      "logloss": 0.07597386774649151,
+      "ece": 0.06000437286100688,
+      "tn": 18,
+      "fp": 2,
+      "fn": 0,
+      "tp": 20,
+      "threshold": 0.5
+    }
+  },
+  "clean_replay_max_abs_logit_difference": 0.0,
+  "members": {
+    "oof": {
+      "fold1/seed503": {
+        "stress_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/robustness/G8/oof_fold1/seed503.csv",
+        "stress_sha256": "d9c2a26fb5c73cc310420352ff14cfc82e499360df3626cd5a4c15abec46249f",
+        "mechanism_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/mechanism/G8/oof_fold1/seed503.csv",
+        "weight_sha256": "5c17ecd506bf13b9c2bc08ca80b80bbfaeb8cbc3c3717b21d0b6a846f7d95447"
+      },
+      "fold1/seed1208": {
+        "stress_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/robustness/G8/oof_fold1/seed1208.csv",
+        "stress_sha256": "b6df9a1d19bd7c340973ebb249568d4ee39a04e253af9de5d81951c3bf1e3822",
+        "mechanism_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/mechanism/G8/oof_fold1/seed1208.csv",
+        "weight_sha256": "202fbe0662330ab96789a732c0fb4397db3b9b2c93c4550f66f47d53e0306145"
+      },
+      "fold2/seed503": {
+        "stress_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/robustness/G8/oof_fold2/seed503.csv",
+        "stress_sha256": "f25c0265c5ae479475e9b0d5be7c8fc99e49b8e9ce83e1e07e8d3bdf244ffbe1",
+        "mechanism_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/mechanism/G8/oof_fold2/seed503.csv",
+        "weight_sha256": "a5515c1eaa8ee05ffd460136c6873888cde19a0afb7b900df73dd7b366bbddd3"
+      },
+      "fold2/seed1208": {
+        "stress_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/robustness/G8/oof_fold2/seed1208.csv",
+        "stress_sha256": "d72f66502c3c7e1cf847bea31c9dc836b67fe3a5215f71f50e11b4738271acaf",
+        "mechanism_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/mechanism/G8/oof_fold2/seed1208.csv",
+        "weight_sha256": "e28f121791cf69018f6d2d5ac98111a14eadb7380345108f647f896bac6e9e9b"
+      },
+      "fold3/seed503": {
+        "stress_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/robustness/G8/oof_fold3/seed503.csv",
+        "stress_sha256": "c71bfd43f21fc44d1c5d05edb0e424c3f2900cb77c2c9d5af8687385e55079b0",
+        "mechanism_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/mechanism/G8/oof_fold3/seed503.csv",
+        "weight_sha256": "f3747b7b1ef5fc29f8f9984fe47a81f19fdd4c2abeeb423a834f5302bcde0009"
+      },
+      "fold3/seed1208": {
+        "stress_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/robustness/G8/oof_fold3/seed1208.csv",
+        "stress_sha256": "2f60c8d190026e32391d2215a6803052510d77fdd453179bfd4dd1e2b53d5c7a",
+        "mechanism_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/mechanism/G8/oof_fold3/seed1208.csv",
+        "weight_sha256": "4104e8a141f23a9513da99e0d09d6d69982a538fdd128deca4dccbab1e0c319c"
+      },
+      "fold4/seed503": {
+        "stress_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/robustness/G8/oof_fold4/seed503.csv",
+        "stress_sha256": "c58185e4fd9aeb2630be5aa8fd8c223b579c4144933b5a1a3dc0e0ae39d5a98c",
+        "mechanism_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/mechanism/G8/oof_fold4/seed503.csv",
+        "weight_sha256": "f641b438c05389bef6138a56024226ae6fdb1542aa613ddc1574a2de49c32479"
+      },
+      "fold4/seed1208": {
+        "stress_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/robustness/G8/oof_fold4/seed1208.csv",
+        "stress_sha256": "af2840e69c9eb7cf2f08c71651eda141c1aaf6453af2574c950bfe45a10da3a5",
+        "mechanism_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/mechanism/G8/oof_fold4/seed1208.csv",
+        "weight_sha256": "10a1a397fc1c160977bc0f220350bd72f0645419925eccb2e1b18b324199badc"
+      },
+      "fold5/seed503": {
+        "stress_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/robustness/G8/oof_fold5/seed503.csv",
+        "stress_sha256": "28d9857a06b40a5121e76625af590cd12c0c42c59ec20e0e1ded63c597c95a4e",
+        "mechanism_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/mechanism/G8/oof_fold5/seed503.csv",
+        "weight_sha256": "a48f6cda1a5a2d4c38991681049aee9914a4048ba3f5d03b1e90b0c14d2e45d7"
+      },
+      "fold5/seed1208": {
+        "stress_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/robustness/G8/oof_fold5/seed1208.csv",
+        "stress_sha256": "3240a1508f92192d568954086e2871e992901545ac430e3acd350c5043860f60",
+        "mechanism_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/mechanism/G8/oof_fold5/seed1208.csv",
+        "weight_sha256": "2e7c0a1a1d3b63395d971a6afab42a2557008ce27004a1e478e1d7b86db1315a"
+      }
+    },
+    "val": {
+      "seed503": {
+        "stress_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/robustness/G8/val40/seed503.csv",
+        "stress_sha256": "046ae85894c1f51ca70e26919a30d3334d7b000c98587d3059e95adfdbf5352f",
+        "mechanism_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/mechanism/G8/val40/seed503.csv",
+        "weight_sha256": "a308599fc0ae7bdad97a02938591671342cdefa73e0dc344a80ea002d9ecdf56"
+      },
+      "seed1208": {
+        "stress_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/robustness/G8/val40/seed1208.csv",
+        "stress_sha256": "fd0c4043dca86d46a849972c99d4c1b87663bc52624b06ed0221cf726143bdca",
+        "mechanism_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/mechanism/G8/val40/seed1208.csv",
+        "weight_sha256": "4f360e49b6c2981c890221017a524545cb9bcf7f6361b56dfeb38b99a4b9dd2c"
+      }
+    }
+  },
+  "mechanism": {
+    "available": true,
+    "records": 396,
+    "interventions": {
+      "anatomy_only_probability": {
+        "n": 396,
+        "mean_probability": 0.47181442137479235,
+        "mean_absolute_change_from_clean": 0.06510072130768901
+      },
+      "inner_disabled_probability": {
+        "n": 396,
+        "mean_probability": 0.5127908468600647,
+        "mean_absolute_change_from_clean": 0.024020320071208308
+      },
+      "outer_disabled_probability": {
+        "n": 396,
+        "mean_probability": 0.49552799933115144,
+        "mean_absolute_change_from_clean": 0.04148666003120437
+      },
+      "spatial_d_shift_probability": {
+        "n": 396,
+        "mean_probability": 0.5137762095473472,
+        "mean_absolute_change_from_clean": 0.028949382778951895
+      },
+      "removed_top_contribution_probability": {
+        "n": 396,
+        "mean_probability": 0.5095209286524767,
+        "mean_absolute_change_from_clean": 0.027184330781956124
+      },
+      "removed_top_attention_probability": {
+        "n": 396,
+        "mean_probability": 0.5142395562133831,
+        "mean_absolute_change_from_clean": 0.027059249528311534
+      },
+      "removed_random_region_probability": {
+        "n": 396,
+        "mean_probability": 0.5327025704277148,
+        "mean_absolute_change_from_clean": 0.008374726397354796
+      },
+      "removed_top3_probability": {
+        "n": 396,
+        "mean_probability": 0.449632649332295,
+        "mean_absolute_change_from_clean": 0.08707322996777403
+      },
+      "removed_random3_probability": {
+        "n": 396,
+        "mean_probability": 0.5364262593846887,
+        "mean_absolute_change_from_clean": 0.014110074458291547
+      }
+    },
+    "outer_attention": {
+      "valid_n": 13.681818181818182,
+      "max": 0.21546394368539554,
+      "top3": 0.5337512722671635,
+      "top5": 0.7381150060229831,
+      "effective_n": 7.68504643455474,
+      "normalized_effective_n": 0.5632140863734645,
+      "entropy": 2.224828386246556,
+      "prior_correlation": 0.9690298708909325,
+      "valid_region_count": null
+    },
+    "inner_attention": {
+      "valid_n": 7.446405446405446,
+      "max": 0.48010452594767267,
+      "top3": 0.8295015906982953,
+      "top5": 0.9346919667929422,
+      "effective_n": 3.654515284383383,
+      "normalized_effective_n": 0.5296547337988318,
+      "entropy": 1.32247676831526,
+      "prior_correlation": 0.9831972515005385,
+      "valid_region_count": 13.681818181818182
+    },
+    "local_decomposition_fp32_max_abs_error": 9.5367431640625e-07,
+    "local_decomposition_fp32_max_relative_error": 2.1604645894512942e-07,
+    "local_decomposition_vs_actual_forward_max_abs_error": 0.03173255920410156,
+    "local_forward_precision_difference_max_abs_error": 0.03173255920410156
+  }
+}

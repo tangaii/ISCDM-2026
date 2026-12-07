@@ -1,0 +1,42 @@
+{
+  "status": "COMPLETE",
+  "kind": "coverage",
+  "arguments": [],
+  "started_at_bjt": "2026-12-07T04:20:26+08:00",
+  "finished_at_bjt": "2026-12-07T04:20:36+08:00",
+  "elapsed_seconds": 10.185575254261494,
+  "initial_memory": {
+    "current": 86718492672,
+    "limit": 180388626432,
+    "anon": 2493460480,
+    "file": 84039352320,
+    "failcnt": 0,
+    "oom_kill": 0
+  },
+  "observed_peak": {
+    "current": 86840078336,
+    "anon": 2613473280,
+    "file": 84039352320
+  },
+  "initial_ppu": {
+    "0": {
+      "used_mib": 2,
+      "total_mib": 98304,
+      "utilization": 0
+    },
+    "1": {
+      "used_mib": 2,
+      "total_mib": 98304,
+      "utilization": 0
+    }
+  },
+  "peak_ppu_mib": {
+    "0": 2,
+    "1": 2
+  },
+  "minimum_disk_free_bytes": 713323683840,
+  "cgroup_limit_verified": true,
+  "new_Test80_access": false,
+  "old_Test200_new_access": false,
+  "error": null
+}

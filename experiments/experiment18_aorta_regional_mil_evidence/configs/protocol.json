@@ -1,0 +1,255 @@
+{
+  "name": "ARME++ Aorta-aware Regional and Multi-granularity Evidence Learning",
+  "status": "FROZEN_BEFORE_TRAINING",
+  "frozen_at_bjt": "2026-12-06T23:27:15+08:00",
+  "authority": {
+    "workspace_repo_commit": "3112cd5ca85e2c17cd05fd933ff4d7020fc1ed50",
+    "workspace_git_metadata_available": false
+  },
+  "cohorts": {
+    "train": "Train158, 78 positive and 80 negative",
+    "validation": "Val40, 20 positive and 20 negative",
+    "old_Test200": "no new case-level access",
+    "new_Test80": "untouched"
+  },
+  "upstream": {
+    "E13": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence",
+    "E14": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion",
+    "E15": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning",
+    "E10": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization",
+    "E07": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation",
+    "V5": "fixed existing generated cache"
+  },
+  "groups": {
+    "G0": {
+      "method": "E14 G1 raw DeltaFusion, no ROI",
+      "granularity": "global",
+      "attention": false,
+      "mass_prior": false,
+      "global_bce": false,
+      "new_tasks": 0
+    },
+    "G1": {
+      "method": "E15 G1 / E14 G2 global plus whole-aorta residual",
+      "granularity": "whole ROI",
+      "attention": false,
+      "mass_prior": true,
+      "global_bce": false,
+      "new_tasks": 0
+    },
+    "G2": {
+      "method": "regional nonlinearity then fixed mass pooling",
+      "granularity": "14 axial regions",
+      "attention": false,
+      "mass_prior": true,
+      "global_bce": false,
+      "new_tasks": 12
+    },
+    "G3": {
+      "method": "regional gated MIL with mass prior",
+      "granularity": "14 axial regions",
+      "attention": true,
+      "mass_prior": true,
+      "global_bce": false,
+      "new_tasks": 12
+    },
+    "G4": {
+      "method": "G3 plus auxiliary global BCE lambda=0.5",
+      "granularity": "14 axial regions",
+      "attention": true,
+      "mass_prior": true,
+      "global_bce": true,
+      "new_tasks": 12
+    },
+    "G5": {
+      "method": "direct patch gated MIL with mass prior",
+      "granularity": "1400-grid aortic patches",
+      "attention": true,
+      "mass_prior": true,
+      "global_bce": false,
+      "new_tasks": 12
+    },
+    "G6": {
+      "method": "G2 plus auxiliary global BCE lambda=0.5",
+      "granularity": "14 axial regions",
+      "attention": false,
+      "mass_prior": true,
+      "global_bce": true,
+      "new_tasks": 12
+    },
+    "G7": {
+      "method": "regional gated MIL without inter-region mass prior",
+      "granularity": "14 axial regions",
+      "attention": true,
+      "mass_prior": false,
+      "global_bce": false,
+      "new_tasks": 12
+    },
+    "G8": {
+      "method": "inner patch attention and outer region attention, both with mass prior",
+      "granularity": "patch to region to patient",
+      "attention": "two-level",
+      "mass_prior": true,
+      "global_bce": false,
+      "new_tasks": 12
+    },
+    "G9": {
+      "method": "G8 plus auxiliary global BCE lambda=0.5",
+      "granularity": "patch to region to patient",
+      "attention": "two-level",
+      "mass_prior": true,
+      "global_bce": true,
+      "new_tasks": 12
+    }
+  },
+  "training": {
+    "seeds": [
+      503,
+      1208
+    ],
+    "optimizer": "AdamW",
+    "backbone_lr": 8e-06,
+    "head_lr": 0.0002,
+    "weight_decay": 0.05,
+    "gradient_clip": 1.0,
+    "effective_batch": 4,
+    "microbatch": 2,
+    "epochs": 15,
+    "full_updates": 600,
+    "oof_updates": 480,
+    "precision": "BF16 autocast; FP32 parameters and optimizer state",
+    "scheduler": "constant",
+    "workers": 0,
+    "cpu_threads": 2,
+    "checkpoint": "fixed final epoch",
+    "threshold": 0.5,
+    "ensemble": "arithmetic mean of seed sigmoid probabilities in FP64"
+  },
+  "oof": {
+    "fold_source": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/folds.json",
+    "fold_sha256": "2d54d3b1fd32174320d8516e10623b3b6502b39db46eab07ee972e65d9f75cd8",
+    "fold_count": 5,
+    "scope": "classifier OOF conditional on frozen V5 generator",
+    "per_group": "2 full fits and 10 fold fits",
+    "identity": "case, patient group, label, fold and source checkpoint hashes"
+  },
+  "input": {
+    "DHW": [
+      224,
+      160,
+      160
+    ],
+    "spacing_mm": 1.5,
+    "patch_size": 16,
+    "patch_grid": [
+      14,
+      10,
+      10
+    ],
+    "patch_count": 1400,
+    "embedding_dim": 864,
+    "roi_cache": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/cache/region_token_masks.npz",
+    "roi_cache_sha256": "c8007132540a54590f80399f8719e96dc7c7c459acf71c551d9b7c919244d3df",
+    "global_path": "unchanged E10 DeltaFusion: paired 864 CLS, raw HU delta pooled 4x4x4 to 64, 1792 to 256 to 1"
+  },
+  "local": {
+    "projection": "864 to 128 Linear, LayerNorm, GELU separately for NCCT and V5 sCTA",
+    "region_encoder": "LayerNorm(384), Linear(384,128), GELU",
+    "residual": "patient-level Dropout(0.15), Linear(128,1), final linear zero initialized",
+    "attention": "Ilse et al. ICML 2018 gated attention, hidden size 64, final score layer zero initialized",
+    "mass_prior": "log of strictly positive ROI occupancy mass added only for valid instances",
+    "global_bce_lambda": 0.5,
+    "third_local_slot": "zero"
+  },
+  "design": {
+    "G2_vs_G1": "delayed regional nonlinear evidence aggregation",
+    "G3_vs_G2": "adaptive regional evidence attention",
+    "G3_vs_G7": "inter-region anatomical occupancy prior",
+    "G5_vs_G3": "direct patch versus regional evidence attention",
+    "G8_vs_G3": "within-region patch selection",
+    "G8_vs_G5": "hierarchical versus flat patch MIL",
+    "G4_G6_G3_G2": "2x2 attention and auxiliary-global-BCE factorial design",
+    "G9_vs_G8": "auxiliary global BCE for hierarchical MIL"
+  },
+  "selection": {
+    "reference": "E15 G1",
+    "noninferiority": {
+      "auroc_drop_max": 0.005,
+      "ba_drop_max": 0.0125,
+      "sen_drop_max": 0.025,
+      "spe_drop_max": 0.025,
+      "brier_increase_max": 0.005,
+      "logloss_increase_max": 0.05
+    },
+    "benefit": [
+      "AUROC increase >=0.005",
+      "BA increase >=0.02 with AUROC not decreasing",
+      "all AUROC, BA, SEN, SPE nondecreasing and Brier decreases >=0.005 and LogLoss decreases >=0.02"
+    ],
+    "robustness": {
+      "worst_stress_ba_drop_max": 0.025,
+      "worst_stress_sen_drop_max": 0.05,
+      "missing": "FAIL_CLOSED"
+    },
+    "ranking": "0.60 AUROC + 0.15 ACC + 0.15 F1 + 0.10 min(SEN,SPE)",
+    "freeze": "one candidate based on full OOF and robustness before Val40 confirmation",
+    "val_confirm": {
+      "auroc_min": 0.995,
+      "acc_min": 0.975,
+      "sen_min": 0.95,
+      "spe_min": 0.95
+    },
+    "deployment": "NO_GO_REPLACEMENT, V5 + System C remains frozen"
+  },
+  "resource": {
+    "container_cgroup_limit_gib": 168,
+    "experiment_budget_gib": 130,
+    "initial_concurrency": "one training job per PPU",
+    "target_concurrency": 4,
+    "optional_max_concurrency": 6,
+    "memory_paths": [
+      "/sys/fs/cgroup/memory/memory.usage_in_bytes",
+      "/sys/fs/cgroup/memory/memory.limit_in_bytes",
+      "/sys/fs/cgroup/memory/memory.max_usage_in_bytes",
+      "/sys/fs/cgroup/memory/memory.stat",
+      "/sys/fs/cgroup/memory/memory.failcnt",
+      "/sys/fs/cgroup/memory/memory.oom_control"
+    ],
+    "deadline_bjt": "2026-12-07T09:00:00+08:00"
+  },
+  "planned_new_training": {
+    "groups": [
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "G7",
+      "G8",
+      "G9"
+    ],
+    "groups_count": 8,
+    "tasks": 96,
+    "updates": 48000,
+    "core_priority": [
+      "G2",
+      "G3",
+      "G4",
+      "G8",
+      "G9"
+    ],
+    "core_tasks": 60,
+    "core_updates": 30000
+  },
+  "authorization": {
+    "allowed_splits": [
+      "train",
+      "val"
+    ],
+    "real_CTA_in_classifier": false,
+    "new_Test80_access": false,
+    "new_old_Test200_access": false,
+    "V5_generator_retrained": false,
+    "training_inputs": "existing audited NCCT and fixed V5 caches"
+  }
+}

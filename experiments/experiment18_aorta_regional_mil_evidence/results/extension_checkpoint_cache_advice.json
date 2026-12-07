@@ -1,0 +1,29 @@
+{
+  "at_bjt": "2026-12-07T02:13:33+0800",
+  "status": "PASS",
+  "files": 20,
+  "bytes_advised": 11590762956,
+  "scope": "completed E18 checkpoint files only; no active training task uses them",
+  "task_ids": [
+    "G5-full-503",
+    "G5-full-1208",
+    "G6-full-503",
+    "G6-full-1208",
+    "G7-full-503",
+    "G7-full-1208",
+    "G5-fold1-503",
+    "G5-fold1-1208",
+    "G6-fold1-503",
+    "G6-fold1-1208",
+    "G7-fold1-503",
+    "G7-fold1-1208",
+    "G5-fold2-503",
+    "G5-fold2-1208",
+    "G6-fold2-503",
+    "G6-fold2-1208",
+    "G7-fold2-503",
+    "G7-fold2-1208",
+    "G5-fold3-503",
+    "G5-fold3-1208"
+  ]
+}

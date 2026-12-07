@@ -1,0 +1,379 @@
+{
+  "status": "FROZEN",
+  "frozen_at_bjt": "2026-12-07T00:03:01+08:00",
+  "workspace_repo_commit": "3112cd5ca85e2c17cd05fd933ff4d7020fc1ed50",
+  "workspace_git_metadata_available": false,
+  "external_code_references": [
+    {
+      "name": "AttentionDeepMIL official PyTorch model.py",
+      "repository": "https://github.com/AMLab-Amsterdam/AttentionDeepMIL",
+      "commit": "eb0434ba2795711a45d693d60120ae53532b1b93",
+      "file": "model.py",
+      "raw_sha256": "21775302071de4e811ae70330c06fae31a3029e85c6be0c5b1aaab4a08789df4",
+      "license": "MIT",
+      "use": "reference for the ICML 2018 gated attention equation; implementation adapted in E18"
+    },
+    {
+      "name": "DSMIL official dsmil.py",
+      "repository": "https://github.com/binli123/dsmil-wsi",
+      "commit": "80465ed534ac49b5e550833da56c27936f0b9440",
+      "file": "dsmil.py",
+      "raw_sha256": "718c9c0a5881575b20ec1dc5b2d7cc754f8643885f3b3bf864a465894dcd59d5",
+      "license": "MIT",
+      "use": "multi-instance design reference; no full reproduction"
+    },
+    {
+      "name": "Attention-based Deep Multiple Instance Learning",
+      "paper": "https://proceedings.mlr.press/v80/ilse18a.html",
+      "citation": "Ilse, Tomczak and Welling. ICML 2018. PMLR 80:2127–2136."
+    },
+    {
+      "name": "Dual-Stream Multiple Instance Learning Network for Whole Slide Image Classification With Self-Supervised Contrastive Learning",
+      "paper": "https://openaccess.thecvf.com/content/CVPR2021/html/Li_Dual-Stream_Multiple_Instance_Learning_Network_for_Whole_Slide_Image_Classification_With_Self-Supervised_Contrastive_Learning_CVPR_2021_paper.html",
+      "citation": "Li et al. CVPR 2021."
+    },
+    {
+      "name": "AI-based diagnosis of acute aortic syndrome from noncontrast CT",
+      "paper": "https://www.nature.com/articles/s41591-025-03916-z",
+      "citation": "Nature Medicine 2025.",
+      "use": "clinical motivation only; not used as lesion-level labels"
+    }
+  ],
+  "pretrained_weights": {
+    "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/recovery/official_weights/flexict/FlexiCT-3D.safetensors",
+    "size": 576020060,
+    "mtime_ns": 1796184901978665486,
+    "sha256": "973b7046328e65fb13899896903c60aba0abb5e0031238e533bfa61989ae7a47",
+    "role": "frozen official pretrained FlexiCT-3D checkpoint"
+  },
+  "roi_cache": {
+    "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/cache/region_token_masks.npz",
+    "size": 167875,
+    "mtime_ns": 1796462432275162290,
+    "sha256": "c8007132540a54590f80399f8719e96dc7c7c459acf71c551d9b7c919244d3df",
+    "role": "audited E13 NCCT-derived soft aortic occupancy cache"
+  },
+  "local_source_files": [
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/__init__.py",
+      "size": 253,
+      "mtime_ns": 1796181028083488176,
+      "sha256": "e46889d5cec6019e420f27946cc4ad166dcb7e38bd62ff3d793f86bf6e7334d2",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/checkpoints.py",
+      "size": 2364,
+      "mtime_ns": 1796181028084488172,
+      "sha256": "4777b9fb9e310004f72d62ee9d53a5a2ec84c7ee6dcc7763367a26c050cdbc12",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/flexi_ct_2d.py",
+      "size": 1876,
+      "mtime_ns": 1796181028084488172,
+      "sha256": "62f3e5463c939a2c4725677c7e7f1129d531b1e07cb80fe7f9abb946940a1b4d",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/flexi_ct_3d.py",
+      "size": 1096,
+      "mtime_ns": 1796181028085488168,
+      "sha256": "5697a462f598963d759f659b6a5864f210acbcf363a424d0e978dfe0393debb4",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/flexi_ct_vlm.py",
+      "size": 3022,
+      "mtime_ns": 1796181028085488168,
+      "sha256": "fa95c586e957c720cccbc4da4e7b729b5d7e8eb7a089c4dd1464c7a4022517ec",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/__init__.py",
+      "size": 529,
+      "mtime_ns": 1796181028085488168,
+      "sha256": "b745baf826d0df619d7eaaf1d6fdd9c04e2cf87a2e74abad1ca37e435757a894",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/attention.py",
+      "size": 6293,
+      "mtime_ns": 1796181028086488164,
+      "sha256": "d3223edeeaaef56965146e565d8fc700cef18a9e4141650906b899df8fd6c7ef",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/block.py",
+      "size": 10393,
+      "mtime_ns": 1796181028086488164,
+      "sha256": "064beeddbe57274ab0e8efcbad7695293cbaf9dc1be431b270a061febd42b1cf",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/ffn_layers.py",
+      "size": 2585,
+      "mtime_ns": 1796181028086488164,
+      "sha256": "398b40e2f64e8630c47a41e63193a85a540a5fa986e4bb02fa28254759413893",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/layer_scale.py",
+      "size": 798,
+      "mtime_ns": 1796181028087488159,
+      "sha256": "f9a10ee763a62136f9e814bfe2f2209c2cb501dfdc5573f858ab01ba9a69c23f",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/patch_embed.py",
+      "size": 2874,
+      "mtime_ns": 1796181028087488159,
+      "sha256": "c592c7262779c8e1789ed502aee81bdd55eba4607065f8d04ae95eea683d0ef1",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/rms_norm.py",
+      "size": 721,
+      "mtime_ns": 1796181028087488159,
+      "sha256": "8509ffc53f0bbe9e353a8b9e57ca2396795640b4ecc85140c27b17127c971869",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/layers/rope_position_encoding.py",
+      "size": 11108,
+      "mtime_ns": 1796181028087488159,
+      "sha256": "13097c89f66cfc33e3842c6ab94276ab643b72437e5268712b4e4ab143585e27",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/models.py",
+      "size": 30250,
+      "mtime_ns": 1796181028088488155,
+      "sha256": "5044bdab25eb35abe383a58c5e1bd2eeeb92ebed093bdf6662f037ad816f7b58",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/primus.py",
+      "size": 8035,
+      "mtime_ns": 1796181028088488155,
+      "sha256": "bf2d3a62f976597be3b08f5685944c62ebd30a78ead9ff12ba259350ffd66b56",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/text_tower.py",
+      "size": 17265,
+      "mtime_ns": 1796181028088488155,
+      "sha256": "14b5c2309dda20b2d0bfd5e85c41322020c62b171bd3641cffcdc897e3a11f9d",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/utils/__init__.py",
+      "size": 377,
+      "mtime_ns": 1796181028089488151,
+      "sha256": "83e6ec1f0cea862f18ae111560e2eadf2fff1873e3fdd7d358dee8d32d0ade8d",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/utils/dtype.py",
+      "size": 1070,
+      "mtime_ns": 1796181028089488151,
+      "sha256": "0c53f5cc155ea7e9899bc611493193fef9b985f23cb7d990401e22c363ac4419",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment07_safe_recovery_innovation/vendor/flexict/flexi_ct/utils/utils.py",
+      "size": 3898,
+      "mtime_ns": 1796181028089488151,
+      "sha256": "d6fe7fe621b2ae3db89e3af588fbee0c78afe2130f4548dff87c94cbd734fe40",
+      "role": "vendored official FlexiCT-3D Python module used by E10 encoder"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment09_aorta_refinement_ensemble/code/views.py",
+      "size": 4755,
+      "mtime_ns": 1796303243443420482,
+      "sha256": "88f74281b1843ea6d2d4e518088741e344267d423b3941fed5becfac1eaa1446",
+      "role": "fixed physical HU view and augmentation"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/common.py",
+      "size": 3198,
+      "mtime_ns": 1796364415357269867,
+      "sha256": "3c8d601ec474fea2b89558345d06d704e25abf542708c135c5f19b3f78943b66",
+      "role": "E10 official classifier resource paths and pretrained weight constant"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/code/classifier/delta_fusion.py",
+      "size": 3926,
+      "mtime_ns": 1796377414448229592,
+      "sha256": "3d5b4a57a630df52e6ec4f5083cd819475eca8e17446376393437094d7273504",
+      "role": "E10 shared FlexiCT-3D and unchanged DeltaFusion global path"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/data.py",
+      "size": 7335,
+      "mtime_ns": 1796462494130926555,
+      "sha256": "8d1440149cf0aea242392b42dff9f93a7082652bba8b518f8b3be04b132560a9",
+      "role": "E13 fixed input mapping"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/geometry.py",
+      "size": 5208,
+      "mtime_ns": 1796462313531614825,
+      "sha256": "60cd5d432c8fc8843e7b9be64218b48ee93cf8667f75fb18bf71451b0b541a5a",
+      "role": "physical ROI/token geometry"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/code/settings.py",
+      "size": 7348,
+      "mtime_ns": 1796462246534870149,
+      "sha256": "ca496549f26052dd5d191165c4ad1f54b94d23828461c94f223b661d2c67fdb1",
+      "role": "E13 paths and integrity helpers"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/code/audit.py",
+      "size": 22001,
+      "mtime_ns": 1796469487198268670,
+      "sha256": "cd3b3bfc395fd74f7ab406a360c4cae52e6fe4a071354ae5416b6f13e69ff182",
+      "role": "E14 patient fold and ROI identity audit"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/code/audit.py",
+      "size": 14803,
+      "mtime_ns": 1796486168843830474,
+      "sha256": "b2348a292420c67427e111bda628f6d65db909a9997c37e238853f7ad4d5ca6f",
+      "role": "E15 cohort and fixed fold readers"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/code/data.py",
+      "size": 6089,
+      "mtime_ns": 1796484071581361124,
+      "sha256": "3ddc0f62836d65cc72a2db6e789c7210e0dd537e2fcdc2029e264815c7ba3eb5",
+      "role": "E15 HU, V5, ROI and augmentation reader"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/code/metrics.py",
+      "size": 5478,
+      "mtime_ns": 1796482427537097620,
+      "sha256": "970cb410eee7de2c7b64c86ac8265e35463eb0da84effafb64d7639ace17fbcd",
+      "role": "E15 FP64 metric and probability aggregation"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/code/model.py",
+      "size": 4573,
+      "mtime_ns": 1796484833644643284,
+      "sha256": "23a655ec8806eede54da766ee6dacba76f8293eee22c8360602195018d871b32",
+      "role": "E15 initialization and global-path reference"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/code/prediction.py",
+      "size": 5998,
+      "mtime_ns": 1796484833656643241,
+      "sha256": "09918dd5bf1437bcbf74ba6bca29b6b18ec3e96927963e8806793332c81bbbd6",
+      "role": "E15 strict checkpoint and replay reference"
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/code/settings.py",
+      "size": 5036,
+      "mtime_ns": 1796486028425319772,
+      "sha256": "63014c0206a353defa900ea1e17a4f91f4935d5a57d6169e0b1c17d1f03f15a5",
+      "role": "E15 frozen path and integrity utilities"
+    }
+  ],
+  "audited_upstream_artifacts": {
+    "E13_audit": {
+      "path": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/results/audit.json",
+      "size": 1226756,
+      "mtime_ns": 1796464344988893461,
+      "sha256": "4b3c8f0e1ca169cab4c13a3773508e17a605bc79c660c82d9a2fee24388fbd01",
+      "role": "audited Train158 and Val40 cache lineage"
+    },
+    "E14_audit": {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/results/audit.json",
+      "size": 21323,
+      "mtime_ns": 1796469494740241097,
+      "sha256": "51f814086678ee03fef4e875913af20f669f5d75920a51d8aab0848b1d89cf87",
+      "role": "verified patient IDs, five folds and physical ROI mapping"
+    },
+    "E14_folds": {
+      "path": "/model/ISCDM-2026/experiments/experiment14_residual_aorta_deltafusion/configs/folds.json",
+      "size": 22425,
+      "mtime_ns": 1796469494524241887,
+      "sha256": "2d54d3b1fd32174320d8516e10623b3b6502b39db46eab07ee972e65d9f75cd8",
+      "role": "fixed patient fold assignments"
+    },
+    "E15_audit": {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/results/audit.json",
+      "size": 49778,
+      "mtime_ns": 1796486251281535203,
+      "sha256": "55159243e824d1694f4e3685621fef566f079f9412126f7f065cdfc6a01c0e57",
+      "role": "fixed V5 development input lineage"
+    },
+    "E15_protocol": {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/protocol.json",
+      "size": 6099,
+      "mtime_ns": 1796484807919735895,
+      "sha256": "a5dbef093a533ffe16dd69ceb27a5b178f2a2ddbc64dd28f4e8006365ee909f6",
+      "role": "fixed optimizer, loss and augmentation protocol"
+    },
+    "E15_code_manifest": {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/code_manifest.json",
+      "size": 2384,
+      "mtime_ns": 1796491067774195401,
+      "sha256": "5cb272995947708107a06479e2d2367b406b1ca73bd56e9edd6a173c9b04ea0a",
+      "role": "E15 source identity manifest"
+    },
+    "E15_folds": {
+      "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/folds.json",
+      "size": 22425,
+      "mtime_ns": 1796484807974735697,
+      "sha256": "2d54d3b1fd32174320d8516e10623b3b6502b39db46eab07ee972e65d9f75cd8",
+      "role": "frozen E15 five folds"
+    },
+    "E17_final_system": {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/configs/final_system.json",
+      "size": 15241,
+      "mtime_ns": 1796562945119388389,
+      "sha256": "3b3040604155a7c4775b049f64373853e5676bb254ddf328116cad79d63ae6ff",
+      "role": "frozen deployment config identity"
+    }
+  },
+  "python_dependencies": [
+    {
+      "distribution": "torch",
+      "version": "2.9.0+ppu2.0.0",
+      "module_file": "/usr/local/lib/python3.12/site-packages/torch/__init__.py",
+      "module_file_sha256": "3caf7f40140ede2465bde40b9003af10cbbc8f7bcf436fa1de026471daa1b288"
+    },
+    {
+      "distribution": "numpy",
+      "version": "1.26.0",
+      "module_file": "/usr/local/lib/python3.12/site-packages/numpy/__init__.py",
+      "module_file_sha256": "11a9455eb4297e45351657f5a60f198c21831c7a395f8c59a7361fb2edf785e5"
+    },
+    {
+      "distribution": "scipy",
+      "version": "1.11.3",
+      "module_file": "/usr/local/lib/python3.12/site-packages/scipy/__init__.py",
+      "module_file_sha256": "5df3106bce68233cec43e84208135d8f18fb6e07d2770fbc157fce32bab28c50"
+    },
+    {
+      "distribution": "scikit-learn",
+      "version": "1.3.2",
+      "module_file": "/usr/local/lib/python3.12/site-packages/sklearn/__init__.py",
+      "module_file_sha256": "bdcdef0b00185fbf1359bd8690afa64274e3aa80433d23940b852e47fe9fcf15"
+    },
+    {
+      "distribution": "nibabel",
+      "version": "5.5.0",
+      "module_file": "/usr/local/lib/python3.12/site-packages/nibabel/__init__.py",
+      "module_file_sha256": "30f7a4b98584d3a733aef0708b19819f9342c5f3f0288ddc07680b63bca2db73"
+    },
+    {
+      "distribution": "safetensors",
+      "version": "0.7.0",
+      "module_file": "/usr/local/lib/python3.12/site-packages/safetensors/__init__.py",
+      "module_file_sha256": "c1bcca66501582702c8c79aaaf2b922428800efa4367134609f8fc57363402dd"
+    }
+  ],
+  "dependency_scope": "E18 reads existing NCCT/V5 and ROI artifacts only. It calls the read-only E15 data adapter and uses the E10 official encoder."
+}

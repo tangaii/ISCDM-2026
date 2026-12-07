@@ -1,0 +1,30 @@
+{
+  "status": "FROZEN_BEFORE_TRAINING",
+  "reference": "E15 G1",
+  "noninferiority": {
+    "auroc_drop_max": 0.005,
+    "ba_drop_max": 0.0125,
+    "sen_drop_max": 0.025,
+    "spe_drop_max": 0.025,
+    "brier_increase_max": 0.005,
+    "logloss_increase_max": 0.05
+  },
+  "benefit": [
+    "AUROC increase >=0.005",
+    "BA increase >=0.02 with AUROC not decreasing",
+    "all AUROC, BA, SEN, SPE nondecreasing and Brier decreases >=0.005 and LogLoss decreases >=0.02"
+  ],
+  "robustness": {
+    "worst_stress_ba_drop_max": 0.025,
+    "worst_stress_sen_drop_max": 0.05,
+    "missing": "FAIL_CLOSED"
+  },
+  "ranking": "0.60 AUROC + 0.15 ACC + 0.15 F1 + 0.10 min(SEN,SPE)",
+  "val_confirm": {
+    "auroc_min": 0.995,
+    "acc_min": 0.975,
+    "sen_min": 0.95,
+    "spe_min": 0.95
+  },
+  "one_candidate_before_val": true
+}

@@ -1,0 +1,11 @@
+{
+  "research_status": "NO_GO_NEW_RESEARCH_CANDIDATE",
+  "deployment_decision": "NO_GO_REPLACEMENT",
+  "internal_pipeline_status": "INTERNAL_PIPELINE_READY",
+  "submission_status": "NOT_AUTHORIZED",
+  "frozen_deployment": "V5 + System C",
+  "e17_final_system_sha256": "3b3040604155a7c4775b049f64373853e5676bb254ddf328116cad79d63ae6ff",
+  "research_candidate_group": "G8",
+  "research_candidate_pre_val_sha256": "1d18d8ac33201506f487ffc50e2e416f8865c930180b9848c7d7955ce666df2b",
+  "acceptance_sha256": "511dcf5a312e80f48b0bf6566a437126cf74edffe59edb36363f4ba3dbe31de6"
+}

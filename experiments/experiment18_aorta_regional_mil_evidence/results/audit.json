@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "audited_at_bjt": "2026-12-06T23:44:38+08:00",
+  "protocol_sha256": "5cda039173715dd8999dc248b332f7c77fd6335900099a61f9c47ed9c459ffb5",
+  "cohorts": {
+    "train": {
+      "n": 158,
+      "positive": 78,
+      "negative": 80,
+      "case_ids_sha256": "40ccee97c0ee8b28554acb2a72aeed4ace34cfbe78ebc9cae1e6516e5f4c3370",
+      "patient_groups_sha256": "40ccee97c0ee8b28554acb2a72aeed4ace34cfbe78ebc9cae1e6516e5f4c3370"
+    },
+    "val": {
+      "n": 40,
+      "positive": 20,
+      "negative": 20,
+      "case_ids_sha256": "60b3b7513a345d4306d2bf57793a69591061432ed3f4cbce59aff0cec0031fcb",
+      "patient_groups_sha256": "60b3b7513a345d4306d2bf57793a69591061432ed3f4cbce59aff0cec0031fcb"
+    }
+  },
+  "fold_source": {
+    "path": "/model/ISCDM-2026/experiments/experiment15_global_preserved_aortic_learning/configs/folds.json",
+    "sha256": "2d54d3b1fd32174320d8516e10623b3b6502b39db46eab07ee972e65d9f75cd8",
+    "folds": [
+      {
+        "fold": 1,
+        "train_n": 127,
+        "held_n": 31,
+        "held_positive": 15,
+        "held_negative": 16,
+        "train_ids_sha256": "ca5aec8309e03b44971dae5840f9e311461948c08f99940cca1689db48855fb3",
+        "held_ids_sha256": "117510638a64de2978375401185a8d1d0f0539ce8d9b2a80bd30a6c8bc77d482"
+      },
+      {
+        "fold": 2,
+        "train_n": 126,
+        "held_n": 32,
+        "held_positive": 16,
+        "held_negative": 16,
+        "train_ids_sha256": "ff1e9dbe7cce03dd8811e0275c56330b155b916fb2cf7b064f31b4a23619007f",
+        "held_ids_sha256": "5e383dcd228735b92d1d67753688974bbea2d2505a3818f32c02cebcc14364ee"
+      },
+      {
+        "fold": 3,
+        "train_n": 126,
+        "held_n": 32,
+        "held_positive": 16,
+        "held_negative": 16,
+        "train_ids_sha256": "099a921c826d98f12d8017ca3ecdbf34adbc97f48ac697beeb0c1e0e2eae3c37",
+        "held_ids_sha256": "f8e85f77665f0c5de0cd5d639763765622a0fc95e0fa315ad4d238aaa900ab06"
+      },
+      {
+        "fold": 4,
+        "train_n": 126,
+        "held_n": 32,
+        "held_positive": 16,
+        "held_negative": 16,
+        "train_ids_sha256": "d8ca443c24adc23d7839814d3e858427ef1fc37035fa4546264e51ba64a155d6",
+        "held_ids_sha256": "a126ecbc6b81d72be69d99f26e8b07494ed947d7c9f57f46717d5f1b0e2d790c"
+      },
+      {
+        "fold": 5,
+        "train_n": 127,
+        "held_n": 31,
+        "held_positive": 15,
+        "held_negative": 16,
+        "train_ids_sha256": "a54d9455caa4b556cd25c1d0ec94183de377bd1ebe9b510da046bf2fe95f2629",
+        "held_ids_sha256": "a169920aebf0f89341b56310461643fc53f2761797bfea3b15727513117f7734"
+      }
+    ]
+  },
+  "upstream": {
+    "E13_audit_sha256": "4b3c8f0e1ca169cab4c13a3773508e17a605bc79c660c82d9a2fee24388fbd01",
+    "E14_audit_sha256": "51f814086678ee03fef4e875913af20f669f5d75920a51d8aab0848b1d89cf87",
+    "E15_audit_sha256": "55159243e824d1694f4e3685621fef566f079f9412126f7f065cdfc6a01c0e57",
+    "fixed_generator": "V5, existing audited cache only",
+    "roi_cache": "/model/ISCDM-2026/experiments/experiment13_aorta_aware_patch_evidence/cache/region_token_masks.npz",
+    "roi_cache_sha256": "c8007132540a54590f80399f8719e96dc7c7c459acf71c551d9b7c919244d3df"
+  },
+  "identifiers": {
+    "old_Test200_new_case_level_access": false,
+    "new_Test80_access": false,
+    "real_CTA_used_as_classifier_input": false,
+    "V5_generator_retrained": false
+  },
+  "token_weight_cases_checked": 198,
+  "external_protocol": "classifier-level OOF conditional on the frozen V5 generator"
+}

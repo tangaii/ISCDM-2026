@@ -1,0 +1,33 @@
+{
+  "status": "DELETED_VERIFIED",
+  "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G5_submission/simulated_val40_submission.zip",
+  "bytes": 7410511839,
+  "recorded_bytes": 7410511839,
+  "recorded_sha256": "ce9548208d192ce3ea216cf6b556c2d4251882b44f85f78d313dbcb0913ce134",
+  "recorded_status": "PASS",
+  "recorded_case_count": 40,
+  "recorded_nifti_count": 40,
+  "recorded_prediction_rows": 40,
+  "sha256_verified_before_delete": "ce9548208d192ce3ea216cf6b556c2d4251882b44f85f78d313dbcb0913ce134",
+  "free_bytes_before": 780456124416,
+  "deleted_files": [
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G5_submission/simulated_val40_submission.zip",
+      "bytes": 7410511839
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G4_failure_probes_20261206T205111/corrupt_zip_probe.zip",
+      "bytes": 156
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G4_failure_probes_20261206T204802/corrupt_zip_probe.zip",
+      "bytes": 158
+    },
+    {
+      "path": "/model/ISCDM-2026/experiments/experiment17_frozen_inference_reliability/runs/G4_failure_probes_20261206T205438/corrupt_zip_probe.zip",
+      "bytes": 156
+    }
+  ],
+  "free_bytes_after": 780456136704,
+  "freed_bytes_observed": 12288
+}

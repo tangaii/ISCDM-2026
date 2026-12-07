@@ -1,0 +1,11 @@
+{
+  "status": "SCHEDULER_ONLY_AMENDMENT",
+  "reason": "Avoid re-reading and hashing every completed checkpoint during each monitor cycle. Completion identities were verified once at scheduler startup and are held in the done map.",
+  "original_locked_scheduler_sha256": "1ed705e1a3d6f7f9ec5bf9b010eff3d4dccd97ecae1ea3f2f87f53cb2983adca",
+  "resume_scheduler_path": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/code/resource_runner_resume.py",
+  "resume_scheduler_sha256": "023504b1544299cf6960e86ec2e18c7c66b93a9ab51a5a57a37c13ce6dc99e09",
+  "model_training_code_changed": false,
+  "training_configuration_changed": false,
+  "previous_segment_audit": "results/extensions_resource_audit_segment1.json",
+  "resume_behavior": "All model tasks remain bound to frozen E18 source manifest. The scheduler relaunches incomplete tasks from verified recovery checkpoints."
+}

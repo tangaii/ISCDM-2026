@@ -1,0 +1,994 @@
+{
+  "status": "COMPLETE",
+  "at_bjt": "2026-12-07T04:11:11+08:00",
+  "scopes": {
+    "oof158": {
+      "G2": {
+        "global_only_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.8032051282051282,
+          "acc": 0.7088607594936709,
+          "ba": 0.7078525641025641,
+          "sen": 0.6282051282051282,
+          "spe": 0.7875,
+          "f1": 0.6805555555555556,
+          "brier": 0.19036023581298903,
+          "logloss": 0.5895232475520976,
+          "ece": 0.14867135896060288,
+          "tn": 63,
+          "fp": 17,
+          "fn": 29,
+          "tp": 49,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.9224358974358975,
+          "acc": 0.8670886075949367,
+          "ba": 0.8673076923076923,
+          "sen": 0.8846153846153846,
+          "spe": 0.85,
+          "f1": 0.8679245283018868,
+          "brier": 0.11847406455401367,
+          "logloss": 0.47168663903062497,
+          "ece": 0.11262340043649545,
+          "tn": 68,
+          "fp": 12,
+          "fn": 9,
+          "tp": 69,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": -0.45374694051621833,
+          "mean_absolute": 4.310397763795491,
+          "positive_mean": 2.958259778145032,
+          "positive_mean_absolute": 3.6333023462540064,
+          "negative_mean": -3.7804534912109373,
+          "negative_mean_absolute": 4.9705657958984375
+        },
+        "corrections": {
+          "corrected_fn": 22,
+          "introduced_fn": 2,
+          "corrected_fp": 12,
+          "introduced_fp": 7,
+          "global_high_confidence_errors": 8,
+          "final_high_confidence_errors": 12
+        }
+      },
+      "G3": {
+        "global_only_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.8044871794871795,
+          "acc": 0.7088607594936709,
+          "ba": 0.7075320512820513,
+          "sen": 0.6025641025641025,
+          "spe": 0.8125,
+          "f1": 0.6714285714285714,
+          "brier": 0.19535697349705503,
+          "logloss": 0.5907497585186426,
+          "ece": 0.11050070113681948,
+          "tn": 65,
+          "fp": 15,
+          "fn": 31,
+          "tp": 47,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.9173076923076923,
+          "acc": 0.8417721518987342,
+          "ba": 0.8423076923076923,
+          "sen": 0.8846153846153846,
+          "spe": 0.8,
+          "f1": 0.8466257668711656,
+          "brier": 0.12573793825316293,
+          "logloss": 0.5047029829198162,
+          "ece": 0.10950363353035947,
+          "tn": 64,
+          "fp": 16,
+          "fn": 9,
+          "tp": 69,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": -0.1693370191356804,
+          "mean_absolute": 4.479638208316851,
+          "positive_mean": 3.2525227864583335,
+          "positive_mean_absolute": 3.8900052584134617,
+          "negative_mean": -3.5056503295898436,
+          "negative_mean_absolute": 5.054530334472656
+        },
+        "corrections": {
+          "corrected_fn": 23,
+          "introduced_fn": 1,
+          "corrected_fp": 10,
+          "introduced_fp": 11,
+          "global_high_confidence_errors": 5,
+          "final_high_confidence_errors": 14
+        }
+      },
+      "G4": {
+        "global_only_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.8575320512820513,
+          "acc": 0.7911392405063291,
+          "ba": 0.7913461538461539,
+          "sen": 0.8076923076923077,
+          "spe": 0.775,
+          "f1": 0.7924528301886793,
+          "brier": 0.15401844379423968,
+          "logloss": 0.5206632364649333,
+          "ece": 0.0816138965932108,
+          "tn": 62,
+          "fp": 18,
+          "fn": 15,
+          "tp": 63,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.9225961538461538,
+          "acc": 0.8544303797468354,
+          "ba": 0.8548076923076923,
+          "sen": 0.8846153846153846,
+          "spe": 0.825,
+          "f1": 0.8571428571428571,
+          "brier": 0.11400852581376111,
+          "logloss": 0.40270584217801164,
+          "ece": 0.09436356187880512,
+          "tn": 66,
+          "fp": 14,
+          "fn": 9,
+          "tp": 69,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": -0.26274862168710444,
+          "mean_absolute": 2.282760426967959,
+          "positive_mean": 1.5761280548878205,
+          "positive_mean_absolute": 1.8158866686698718,
+          "negative_mean": -2.055653381347656,
+          "negative_mean_absolute": 2.737962341308594
+        },
+        "corrections": {
+          "corrected_fn": 7,
+          "introduced_fn": 1,
+          "corrected_fp": 7,
+          "introduced_fp": 3,
+          "global_high_confidence_errors": 9,
+          "final_high_confidence_errors": 8
+        }
+      },
+      "G5": {
+        "global_only_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.8256410256410256,
+          "acc": 0.740506329113924,
+          "ba": 0.7399038461538461,
+          "sen": 0.6923076923076923,
+          "spe": 0.7875,
+          "f1": 0.7248322147651006,
+          "brier": 0.17600654867291182,
+          "logloss": 0.5537534293674246,
+          "ece": 0.11932049324478719,
+          "tn": 63,
+          "fp": 17,
+          "fn": 24,
+          "tp": 54,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.9338141025641026,
+          "acc": 0.8417721518987342,
+          "ba": 0.8423076923076923,
+          "sen": 0.8846153846153846,
+          "spe": 0.8,
+          "f1": 0.8466257668711656,
+          "brier": 0.10864057061852722,
+          "logloss": 0.3785189020195947,
+          "ece": 0.08675153949658623,
+          "tn": 64,
+          "fp": 16,
+          "fn": 9,
+          "tp": 69,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": 0.10722331759295886,
+          "mean_absolute": 3.9193122960344144,
+          "positive_mean": 3.2111988556690707,
+          "positive_mean_absolute": 3.541377140925481,
+          "negative_mean": -2.91915283203125,
+          "negative_mean_absolute": 4.287799072265625
+        },
+        "corrections": {
+          "corrected_fn": 16,
+          "introduced_fn": 1,
+          "corrected_fp": 11,
+          "introduced_fp": 10,
+          "global_high_confidence_errors": 8,
+          "final_high_confidence_errors": 8
+        }
+      },
+      "G6": {
+        "global_only_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.8612179487179488,
+          "acc": 0.8291139240506329,
+          "ba": 0.8294871794871794,
+          "sen": 0.8589743589743589,
+          "spe": 0.8,
+          "f1": 0.8322981366459627,
+          "brier": 0.1499637732135617,
+          "logloss": 0.5059422236346788,
+          "ece": 0.09342661123680454,
+          "tn": 64,
+          "fp": 16,
+          "fn": 11,
+          "tp": 67,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.9209935897435898,
+          "acc": 0.8481012658227848,
+          "ba": 0.8487179487179488,
+          "sen": 0.8974358974358975,
+          "spe": 0.8,
+          "f1": 0.8536585365853658,
+          "brier": 0.11890988502186003,
+          "logloss": 0.4365525388804613,
+          "ece": 0.08704231281190544,
+          "tn": 64,
+          "fp": 16,
+          "fn": 8,
+          "tp": 70,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": -0.3147621637658228,
+          "mean_absolute": 2.4074243473101267,
+          "positive_mean": 1.6619591346153846,
+          "positive_mean_absolute": 1.9426582532051282,
+          "negative_mean": -2.2420654296875,
+          "negative_mean_absolute": 2.8605712890625
+        },
+        "corrections": {
+          "corrected_fn": 4,
+          "introduced_fn": 1,
+          "corrected_fp": 5,
+          "introduced_fp": 5,
+          "global_high_confidence_errors": 8,
+          "final_high_confidence_errors": 7
+        }
+      },
+      "G7": {
+        "global_only_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.8067307692307694,
+          "acc": 0.7341772151898734,
+          "ba": 0.7333333333333334,
+          "sen": 0.6666666666666666,
+          "spe": 0.8,
+          "f1": 0.7123287671232876,
+          "brier": 0.18911965981238302,
+          "logloss": 0.5886446549219858,
+          "ece": 0.09895143947704003,
+          "tn": 64,
+          "fp": 16,
+          "fn": 26,
+          "tp": 52,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.9099358974358974,
+          "acc": 0.8291139240506329,
+          "ba": 0.829647435897436,
+          "sen": 0.8717948717948718,
+          "spe": 0.7875,
+          "f1": 0.8343558282208589,
+          "brier": 0.12721023668418974,
+          "logloss": 0.47289846906514676,
+          "ece": 0.07970526780776235,
+          "tn": 63,
+          "fp": 17,
+          "fn": 10,
+          "tp": 68,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": 0.09407217291337025,
+          "mean_absolute": 3.418422264388845,
+          "positive_mean": 2.7187218299278846,
+          "positive_mean_absolute": 3.1182610927483974,
+          "negative_mean": -2.4649612426757814,
+          "negative_mean_absolute": 3.711079406738281
+        },
+        "corrections": {
+          "corrected_fn": 17,
+          "introduced_fn": 1,
+          "corrected_fp": 9,
+          "introduced_fp": 10,
+          "global_high_confidence_errors": 10,
+          "final_high_confidence_errors": 10
+        }
+      },
+      "G8": {
+        "global_only_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.8203525641025641,
+          "acc": 0.7341772151898734,
+          "ba": 0.7331730769230769,
+          "sen": 0.6538461538461539,
+          "spe": 0.8125,
+          "f1": 0.7083333333333334,
+          "brier": 0.179751005107866,
+          "logloss": 0.5497649304022146,
+          "ece": 0.07317822049143961,
+          "tn": 65,
+          "fp": 15,
+          "fn": 27,
+          "tp": 51,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.9299679487179487,
+          "acc": 0.8544303797468354,
+          "ba": 0.8551282051282052,
+          "sen": 0.9102564102564102,
+          "spe": 0.8,
+          "f1": 0.8606060606060606,
+          "brier": 0.11850297109819678,
+          "logloss": 0.4400096788872227,
+          "ece": 0.10692179695807477,
+          "tn": 64,
+          "fp": 16,
+          "fn": 7,
+          "tp": 71,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": -0.0857076524179193,
+          "mean_absolute": 4.2907510105567646,
+          "positive_mean": 3.3203719701522436,
+          "positive_mean_absolute": 3.7525885166266026,
+          "negative_mean": -3.406635284423828,
+          "negative_mean_absolute": 4.815459442138672
+        },
+        "corrections": {
+          "corrected_fn": 21,
+          "introduced_fn": 1,
+          "corrected_fp": 9,
+          "introduced_fp": 10,
+          "global_high_confidence_errors": 6,
+          "final_high_confidence_errors": 11
+        }
+      },
+      "G9": {
+        "global_only_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.8524038461538461,
+          "acc": 0.7911392405063291,
+          "ba": 0.7911858974358974,
+          "sen": 0.7948717948717948,
+          "spe": 0.7875,
+          "f1": 0.7898089171974523,
+          "brier": 0.1574723823891878,
+          "logloss": 0.5249571566258395,
+          "ece": 0.09849209106518254,
+          "tn": 63,
+          "fp": 17,
+          "fn": 16,
+          "tp": 62,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 158,
+          "positive": 78,
+          "negative": 80,
+          "auroc": 0.915224358974359,
+          "acc": 0.8227848101265823,
+          "ba": 0.8233974358974359,
+          "sen": 0.8717948717948718,
+          "spe": 0.775,
+          "f1": 0.8292682926829268,
+          "brier": 0.12195060623063793,
+          "logloss": 0.4370219133078214,
+          "ece": 0.1097290796540363,
+          "tn": 62,
+          "fp": 18,
+          "fn": 10,
+          "tp": 68,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": -0.22596528258504747,
+          "mean_absolute": 2.4395327024821993,
+          "positive_mean": 1.7353453024839745,
+          "positive_mean_absolute": 1.9973520132211537,
+          "negative_mean": -2.1382431030273437,
+          "negative_mean_absolute": 2.8706588745117188
+        },
+        "corrections": {
+          "corrected_fn": 7,
+          "introduced_fn": 1,
+          "corrected_fp": 6,
+          "introduced_fp": 7,
+          "global_high_confidence_errors": 8,
+          "final_high_confidence_errors": 8
+        }
+      },
+      "global_bce_attention_interaction": {
+        "effect": {
+          "auroc": 0.006730769230769207,
+          "acc": 0.03164556962025311,
+          "ba": 0.03108974358974348,
+          "sen": -0.012820512820512886,
+          "spe": 0.07499999999999984,
+          "brier": -0.012165232907248177,
+          "logloss": -0.06686304059164089
+        },
+        "fold_stratified_bootstrap_95ci": {
+          "auroc": [
+            -0.010576923076923043,
+            0.024839743589743397
+          ],
+          "acc": [
+            -0.006329113924050669,
+            0.07594936708860756
+          ],
+          "ba": [
+            -0.007215544871795062,
+            0.07516025641025637
+          ],
+          "sen": [
+            -0.06410256410256421,
+            0.03846153846153855
+          ],
+          "spe": [
+            0.02499999999999991,
+            0.1499999999999999
+          ],
+          "brier": [
+            -0.03136485164034588,
+            0.006911146770070338
+          ],
+          "logloss": [
+            -0.15203116031312833,
+            0.013463226413544159
+          ]
+        },
+        "draws": 2000,
+        "definition": "(G4-G6)-(G3-G2)",
+        "interpretation_limit": "fixed OOF predictions only; includes no training or architecture-selection uncertainty"
+      }
+    },
+    "val40": {
+      "G2": {
+        "global_only_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 0.93,
+          "acc": 0.8,
+          "ba": 0.8,
+          "sen": 0.75,
+          "spe": 0.85,
+          "f1": 0.7894736842105263,
+          "brier": 0.11060656412866472,
+          "logloss": 0.33925883027448495,
+          "ece": 0.1423563577481676,
+          "tn": 17,
+          "fp": 3,
+          "fn": 5,
+          "tp": 15,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 0.9974999999999999,
+          "acc": 0.95,
+          "ba": 0.95,
+          "sen": 0.9,
+          "spe": 1.0,
+          "f1": 0.9473684210526315,
+          "brier": 0.03200259358222066,
+          "logloss": 0.10471975383334327,
+          "ece": 0.061055496240514526,
+          "tn": 20,
+          "fp": 0,
+          "fn": 2,
+          "tp": 18,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": -2.025830078125,
+          "mean_absolute": 4.804541015625,
+          "positive_mean": 2.36357421875,
+          "positive_mean_absolute": 3.02783203125,
+          "negative_mean": -6.415234375,
+          "negative_mean_absolute": 6.58125
+        },
+        "corrections": {
+          "corrected_fn": 4,
+          "introduced_fn": 1,
+          "corrected_fp": 3,
+          "introduced_fp": 0,
+          "global_high_confidence_errors": 0,
+          "final_high_confidence_errors": 0
+        }
+      },
+      "G3": {
+        "global_only_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 0.9299999999999999,
+          "acc": 0.85,
+          "ba": 0.85,
+          "sen": 0.85,
+          "spe": 0.85,
+          "f1": 0.85,
+          "brier": 0.10752818396557336,
+          "logloss": 0.33291952443813566,
+          "ece": 0.10405587823590004,
+          "tn": 17,
+          "fp": 3,
+          "fn": 3,
+          "tp": 17,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 0.9974999999999999,
+          "acc": 0.95,
+          "ba": 0.95,
+          "sen": 0.95,
+          "spe": 0.95,
+          "f1": 0.95,
+          "brier": 0.028063855275750293,
+          "logloss": 0.0926723274114252,
+          "ece": 0.04490405721725299,
+          "tn": 19,
+          "fp": 1,
+          "fn": 1,
+          "tp": 19,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": -1.87569580078125,
+          "mean_absolute": 5.15762939453125,
+          "positive_mean": 2.89892578125,
+          "positive_mean_absolute": 3.39345703125,
+          "negative_mean": -6.6503173828125,
+          "negative_mean_absolute": 6.9218017578125
+        },
+        "corrections": {
+          "corrected_fn": 3,
+          "introduced_fn": 1,
+          "corrected_fp": 3,
+          "introduced_fp": 1,
+          "global_high_confidence_errors": 1,
+          "final_high_confidence_errors": 0
+        }
+      },
+      "G4": {
+        "global_only_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 0.9725,
+          "acc": 0.9,
+          "ba": 0.9,
+          "sen": 1.0,
+          "spe": 0.8,
+          "f1": 0.9090909090909091,
+          "brier": 0.06827924560283304,
+          "logloss": 0.21291636206261763,
+          "ece": 0.07488957024438893,
+          "tn": 16,
+          "fp": 4,
+          "fn": 0,
+          "tp": 20,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 0.9974999999999999,
+          "acc": 0.95,
+          "ba": 0.95,
+          "sen": 1.0,
+          "spe": 0.9,
+          "f1": 0.9523809523809523,
+          "brier": 0.03217764491187362,
+          "logloss": 0.1034749045311659,
+          "ece": 0.054483656922069745,
+          "tn": 18,
+          "fp": 2,
+          "fn": 0,
+          "tp": 20,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": -0.756878662109375,
+          "mean_absolute": 2.717913818359375,
+          "positive_mean": 1.8314453125,
+          "positive_mean_absolute": 1.9013671875,
+          "negative_mean": -3.34520263671875,
+          "negative_mean_absolute": 3.53446044921875
+        },
+        "corrections": {
+          "corrected_fn": 0,
+          "introduced_fn": 0,
+          "corrected_fp": 3,
+          "introduced_fp": 1,
+          "global_high_confidence_errors": 0,
+          "final_high_confidence_errors": 0
+        }
+      },
+      "G5": {
+        "global_only_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 0.9299999999999999,
+          "acc": 0.825,
+          "ba": 0.825,
+          "sen": 0.75,
+          "spe": 0.9,
+          "f1": 0.8108108108108109,
+          "brier": 0.1090572737403325,
+          "logloss": 0.3241628874718325,
+          "ece": 0.09884739661309162,
+          "tn": 18,
+          "fp": 2,
+          "fn": 5,
+          "tp": 15,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 1.0,
+          "acc": 1.0,
+          "ba": 1.0,
+          "sen": 1.0,
+          "spe": 1.0,
+          "f1": 1.0,
+          "brier": 0.016042533515492716,
+          "logloss": 0.07095100074068836,
+          "ece": 0.060673389316948906,
+          "tn": 20,
+          "fp": 0,
+          "fn": 0,
+          "tp": 20,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": -0.982647705078125,
+          "mean_absolute": 4.601239013671875,
+          "positive_mean": 3.463525390625,
+          "positive_mean_absolute": 3.463525390625,
+          "negative_mean": -5.42882080078125,
+          "negative_mean_absolute": 5.73895263671875
+        },
+        "corrections": {
+          "corrected_fn": 5,
+          "introduced_fn": 0,
+          "corrected_fp": 2,
+          "introduced_fp": 0,
+          "global_high_confidence_errors": 0,
+          "final_high_confidence_errors": 0
+        }
+      },
+      "G6": {
+        "global_only_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 0.9800000000000001,
+          "acc": 0.9,
+          "ba": 0.9,
+          "sen": 0.9,
+          "spe": 0.9,
+          "f1": 0.9,
+          "brier": 0.06241612950940647,
+          "logloss": 0.19095785455278708,
+          "ece": 0.06123381193519522,
+          "tn": 18,
+          "fp": 2,
+          "fn": 2,
+          "tp": 18,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 1.0,
+          "acc": 0.95,
+          "ba": 0.95,
+          "sen": 1.0,
+          "spe": 0.9,
+          "f1": 0.9523809523809523,
+          "brier": 0.029138513588985327,
+          "logloss": 0.09555693059856687,
+          "ece": 0.06036776688162696,
+          "tn": 18,
+          "fp": 2,
+          "fn": 0,
+          "tp": 20,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": -0.73895263671875,
+          "mean_absolute": 2.76082763671875,
+          "positive_mean": 1.9554443359375,
+          "positive_mean_absolute": 1.9631103515625,
+          "negative_mean": -3.433349609375,
+          "negative_mean_absolute": 3.558544921875
+        },
+        "corrections": {
+          "corrected_fn": 2,
+          "introduced_fn": 0,
+          "corrected_fp": 1,
+          "introduced_fp": 1,
+          "global_high_confidence_errors": 0,
+          "final_high_confidence_errors": 0
+        }
+      },
+      "G7": {
+        "global_only_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 0.9425,
+          "acc": 0.875,
+          "ba": 0.875,
+          "sen": 0.9,
+          "spe": 0.85,
+          "f1": 0.8780487804878049,
+          "brier": 0.0995564638981441,
+          "logloss": 0.304316297547663,
+          "ece": 0.11451414742774617,
+          "tn": 17,
+          "fp": 3,
+          "fn": 2,
+          "tp": 18,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 1.0,
+          "acc": 0.95,
+          "ba": 0.95,
+          "sen": 1.0,
+          "spe": 0.9,
+          "f1": 0.9523809523809523,
+          "brier": 0.03233440589520046,
+          "logloss": 0.10267345650444118,
+          "ece": 0.07186970571366404,
+          "tn": 18,
+          "fp": 2,
+          "fn": 0,
+          "tp": 20,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": -0.6581298828125,
+          "mean_absolute": 4.0681396484375,
+          "positive_mean": 3.23828125,
+          "positive_mean_absolute": 3.23828125,
+          "negative_mean": -4.554541015625,
+          "negative_mean_absolute": 4.897998046875
+        },
+        "corrections": {
+          "corrected_fn": 2,
+          "introduced_fn": 0,
+          "corrected_fp": 2,
+          "introduced_fp": 1,
+          "global_high_confidence_errors": 0,
+          "final_high_confidence_errors": 0
+        }
+      },
+      "G8": {
+        "global_only_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 0.9325000000000001,
+          "acc": 0.825,
+          "ba": 0.825,
+          "sen": 0.8,
+          "spe": 0.85,
+          "f1": 0.8205128205128205,
+          "brier": 0.10272283426170355,
+          "logloss": 0.3153458266581368,
+          "ece": 0.15393957163420774,
+          "tn": 17,
+          "fp": 3,
+          "fn": 4,
+          "tp": 16,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 1.0,
+          "acc": 0.95,
+          "ba": 0.95,
+          "sen": 1.0,
+          "spe": 0.9,
+          "f1": 0.9523809523809523,
+          "brier": 0.024864899971810222,
+          "logloss": 0.0820257685420444,
+          "ece": 0.061912765549663074,
+          "tn": 18,
+          "fp": 2,
+          "fn": 0,
+          "tp": 20,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": -0.77728271484375,
+          "mean_absolute": 4.87042236328125,
+          "positive_mean": 3.846875,
+          "positive_mean_absolute": 3.846875,
+          "negative_mean": -5.4014404296875,
+          "negative_mean_absolute": 5.8939697265625
+        },
+        "corrections": {
+          "corrected_fn": 4,
+          "introduced_fn": 0,
+          "corrected_fp": 2,
+          "introduced_fp": 1,
+          "global_high_confidence_errors": 1,
+          "final_high_confidence_errors": 0
+        }
+      },
+      "G9": {
+        "global_only_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 0.9775,
+          "acc": 0.9,
+          "ba": 0.8999999999999999,
+          "sen": 0.95,
+          "spe": 0.85,
+          "f1": 0.9047619047619048,
+          "brier": 0.06757972148834139,
+          "logloss": 0.2017256648679182,
+          "ece": 0.09128756553187357,
+          "tn": 17,
+          "fp": 3,
+          "fn": 1,
+          "tp": 19,
+          "threshold": 0.5
+        },
+        "final_metrics": {
+          "n": 40,
+          "positive": 20,
+          "negative": 20,
+          "auroc": 1.0,
+          "acc": 0.95,
+          "ba": 0.95,
+          "sen": 1.0,
+          "spe": 0.9,
+          "f1": 0.9523809523809523,
+          "brier": 0.03068758919789749,
+          "logloss": 0.09721780028384809,
+          "ece": 0.07046853026944472,
+          "tn": 18,
+          "fp": 2,
+          "fn": 0,
+          "tp": 20,
+          "threshold": 0.5
+        },
+        "local_residual_diagnostic_only": {
+          "mean": -1.0089302062988281,
+          "mean_absolute": 2.811382293701172,
+          "positive_mean": 1.7227783203125,
+          "positive_mean_absolute": 1.7311767578125,
+          "negative_mean": -3.7406387329101562,
+          "negative_mean_absolute": 3.891587829589844
+        },
+        "corrections": {
+          "corrected_fn": 1,
+          "introduced_fn": 0,
+          "corrected_fp": 2,
+          "introduced_fp": 1,
+          "global_high_confidence_errors": 0,
+          "final_high_confidence_errors": 0
+        }
+      },
+      "global_bce_attention_interaction": {
+        "effect": {
+          "auroc": -0.0025000000000000577,
+          "acc": 0.0,
+          "ba": 0.0,
+          "sen": -0.04999999999999993,
+          "spe": 0.050000000000000044,
+          "brier": 0.00697786962935866,
+          "logloss": 0.01996540035451709
+        },
+        "fold_stratified_bootstrap_95ci": {
+          "auroc": [
+            -0.014999999999999902,
+            1.1102230246251565e-16
+          ],
+          "acc": [
+            -0.09999999999999998,
+            0.09999999999999998
+          ],
+          "ba": [
+            -0.09999999999999998,
+            0.09999999999999998
+          ],
+          "sen": [
+            -0.15000000000000002,
+            0.0
+          ],
+          "spe": [
+            -0.09999999999999998,
+            0.25
+          ],
+          "brier": [
+            -0.019835388409030666,
+            0.03747465097852803
+          ],
+          "logloss": [
+            -0.03869012123674574,
+            0.08907777489439013
+          ]
+        },
+        "draws": 2000,
+        "definition": "(G4-G6)-(G3-G2)",
+        "interpretation_limit": "fixed OOF predictions only; includes no training or architecture-selection uncertainty"
+      }
+    }
+  }
+}

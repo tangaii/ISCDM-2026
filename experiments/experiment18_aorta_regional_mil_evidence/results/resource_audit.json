@@ -1,0 +1,138 @@
+{
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "timestamps_bjt": {
+    "experiment_start": "2026-12-06T23:27:15+08:00",
+    "formal_training_start": "2026-12-07T00:18:35+08:00",
+    "core_finished": "2026-12-07T01:27:38+08:00",
+    "extensions_finished": "2026-12-07T02:35:44+08:00",
+    "evaluation_last_sample": "2026-12-07T04:20:34+08:00",
+    "resource_monitor_stopped": "2026-12-07T04:23:37+08:00"
+  },
+  "training": {
+    "planned_tasks": 96,
+    "completed_tasks": 96,
+    "failed_tasks": 0,
+    "pending_tasks": 0,
+    "planned_updates": 48000,
+    "actual_updates": 48000,
+    "max_concurrency": 4,
+    "max_tasks_per_ppu": 2,
+    "throughput_updates_per_second": {
+      "core_2_tasks": 2.6794142790798086,
+      "core_4_tasks": 7.916636639476861,
+      "extensions_2_tasks": 2.4392093005178617,
+      "extensions_4_tasks": 6.68927494580518,
+      "6_tasks": "NOT_RUN"
+    }
+  },
+  "memory": {
+    "container_limit_bytes": 180388626432,
+    "container_limit_gib": 168.0,
+    "experiment_budget_gib": 130,
+    "overall_sampled_peak_bytes": 132319973376,
+    "overall_sampled_peak_gib": 123.23257827758789,
+    "overall_sampled_peak_at_bjt": "2026-12-07T01:47:09+08:00",
+    "peak_sample_anon_bytes": 12179341312,
+    "peak_sample_file_bytes": 119951462400,
+    "core_stage_sampled_peak_bytes": 120895610880,
+    "extensions_stage_sampled_peak_bytes": 127233769472,
+    "evaluation_stage_sampled_peak_bytes": 128162713600,
+    "evaluation_stage_peak_at_bjt": "2026-12-07T04:10:56+08:00",
+    "kernel_peak_counter_bytes": 180388630528,
+    "kernel_peak_counter_interpretation": "non-attributable; pinned at configured limit, so stage sampled current values are used",
+    "oom_kill_delta": 0,
+    "failcnt_delta": 0,
+    "under_oom_observed": 0
+  },
+  "ppu": {
+    "devices": 2,
+    "sampled_peak_mib": {
+      "PPU0": 12797,
+      "PPU1": 13277
+    },
+    "peak_utilization_percent": {
+      "PPU0": 100,
+      "PPU1": 100
+    }
+  },
+  "io_and_storage": {
+    "cpu_iowait_sampled_max_percent": 0.5703525181528638,
+    "cgroup_io_psi": "unavailable in active cgroup interface",
+    "disk_free_after_E17_cleanup_bytes": 780456136704,
+    "disk_free_sampled_min_bytes": 713321869312,
+    "disk_free_final_bytes": 713321869312,
+    "disk_free_change_since_cleanup_bytes": -67134267392,
+    "file_level_page_cache_advice": {
+      "status": "PASS",
+      "at_bjt": "2026-12-07T04:04:13+08:00",
+      "path_count": 492,
+      "bytes_advised": 64720981088,
+      "before": {
+        "current_bytes": 121147412480,
+        "anon_bytes": 2691272704,
+        "file_bytes": 118268620800
+      },
+      "after": {
+        "current_bytes": 72459083776,
+        "anon_bytes": 2691334144,
+        "file_bytes": 69586919424
+      },
+      "scope": "inactive E18 checkpoints and authorized E15 Train158/Val40 NCCT/V5 inputs only",
+      "method": "file-level os.posix_fadvise(POSIX_FADV_DONTNEED)",
+      "global_drop_caches_used": false,
+      "episodes": [
+        {
+          "at_bjt": "2026-12-07T04:12:43+08:00",
+          "path_count": 492,
+          "bytes_advised": 64720981088,
+          "before": {
+            "current_bytes": 128094142464,
+            "anon_bytes": 2679652352,
+            "file_bytes": 125226528768
+          },
+          "after": {
+            "current_bytes": 72449085440,
+            "anon_bytes": 2679517184,
+            "file_bytes": 69589757952
+          },
+          "scope": "inactive E18 checkpoints and authorized E15 Train158/Val40 NCCT/V5 inputs only",
+          "method": "file-level os.posix_fadvise(POSIX_FADV_DONTNEED)",
+          "global_drop_caches_used": false
+        }
+      ],
+      "last_status": "PASS"
+    },
+    "global_drop_caches_used": false
+  },
+  "monitoring": {
+    "supplement_csv_samples": 2232,
+    "supplement_interval_seconds": 5,
+    "supplement_stopped": true,
+    "stopped_pid": 756689,
+    "final_sample": {
+      "at_bjt": "2026-12-07T04:23:37+08:00",
+      "cgroup_current_bytes": "86696071168",
+      "cgroup_limit_bytes": "180388626432",
+      "cgroup_peak_bytes": "180388630528",
+      "anon_bytes": "2471694336",
+      "file_bytes": "84039622656",
+      "inactive_file_bytes": "29360656384",
+      "active_file_bytes": "54694678528",
+      "failcnt": "0",
+      "oom_kill": "0",
+      "under_oom": "0",
+      "disk_free_bytes": "713321869312",
+      "cpu_iowait_percent": "0.0",
+      "io_some_avg10": "",
+      "io_some_total": "",
+      "io_full_avg10": "",
+      "io_full_total": "",
+      "ppu0_mib": "2",
+      "ppu1_mib": "2",
+      "ppu0_util": "0",
+      "ppu1_util": "0"
+    }
+  },
+  "new_Test80_access": false,
+  "old_Test200_new_access": false
+}

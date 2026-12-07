@@ -1,0 +1,253 @@
+{
+  "status": "FROZEN_BEFORE_OOF_EVALUATION",
+  "frozen_at_bjt": "2026-12-07T00:56:26+08:00",
+  "scope": "E18 OOF assembly, paired statistics, fixed stress and intervention analysis, OOF-only candidate selection, independent Val40 acceptance",
+  "files": [
+    {
+      "path": "code/analysis.py",
+      "bytes": 29059,
+      "sha256": "e5f7c36f3df4071da753a217556586876bb3cc5350e5a68b2034c5c9cdf87b52"
+    },
+    {
+      "path": "code/robustness.py",
+      "bytes": 25315,
+      "sha256": "db6ebcf3d1f6b1f2aaa0da2ed3dbec2f8fbcce74857387c8f6b5d19eab195446"
+    },
+    {
+      "path": "code/selection.py",
+      "bytes": 13040,
+      "sha256": "28a22fbe973503237658e1b70c5562a92f81a175d1fc174622f0468132e255cc"
+    },
+    {
+      "path": "code/evaluation_runner.py",
+      "bytes": 9349,
+      "sha256": "f2e6d4328bb0a7c4e8a4f765ba7358236ea53522ac7f392d5792332b07776162"
+    },
+    {
+      "path": "code/acceptance.py",
+      "bytes": 10542,
+      "sha256": "51905e4b476546083ab6ed86b3ee9181c7740f9d3fe7968b05bc55fc26204007"
+    },
+    {
+      "path": "code/e18_data.py",
+      "bytes": 594,
+      "sha256": "14f5b13f2119a00aa68ad95b64c1743fb1c815ef062a824694310ec4ee699ce2"
+    },
+    {
+      "path": "code/e18_prediction.py",
+      "bytes": 5572,
+      "sha256": "ab63792057d374003ee0ff6b8c41b4090a68d39e8bbee3ec4041859afdc9f5ad"
+    },
+    {
+      "path": "code/e18_settings.py",
+      "bytes": 3107,
+      "sha256": "160096e813063d952d3155d0cd55eefd01c1006f701e516bd025e207f1a77e53"
+    },
+    {
+      "path": "code/arme_model.py",
+      "bytes": 12906,
+      "sha256": "d087de5178d55aa1b276ab500f89e25bcbf098b9ec6c6e7577141be447d35d2a"
+    },
+    {
+      "path": "configs/robustness_protocol.json",
+      "bytes": 1378,
+      "sha256": "a743e5df5b693f7dd935de66c6c76debe2cd285942e2200c30c9cf94b99a66ce"
+    },
+    {
+      "path": "configs/selection_protocol.json",
+      "bytes": 817,
+      "sha256": "976580ed28a33a31a36b24eca50efc0866c36014d32054958b9eeb8fd8ecdc89"
+    },
+    {
+      "path": "configs/protocol.json",
+      "bytes": 8100,
+      "sha256": "5cda039173715dd8999dc248b332f7c77fd6335900099a61f9c47ed9c459ffb5"
+    },
+    {
+      "path": "configs/oof_plan.json",
+      "bytes": 380,
+      "sha256": "df2827664f0767a1f660b1af085a6eb5a00db0caa10288a347ee5f4b88f3cc6c"
+    },
+    {
+      "path": "configs/dependencies.json",
+      "bytes": 18206,
+      "sha256": "9ed9e70f88a09671351d7d21040c7b03a959eb258e30be7ef9384b86337fca7b"
+    },
+    {
+      "path": "code/coverage_reaudit.py",
+      "bytes": 11917,
+      "sha256": "523565b329d97438674bf9380625f1b54c9f4976ff541dd9755520ba533555e8",
+      "added_after_freeze": true
+    }
+  ],
+  "amendments": [
+    {
+      "at_bjt": "2026-12-07T01:02:53+08:00",
+      "reason": "Constrain the preregistered D-axis ROI spatial shift to valid crop patch support and preserve ROI mass, avoiding wrap into padded image support.",
+      "code": "code/robustness.py",
+      "previous_sha256": "f93f032ddf98ca9cf417bfbe81e62585703d882d89a7070bdf424f7c4a5c81b6",
+      "new_sha256": "32f0f7044a50150a4e90c5d0b6a2ebf8bb8be9279599e78b176696c94b206e94"
+    },
+    {
+      "at_bjt": "2026-12-07T01:36:10+08:00",
+      "reason": "Make missing, malformed, nonfinite or count-mismatched stress evidence fail closed per candidate while preserving a complete finalization record.",
+      "code": "code/selection.py",
+      "previous_sha256": "4962e07e6d55dd176bd76446f7f8aabd9d9099c87865cc280185203c7ea61214",
+      "new_sha256": "86f3e114f71b849d3fe7a6b03760ea0ae7abeb4aede94e53b35d0157b23be09a"
+    },
+    {
+      "at_bjt": "2026-12-07T02:37:00+08:00",
+      "reason": "Correct OOF assembler state validation to compare formal training status COMPLETE with independent checkpoint replay status PASS. Correct formal update accounting to 4,800 OOF plus 1,200 full-fit updates per group.",
+      "code": "code/analysis.py",
+      "previous_sha256": "52a3c4c0cafe305086a4a323c3da8edf059cea3a15301cd883699a28cf7a790a",
+      "new_sha256": "b911d1034391825c5850257b3b836255b1537065a7651afa666e870625e4cb18"
+    },
+    {
+      "at_bjt": "2026-12-07T02:38:00+08:00",
+      "reason": "Attach independently verified checkpoint SHA256 to each member prediction before seed-mean assembly, preserving the required case-level provenance.",
+      "code": "code/analysis.py",
+      "previous_sha256": "b911d1034391825c5850257b3b836255b1537065a7651afa666e870625e4cb18",
+      "new_sha256": "f4a2ee24c1eeff3577594a2b270355c3f7be2c9a9a141c44800e66952070bc0a"
+    },
+    {
+      "at_bjt": "2026-12-07T02:40:00+08:00",
+      "reason": "Accept the explicitly preserved pre-amendment source identity for the six listed formal tasks and bind member checkpoint SHA256 from verified provenance during OOF assembly.",
+      "code": "code/analysis.py",
+      "previous_sha256": "f4a2ee24c1eeff3577594a2b270355c3f7be2c9a9a141c44800e66952070bc0a",
+      "new_sha256": "4702c5dafc3eab84da884d9d19f03c8d218e263c8f9211982ab72dfb4746b325"
+    },
+    {
+      "at_bjt": "2026-12-07T02:42:00+08:00",
+      "reason": "Record both valid source-manifest identities used by formal training: the frozen base manifest and the six-task preserved pre-amendment manifest. Each identity is allowed only for its recorded task provenance.",
+      "code": "code/analysis.py",
+      "previous_sha256": "4702c5dafc3eab84da884d9d19f03c8d218e263c8f9211982ab72dfb4746b325",
+      "new_sha256": "e5f7c36f3df4071da753a217556586876bb3cc5350e5a68b2034c5c9cdf87b52"
+    },
+    {
+      "at_bjt": "2026-12-07T02:52:00+08:00",
+      "reason": "Fail closed unless the entire OOF result is complete; validate group-level 12-task, 6,000-update completion, including both full-fit and five-fold tasks.",
+      "code": "code/selection.py",
+      "previous_sha256": "86f3e114f71b849d3fe7a6b03760ea0ae7abeb4aede94e53b35d0157b23be09a",
+      "new_sha256": "28a22fbe973503237658e1b70c5562a92f81a175d1fc174622f0468132e255cc"
+    },
+    {
+      "at_bjt": "2026-12-07T02:55:00+08:00",
+      "reason": "Use unperturbed E15 case preprocessing for the Clean condition; stable case-id seeds apply only to the three explicit stress conditions, because E13 clean-mode augmentation samples random effects when a seed is supplied.",
+      "code": "code/robustness.py",
+      "previous_sha256": "32f0f7044a50150a4e90c5d0b6a2ebf8bb8be9279599e78b176696c94b206e94",
+      "new_sha256": "b898851fdc6221fd88e71fb5d8b836c7056a0ff2bc2a7c1ddd894e990b19d2c9"
+    },
+    {
+      "at_bjt": "2026-12-07T03:04:00+08:00",
+      "reason": "Use the actual fixed regional weights exposed as region_attention for G2/G6 as well as learned outer_attention for adaptive groups when checking exact local-logit decomposition.",
+      "code": "code/robustness.py",
+      "previous_sha256": "b898851fdc6221fd88e71fb5d8b836c7056a0ff2bc2a7c1ddd894e990b19d2c9",
+      "new_sha256": "b3b1ac17da5d1b9b6cb0b2d46dc241a8e050d8b7920efc32dd7be592706b45ce"
+    },
+    {
+      "at_bjt": "2026-12-07T03:06:00+08:00",
+      "reason": "Retain and report the measured additive local-logit decomposition residual without imposing an FP32 tolerance on BF16 autocast forward outputs.",
+      "code": "code/robustness.py",
+      "previous_sha256": "b3b1ac17da5d1b9b6cb0b2d46dc241a8e050d8b7920efc32dd7be592706b45ce",
+      "new_sha256": "db6ebcf3d1f6b1f2aaa0da2ed3dbec2f8fbcce74857387c8f6b5d19eab195446"
+    },
+    {
+      "at_bjt": "2026-12-07T03:20:31+08:00",
+      "reason": "Route the preregistered E16 G2 paired comparisons through the already identity-checked historical prediction loader, completing the planned E16 comparison set.",
+      "code": "code/analysis.py",
+      "previous_sha256": "e5f7c36f3df4071da753a217556586876bb3cc5350e5a68b2034c5c9cdf87b52",
+      "new_sha256": "07a702e411567270bfd7b7274ba0805a26fc3d458728af78490867b68d31d721"
+    },
+    {
+      "at_bjt": "2026-12-07T03:23:44+08:00",
+      "reason": "Check additive local-logit decomposition at the actual BF16 output precision while retaining the FP32 pre-rounding residual for audit.",
+      "code": "code/robustness.py",
+      "previous_sha256": "db6ebcf3d1f6b1f2aaa0da2ed3dbec2f8fbcce74857387c8f6b5d19eab195446",
+      "new_sha256": "5345b79333a1a0a77ecd814d58da28ede46200d53be24cf706fb998296582abc"
+    },
+    {
+      "at_bjt": "2026-12-07T03:25:13+08:00",
+      "reason": "Use a value-scaled half-ULP BF16 tolerance for additive local-logit reconstruction because accumulation order can round adjacent BF16 outputs differently.",
+      "code": "code/robustness.py",
+      "previous_sha256": "5345b79333a1a0a77ecd814d58da28ede46200d53be24cf706fb998296582abc",
+      "new_sha256": "e0cd092643fd01d6faca5afc4858882d9767f0912f115e3f1657f94fcb212720"
+    },
+    {
+      "at_bjt": "2026-12-07T03:26:09+08:00",
+      "reason": "Allow the documented one-ULP BF16 difference between algebraically equivalent accumulation orders while retaining measured residuals.",
+      "code": "code/robustness.py",
+      "previous_sha256": "e0cd092643fd01d6faca5afc4858882d9767f0912f115e3f1657f94fcb212720",
+      "new_sha256": "938055265045168b6b9802f8f481483d61286018595a27053d4df42fba31d410"
+    },
+    {
+      "at_bjt": "2026-12-07T03:27:38+08:00",
+      "reason": "Measure the output-precision ULP interval with bfloat16 nextafter and validate algebraic regional attribution within two ULPs after accumulation.",
+      "code": "code/robustness.py",
+      "previous_sha256": "938055265045168b6b9802f8f481483d61286018595a27053d4df42fba31d410",
+      "new_sha256": "897d7b3b5c13bc96d03ddf33f7a682a85086358f8ebcfa83b5c861d0711f11d2"
+    },
+    {
+      "at_bjt": "2026-12-07T03:32:37+08:00",
+      "reason": "Compare additive contribution sums directly with the equivalent FP32 linear head on pooled evidence, then separately report deviation from the actual BF16 autocast forward output.",
+      "code": "code/robustness.py",
+      "previous_sha256": "897d7b3b5c13bc96d03ddf33f7a682a85086358f8ebcfa83b5c861d0711f11d2",
+      "new_sha256": "74a6304d29cf83c29c34cdcdf38a4c7a7d222b913a936e6cac6d60b23f82d3a6"
+    },
+    {
+      "at_bjt": "2026-12-07T03:33:55+08:00",
+      "reason": "Record absolute and relative FP32 decomposition residuals without asserting bitwise equality across different floating-point summation orders.",
+      "code": "code/robustness.py",
+      "previous_sha256": "74a6304d29cf83c29c34cdcdf38a4c7a7d222b913a936e6cac6d60b23f82d3a6",
+      "new_sha256": "5f4ddfc646cd204a4d5426cc9062e3b9630fc3d16977b8d00272d1cdd7224762"
+    },
+    {
+      "at_bjt": "2026-12-07T03:37:15+08:00",
+      "reason": "Aggregate the explicit FP32 algebraic and actual-forward residual fields emitted by the updated local contribution analysis.",
+      "code": "code/robustness.py",
+      "previous_sha256": "5f4ddfc646cd204a4d5426cc9062e3b9630fc3d16977b8d00272d1cdd7224762",
+      "new_sha256": "c750b674c52a3c875a61cd0605b4f15f03ba8c37ac8320f269f92afd5bafbcbd"
+    },
+    {
+      "at_bjt": "2026-12-07T03:40:07+08:00",
+      "reason": "Normalize additive decomposition residual by the sum of absolute regional contributions to remain well-defined under cancellation.",
+      "code": "code/robustness.py",
+      "previous_sha256": "c750b674c52a3c875a61cd0605b4f15f03ba8c37ac8320f269f92afd5bafbcbd",
+      "new_sha256": "95fa7536135a7ddebb51bd8eeb1325ed0e0cf2e93a880ffe12465bdf2d566f47"
+    },
+    {
+      "at_bjt": "2026-12-07T03:44:22+08:00",
+      "reason": "Ensure the algebraic reference linear layer runs with autocast disabled, matching the full-precision local-output parameter and pooled-evidence contract.",
+      "code": "code/robustness.py",
+      "previous_sha256": "95fa7536135a7ddebb51bd8eeb1325ed0e0cf2e93a880ffe12465bdf2d566f47",
+      "new_sha256": "a484d070f77c9371af754af49e7cf106a1edff846cc2ca69e3735504ead23d83"
+    },
+    {
+      "at_bjt": "2026-12-07T03:47:39+08:00",
+      "reason": "Report FP32 mathematical decomposition error separately from BF16 local-head forward precision difference.",
+      "code": "code/robustness.py",
+      "previous_sha256": "a484d070f77c9371af754af49e7cf106a1edff846cc2ca69e3735504ead23d83",
+      "new_sha256": "d947b11b0825670cc2bdeee6180787e34facc4fb3f89b3df50c662b43decd715"
+    },
+    {
+      "at_bjt": "2026-12-07T04:18:43+08:00",
+      "reason": "Recompute authorized Val40 aortic-prior coverage against classifier support reconstructed from the verified NCCT headers and E10 V5 bounds, then describe coverage associations with E18 Val40 errors and attention concentration.",
+      "code": "code/coverage_reaudit.py",
+      "previous_sha256": null,
+      "new_sha256": "523565b329d97438674bf9380625f1b54c9f4976ff541dd9755520ba533555e8"
+    },
+    {
+      "at_bjt": "2026-12-07T04:18:43+08:00",
+      "reason": "Add the Val40-only coverage re-audit to the single-lock resource evaluation runner.",
+      "code": "code/evaluation_runner.py",
+      "previous_sha256": "f2e6d4328bb0a7c4e8a4f765ba7358236ea53522ac7f392d5792332b07776162",
+      "new_sha256": "74adf05e4f6ba597ba189e09911bcf215bc345d1782603d8cdd5d6ab9ccaf7a6"
+    },
+    {
+      "at_bjt": "2026-12-07T04:20:26+08:00",
+      "reason": "Recompute physical prior contact with the classifier support and require it to match the Val40 receipt.",
+      "code": "code/coverage_reaudit.py",
+      "previous_sha256": "523565b329d97438674bf9380625f1b54c9f4976ff541dd9755520ba533555e8",
+      "new_sha256": "786012384ab04abb1be54591e68865d9157fd3dd872decbca827eb06b7fa3841"
+    }
+  ]
+}

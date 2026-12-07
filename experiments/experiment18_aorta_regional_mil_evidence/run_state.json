@@ -1,0 +1,58 @@
+{
+  "experiment": "ARME++",
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "started_at_bjt": "2026-12-06T23:27:15+08:00",
+  "deadline_bjt": "2026-12-07T09:00:00+08:00",
+  "protocol_sha256": "5cda039173715dd8999dc248b332f7c77fd6335900099a61f9c47ed9c459ffb5",
+  "training": {
+    "planned_groups": [
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "G7",
+      "G8",
+      "G9"
+    ],
+    "planned_tasks": 96,
+    "completed_tasks": 96,
+    "failed_tasks": [],
+    "pending_tasks": [],
+    "planned_updates": 48000,
+    "actual_updates": 48000,
+    "core_tasks": 60,
+    "core_updates": 30000,
+    "extension_tasks": 36,
+    "extension_updates": 18000,
+    "max_concurrency": 4,
+    "tasks_per_ppu": 2,
+    "six_task_test": "NOT_RUN"
+  },
+  "evaluation": {
+    "oof_groups_complete": 8,
+    "val40_groups_complete": 8,
+    "paired_comparisons": 29,
+    "robustness_groups_complete": 8,
+    "mechanism_analysis": "COMPLETE",
+    "coverage_reaudit": "COMPLETE",
+    "independent_weight_reload": "PASS",
+    "unique_candidate_group": "G8",
+    "val40_confirmation_pass": false,
+    "research_status": "NO_GO_NEW_RESEARCH_CANDIDATE",
+    "deployment_decision": "NO_GO_REPLACEMENT",
+    "complementarity": "NOT_RUN"
+  },
+  "resource_audit": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/results/resource_audit.json",
+  "last_update_bjt": "2026-12-07T04:48:00+08:00",
+  "artifacts": {
+    "report_sha256": "7feab245f1fe4804e26a107a97dd3c2de3f9e9a5189491ccaaa129c0acfd503b",
+    "ppt_key_findings_sha256": "db4b87f02833b9608bf1f789e1fabff38bf992a0a600898fae5f7a81656e4dc8",
+    "resource_audit_sha256": "d13417bbf348713c5255c70dd3ea20cc23355c599dd1c9aed974b6b3d054e629",
+    "robustness_metrics_sha256": "a35d07045c9a7bd8239648f343e15ccd594061db5bfd33751cb7a9a44f0afaea",
+    "final_selection_sha256": "83b7ddc142428336a56f3213a144cdaf7fe136af8e648d89a98ab9dcbeb18388",
+    "research_candidate_config_sha256": "2280fb5e08103e83c71ac22740f4d9c0dbb582d739c245614b922f81b082ba9f",
+    "readme_sha256": "bd356134c2a96e4abb27cbdf141881e0c7470bbb3da1a88f331c54e4ccca8522",
+    "summary_size_bytes": 229433
+  }
+}

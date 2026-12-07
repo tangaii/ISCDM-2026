@@ -1,0 +1,180 @@
+{
+  "status": "ROBUSTNESS_REQUIRED",
+  "at_bjt": "2026-12-07T04:12:56+08:00",
+  "protocol_sha256": "976580ed28a33a31a36b24eca50efc0866c36014d32054958b9eeb8fd8ecdc89",
+  "selection_protocol_sha256": "976580ed28a33a31a36b24eca50efc0866c36014d32054958b9eeb8fd8ecdc89",
+  "reference": "E15 G1",
+  "reference_metrics": {
+    "n": 158,
+    "positive": 78,
+    "negative": 80,
+    "auroc": 0.9208333333333334,
+    "acc": 0.8417721518987342,
+    "ba": 0.8423076923076923,
+    "sen": 0.8846153846153846,
+    "spe": 0.8,
+    "f1": 0.8466257668711656,
+    "brier": 0.1151116169500715,
+    "logloss": 0.4410378686652383,
+    "ece": 0.076562631827613,
+    "tn": 64,
+    "fp": 16,
+    "fn": 9,
+    "tp": 69,
+    "threshold": 0.5
+  },
+  "selection_uses_val40": false,
+  "groups_to_stress": [
+    "G2",
+    "G4",
+    "G5",
+    "G6",
+    "G8"
+  ],
+  "groups": {
+    "G2": {
+      "status": "COMPLETE",
+      "basic_gates": {
+        "delta_vs_E15_G1": {
+          "auroc": 0.0016025641025640969,
+          "ba": 0.025000000000000022,
+          "sen": 0.0,
+          "spe": 0.04999999999999993,
+          "brier": 0.0033624476039421786,
+          "logloss": 0.030648770365386657
+        },
+        "noninferiority_pass": true,
+        "substantive_benefit_pass": true,
+        "rank_score": 0.8987135088460619
+      },
+      "eligible_for_robustness": true,
+      "eligible_for_candidate_if_robust": true
+    },
+    "G3": {
+      "status": "COMPLETE",
+      "basic_gates": {
+        "delta_vs_E15_G1": {
+          "auroc": -0.003525641025641124,
+          "ba": 0.0,
+          "sen": 0.0,
+          "spe": 0.0,
+          "brier": 0.010626321303091435,
+          "logloss": 0.06366511425457788
+        },
+        "noninferiority_pass": false,
+        "substantive_benefit_pass": false,
+        "rank_score": 0.8836443032001005
+      },
+      "eligible_for_robustness": false,
+      "eligible_for_candidate_if_robust": false
+    },
+    "G4": {
+      "status": "COMPLETE",
+      "basic_gates": {
+        "delta_vs_E15_G1": {
+          "auroc": 0.0017628205128203955,
+          "ba": 0.012499999999999956,
+          "sen": 0.0,
+          "spe": 0.02499999999999991,
+          "brier": -0.0011030911363103801,
+          "logloss": -0.03833202648722667
+        },
+        "noninferiority_pass": true,
+        "substantive_benefit_pass": false,
+        "rank_score": 0.8927936778411462
+      },
+      "eligible_for_robustness": true,
+      "eligible_for_candidate_if_robust": false
+    },
+    "G5": {
+      "status": "COMPLETE",
+      "basic_gates": {
+        "delta_vs_E15_G1": {
+          "auroc": 0.012980769230769185,
+          "ba": 0.0,
+          "sen": 0.0,
+          "spe": 0.0,
+          "brier": -0.006471046331544272,
+          "logloss": -0.0625189666456436
+        },
+        "noninferiority_pass": true,
+        "substantive_benefit_pass": true,
+        "rank_score": 0.8935481493539466
+      },
+      "eligible_for_robustness": true,
+      "eligible_for_candidate_if_robust": true
+    },
+    "G6": {
+      "status": "COMPLETE",
+      "basic_gates": {
+        "delta_vs_E15_G1": {
+          "auroc": 0.0001602564102564097,
+          "ba": 0.0064102564102564985,
+          "sen": 0.012820512820512886,
+          "spe": 0.0,
+          "brier": 0.003798268071788541,
+          "logloss": -0.0044853297847770035
+        },
+        "noninferiority_pass": true,
+        "substantive_benefit_pass": false,
+        "rank_score": 0.8878601242073765
+      },
+      "eligible_for_robustness": true,
+      "eligible_for_candidate_if_robust": false
+    },
+    "G7": {
+      "status": "COMPLETE",
+      "basic_gates": {
+        "delta_vs_E15_G1": {
+          "auroc": -0.01089743589743597,
+          "ba": -0.012660256410256365,
+          "sen": -0.012820512820512775,
+          "spe": -0.012500000000000067,
+          "brier": 0.012098619734118243,
+          "logloss": 0.031860600399908456
+        },
+        "noninferiority_pass": false,
+        "substantive_benefit_pass": false,
+        "rank_score": 0.8742320013022621
+      },
+      "eligible_for_robustness": false,
+      "eligible_for_candidate_if_robust": false
+    },
+    "G8": {
+      "status": "COMPLETE",
+      "basic_gates": {
+        "delta_vs_E15_G1": {
+          "auroc": 0.009134615384615352,
+          "ba": 0.012820512820512886,
+          "sen": 0.02564102564102566,
+          "spe": 0.0,
+          "brier": 0.003391354148125289,
+          "logloss": -0.001028189778015609
+        },
+        "noninferiority_pass": true,
+        "substantive_benefit_pass": true,
+        "rank_score": 0.8952362352837038
+      },
+      "eligible_for_robustness": true,
+      "eligible_for_candidate_if_robust": true
+    },
+    "G9": {
+      "status": "COMPLETE",
+      "basic_gates": {
+        "delta_vs_E15_G1": {
+          "auroc": -0.005608974358974339,
+          "ba": -0.018910256410256454,
+          "sen": -0.012820512820512775,
+          "spe": -0.025000000000000022,
+          "brier": 0.006838989280566435,
+          "logloss": -0.004015955357416889
+        },
+        "noninferiority_pass": false,
+        "substantive_benefit_pass": false,
+        "rank_score": 0.8744425808060418
+      },
+      "eligible_for_robustness": false,
+      "eligible_for_candidate_if_robust": false
+    }
+  }
+}

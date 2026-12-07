@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "research_status": "NO_GO_NEW_RESEARCH_CANDIDATE",
+  "deployment_decision": "NO_GO_REPLACEMENT",
+  "internal_pipeline_status": "INTERNAL_PIPELINE_READY",
+  "submission_status": "NOT_AUTHORIZED",
+  "candidate_group": "G8",
+  "candidate_pre_val_sha256": "1d18d8ac33201506f487ffc50e2e416f8865c930180b9848c7d7955ce666df2b",
+  "member_replays": {
+    "503": {
+      "weight_sha256": "a308599fc0ae7bdad97a02938591671342cdefa73e0dc344a80ea002d9ecdf56",
+      "config_sha256": "9cb669a6161f77e9a9975fd440512625f3cf44f1910d01cbd477548ab72cf797",
+      "formal_prediction_sha256": "7498d3c2054dfb14bf1f54c9d34a750baa1ee84670dd6b8599046c0700070625",
+      "independent_replay_n": 40,
+      "max_abs_logit_difference": 0.0,
+      "strict_load_source": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G8/seed503/best.pt",
+      "status": "PASS"
+    },
+    "1208": {
+      "weight_sha256": "4f360e49b6c2981c890221017a524545cb9bcf7f6361b56dfeb38b99a4b9dd2c",
+      "config_sha256": "ff4bda45948ee5f28128cc6fad7703706d7618df41779aa9c59fbe0b06f1945e",
+      "formal_prediction_sha256": "b819be8d2a7af40dcedbc37bfa93bc000ddd7278843ba841ecc84764e44d4a9b",
+      "independent_replay_n": 40,
+      "max_abs_logit_difference": 0.0,
+      "strict_load_source": "/model/ISCDM-2026/experiments/experiment18_aorta_regional_mil_evidence/runs/full/G8/seed1208/best.pt",
+      "status": "PASS"
+    }
+  },
+  "validation_n": 40,
+  "val40_confirmation": {
+    "metrics": {
+      "n": 40,
+      "positive": 20,
+      "negative": 20,
+      "auroc": 1.0,
+      "acc": 0.95,
+      "ba": 0.95,
+      "sen": 1.0,
+      "spe": 0.9,
+      "f1": 0.9523809523809523,
+      "brier": 0.024864899971810222,
+      "logloss": 0.0820257685420444,
+      "ece": 0.061912765549663074,
+      "tn": 18,
+      "fp": 2,
+      "fn": 0,
+      "tp": 20,
+      "threshold": 0.5
+    },
+    "thresholds": {
+      "auroc_min": 0.995,
+      "acc_min": 0.975,
+      "sen_min": 0.95,
+      "spe_min": 0.95
+    },
+    "pass": false,
+    "seed_probability_mean_replay_max_abs_difference": 0.0
+  },
+  "old_Test200_new_access": false,
+  "new_Test80_access": false
+}

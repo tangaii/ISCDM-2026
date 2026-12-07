@@ -1,0 +1,35 @@
+{
+  "status": "FROZEN_BEFORE_TRAINING",
+  "groups": [
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8",
+    "G9"
+  ],
+  "seeds": [
+    503,
+    1208
+  ],
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "tasks": 96,
+  "updates": 48000,
+  "core_groups": [
+    "G2",
+    "G3",
+    "G4",
+    "G8",
+    "G9"
+  ],
+  "core_tasks": 60,
+  "core_updates": 30000
+}

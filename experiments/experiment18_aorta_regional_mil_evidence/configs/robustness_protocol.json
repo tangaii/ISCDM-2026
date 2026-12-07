@@ -1,0 +1,26 @@
+{
+  "status": "FROZEN_BEFORE_ROBUSTNESS",
+  "stressors": [
+    "clean",
+    "thickness",
+    "blur",
+    "noise_gain"
+  ],
+  "implementation": "E16 fixed image_effects as called by the audited E15 case_input, including paired NCCT/V5 image perturbation, ROI geometry retention, and HU Delta recomputation after stress.",
+  "source_sha256": {
+    "E16 robustness.py": "91c51f991ac04b9a00731b6146cc1b53caa2012d19ff529e196682591886b66d",
+    "E15 data.py": "3ddc0f62836d65cc72a2db6e789c7210e0dd537e2fcdc2029e264815c7ba3eb5"
+  },
+  "case_seed": "942801 + unsigned integer from first 8 hex characters of SHA256(case_id), shared across model groups, folds, seeds and cohorts.",
+  "inference": "Strict frozen checkpoint loading, one official FlexiCT pair encoding per case and stress condition, no retraining.",
+  "cohorts": [
+    "Train158 fold-held members",
+    "Val40 full-fit members"
+  ],
+  "clean_consistency": "Each deterministic clean forward is compared case by case to the corresponding formal prediction before stress summaries are eligible.",
+  "candidate_selection": "Stress evaluation occurs only after OOF ranking and basic noninferiority screening. Missing required stress outputs fail closed.",
+  "limitations": [
+    "Classifier OOF conditions on the fixed V5 generator.",
+    "Stress and token interventions are fixed-model development sensitivity analyses."
+  ]
+}
