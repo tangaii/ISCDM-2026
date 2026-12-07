@@ -1,0 +1,1860 @@
+#######################################################################
+# Copyright (c) 2019-present, Blosc Development Team <blosc@blosc.org>
+# All rights reserved.
+#
+# SPDX-License-Identifier: BSD-3-Clause
+#######################################################################
+
+from __future__ import annotations
+
+import ast
+import contextlib
+import inspect
+import keyword
+import os
+import textwrap
+import tokenize
+from io import StringIO
+from typing import ClassVar
+
+import numpy
+
+_PRINT_DSL_KERNEL = os.environ.get("PRINT_DSL_KERNEL", "").strip().lower()
+_PRINT_DSL_KERNEL = _PRINT_DSL_KERNEL not in ("", "0", "false", "no", "off")
+_DSL_USAGE_DOC_URL = "https://github.com/Blosc/python-blosc2/blob/main/doc/reference/dsl_syntax.md"
+
+
+class DSLSyntaxError(ValueError):
+    """Raised when source normalization encounters unsupported DSL syntax."""
+
+
+# NumPy function names that the DSL grammar recognizes only under a different
+# (but semantically identical, same-arity) name.  Verified individually against
+# the NumPy function they alias -- not a general "closest match" mapping, so
+# names with subtle semantic differences (e.g. `np.mod`/`np.remainder`'s sign
+# convention vs C's `fmod`) are deliberately left out.
+_NUMPY_TO_DSL_FUNC_ALIASES = {
+    "maximum": "fmax",
+    "minimum": "fmin",
+    "absolute": "abs",
+}
+
+
+# Python string methods the DSL grammar exposes as plain functions.  The DSL
+# parser has no attribute syntax, so `desc.lower()` has to become `lower(desc)`
+# before the source reaches miniexpr.
+_STRING_METHOD_TO_DSL_FUNC = {
+    "lower": "lower",
+    "upper": "upper",
+    "strip": "strip",
+    "lstrip": "lstrip",
+    "rstrip": "rstrip",
+    "removeprefix": "removeprefix",
+    "removesuffix": "removesuffix",
+    "replace": "replace",
+    "startswith": "startswith",
+    "endswith": "endswith",
+}
+
+
+class _StringSyntaxRewriter(ast.NodeTransformer):
+    """Make ordinary Python string syntax parseable by the DSL grammar.
+
+    Three rewrites, all shape-preserving:
+
+      ``s.lower()``        -> ``lower(s)``
+      ``x in s``           -> ``contains(s, x)``      (``not in`` negated)
+      ``a, b = s.split(sep, 1)``
+                           -> ``a = split_part(s, sep, 0)``
+                              ``b = split_part(s, sep, 1)``
+
+    The point is that a pandas UDF written in normal Python runs unmodified;
+    without this, `df.apply(f, axis=1, engine=blosc2.jit)` would require the
+    user to rewrite their function into function-call form first.
+    """
+
+    def __init__(self):
+        self.rewrote_any = False
+
+    def visit_Call(self, node: ast.Call) -> ast.AST:
+        self.generic_visit(node)
+        func = node.func
+        if isinstance(func, ast.Attribute) and func.attr in _STRING_METHOD_TO_DSL_FUNC:
+            # `np.foo(...)` is handled by _NumpyAttrCallRewriter; leave it alone.
+            dsl_name = _STRING_METHOD_TO_DSL_FUNC[func.attr]
+            new_call = ast.Call(
+                func=ast.Name(id=dsl_name, ctx=ast.Load()),
+                args=[func.value, *node.args],
+                keywords=node.keywords,
+            )
+            self.rewrote_any = True
+            return ast.copy_location(new_call, node)
+        return node
+
+    def visit_Compare(self, node: ast.Compare) -> ast.AST:
+        self.generic_visit(node)
+        if len(node.ops) != 1 or not isinstance(node.ops[0], (ast.In, ast.NotIn)):
+            return node
+        needle, haystack = node.left, node.comparators[0]
+        call = ast.Call(
+            func=ast.Name(id="contains", ctx=ast.Load()),
+            args=[haystack, needle],
+            keywords=[],
+        )
+        self.rewrote_any = True
+        if isinstance(node.ops[0], ast.NotIn):
+            call = ast.UnaryOp(op=ast.Not(), operand=call)
+        return ast.copy_location(call, node)
+
+    def visit_Assign(self, node: ast.Assign):
+        self.generic_visit(node)
+        if len(node.targets) != 1 or not isinstance(node.targets[0], ast.Tuple):
+            return node
+        targets = node.targets[0].elts
+        parts = self._split_call_parts(node.value, len(targets))
+        if parts is None:
+            # Leave it for the validator to reject with a proper message.
+            return node
+        self.rewrote_any = True
+        out = []
+        for target, value in zip(targets, parts, strict=True):
+            assign = ast.Assign(targets=[target], value=value)
+            out.append(ast.copy_location(assign, node))
+        return out
+
+    @staticmethod
+    def _split_call_parts(value, count):
+        """Turn ``s.split(sep, 1)`` into ``count`` split_part() calls, or None.
+
+        Only the maxsplit=1 form is supported, which is what tuple unpacking can
+        consume; a general N-way split has no fixed arity to unpack into.
+        """
+        if count != 2 or not isinstance(value, ast.Call):
+            return None
+        func = value.func
+        name = func.attr if isinstance(func, ast.Attribute) else getattr(func, "id", None)
+        if name != "split":
+            return None
+        if isinstance(func, ast.Attribute):
+            subject, args = func.value, list(value.args)
+        else:
+            if not value.args:
+                return None
+            subject, args = value.args[0], list(value.args[1:])
+        if len(args) != 2:
+            return None
+        sep, maxsplit = args
+        if not (isinstance(maxsplit, ast.Constant) and maxsplit.value == 1):
+            return None
+        return [
+            ast.Call(
+                func=ast.Name(id="split_part", ctx=ast.Load()),
+                args=[subject, sep, ast.Constant(value=k)],
+                keywords=[],
+            )
+            for k in range(count)
+        ]
+
+
+class _RowSubscriptRewriter(ast.NodeTransformer):
+    """Turn the ``df.apply(f, axis=1)`` row idiom into named DSL parameters.
+
+    ``def f(row): ... row["a"] ...`` becomes ``def f(a): ... a ...``, so a
+    kernel written the textbook way compiles as a DSL kernel.  Without this,
+    any such kernel containing control flow has nowhere to go: the tracing
+    route evaluates the `if` on a whole column ("truth value ... is ambiguous")
+    and the DSL parser rejects the subscript.  This is not string-specific --
+    numeric row kernels with an `if` hit exactly the same wall.
+
+    Applies only when the function takes one positional parameter and *every*
+    mention of it is ``param[<string literal>]``; anything else (positional
+    indexing, iteration, attribute access) is left for the validator to reject.
+
+    ``columns`` maps the generated parameter names back to the original column
+    labels, which need not be identifiers.
+    """
+
+    def __init__(self, param: str):
+        self.param = param
+        self.columns: dict[str, str] = {}
+        self.bailed = False
+        self._names: dict[str, str] = {}
+
+    def _param_for(self, label: str) -> str:
+        if label in self._names:
+            return self._names[label]
+        candidate = label if label.isidentifier() and not keyword.iskeyword(label) else ""
+        if not candidate or candidate in self.columns or candidate == self.param:
+            candidate = f"_col{len(self._names)}"
+        self._names[label] = candidate
+        self.columns[candidate] = label
+        return candidate
+
+    def visit_Subscript(self, node: ast.Subscript) -> ast.AST:
+        # Match before descending: visiting `node.value` would see the bare row
+        # name and trip the bail-out below.
+        if isinstance(node.value, ast.Name) and node.value.id == self.param:
+            key = node.slice
+            if not (isinstance(key, ast.Constant) and isinstance(key.value, str)):
+                self.bailed = True
+                return node
+            return ast.copy_location(ast.Name(id=self._param_for(key.value), ctx=ast.Load()), node)
+        self.generic_visit(node)
+        return node
+
+    def visit_Name(self, node: ast.Name) -> ast.AST:
+        # Any surviving bare mention of the row parameter is a use we cannot
+        # turn into a column reference.
+        if node.id == self.param:
+            self.bailed = True
+        return node
+
+
+class _NumpyAttrCallRewriter(ast.NodeTransformer):
+    """Rewrite `alias.foo(...)` calls to the bare `foo(...)` form the DSL grammar
+    requires, for every *alias* bound to the real NumPy module.  Also applies
+    `_NUMPY_TO_DSL_FUNC_ALIASES` for the handful of functions the DSL knows
+    under a different name.
+    """
+
+    def __init__(self, aliases: set[str]):
+        self._aliases = aliases
+        self.rewrote_any = False
+
+    def visit_Call(self, node: ast.Call) -> ast.AST:
+        self.generic_visit(node)
+        func = node.func
+        if (
+            isinstance(func, ast.Attribute)
+            and isinstance(func.value, ast.Name)
+            and func.value.id in self._aliases
+        ):
+            from .utils import MINIEXPR_FUNCTION_ALIASES
+
+            dsl_name = _NUMPY_TO_DSL_FUNC_ALIASES.get(
+                func.attr, MINIEXPR_FUNCTION_ALIASES.get(func.attr, func.attr)
+            )
+            node.func = ast.copy_location(ast.Name(id=dsl_name, ctx=ast.Load()), func)
+            self.rewrote_any = True
+        return node
+
+
+def _normalize_miniexpr_scalar(value):
+    # NumPy scalar-like values expose .item(); plain Python scalars do not.
+    # Do not call .item() on non-scalar arrays; for Blosc2 arrays this can be expensive.
+    if hasattr(value, "shape") and value.shape != ():
+        raise TypeError("Unsupported scalar type for miniexpr specialization")
+    if hasattr(value, "item") and callable(value.item):
+        with contextlib.suppress(Exception):
+            value = value.item()
+    if isinstance(value, bool):
+        return int(value)
+    if isinstance(value, int | float | str):
+        return value
+    raise TypeError("Unsupported scalar type for miniexpr specialization")
+
+
+def _line_starts(text: str) -> list[int]:
+    starts = [0]
+    for i, ch in enumerate(text):
+        if ch == "\n":
+            starts.append(i + 1)
+    return starts
+
+
+def _to_abs(line_starts: list[int], line: int, col: int) -> int:
+    return line_starts[line - 1] + col
+
+
+def _find_def_signature_span(text: str):
+    tokens = list(tokenize.generate_tokens(StringIO(text).readline))
+    for i, tok in enumerate(tokens):
+        if tok.type != tokenize.NAME or tok.string != "def":
+            continue
+        lparen = None
+        rparen = None
+        colon = None
+        depth = 0
+        for j in range(i + 1, len(tokens)):
+            t = tokens[j]
+            if lparen is None:
+                if t.type == tokenize.OP and t.string == "(":
+                    lparen = t
+                    depth = 1
+                continue
+            if t.type == tokenize.OP and t.string == "(":
+                depth += 1
+                continue
+            if t.type == tokenize.OP and t.string == ")":
+                depth -= 1
+                if depth == 0:
+                    rparen = t
+                    continue
+            if rparen is not None and t.type == tokenize.OP and t.string == ":":
+                colon = t
+                break
+        if lparen is not None and rparen is not None:
+            return lparen, rparen, colon
+    return None, None, None
+
+
+def _remove_scalar_params_preserving_source(text: str, scalar_replacements: dict[str, int | float]):
+    if not scalar_replacements:
+        return text, 0
+
+    lparen, rparen, colon = _find_def_signature_span(text)
+    if lparen is None or rparen is None:
+        return text, 0
+
+    try:
+        tree = ast.parse(text)
+    except Exception:
+        return text, 0
+
+    func = next((n for n in tree.body if isinstance(n, ast.FunctionDef)), None)
+    if func is None:
+        return text, 0
+
+    kept = [a.arg for a in (func.args.posonlyargs + func.args.args) if a.arg not in scalar_replacements]
+    line_starts = _line_starts(text)
+    pstart = _to_abs(line_starts, lparen.end[0], lparen.end[1])
+    pend = _to_abs(line_starts, rparen.start[0], rparen.start[1])
+    updated = f"{text[:pstart]}{', '.join(kept)}{text[pend:]}"
+    body_start = 0
+    if colon is not None:
+        # Signature shrink can move ':' to an earlier column, so recompute
+        # on the rewritten text to avoid skipping first-line body tokens.
+        _, _, updated_colon = _find_def_signature_span(updated)
+        if updated_colon is not None:
+            body_start = _to_abs(_line_starts(updated), updated_colon.end[0], updated_colon.end[1])
+    return updated, body_start
+
+
+def _replace_scalar_names_preserving_source(
+    text: str, scalar_replacements: dict[str, int | float], body_start: int
+):
+    if not scalar_replacements:
+        return text
+
+    line_starts = _line_starts(text)
+    tokens = list(tokenize.generate_tokens(StringIO(text).readline))
+    significant = {
+        tokenize.NAME,
+        tokenize.NUMBER,
+        tokenize.STRING,
+        tokenize.OP,
+        tokenize.INDENT,
+        tokenize.DEDENT,
+    }
+    assign_ops = {"=", "+=", "-=", "*=", "/=", "//=", "%=", "&=", "|=", "^=", "<<=", ">>=", ":="}
+    edits = []
+    for i, tok in enumerate(tokens):
+        if tok.type != tokenize.NAME or tok.string not in scalar_replacements:
+            continue
+        start_abs = _to_abs(line_starts, tok.start[0], tok.start[1])
+        if start_abs < body_start:
+            continue
+
+        prev_sig = None
+        for j in range(i - 1, -1, -1):
+            if tokens[j].type in significant:
+                prev_sig = tokens[j]
+                break
+        if prev_sig is not None and prev_sig.type == tokenize.OP and prev_sig.string == ".":
+            continue
+
+        next_sig = None
+        for j in range(i + 1, len(tokens)):
+            if tokens[j].type in significant:
+                next_sig = tokens[j]
+                break
+        if next_sig is not None and next_sig.type == tokenize.OP and next_sig.string in assign_ops:
+            continue
+
+        end_abs = _to_abs(line_starts, tok.end[0], tok.end[1])
+        edits.append((start_abs, end_abs, repr(scalar_replacements[tok.string])))
+
+    if not edits:
+        return text
+
+    out = text
+    for start, end, repl in sorted(edits, key=lambda e: e[0], reverse=True):
+        out = f"{out[:start]}{repl}{out[end:]}"
+    return out
+
+
+def _fold_numeric_cast_calls_preserving_source(text: str, body_start: int):
+    """Fold float(<number>) and int(<number>) calls into literals.
+
+    miniexpr parses DSL function calls in a restricted way, and scalar specialization can
+    produce calls like float(200) that fail to parse.  Fold those into literals while
+    preserving source formatting/comments elsewhere.
+    """
+    try:
+        tree = ast.parse(text)
+    except Exception:
+        return text
+
+    line_starts = _line_starts(text)
+    edits = []
+
+    def _numeric_literal_value(node):
+        if isinstance(node, ast.Constant) and isinstance(node.value, int | float | bool):
+            return node.value
+        if (
+            isinstance(node, ast.UnaryOp)
+            and isinstance(node.op, ast.UAdd | ast.USub)
+            and isinstance(node.operand, ast.Constant)
+            and isinstance(node.operand.value, int | float | bool)
+        ):
+            value = node.operand.value
+            return value if isinstance(node.op, ast.UAdd) else -value
+        return None
+
+    for node in ast.walk(tree):
+        if not isinstance(node, ast.Call):
+            continue
+        if node.keywords or len(node.args) != 1:
+            continue
+        if not isinstance(node.func, ast.Name) or node.func.id not in {"float", "int"}:
+            continue
+
+        arg = node.args[0]
+        value = _numeric_literal_value(arg)
+        if value is None:
+            continue
+
+        start_abs = _to_abs(line_starts, node.lineno, node.col_offset)
+        if start_abs < body_start:
+            continue
+        end_abs = _to_abs(line_starts, node.end_lineno, node.end_col_offset)
+
+        if node.func.id == "float":
+            repl = repr(float(value))
+        else:
+            repl = repr(int(value))
+        edits.append((start_abs, end_abs, repl))
+
+    if not edits:
+        return text
+
+    out = text
+    for start, end, repl in sorted(edits, key=lambda e: e[0], reverse=True):
+        out = f"{out[:start]}{repl}{out[end:]}"
+    return out
+
+
+def specialize_miniexpr_inputs(expr_string: str, operands: dict):
+    """Inline scalar operands as constants for miniexpr compilation."""
+    scalar_replacements = {}
+    array_operands = {}
+    for name, value in operands.items():
+        if hasattr(value, "shape") and value.shape == ():
+            scalar_replacements[name] = _normalize_miniexpr_scalar(value[()])
+            continue
+        if isinstance(value, int | float | bool | str) or (
+            not hasattr(value, "shape") and hasattr(value, "item") and callable(value.item)
+        ):
+            try:
+                scalar_replacements[name] = _normalize_miniexpr_scalar(value)
+                continue
+            except TypeError:
+                pass
+        array_operands[name] = value
+
+    if not scalar_replacements:
+        return expr_string, operands
+
+    rewritten, body_start = _remove_scalar_params_preserving_source(expr_string, scalar_replacements)
+    rewritten = _replace_scalar_names_preserving_source(rewritten, scalar_replacements, body_start)
+    rewritten = _fold_numeric_cast_calls_preserving_source(rewritten, body_start)
+    return rewritten, array_operands
+
+
+def specialize_dsl_miniexpr_inputs(expr_string: str, operands: dict):
+    """Backward-compatible alias for DSL-specific callers."""
+    return specialize_miniexpr_inputs(expr_string, operands)
+
+
+class DSLValidator:
+    _binop_map: ClassVar[dict[type[ast.operator], str]] = {
+        ast.Add: "+",
+        ast.Sub: "-",
+        ast.Mult: "*",
+        ast.Div: "/",
+        ast.FloorDiv: "//",
+        ast.Mod: "%",
+        ast.Pow: "**",
+        ast.BitAnd: "&",
+        ast.BitOr: "|",
+        ast.BitXor: "^",
+        ast.LShift: "<<",
+        ast.RShift: ">>",
+    }
+    _cmp_map: ClassVar[dict[type[ast.cmpop], str]] = {
+        ast.Eq: "==",
+        ast.NotEq: "!=",
+        ast.Lt: "<",
+        ast.LtE: "<=",
+        ast.Gt: ">",
+        ast.GtE: ">=",
+    }
+
+    def __init__(self, source: str, line_base: int = 0, input_names: list[str] | None = None):
+        self._source = source
+        self._line_base = line_base
+        self._inputs = set(input_names or ())
+
+    def validate(self, func_node: ast.FunctionDef):
+        self._args(func_node)
+        if not func_node.body:
+            self._err(func_node, "DSL kernel must have a body")
+        body = func_node.body
+        if ast.get_docstring(func_node, clean=False) is not None:
+            body = body[1:]
+        for stmt in body:
+            self._stmt(stmt)
+
+    def _err(self, node: ast.AST, msg: str, *, line: int | None = None, col: int | None = None):
+        if line is None:
+            line = getattr(node, "lineno", 0)
+        if col is None:
+            col = getattr(node, "col_offset", 0) + 1
+        line -= self._line_base
+        location = f"{msg} at line {line}, column {col}"
+        dump = self._format_source_with_pointer(line, col)
+        raise DSLSyntaxError(f"{location}\n\nDSL kernel source:\n{dump}\n\nSee: {_DSL_USAGE_DOC_URL}")
+
+    def _format_source_with_pointer(self, line: int, col: int) -> str:
+        lines = self._source.splitlines()
+        if not lines:
+            return "<empty>"
+        width = len(str(len(lines)))
+        out = []
+        for lineno, text in enumerate(lines, start=1):
+            out.append(f"{lineno:>{width}} | {text}")
+            if lineno == line:
+                pointer = " " * max(col - 1, 0)
+                out.append(f"{' ' * width} | {pointer}^")
+        return "\n".join(out)
+
+    def _args(self, func_node: ast.FunctionDef):
+        args = func_node.args
+        if args.vararg or args.kwarg or args.kwonlyargs:
+            self._err(args, "DSL kernel does not support *args/**kwargs/kwonly args")
+
+    def _check_input_assign(self, target: ast.Name):
+        # G2: miniexpr forbids reassigning an input parameter (inputs alias operand buffers).
+        if target.id in self._inputs:
+            self._err(
+                target,
+                f"Cannot assign to input parameter '{target.id}'; "
+                f"copy it into a local variable first (e.g. 'tmp = {target.id}')",
+            )
+
+    def _stmt(self, node: ast.stmt):  # noqa: C901
+        if isinstance(node, ast.Pass):
+            return
+        if isinstance(node, ast.Assign):
+            if len(node.targets) != 1 or not isinstance(node.targets[0], ast.Name):
+                self._err(node, "Only simple assignments are supported in DSL kernels")
+            self._check_input_assign(node.targets[0])
+            self._expr(node.value)
+            return
+        if isinstance(node, ast.AugAssign):
+            if not isinstance(node.target, ast.Name):
+                self._err(node, "Only simple augmented assignments are supported")
+            self._check_input_assign(node.target)
+            self._binop(node.op)
+            self._expr(node.value)
+            return
+        if isinstance(node, ast.Return):
+            if node.value is None:
+                self._err(node, "DSL kernel return must have a value")
+            self._expr(node.value)
+            return
+        if isinstance(node, ast.Expr):
+            self._expr(node.value)
+            return
+        if isinstance(node, ast.If):
+            self._expr(node.test)
+            if not node.body:
+                self._err(node, "Empty if blocks are not supported in DSL kernels")
+            for stmt in node.body:
+                self._stmt(stmt)
+            for stmt in node.orelse:
+                self._stmt(stmt)
+            return
+        if isinstance(node, ast.For):
+            if node.orelse:
+                self._err(node, "for/else is not supported in DSL kernels")
+            if not isinstance(node.target, ast.Name):
+                self._err(node, "DSL for-loop target must be a simple name")
+            if not isinstance(node.iter, ast.Call):
+                self._err(node, "DSL for-loop must iterate over range()")
+            func_name = self._call_name(node.iter.func)
+            if func_name != "range":
+                self._err(node, "DSL for-loop must iterate over range()")
+            if node.iter.keywords or not (1 <= len(node.iter.args) <= 3):
+                self._err(node, "DSL range() must take 1 to 3 positional arguments")
+            for arg in node.iter.args:
+                self._expr(arg)
+            if not node.body:
+                self._err(node, "Empty for-loop bodies are not supported in DSL kernels")
+            for stmt in node.body:
+                self._stmt(stmt)
+            return
+        if isinstance(node, ast.While):
+            if node.orelse:
+                self._err(node, "while/else is not supported in DSL kernels")
+            self._expr(node.test)
+            if not node.body:
+                self._err(node, "Empty while-loop bodies are not supported in DSL kernels")
+            for stmt in node.body:
+                self._stmt(stmt)
+            return
+        if isinstance(node, ast.Break | ast.Continue):
+            return
+        self._err(node, f"Unsupported DSL statement: {type(node).__name__}")
+
+    def _expr(self, node: ast.AST):  # noqa: C901
+        if isinstance(node, ast.Name):
+            return
+        if isinstance(node, ast.Constant):
+            val = node.value
+            if isinstance(val, bool | int | float | str | bytes):
+                return
+            self._err(node, "Unsupported constant in DSL expression")
+        if isinstance(node, ast.UnaryOp):
+            if isinstance(node.op, ast.UAdd | ast.USub | ast.Not):
+                self._expr(node.operand)
+                return
+            self._err(node, "Unsupported unary operator in DSL expression")
+        if isinstance(node, ast.BinOp):
+            self._binop(node.op)
+            self._expr(node.left)
+            self._expr(node.right)
+            return
+        if isinstance(node, ast.BoolOp):
+            for value in node.values:
+                self._expr(value)
+            return
+        if isinstance(node, ast.Compare):
+            for op in node.ops:
+                self._cmpop(op)
+            self._expr(node.left)
+            for operand in node.comparators:
+                self._expr(operand)
+            return
+        if isinstance(node, ast.Call):
+            self._call_name(node.func)
+            if node.keywords:
+                self._err(node, "Keyword arguments are not supported in DSL calls")
+            for arg in node.args:
+                self._expr(arg)
+            return
+        if isinstance(node, ast.IfExp):
+            seg = ast.get_source_segment(self._source, node)
+            col = getattr(node, "col_offset", 0) + 1
+            if seg is not None:
+                rel = seg.find(" if ")
+                if rel >= 0:
+                    col += rel + 1
+            self._err(
+                node,
+                "Ternary expressions are not supported in DSL; use where(cond, a, b)",
+                col=col,
+            )
+        self._err(node, f"Unsupported DSL expression: {type(node).__name__}")
+
+    def _call_name(self, node: ast.AST) -> str:
+        if isinstance(node, ast.Name):
+            return node.id
+        if (
+            isinstance(node, ast.Attribute)
+            and isinstance(node.value, ast.Name)
+            and node.value.id in {"np", "numpy", "math"}
+        ):
+            return node.attr
+        self._err(node, "Unsupported call target in DSL")
+        raise AssertionError("unreachable")
+
+    def _binop(self, op: ast.operator):
+        for k in self._binop_map:
+            if isinstance(op, k):
+                return
+        self._err(op, "Unsupported binary operator in DSL")
+
+    def _cmpop(self, op: ast.cmpop):
+        for k in self._cmp_map:
+            if isinstance(op, k):
+                return
+        self._err(op, "Unsupported comparison in DSL")
+
+
+class SourceKernel:
+    """Internal source normalization for Menudet and numerical execution helpers.
+
+    This implementation object is not a public legacy authoring API and is never
+    reconstructed from persisted Python-source recipes.
+    """
+
+    @classmethod
+    def from_source(cls, source: str) -> SourceKernel:
+        """Construct a native-only kernel without executing Python source.
+
+        Preserve the source, including header pragmas, verbatim. Only the function
+        header is inspected here; miniexpr validates the body when compiling with
+        the input and output dtypes supplied to :func:`blosc2.lazyudf`.
+        No frontend rewriting, captured globals, or Python fallback is provided.
+        This accepts native DSL source, not a Menudet-profile certification.
+        """
+        if not isinstance(source, str):
+            raise TypeError("DSL source must be a string")
+        if "\x00" in source:
+            raise ValueError("Native DSL source must not contain NUL characters")
+        try:
+            tokens = list(tokenize.generate_tokens(StringIO(source).readline))
+            first = next(t for t in tokens if t.type not in (tokenize.COMMENT, tokenize.NL))
+            if first.type != tokenize.NAME or first.string != "def":
+                raise ValueError("DSL source must start with a function definition")
+            _, _, colon = _find_def_signature_span(source)
+            if colon is None:
+                raise ValueError("DSL source requires a function header")
+            lines = source.splitlines(keepends=True)
+            header = "".join(lines[: colon.end[0] - 1]) + lines[colon.end[0] - 1][: colon.end[1]]
+            function = ast.parse(header + "\n    pass\n").body[0]
+            args = function.args
+            if (
+                args.posonlyargs
+                or args.vararg
+                or args.kwarg
+                or args.kwonlyargs
+                or args.defaults
+                or args.kw_defaults
+                or function.returns
+                or any(arg.annotation for arg in args.args)
+            ):
+                raise ValueError("Native DSL parameters must be plain positional names")
+            names = [arg.arg for arg in args.args]
+            if len(set(names)) != len(names):
+                raise ValueError("Native DSL parameter names must be unique")
+        except (SyntaxError, tokenize.TokenError, IndentationError, StopIteration) as error:
+            raise ValueError(f"Invalid native DSL function header: {error}") from error
+
+        kernel = cls.__new__(cls)
+        kernel.func = None
+        kernel.__name__ = kernel.__qualname__ = function.name
+        kernel.__doc__ = None
+        kernel._sig = None
+        kernel._sig_has_varargs = False
+        kernel._sig_npositional = len(names)
+        kernel._legacy_udf_signature = False
+        from .utils import canonicalize_miniexpr_functions
+
+        kernel.dsl_source = canonicalize_miniexpr_functions(source)
+        kernel.input_names = names
+        kernel.dsl_error = None
+        kernel.row_param = kernel.row_columns = None
+        return kernel
+
+    def __init__(self, func):
+        self.func = func
+        self.__name__ = getattr(func, "__name__", self.__class__.__name__)
+        self.__qualname__ = getattr(func, "__qualname__", self.__name__)
+        self.__doc__ = getattr(func, "__doc__", None)
+        try:
+            sig = inspect.signature(func)
+        except (TypeError, ValueError):
+            sig = None
+        self._sig = sig
+        self._sig_has_varargs = False
+        self._sig_npositional = None
+        self._legacy_udf_signature = False
+        if sig is not None:
+            params = list(sig.parameters.values())
+            positional_params = [p for p in params if p.kind in (p.POSITIONAL_ONLY, p.POSITIONAL_OR_KEYWORD)]
+            self._sig_has_varargs = any(p.kind == p.VAR_POSITIONAL for p in params)
+            self._sig_npositional = len(positional_params)
+            # Preserve support for classic lazyudf signature: (inputs_tuple, output, offset)
+            if not self._sig_has_varargs and len(positional_params) == 3:
+                p2 = positional_params[1].name.lower()
+                p3 = positional_params[2].name.lower()
+                self._legacy_udf_signature = p2 in {"output", "out"} and p3 == "offset"
+        self.dsl_source = None
+        self.input_names = None
+        self.dsl_error = None
+        # Set by _rewrite_row_subscripts when the kernel takes a row proxy.
+        self.row_param = None
+        self.row_columns = None
+        try:
+            dsl_source, input_names = self._extract_dsl(func)
+        except DSLSyntaxError as e:
+            # Preserve extracted source/signature for diagnostics even when DSL validation fails.
+            try:
+                dsl_source, input_names = self._extract_dsl(func, validate=False)
+            except Exception:
+                dsl_source = None
+                input_names = None
+            self.dsl_error = e
+        except Exception as e:
+            dsl_source = None
+            input_names = None
+            self.dsl_error = e
+        from .utils import canonicalize_miniexpr_functions
+
+        self.dsl_source = canonicalize_miniexpr_functions(dsl_source) if dsl_source is not None else None
+        self.input_names = input_names
+
+    def _extract_dsl(self, func, validate: bool = True):
+        source = inspect.getsource(func)
+        source = textwrap.dedent(source)
+        tree = ast.parse(source)
+        func_node = None
+        for node in tree.body:
+            if isinstance(node, ast.FunctionDef) and node.name == func.__name__:
+                func_node = node
+                break
+        if func_node is None:
+            for node in tree.body:
+                if isinstance(node, ast.FunctionDef):
+                    func_node = node
+                    break
+        if func_node is None:
+            raise ValueError("No function definition found for DSL extraction")
+
+        dsl_source = self._slice_function_source(source, func_node)
+        dsl_tree = ast.parse(dsl_source)
+        dsl_func = next((node for node in dsl_tree.body if isinstance(node, ast.FunctionDef)), None)
+        if dsl_func is None:
+            raise ValueError("No function definition found in sliced DSL source")
+        input_names = self._input_names_from_signature(dsl_func)
+
+        dsl_source, dsl_tree, dsl_func, row_columns = self._rewrite_row_subscripts(
+            dsl_source, dsl_tree, dsl_func, input_names
+        )
+        if row_columns is not None:
+            self.row_param = input_names[0]
+            self.row_columns = row_columns
+            input_names = self._input_names_from_signature(dsl_func)
+
+        dsl_source, dsl_tree, dsl_func = self._rewrite_numpy_attr_calls(
+            func, dsl_source, dsl_tree, dsl_func, input_names
+        )
+
+        dsl_source, dsl_tree, dsl_func = self._rewrite_string_syntax(dsl_source, dsl_tree, dsl_func)
+
+        if validate:
+            DSLValidator(dsl_source, input_names=input_names).validate(dsl_func)
+        if _PRINT_DSL_KERNEL:
+            func_name = getattr(func, "__name__", "<dsl_kernel>")
+            print(f"[DSLKernel:{func_name}] dsl_source (full):")
+            print(dsl_source)
+        return dsl_source, input_names
+
+    @staticmethod
+    def _rewrite_row_subscripts(dsl_source, dsl_tree, dsl_func, input_names):
+        """Rewrite ``row["col"]`` into named parameters; see _RowSubscriptRewriter.
+
+        Returns ``(source, tree, func, columns)`` with *columns* mapping the new
+        parameter names to the original column labels, or None as the fourth
+        element when the rewrite does not apply and nothing was changed.
+        """
+        if len(input_names) != 1:
+            return dsl_source, dsl_tree, dsl_func, None
+        rewriter = _RowSubscriptRewriter(input_names[0])
+        rewritten = rewriter.visit(ast.parse(dsl_source))
+        if rewriter.bailed or not rewriter.columns:
+            return dsl_source, dsl_tree, dsl_func, None
+
+        new_func = next((n for n in rewritten.body if isinstance(n, ast.FunctionDef)), None)
+        if new_func is None:
+            return dsl_source, dsl_tree, dsl_func, None
+        new_func.args.args = [ast.arg(arg=name) for name in rewriter.columns]
+        new_func.args.posonlyargs = []
+        ast.fix_missing_locations(rewritten)
+        new_source = ast.unparse(rewritten)
+        new_tree = ast.parse(new_source)
+        new_func = next((n for n in new_tree.body if isinstance(n, ast.FunctionDef)), None)
+        return new_source, new_tree, new_func, dict(rewriter.columns)
+
+    @staticmethod
+    def _rewrite_string_syntax(dsl_source, dsl_tree, dsl_func):
+        """Lower Python string syntax to the DSL's function-call grammar.
+
+        No-op (returning the inputs unchanged) when there is nothing to rewrite.
+        """
+        rewriter = _StringSyntaxRewriter()
+        rewritten = rewriter.visit(ast.parse(dsl_source))
+        if not rewriter.rewrote_any:
+            return dsl_source, dsl_tree, dsl_func
+
+        ast.fix_missing_locations(rewritten)
+        new_source = ast.unparse(rewritten)
+        new_tree = ast.parse(new_source)
+        new_func = next((node for node in new_tree.body if isinstance(node, ast.FunctionDef)), None)
+        return new_source, new_tree, new_func
+
+    @staticmethod
+    def _rewrite_numpy_attr_calls(func, dsl_source, dsl_tree, dsl_func, input_names):
+        """Rewrite `np.foo(...)` calls to bare `foo(...)`, for every name in *func*'s
+        defining scope that is bound to the real NumPy module (typically `np`, but
+        any alias, including a bare `numpy` import, is honored).  The DSL grammar
+        only accepts bare function-name calls.  No-op, returning the inputs
+        unchanged, when there is nothing to rewrite (including when the alias is
+        shadowed by a parameter, local, or closure binding).
+        """
+        code = getattr(func, "__code__", None)
+        shadowed = set(input_names)
+        if code is not None:
+            shadowed.update(code.co_varnames)
+            shadowed.update(code.co_freevars)
+        aliases = {
+            name
+            for name, value in getattr(func, "__globals__", {}).items()
+            if value is numpy and name not in shadowed
+        }
+        if not aliases:
+            return dsl_source, dsl_tree, dsl_func
+
+        rewriter = _NumpyAttrCallRewriter(aliases)
+        rewritten = rewriter.visit(ast.parse(dsl_source))
+        if not rewriter.rewrote_any:
+            return dsl_source, dsl_tree, dsl_func
+
+        ast.fix_missing_locations(rewritten)
+        new_source = ast.unparse(rewritten)
+        new_tree = ast.parse(new_source)
+        new_func = next((node for node in new_tree.body if isinstance(node, ast.FunctionDef)), None)
+        return new_source, new_tree, new_func
+
+    @staticmethod
+    def _slice_function_source(source: str, func_node: ast.FunctionDef) -> str:
+        lines = source.splitlines()
+        start = func_node.lineno - 1
+        end_lineno = getattr(func_node, "end_lineno", None)
+        if end_lineno is None:
+            end = len(lines)
+        else:
+            end = end_lineno
+        return "\n".join(lines[start:end])
+
+    @staticmethod
+    def _input_names_from_signature(func_node: ast.FunctionDef) -> list[str]:
+        args = func_node.args
+        if args.vararg or args.kwarg or args.kwonlyargs:
+            raise ValueError("DSL kernel does not support *args/**kwargs/kwonly args")
+        return [a.arg for a in (args.posonlyargs + args.args)]
+
+    def export(
+        self,
+        input_dtypes,
+        output_dtype,
+        *,
+        capture_dtypes=None,
+        constants=None,
+        metadata=None,
+        version="0.1",
+        casting="unsafe",
+        cardinality="elementwise",
+        ndim=0,
+    ):
+        """Export a typed Menudet JSON artifact without calling the Python function.
+
+        ``input_dtypes`` maps runtime parameter names to explicit logical dtypes.
+        Optional ``constants`` supplies scalar values for remaining parameters.
+        Globals/closure scalars are snapshotted at export and become explicit,
+        collision-free parameters. ``capture_dtypes`` overrides scalar type
+        inference (Python bool/int/float infer bool/int64/float64 respectively;
+        supported NumPy scalars retain their dtype). Arrays, objects, and external
+        callbacks cannot be captures. Import via :meth:`blosc2.MenudetKernel.from_json`.
+
+        Menudet ``version="0.1"`` is an beta specification with
+        NumPy-style arithmetic and optional JIT. Final output supports
+        ``casting="safe"``, ``"same_kind"`` or ``"unsafe"``. Numeric captures follow
+        the declared scalar category:
+        ordinary numeric captures are weak scalars; NumPy scalars and explicit
+        ``capture_dtypes`` are strong typed scalars.
+        Menudet supports mixed numeric types and fixed byte/Unicode snapshots;
+        ``cardinality`` is ``elementwise`` or ``block_scalar``, and ``ndim``
+        declares the required logical coordinate rank. Source header pragmas
+        (``me:fp``, ``me:compiler``, ``me:math``, ``me:ulp``) are preserved in the
+        artifact. Omitted policy fields stay inheritance requests resolved by the
+        importer's environment; environment-derived choices are never baked into
+        exported source. The native loader validates normalized source, widths,
+        policy and cardinality before export succeeds.
+        """
+        from .menudet_kernel import export_menudet_kernel
+
+        return export_menudet_kernel(
+            self,
+            input_dtypes,
+            output_dtype,
+            capture_dtypes=capture_dtypes,
+            constants=constants,
+            metadata=metadata,
+            version=version,
+            casting=casting,
+            cardinality=cardinality,
+            ndim=ndim,
+        )
+
+    def __call__(self, inputs_tuple, output, offset=None):
+        if self.func is None:
+            raise RuntimeError("A native-source DSL kernel cannot execute as a Python function")
+        if self.dsl_error is not None:
+            raise self.dsl_error
+        if self._legacy_udf_signature:
+            return self.func(inputs_tuple, output, offset)
+
+        n_inputs = len(inputs_tuple)
+        if self._sig is not None and (
+            self._sig_npositional in (n_inputs, n_inputs + 1) or self._sig_has_varargs
+        ):
+            if self._sig_npositional == n_inputs + 1:
+                result = self.func(*inputs_tuple, offset)
+            else:
+                result = self.func(*inputs_tuple)
+            output[...] = result
+            return None
+
+        try:
+            return self.func(inputs_tuple, output, offset)
+        except TypeError:
+            result = self.func(*inputs_tuple)
+            output[...] = result
+            return None
+
+
+class DSLKernel:
+    """Retired public constructor; use :func:`blosc2.menudet` instead."""
+
+    def __new__(cls, *args, **kwargs):
+        return dsl_kernel()
+
+    @classmethod
+    def from_source(cls, *args, **kwargs):
+        return dsl_kernel()
+
+
+def dsl_kernel(func=None, **kwargs):
+    """Retired alpha decorator. Use :func:`blosc2.menudet` for new computations.
+
+    This name remains importable to provide migration guidance, not to enable
+    new legacy authoring. Source normalization remains internal to Menudet.
+    """
+    raise RuntimeError(
+        "Legacy DSL authoring (@blosc2.dsl_kernel and DSLKernel) has been retired. "
+        "Use @blosc2.menudet instead. "
+        "See the migration guide: "
+        "https://blosc.org/python-blosc2/guides/migrating_to_menudet.html"
+    )
+
+
+def validate_dsl(func):
+    """Validate a DSL kernel function without executing it.
+
+    Parameters
+    ----------
+    func
+        A Python callable (or an internal normalized source kernel).
+
+    Returns
+    -------
+    dict
+        A dictionary with:
+        - ``valid`` (bool): whether the DSL is valid
+        - ``dsl_source`` (str | None): extracted DSL source when valid
+        - ``input_names`` (list[str] | None): input signature names when valid
+        - ``error`` (str | None): user-facing error message when invalid
+
+    Examples
+    --------
+    >>> import blosc2
+    >>> def k(a, b):
+    ...     return a * a + b * b
+    >>> info = blosc2.validate_dsl(k)
+    >>> info["valid"]
+    True
+    >>> info["input_names"]
+    ['a', 'b']
+
+    An unsupported construct is reported instead of raising:
+
+    >>> def bad(a):
+    ...     return 1 if a > 0 else 0
+    >>> blosc2.validate_dsl(bad)["valid"]
+    False
+
+    See Also
+    --------
+    validate_dsl_jit : Additionally probe whether the kernel JIT-compiles (vs falls
+        back to the interpreter) for given operand/output dtypes.
+    """
+
+    kernel = func if isinstance(func, SourceKernel) else SourceKernel(func)
+    err = kernel.dsl_error
+    return {
+        "valid": err is None,
+        "dsl_source": kernel.dsl_source,
+        "input_names": kernel.input_names,
+        "error": None if err is None else str(err),
+    }
+
+
+def validate_menudet(
+    source, input_dtypes, output_dtype, *, language_version="0.1", ndim=0, cardinality=None
+):
+    """Check raw native source and an exact typed signature against the Menudet 0.1 beta profile.
+
+    Return a dictionary with ``valid``, ``status``, ``line``, ``column``, and
+    ``error``. Validation neither executes a kernel nor invokes a JIT compiler.
+    It does not normalize frontend syntax, inspect globals, or certify runtime
+    input ranges, target compatibility, or sandbox safety. Native support is
+    required; older builds report ``runtime_unsupported`` without Python fallback.
+
+    ``input_dtypes`` maps parameter names to explicit dtype descriptions. Parameter
+    binding is by name; mapping order may differ from source order. Dtypes describe
+    logical values, not the storage layout of any actual input arrays.
+    The default ``language_version="0.1"`` is an beta specification admitting mixed numeric and fixed-width ``S``/``U``
+    signatures. ``ndim`` declares the logical rank for reserved ND symbols;
+    missing or insufficient context rejects explicitly. ``cardinality`` may be
+    ``elementwise`` or ``block_scalar`` to assert the native return contract;
+    None validates the inferred contract. Neither arrays nor an artifact JSON
+    loader are needed. Exact string output width is checked natively.
+    """
+    from collections.abc import Mapping
+
+    from . import blosc2_ext
+
+    if not isinstance(source, str) or not isinstance(language_version, str):
+        raise TypeError("source and language_version must be strings")
+    if not isinstance(input_dtypes, Mapping):
+        raise TypeError("input_dtypes must map parameter names to explicit dtypes")
+    if "\x00" in source or "\x00" in language_version:
+        raise ValueError("Menudet source and version must not contain NUL characters")
+    if language_version != "0.1":
+        return {
+            "valid": False,
+            "status": "unsupported_version",
+            "line": 0,
+            "column": 0,
+            "error": "Unsupported Menudet version; expected Menudet 0.1 beta",
+        }
+    if any(not isinstance(name, str) or "\x00" in name for name in input_dtypes):
+        raise ValueError("Menudet input names must be strings without NUL characters")
+    if type(ndim) is not int or not 0 <= ndim <= 2**31 - 1:
+        raise ValueError("ndim must be a nonnegative Python integer representable by the native API")
+    contracts = {None: 0, "elementwise": 1, "block_scalar": 2}
+    if cardinality not in contracts:
+        raise ValueError("cardinality must be None, 'elementwise' or 'block_scalar'")
+    validator = getattr(blosc2_ext, "validate_menudet_source", None)
+    if validator is None:
+        return {
+            "valid": False,
+            "status": "runtime_unsupported",
+            "line": 0,
+            "column": 0,
+            "error": "Rebuild miniexpr and the extension with Menudet validation support",
+        }
+    return validator(source, input_dtypes, output_dtype, language_version, ndim, contracts[cardinality])
+
+
+def validate_dsl_jit(func, operands, out_dtype, *, shape=(64,), chunks=None, blocks=None):
+    """Report whether a DSL kernel JIT-compiles (vs. interpreter fallback).
+
+    Compiles a tiny probe of the kernel for the given operand/output dtypes and
+    queries miniexpr for whether it produced a runtime JIT kernel.  The kernel is
+    *not* run on real data, but compilation is dtype-specialized, so the operand and
+    output dtypes must be supplied.
+
+    Parameters
+    ----------
+    func
+        A Python callable (or an internal normalized source kernel).
+    operands
+        One spec per kernel input.  A NumPy dtype (e.g. ``np.float64``, ``"f8"``)
+        marks an *array* operand; a Python ``int``/``float``/``bool`` marks a *scalar*
+        parameter inlined as a constant (as happens at run time).  Either a dict
+        mapping input name -> spec, or a sequence matched positionally to the inputs.
+    out_dtype
+        Output dtype to specialize the codegen for.
+    shape
+        Probe shape; ``len(shape)`` sets the kernel dimensionality (kernels using
+        ``_i1`` etc. need a matching ndim).  Defaults to ``(64,)``.
+
+    Returns
+    -------
+    dict
+        - ``valid`` (bool): DSL syntax is valid
+        - ``jit`` (bool): a runtime JIT kernel was produced (vs interpreter fallback)
+        - ``compiled`` (bool): miniexpr accepted the kernel
+        - ``status`` (str | None): miniexpr compile-status name
+        - ``error`` (str | None): syntax error message when ``valid`` is False
+
+    Examples
+    --------
+    >>> import blosc2
+    >>> import numpy as np
+    >>> def k(a, b):
+    ...     return a * a + b * b
+    >>> status = blosc2.validate_dsl_jit(k, [np.float64, np.float64], np.float64)
+    >>> status["jit"]
+    True
+    >>> status["status"]
+    'ME_COMPILE_SUCCESS'
+
+    Pass array operands as dtypes and scalar parameters as values (the scalar is
+    inlined as a constant, as at run time):
+
+    >>> def scaled(a, n):
+    ...     return a * float(n)
+    >>> blosc2.validate_dsl_jit(scaled, {"a": np.float64, "n": 3}, np.float64)["jit"]
+    True
+
+    See Also
+    --------
+    validate_dsl : Static DSL-syntax check only (no compilation; no dtypes needed).
+    """
+    import re
+
+    import numpy as np
+
+    kernel = func if isinstance(func, SourceKernel) else SourceKernel(func)
+    if kernel.dsl_error is not None:
+        return {
+            "valid": False,
+            "jit": False,
+            "compiled": False,
+            "status": None,
+            "error": str(kernel.dsl_error),
+        }
+
+    names = list(kernel.input_names or [])
+    if isinstance(operands, dict):
+        specs = dict(operands)
+    else:
+        operands = list(operands)
+        if len(operands) != len(names):
+            raise ValueError(f"expected {len(names)} operand specs for inputs {names}, got {len(operands)}")
+        specs = dict(zip(names, operands, strict=True))
+
+    scalars: dict = {}
+    arrays: dict = {}
+    for name in names:
+        if name not in specs:
+            raise ValueError(f"missing operand spec for input '{name}'")
+        spec = specs[name]
+        if isinstance(spec, bool | int | float):
+            scalars[name] = spec
+        else:
+            arrays[name] = np.dtype(spec)
+
+    if not arrays:
+        raise ValueError(
+            "validate_dsl_jit needs at least one array operand (pass a dtype spec); "
+            "all-scalar probes are not supported"
+        )
+
+    from .menudet_kernel import MenudetError, prepare_menudet_kernel
+
+    # This is a portable-language probe, not an implicit full-DSL compilation.
+    # Scalar bindings remain captures rather than source-text substitutions.
+    ndim = len(shape) if re.search(r"\b(?:_flat_idx|_ndim|_[in]\d+)\b", kernel.dsl_source) else 0
+    try:
+        prepared = prepare_menudet_kernel(
+            kernel, arrays, np.dtype(out_dtype), constants=scalars, ndim=ndim, jit=True
+        )
+    except MenudetError as error:
+        return {
+            "valid": True,
+            "compiled": False,
+            "jit": False,
+            "status": error.status,
+            "error": str(error),
+        }
+    return {
+        "valid": True,
+        "compiled": True,
+        "jit": prepared.has_jit,
+        "status": "ME_COMPILE_SUCCESS",
+        "error": None,
+    }
+
+
+def kernel_from_source(source: str, name: str | None = None):
+    """Reject retired Python-source reconstruction without parsing or execution."""
+    from .exceptions import UnsupportedLegacyRecipeError
+
+    raise UnsupportedLegacyRecipeError()
+
+
+class DSLBuilder:
+    _binop_map: ClassVar[dict[type[ast.operator], str]] = {
+        ast.Add: "+",
+        ast.Sub: "-",
+        ast.Mult: "*",
+        ast.Div: "/",
+        ast.FloorDiv: "//",
+        ast.Mod: "%",
+        ast.Pow: "**",
+        ast.BitAnd: "&",
+        ast.BitOr: "|",
+        ast.BitXor: "^",
+        ast.LShift: "<<",
+        ast.RShift: ">>",
+    }
+
+    _cmp_map: ClassVar[dict[type[ast.cmpop], str]] = {
+        ast.Eq: "==",
+        ast.NotEq: "!=",
+        ast.Lt: "<",
+        ast.LtE: "<=",
+        ast.Gt: ">",
+        ast.GtE: ">=",
+    }
+
+    def __init__(self):
+        self._lines = []
+
+    def build(self, func_node: ast.FunctionDef):
+        input_names = self._args(func_node.args)
+        self._emit(f"def {func_node.name}({', '.join(input_names)}):", 0)
+        if not func_node.body:
+            raise ValueError("DSL kernel must have a body")
+        for stmt in func_node.body:
+            self._stmt(stmt, 4)
+        return "\n".join(self._lines), input_names
+
+    def _emit(self, line: str, indent: int):
+        self._lines.append(" " * indent + line)
+
+    def _args(self, args: ast.arguments):
+        if args.vararg or args.kwarg or args.kwonlyargs:
+            raise ValueError("DSL kernel does not support *args/**kwargs/kwonly args")
+        if args.defaults or args.kw_defaults:
+            raise ValueError("DSL kernel does not support default arguments")
+        names = [a.arg for a in (args.posonlyargs + args.args)]
+        if not names:
+            raise ValueError("DSL kernel must accept at least one argument")
+        return names
+
+    def _stmt(self, node: ast.stmt, indent: int):
+        if isinstance(node, ast.Pass):
+            self._emit("pass", indent)
+            return
+        if isinstance(node, ast.Assign):
+            if len(node.targets) != 1 or not isinstance(node.targets[0], ast.Name):
+                raise ValueError("Only simple assignments are supported in DSL kernels")
+            target = node.targets[0].id
+            value = self._expr(node.value)
+            self._emit(f"{target} = {value}", indent)
+            return
+        if isinstance(node, ast.AugAssign):
+            if not isinstance(node.target, ast.Name):
+                raise ValueError("Only simple augmented assignments are supported")
+            target = node.target.id
+            op = self._binop(node.op)
+            value = self._expr(node.value)
+            self._emit(f"{target} = {target} {op} {value}", indent)
+            return
+        if isinstance(node, ast.Return):
+            if node.value is None:
+                raise ValueError("DSL kernel return must have a value")
+            value = self._expr(node.value)
+            self._emit(f"return {value}", indent)
+            return
+        if isinstance(node, ast.Expr):
+            value = self._expr(node.value)
+            self._emit(value, indent)
+            return
+        if isinstance(node, ast.If):
+            self._if_stmt(node, indent)
+            return
+        if isinstance(node, ast.For):
+            self._for_stmt(node, indent)
+            return
+        if isinstance(node, ast.While):
+            self._while_stmt(node, indent)
+            return
+        if isinstance(node, ast.Break):
+            self._emit("break", indent)
+            return
+        if isinstance(node, ast.Continue):
+            self._emit("continue", indent)
+            return
+        raise ValueError(f"Unsupported DSL statement: {type(node).__name__}")
+
+    def _stmt_block(self, body, indent: int):
+        if not body:
+            raise ValueError("Empty blocks are not supported in DSL kernels")
+        i = 0
+        while i < len(body):
+            stmt = body[i]
+            if (
+                isinstance(stmt, ast.If)
+                and not stmt.orelse
+                and self._block_terminates(stmt.body)
+                and i + 1 < len(body)
+                and isinstance(body[i + 1], ast.If)
+            ):
+                merged = ast.If(test=stmt.test, body=stmt.body, orelse=[body[i + 1]])
+                self._if_stmt(merged, indent)
+                i += 2
+                continue
+            self._stmt(stmt, indent)
+            i += 1
+
+    def _block_terminates(self, body) -> bool:
+        if not body:
+            return False
+        return self._stmt_terminates(body[-1])
+
+    def _stmt_terminates(self, node: ast.stmt) -> bool:
+        if isinstance(node, ast.Return | ast.Break | ast.Continue):
+            return True
+        if isinstance(node, ast.If) and node.orelse:
+            return self._block_terminates(node.body) and self._block_terminates(node.orelse)
+        return False
+
+    def _if_stmt(self, node: ast.If, indent: int):
+        current = node
+        first = True
+        while True:
+            prefix = "if" if first else "elif"
+            cond = self._expr(current.test)
+            self._emit(f"{prefix} {cond}:", indent)
+            self._stmt_block(current.body, indent + 4)
+            first = False
+            if current.orelse and len(current.orelse) == 1 and isinstance(current.orelse[0], ast.If):
+                current = current.orelse[0]
+                continue
+            break
+        if current.orelse:
+            self._emit("else:", indent)
+            self._stmt_block(current.orelse, indent + 4)
+
+    def _for_stmt(self, node: ast.For, indent: int):
+        if node.orelse:
+            raise ValueError("for/else is not supported in DSL kernels")
+        if not isinstance(node.target, ast.Name):
+            raise ValueError("DSL for-loop target must be a simple name")
+        if not isinstance(node.iter, ast.Call):
+            raise ValueError("DSL for-loop must iterate over range()")
+        func_name = self._call_name(node.iter.func)
+        if func_name != "range":
+            raise ValueError("DSL for-loop must iterate over range()")
+        if node.iter.keywords or len(node.iter.args) != 1:
+            raise ValueError("DSL range() must take a single argument")
+        limit = self._expr(node.iter.args[0])
+        self._emit(f"for {node.target.id} in range({limit}):", indent)
+        self._stmt_block(node.body, indent + 4)
+
+    def _while_stmt(self, node: ast.While, indent: int):
+        if node.orelse:
+            raise ValueError("while/else is not supported in DSL kernels")
+        cond = self._expr(node.test)
+        self._emit(f"while {cond}:", indent)
+        self._stmt_block(node.body, indent + 4)
+
+    def _expr(self, node: ast.AST) -> str:  # noqa: C901
+        if isinstance(node, ast.Name):
+            return node.id
+        if isinstance(node, ast.Constant):
+            val = node.value
+            if isinstance(val, bool):
+                return "1" if val else "0"
+            if isinstance(val, int | float):
+                return repr(val)
+            raise ValueError("Unsupported constant in DSL expression")
+        if isinstance(node, ast.UnaryOp):
+            if isinstance(node.op, ast.UAdd):
+                return f"+{self._expr(node.operand)}"
+            if isinstance(node.op, ast.USub):
+                return f"-{self._expr(node.operand)}"
+            if isinstance(node.op, ast.Not):
+                return f"!{self._expr(node.operand)}"
+            raise ValueError("Unsupported unary operator in DSL expression")
+        if isinstance(node, ast.BinOp):
+            left = self._expr(node.left)
+            right = self._expr(node.right)
+            op = self._binop(node.op)
+            return f"({left} {op} {right})"
+        if isinstance(node, ast.BoolOp):
+            op = "&" if isinstance(node.op, ast.And) else "|"
+            if any(isinstance(n, ast.Compare) and len(n.ops) > 1 for n in ast.walk(node)):
+                op = "and" if isinstance(node.op, ast.And) else "or"
+            values = [self._expr(v) for v in node.values]
+            expr = values[0]
+            for val in values[1:]:
+                expr = f"({expr} {op} {val})"
+            return expr
+        if isinstance(node, ast.Compare):
+            if len(node.ops) != 1 or len(node.comparators) != 1:
+                parts = [self._expr(node.left)]
+                for op, operand in zip(node.ops, node.comparators, strict=True):
+                    parts.extend((self._cmpop(op), self._expr(operand)))
+                return f"({' '.join(parts)})"
+            left = self._expr(node.left)
+            right = self._expr(node.comparators[0])
+            op = self._cmpop(node.ops[0])
+            return f"({left} {op} {right})"
+        if isinstance(node, ast.Call):
+            func_name = self._call_name(node.func)
+            if node.keywords:
+                raise ValueError("Keyword arguments are not supported in DSL calls")
+            args = ", ".join(self._expr(a) for a in node.args)
+            return f"{func_name}({args})"
+        if isinstance(node, ast.IfExp):
+            cond = self._expr(node.test)
+            body = self._expr(node.body)
+            orelse = self._expr(node.orelse)
+            return f"where({cond}, {body}, {orelse})"
+        raise ValueError(f"Unsupported DSL expression: {type(node).__name__}")
+
+    def _call_name(self, node: ast.AST) -> str:
+        if isinstance(node, ast.Name):
+            return node.id
+        if (
+            isinstance(node, ast.Attribute)
+            and isinstance(node.value, ast.Name)
+            and node.value.id in {"np", "numpy", "math"}
+        ):
+            return node.attr
+        raise ValueError("Unsupported call target in DSL")
+
+    def _binop(self, op: ast.operator) -> str:
+        for k, v in self._binop_map.items():
+            if isinstance(op, k):
+                return v
+        raise ValueError("Unsupported binary operator in DSL")
+
+    def _cmpop(self, op: ast.cmpop) -> str:
+        for k, v in self._cmp_map.items():
+            if isinstance(op, k):
+                return v
+        raise ValueError("Unsupported comparison in DSL")
+
+
+class DSLReducer:
+    _binop_map: ClassVar[dict[type[ast.operator], str]] = DSLBuilder._binop_map
+    _cmp_map: ClassVar[dict[type[ast.cmpop], str]] = DSLBuilder._cmp_map
+
+    def __init__(self, max_unroll: int = 64):
+        self._env: dict[str, str] = {}
+        self._const_env: dict[str, object] = {}
+        self._return_expr: str | None = None
+        self._max_unroll = max_unroll
+
+    def reduce(self, func_node: ast.FunctionDef):
+        input_names = self._args(func_node.args)
+        if not func_node.body:
+            return None
+        for stmt in func_node.body:
+            if not self._stmt(stmt):
+                return None
+            if self._return_expr is not None:
+                break
+        if self._return_expr is None:
+            return None
+        return self._return_expr, input_names
+
+    def _args(self, args: ast.arguments):
+        if args.vararg or args.kwarg or args.kwonlyargs:
+            raise ValueError("DSL kernel does not support *args/**kwargs/kwonly args")
+        if args.defaults or args.kw_defaults:
+            raise ValueError("DSL kernel does not support default arguments")
+        names = [a.arg for a in (args.posonlyargs + args.args)]
+        if not names:
+            raise ValueError("DSL kernel must accept at least one argument")
+        return names
+
+    def _stmt(self, node: ast.stmt) -> bool:  # noqa: C901
+        if isinstance(node, ast.Pass):
+            return True
+        if isinstance(node, ast.Assign):
+            if len(node.targets) != 1 or not isinstance(node.targets[0], ast.Name):
+                return False
+            target = node.targets[0].id
+            value = self._expr(node.value)
+            self._env[target] = value
+            const_val = self._const_eval(node.value)
+            if const_val is None:
+                self._const_env.pop(target, None)
+            else:
+                self._const_env[target] = const_val
+            return True
+        if isinstance(node, ast.AugAssign):
+            if not isinstance(node.target, ast.Name):
+                return False
+            target = node.target.id
+            op = self._binop(node.op)
+            value = self._expr(node.value)
+            left = self._env.get(target, target)
+            left_const = self._const_env.get(target)
+            right_const = self._const_eval(node.value)
+            simplified = self._simplify_binop_expr(op, left, value, left_const, right_const)
+            self._env[target] = simplified
+            if left_const is None or right_const is None:
+                self._const_env.pop(target, None)
+            else:
+                self._const_env[target] = self._apply_binop(left_const, right_const, node.op)
+            return True
+        if isinstance(node, ast.Return):
+            if node.value is None:
+                return False
+            self._return_expr = self._expr(node.value)
+            return True
+        if isinstance(node, ast.If):
+            test_val = self._const_eval(node.test)
+            if test_val is None:
+                return False
+            branch = node.body if bool(test_val) else node.orelse
+            if not branch:
+                return True
+            for stmt in branch:
+                if not self._stmt(stmt):
+                    return False
+                if self._return_expr is not None:
+                    return True
+            return True
+        if isinstance(node, ast.For):
+            if node.orelse:
+                return False
+            if not isinstance(node.target, ast.Name):
+                return False
+            if not isinstance(node.iter, ast.Call):
+                return False
+            func_name = self._call_name(node.iter.func)
+            if func_name != "range":
+                return False
+            if node.iter.keywords or len(node.iter.args) != 1:
+                return False
+            limit_val = self._const_eval(node.iter.args[0])
+            if limit_val is None or not isinstance(limit_val, int):
+                return False
+            if limit_val < 0 or limit_val > self._max_unroll:
+                return False
+            loop_var = node.target.id
+            old_env = self._env.get(loop_var)
+            old_const = self._const_env.get(loop_var)
+            for i in range(limit_val):
+                self._env[loop_var] = str(i)
+                self._const_env[loop_var] = i
+                for stmt in node.body:
+                    if not self._stmt(stmt):
+                        if old_env is None:
+                            self._env.pop(loop_var, None)
+                        else:
+                            self._env[loop_var] = old_env
+                        if old_const is None:
+                            self._const_env.pop(loop_var, None)
+                        else:
+                            self._const_env[loop_var] = old_const
+                        return False
+                    if self._return_expr is not None:
+                        break
+                if self._return_expr is not None:
+                    break
+            if old_env is None:
+                self._env.pop(loop_var, None)
+            else:
+                self._env[loop_var] = old_env
+            if old_const is None:
+                self._const_env.pop(loop_var, None)
+            else:
+                self._const_env[loop_var] = old_const
+            return True
+        return False
+
+    def _expr(self, node: ast.AST) -> str:  # noqa: C901
+        const_val = self._const_eval(node)
+        if const_val is not None:
+            if isinstance(const_val, bool):
+                return "1" if const_val else "0"
+            return repr(const_val)
+        if isinstance(node, ast.Name):
+            if node.id in self._env:
+                val = self._env[node.id]
+                # Avoid double-wrapping if already parenthesized or is a function call
+                if (val.startswith("(") and val.endswith(")")) or "(" in val:
+                    return val
+                return f"({val})"
+            return node.id
+        if isinstance(node, ast.Constant):
+            val = node.value
+            if isinstance(val, bool):
+                return "1" if val else "0"
+            if isinstance(val, int | float):
+                return repr(val)
+            raise ValueError("Unsupported constant in DSL expression")
+        if isinstance(node, ast.UnaryOp):
+            if isinstance(node.op, ast.UAdd):
+                return f"+{self._expr(node.operand)}"
+            if isinstance(node.op, ast.USub):
+                return f"-{self._expr(node.operand)}"
+            if isinstance(node.op, ast.Not):
+                return f"!{self._expr(node.operand)}"
+            raise ValueError("Unsupported unary operator in DSL expression")
+        if isinstance(node, ast.BinOp):
+            left = self._expr(node.left)
+            right = self._expr(node.right)
+            op = self._binop(node.op)
+            left_const = self._const_eval(node.left)
+            right_const = self._const_eval(node.right)
+            return self._simplify_binop_expr(op, left, right, left_const, right_const)
+        if isinstance(node, ast.BoolOp):
+            op = "&" if isinstance(node.op, ast.And) else "|"
+            values = [self._expr(v) for v in node.values]
+            expr = values[0]
+            for val in values[1:]:
+                expr = f"({expr} {op} {val})"
+            return expr
+        if isinstance(node, ast.Compare):
+            if len(node.ops) != 1 or len(node.comparators) != 1:
+                raise ValueError("Chained comparisons are not supported in DSL")
+            left = self._expr(node.left)
+            right = self._expr(node.comparators[0])
+            op = self._cmpop(node.ops[0])
+            return f"({left} {op} {right})"
+        if isinstance(node, ast.Call):
+            func_name = self._call_name(node.func)
+            if node.keywords:
+                raise ValueError("Keyword arguments are not supported in DSL calls")
+            args = ", ".join(self._expr(a) for a in node.args)
+            return f"{func_name}({args})"
+        if isinstance(node, ast.IfExp):
+            cond = self._expr(node.test)
+            body = self._expr(node.body)
+            orelse = self._expr(node.orelse)
+            return f"where({cond}, {body}, {orelse})"
+        raise ValueError(f"Unsupported DSL expression: {type(node).__name__}")
+
+    def _call_name(self, node: ast.AST) -> str:
+        if isinstance(node, ast.Name):
+            return node.id
+        if (
+            isinstance(node, ast.Attribute)
+            and isinstance(node.value, ast.Name)
+            and node.value.id in {"np", "numpy", "math"}
+        ):
+            return node.attr
+        raise ValueError("Unsupported call target in DSL")
+
+    def _binop(self, op: ast.operator) -> str:
+        for k, v in self._binop_map.items():
+            if isinstance(op, k):
+                return v
+        raise ValueError("Unsupported binary operator in DSL")
+
+    def _cmpop(self, op: ast.cmpop) -> str:
+        for k, v in self._cmp_map.items():
+            if isinstance(op, k):
+                return v
+        raise ValueError("Unsupported comparison in DSL")
+
+    def _const_eval(self, node: ast.AST):  # noqa: C901
+        if isinstance(node, ast.Constant):
+            if isinstance(node.value, int | float | bool):
+                return node.value
+            return None
+        if isinstance(node, ast.Name):
+            return self._const_env.get(node.id)
+        if isinstance(node, ast.UnaryOp):
+            val = self._const_eval(node.operand)
+            if val is None:
+                return None
+            if isinstance(node.op, ast.UAdd):
+                return +val
+            if isinstance(node.op, ast.USub):
+                return -val
+            if isinstance(node.op, ast.Not):
+                return not val
+            return None
+        if isinstance(node, ast.BinOp):
+            left = self._const_eval(node.left)
+            right = self._const_eval(node.right)
+            if left is None or right is None:
+                return None
+            return self._apply_binop(left, right, node.op)
+        if isinstance(node, ast.BoolOp):
+            vals = [self._const_eval(v) for v in node.values]
+            if any(v is None for v in vals):
+                return None
+            if isinstance(node.op, ast.And):
+                return all(vals)
+            if isinstance(node.op, ast.Or):
+                return any(vals)
+            return None
+        if isinstance(node, ast.Compare):
+            if len(node.ops) != 1 or len(node.comparators) != 1:
+                return None
+            left = self._const_eval(node.left)
+            right = self._const_eval(node.comparators[0])
+            if left is None or right is None:
+                return None
+            return self._apply_cmp(left, right, node.ops[0])
+        return None
+
+    def _apply_binop(self, left, right, op):
+        if isinstance(op, ast.Add):
+            return left + right
+        if isinstance(op, ast.Sub):
+            return left - right
+        if isinstance(op, ast.Mult):
+            return left * right
+        if isinstance(op, ast.Div):
+            return left / right
+        if isinstance(op, ast.FloorDiv):
+            return left // right
+        if isinstance(op, ast.Mod):
+            return left % right
+        if isinstance(op, ast.Pow):
+            return left**right
+        if isinstance(op, ast.BitAnd):
+            return left & right
+        if isinstance(op, ast.BitOr):
+            return left | right
+        if isinstance(op, ast.BitXor):
+            return left ^ right
+        if isinstance(op, ast.LShift):
+            return left << right
+        if isinstance(op, ast.RShift):
+            return left >> right
+        return None
+
+    def _apply_cmp(self, left, right, op):
+        if isinstance(op, ast.Eq):
+            return left == right
+        if isinstance(op, ast.NotEq):
+            return left != right
+        if isinstance(op, ast.Lt):
+            return left < right
+        if isinstance(op, ast.LtE):
+            return left <= right
+        if isinstance(op, ast.Gt):
+            return left > right
+        if isinstance(op, ast.GtE):
+            return left >= right
+        return None
+
+    def _simplify_binop_expr(self, op, left_expr, right_expr, left_const, right_const):
+        if op == "+":
+            if self._is_zero(left_const):
+                return right_expr
+            if self._is_zero(right_const):
+                return left_expr
+        if op == "-" and self._is_zero(right_const):
+            return left_expr
+        if op == "*":
+            if self._is_one(left_const):
+                return right_expr
+            if self._is_one(right_const):
+                return left_expr
+        return f"({left_expr} {op} {right_expr})"
+
+    def _is_zero(self, value):
+        return isinstance(value, int | float | bool) and value == 0
+
+    def _is_one(self, value):
+        return isinstance(value, int | float | bool) and value == 1

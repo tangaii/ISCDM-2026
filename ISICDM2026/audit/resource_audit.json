@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "queue": "AUTHORIZED_FORMAL_TEST80",
+  "cases": 80,
+  "shards": {
+    "cuda:0": 40,
+    "cuda:1": 40
+  },
+  "started_utc": "2026-12-07T10:25:18+00:00",
+  "last_resource_sample_utc": "2026-12-07T10:37:59+00:00",
+  "submission_acceptance_completed_utc": "2026-12-07T10:38:02.535915+00:00",
+  "observed_wall_time_seconds": 764.536,
+  "per_case_elapsed_seconds": {
+    "sum": 1194.363,
+    "mean": 14.93,
+    "max": 29.418
+  },
+  "generation_completed": 80,
+  "classification_completed": 80,
+  "normal_classifier_member_forwards": 400,
+  "retry_cases": 0,
+  "blocked_cases": 0,
+  "fallback_cases": 0,
+  "cgroup": {
+    "version": "v1",
+    "memory_limit_bytes": 180388626432,
+    "memory_current_peak_bytes": 106315472896,
+    "memory_current_peak_gib": 99.014,
+    "rss_peak_bytes": 9652072448,
+    "rss_peak_gib": 8.989,
+    "file_cache_peak_bytes": 103548690432,
+    "file_cache_peak_gib": 96.437,
+    "active_plus_inactive_file_peak_bytes": 103552237568,
+    "memory_failcnt_start": 0,
+    "memory_failcnt_end": 0,
+    "oom_kill_start": 0,
+    "oom_kill_end": 0,
+    "under_oom_end": 0
+  },
+  "accelerators": {
+    "0": {
+      "name": "PPU-ZW810E",
+      "memory_total_mib": 98304,
+      "memory_used_peak_mib": 10185,
+      "utilization_peak_percent": 100
+    },
+    "1": {
+      "name": "PPU-ZW810E",
+      "memory_total_mib": 98304,
+      "memory_used_peak_mib": 9745,
+      "utilization_peak_percent": 100
+    }
+  },
+  "disk_free_min_bytes": 1756753559552,
+  "disk_free_min_gib": 1636.104,
+  "monitor_samples": 152,
+  "monitor_file": "runtime/formal80/resource_samples.jsonl",
+  "input_manifest_sha256": "3bb5227b81c3a27cd1bfa7038f6b247d31681e27cfb0eed8e2f6eb4758439c1b",
+  "config_sha256": "428528c68b561601d7268332a82af82f1320715fefa69495d582f89d6430ab1c",
+  "protocol_sha256": "41094f25234e67f9c36585a0e5561abbf79a17927292df928a0e2376210273d5",
+  "task_memory_budget_gib": 130.0,
+  "observed_within_task_budget": true,
+  "host_cgroup_limit_gib": 168.0
+}

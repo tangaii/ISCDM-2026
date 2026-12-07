@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "system": "V5+E16 G2",
+  "config_sha256": "428528c68b561601d7268332a82af82f1320715fefa69495d582f89d6430ab1c",
+  "protocol_sha256": "41094f25234e67f9c36585a0e5561abbf79a17927292df928a0e2376210273d5",
+  "test80_input_manifest_sha256": "3bb5227b81c3a27cd1bfa7038f6b247d31681e27cfb0eed8e2f6eb4758439c1b",
+  "checkpoint_strict_loading": {
+    "C-503": "PASS",
+    "C-1208": "PASS",
+    "C-2026": "PASS",
+    "R-503": "PASS",
+    "R-1208": "PASS",
+    "R_model_features": [
+      "aorta"
+    ],
+    "strict": true,
+    "pretrained": false
+  },
+  "independent_cold_start": {
+    "status": "PASS",
+    "case_id": "CT202204071447",
+    "launched_outside_package": "/tmp",
+    "pythonpath_inherited": false,
+    "raw_ncct_to_v5_to_all_five_members": "PASS",
+    "native_shape": [
+      512,
+      512,
+      418
+    ],
+    "dtype": "int16",
+    "generated_hu_array_equal_to_E17_cold_start": true,
+    "max_abs_hu_difference": 0,
+    "member_logits": {
+      "C-503": 13.375,
+      "C-1208": 6.09375,
+      "C-2026": 6.15625,
+      "R-503": 4.09375,
+      "R-1208": 4.76171875
+    },
+    "p_final": 0.9930514573576481,
+    "label": 1
+  },
+  "prior_dev_acceptance": {
+    "case_ids": [
+      "CT201604030139",
+      "CT202204071447"
+    ],
+    "independent_raw_to_output_runs": "PASS",
+    "previous_E17_E10_and_E15_member_logit_comparison": "exact",
+    "native_hu_array_comparison": "exact"
+  },
+  "independent_paths": {
+    "external_historical_code_imported": false,
+    "external_historical_weight_loaded": false,
+    "package_local_weights_used": true
+  },
+  "test_tuning": false,
+  "test_labels_used": false,
+  "fallback_policy": "none; invalid prior blocks case",
+  "test80_manifest_cases": 80,
+  "frozen_at_utc": "2026-12-07T10:20:23+00:00",
+  "formal_test_execution": {
+    "status": "PASS",
+    "queue": "AUTHORIZED_FORMAL_TEST80",
+    "cases": 80,
+    "generation_completed": 80,
+    "classification_completed": 80,
+    "member_forwards": 400,
+    "fallback_cases": 0,
+    "blocked_cases": 0,
+    "input_manifest_sha256": "3bb5227b81c3a27cd1bfa7038f6b247d31681e27cfb0eed8e2f6eb4758439c1b",
+    "resource_audit": "audit/resource_audit.json",
+    "submission_acceptance": "audit/submission_acceptance.json"
+  },
+  "test_labels_opened": false,
+  "test_calibration": false,
+  "model_selection_after_test_read": false
+}

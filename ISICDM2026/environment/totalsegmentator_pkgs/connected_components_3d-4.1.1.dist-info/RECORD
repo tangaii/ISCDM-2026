@@ -1,0 +1,16 @@
+cc3d/__init__.py,sha256=uMbxDpuTAumyr9Peb7AXdtGb4a2sCLNpVoKKHLqhTlY,15458
+cc3d/__pycache__/__init__.cpython-312.pyc,,
+cc3d/__pycache__/types.cpython-312.pyc,,
+cc3d/fastcc3d.cpython-312-x86_64-linux-gnu.so,sha256=ZqZ4ifjZ7n5Oji0y1ONCEwsG6IKneMSLVHkBPNAFQSw,19115080
+cc3d/fastcc3d.pyi,sha256=LhVzjILNTc1Po6RL8rZd4_MRk57uh0CvFEH-oT8SLjk,12656
+cc3d/py.typed,sha256=47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU,0
+cc3d/types.py,sha256=oqNW3e9vzKT2_-BIFToGwaO_Ihl7c1PKki8ybYKq0us,581
+connected_components_3d-4.1.1.dist-info/INSTALLER,sha256=zuuue4knoyJ-UwPPXg8fezS7VCrXJQrAP7zeNuwvFQg,4
+connected_components_3d-4.1.1.dist-info/METADATA,sha256=oaXbWE9zmaUt1bIZ0XL7joRKd1GeVjiIP5sFYcCmaKQ,33489
+connected_components_3d-4.1.1.dist-info/RECORD,,
+connected_components_3d-4.1.1.dist-info/REQUESTED,sha256=47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU,0
+connected_components_3d-4.1.1.dist-info/WHEEL,sha256=tR0D1ZpLGlRMllHCvqE7blpCevw7ZlxFZYYrBkii2i4,152
+connected_components_3d-4.1.1.dist-info/licenses/AUTHORS,sha256=kgrt3zHToMquL2RgPYbWUAsevUMqGpH27XcN8X3BlTg,90
+connected_components_3d-4.1.1.dist-info/licenses/COPYING,sha256=jOtLnuWt7d5Hsx6XXB2QxzrSe2sWWh3NgMfFRetluQM,35147
+connected_components_3d-4.1.1.dist-info/licenses/COPYING.LESSER,sha256=XiVEKh7maRAap7QudFsKnifGVH_jZzwwwHXNFrMA8Pg,7439
+connected_components_3d-4.1.1.dist-info/top_level.txt,sha256=sqSgg9A1b14IQWM-g1B10NAB6YdH76x_04_P6tNhxug,5

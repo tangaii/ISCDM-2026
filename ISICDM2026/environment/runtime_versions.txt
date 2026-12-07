@@ -1,0 +1,11 @@
+Validated on 2026-12-07 UTC
+Python 3.12.3
+PyTorch 2.9.0+ppu2.0.0
+CUDA runtime 12.9
+NumPy 1.26.0
+SciPy 1.11.3
+NiBabel 5.5.0
+SciPy special.expit used for FP64 fusion
+TotalSegmentator 2.11.0 (offline package included)
+nnUNetv2 2.6.2 (offline package included)
+SimpleITK 2.5.2 (offline package included)

@@ -1,0 +1,73 @@
+{
+  "status": "COMPLETE",
+  "case_id": "JI181012CT3011",
+  "input_sha256": "f85aceea7e84fb90742685ef095817fd0b6be4ba8bc7a86c4925e6f3b761f6da",
+  "config_sha256": "428528c68b561601d7268332a82af82f1320715fefa69495d582f89d6430ab1c",
+  "scta_sha256": "5481e32deab544bcec6b49c37d54f6b05c340771022ba2397426812ba734b3cf",
+  "scta_relative_path": "scta/JI181012CT3011_enhance.nii.gz",
+  "prior": {
+    "source": {
+      "filename": "JI181012CT3011_plain_0000.nii.gz",
+      "size": 83034730,
+      "sha256": "f85aceea7e84fb90742685ef095817fd0b6be4ba8bc7a86c4925e6f3b761f6da"
+    },
+    "segmentation": {
+      "version": "totalsegmentator-2.11.0-aorta-fast-on-E07-2mm-NCCT-v1",
+      "task": "total/aorta/fast",
+      "package_version": "2.11.0",
+      "code_sha256": "d56eac99bc364e8345833255a7415966ffcdf7dc8cb14cd2b6ab8b1f99314da5",
+      "weights": {
+        "totalseg_fast": {
+          "path": "weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+          "size": 164939235,
+          "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+        },
+        "totalseg_crop": {
+          "path": "weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+          "size": 164951587,
+          "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+        }
+      }
+    },
+    "hard_mask_sha256": "959ddb9ade2840b2e0664cc236b0725a6ace24192e52a8098381cfc2738e024b",
+    "prior_hu_sha256": "0118a20c8abb9e298a0dee554e33dde7adf222097ca26ecbe86ba9a5e2426a33",
+    "shape": [
+      85,
+      109,
+      133
+    ],
+    "affine": [
+      [
+        1.99609375,
+        0.0,
+        0.0,
+        -319.375
+      ],
+      [
+        0.0,
+        1.99609375,
+        0.0,
+        -299.4140625
+      ],
+      [
+        0.0,
+        0.0,
+        2.0074626865671643,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "mask_voxels": 97214,
+    "historical_array_exact": false,
+    "cache": {
+      "path": "priors/JI181012CT3011.npz",
+      "size": 6162101,
+      "sha256": "8203a5b4a9efc3617fb3e861bcf3de09e72380d52cf3e55071b614400b9abb8c"
+    }
+  }
+}

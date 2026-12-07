@@ -1,0 +1,83 @@
+/usr/local/lib/python3.12/site-packages/torch/__init__.py:1617: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at ../aten/src/ATen/Context.cpp:80.)
+  _C._set_float32_matmul_precision(precision)
+Accelerator: PPU-ZW810E, PyTorch 2.9.0, CUDA 12.9
+{"stage": "case_start", "case_id": "CT202401070759_1004746047", "index": 1, "total": 40}
+{"stage": "case_complete", "case_id": "CT202401070759_1004746047", "p_final": 0.6422071551537287, "label": 1, "seconds": 26.123781949281693}
+{"stage": "case_start", "case_id": "CT202401200794_0004075000", "index": 2, "total": 40}
+{"stage": "case_complete", "case_id": "CT202401200794_0004075000", "p_final": 0.13339584946306265, "label": 0, "seconds": 10.991842608898878}
+{"stage": "case_start", "case_id": "CT202403020342_1004802389", "index": 3, "total": 40}
+{"stage": "case_complete", "case_id": "CT202403020342_1004802389", "p_final": 8.41218619777398e-05, "label": 0, "seconds": 12.096658442169428}
+{"stage": "case_start", "case_id": "CT202403131253_1004816052", "index": 4, "total": 40}
+{"stage": "case_complete", "case_id": "CT202403131253_1004816052", "p_final": 0.173294552320701, "label": 0, "seconds": 14.754114553332329}
+{"stage": "case_start", "case_id": "CT202404240992_1004873498", "index": 5, "total": 40}
+{"stage": "case_complete", "case_id": "CT202404240992_1004873498", "p_final": 7.509557919059621e-05, "label": 0, "seconds": 11.94871885329485}
+{"stage": "case_start", "case_id": "CT202404300906_1004886564", "index": 6, "total": 40}
+{"stage": "case_complete", "case_id": "CT202404300906_1004886564", "p_final": 0.1674008215030966, "label": 0, "seconds": 13.41136235743761}
+{"stage": "case_start", "case_id": "CT202405040511_1004884516", "index": 7, "total": 40}
+{"stage": "case_complete", "case_id": "CT202405040511_1004884516", "p_final": 0.0006988302745817651, "label": 0, "seconds": 12.37452556565404}
+{"stage": "case_start", "case_id": "CT202405100791_0003099747", "index": 8, "total": 40}
+{"stage": "case_complete", "case_id": "CT202405100791_0003099747", "p_final": 1.6063917153292852e-05, "label": 0, "seconds": 14.7718017809093}
+{"stage": "case_start", "case_id": "CT202405170345_0000706985", "index": 9, "total": 40}
+{"stage": "case_complete", "case_id": "CT202405170345_0000706985", "p_final": 1.541824315755403e-05, "label": 0, "seconds": 14.403649430721998}
+{"stage": "case_start", "case_id": "CT202406141126_0000586594", "index": 10, "total": 40}
+{"stage": "case_complete", "case_id": "CT202406141126_0000586594", "p_final": 0.014125653632264758, "label": 0, "seconds": 17.05356764793396}
+{"stage": "case_start", "case_id": "CT202406290933_0000028306", "index": 11, "total": 40}
+{"stage": "case_complete", "case_id": "CT202406290933_0000028306", "p_final": 0.00022885560685812433, "label": 0, "seconds": 15.223001435399055}
+{"stage": "case_start", "case_id": "CT202407120148_0004577120", "index": 12, "total": 40}
+{"stage": "case_complete", "case_id": "CT202407120148_0004577120", "p_final": 0.14160224528693396, "label": 0, "seconds": 12.447366837412119}
+{"stage": "case_start", "case_id": "CT202407310289", "index": 13, "total": 40}
+{"stage": "case_complete", "case_id": "CT202407310289", "p_final": 0.8790702898752989, "label": 1, "seconds": 15.860765565186739}
+{"stage": "case_start", "case_id": "CT202408110803_0004129281", "index": 14, "total": 40}
+{"stage": "case_complete", "case_id": "CT202408110803_0004129281", "p_final": 0.0003642381902976958, "label": 0, "seconds": 14.728703875094652}
+{"stage": "case_start", "case_id": "CT202409080540_1005066402", "index": 15, "total": 40}
+{"stage": "case_complete", "case_id": "CT202409080540_1005066402", "p_final": 0.6191825386371299, "label": 1, "seconds": 12.695291556417942}
+{"stage": "case_start", "case_id": "CT202409250734_0001597061", "index": 16, "total": 40}
+{"stage": "case_complete", "case_id": "CT202409250734_0001597061", "p_final": 0.3887598382186095, "label": 0, "seconds": 12.931504264473915}
+{"stage": "case_start", "case_id": "CT202410110732_1005111337", "index": 17, "total": 40}
+{"stage": "case_complete", "case_id": "CT202410110732_1005111337", "p_final": 0.23760614140987496, "label": 0, "seconds": 15.55421120673418}
+{"stage": "case_start", "case_id": "CT202410241288_1005124078", "index": 18, "total": 40}
+{"stage": "case_complete", "case_id": "CT202410241288_1005124078", "p_final": 2.2948775371628165e-05, "label": 0, "seconds": 13.188946526497602}
+{"stage": "case_start", "case_id": "CT202411071356_0003974867", "index": 19, "total": 40}
+{"stage": "case_complete", "case_id": "CT202411071356_0003974867", "p_final": 0.048775267894805026, "label": 0, "seconds": 12.764330074191093}
+{"stage": "case_start", "case_id": "CT202411251546_1005174022", "index": 20, "total": 40}
+{"stage": "case_complete", "case_id": "CT202411251546_1005174022", "p_final": 0.9384833718347536, "label": 1, "seconds": 14.919934164732695}
+{"stage": "case_start", "case_id": "CT202411281121", "index": 21, "total": 40}
+{"stage": "case_complete", "case_id": "CT202411281121", "p_final": 0.03238498176994311, "label": 0, "seconds": 16.619036328047514}
+{"stage": "case_start", "case_id": "CT202412190972_0004541865", "index": 22, "total": 40}
+{"stage": "case_complete", "case_id": "CT202412190972_0004541865", "p_final": 0.9085042029788415, "label": 1, "seconds": 14.68606536090374}
+{"stage": "case_start", "case_id": "CT202501170001_0000517704", "index": 23, "total": 40}
+{"stage": "case_complete", "case_id": "CT202501170001_0000517704", "p_final": 0.06742990666962215, "label": 0, "seconds": 13.622862353920937}
+{"stage": "case_start", "case_id": "CT202501270373_1005243726", "index": 24, "total": 40}
+{"stage": "case_complete", "case_id": "CT202501270373_1005243726", "p_final": 0.15521528626839018, "label": 0, "seconds": 14.24453117698431}
+{"stage": "case_start", "case_id": "CT202502101367_0002740858", "index": 25, "total": 40}
+{"stage": "case_complete", "case_id": "CT202502101367_0002740858", "p_final": 6.702564753434405e-05, "label": 0, "seconds": 13.079982530325651}
+{"stage": "case_start", "case_id": "CT202502210584_1005253870", "index": 26, "total": 40}
+{"stage": "case_complete", "case_id": "CT202502210584_1005253870", "p_final": 6.7920229166616e-05, "label": 0, "seconds": 12.14931621029973}
+{"stage": "case_start", "case_id": "CT202503010057_0003047969", "index": 27, "total": 40}
+{"stage": "case_complete", "case_id": "CT202503010057_0003047969", "p_final": 0.24678892547978312, "label": 0, "seconds": 17.107078660279512}
+{"stage": "case_start", "case_id": "CT202503071020_0002232589", "index": 28, "total": 40}
+{"stage": "case_complete", "case_id": "CT202503071020_0002232589", "p_final": 0.0013228845446880836, "label": 0, "seconds": 12.993983514606953}
+{"stage": "case_start", "case_id": "CT202503160414_1005300492", "index": 29, "total": 40}
+{"stage": "case_complete", "case_id": "CT202503160414_1005300492", "p_final": 0.15496117324685207, "label": 0, "seconds": 17.22664099931717}
+{"stage": "case_start", "case_id": "CT202503190681_0002946079", "index": 30, "total": 40}
+{"stage": "case_complete", "case_id": "CT202503190681_0002946079", "p_final": 0.0013882978506573938, "label": 0, "seconds": 17.253372464329004}
+{"stage": "case_start", "case_id": "CT202504090003_0000998246", "index": 31, "total": 40}
+{"stage": "case_complete", "case_id": "CT202504090003_0000998246", "p_final": 0.0026990285068367627, "label": 0, "seconds": 14.521716337651014}
+{"stage": "case_start", "case_id": "CT202504200216_0002426487", "index": 32, "total": 40}
+{"stage": "case_complete", "case_id": "CT202504200216_0002426487", "p_final": 0.07281164539740827, "label": 0, "seconds": 15.941751416772604}
+{"stage": "case_start", "case_id": "CT202504301156_1005365383", "index": 33, "total": 40}
+{"stage": "case_complete", "case_id": "CT202504301156_1005365383", "p_final": 0.997630904299385, "label": 1, "seconds": 10.866389621049166}
+{"stage": "case_start", "case_id": "CT202505120889_0003868768", "index": 34, "total": 40}
+{"stage": "case_complete", "case_id": "CT202505120889_0003868768", "p_final": 0.003177346751946352, "label": 0, "seconds": 14.15767215192318}
+{"stage": "case_start", "case_id": "CT202506070930_1004950687", "index": 35, "total": 40}
+{"stage": "case_complete", "case_id": "CT202506070930_1004950687", "p_final": 0.9619286386328034, "label": 1, "seconds": 16.52376912534237}
+{"stage": "case_start", "case_id": "JI181012CT3011", "index": 36, "total": 40}
+{"stage": "case_complete", "case_id": "JI181012CT3011", "p_final": 0.9992727708681814, "label": 1, "seconds": 14.618822734802961}
+{"stage": "case_start", "case_id": "JI201203CT3382_0002851202", "index": 37, "total": 40}
+{"stage": "case_complete", "case_id": "JI201203CT3382_0002851202", "p_final": 0.9499638585377842, "label": 1, "seconds": 15.323809016495943}
+{"stage": "case_start", "case_id": "JI210206CT2055_0003007335", "index": 38, "total": 40}
+{"stage": "case_complete", "case_id": "JI210206CT2055_0003007335", "p_final": 0.0002446475824569709, "label": 0, "seconds": 13.409922827035189}
+{"stage": "case_start", "case_id": "JI211214ICT243_0000772428", "index": 39, "total": 40}
+{"stage": "case_complete", "case_id": "JI211214ICT243_0000772428", "p_final": 0.0926628438322134, "label": 0, "seconds": 29.417927872389555}
+{"stage": "case_start", "case_id": "TI230111IQLN134_0003107613", "index": 40, "total": 40}
+{"stage": "case_complete", "case_id": "TI230111IQLN134_0003107613", "p_final": 0.005210872376567478, "label": 0, "seconds": 17.578715905547142}

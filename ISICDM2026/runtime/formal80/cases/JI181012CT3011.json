@@ -1,0 +1,128 @@
+{
+  "status": "COMPLETE",
+  "case_id": "JI181012CT3011",
+  "input_sha256": "f85aceea7e84fb90742685ef095817fd0b6be4ba8bc7a86c4925e6f3b761f6da",
+  "scta_sha256": "5481e32deab544bcec6b49c37d54f6b05c340771022ba2397426812ba734b3cf",
+  "prior_sha256": "8203a5b4a9efc3617fb3e861bcf3de09e72380d52cf3e55071b614400b9abb8c",
+  "config_sha256": "428528c68b561601d7268332a82af82f1320715fefa69495d582f89d6430ab1c",
+  "generation_status": "COMPLETE",
+  "classification_status": "COMPLETE",
+  "fallback_status": "NONE",
+  "generation_reused_on_resume": false,
+  "classification_attempts": 1,
+  "elapsed_seconds": 14.618822734802961,
+  "scta_relative_path": "scta/JI181012CT3011_enhance.nii.gz",
+  "prior": {
+    "source": {
+      "filename": "JI181012CT3011_plain_0000.nii.gz",
+      "size": 83034730,
+      "sha256": "f85aceea7e84fb90742685ef095817fd0b6be4ba8bc7a86c4925e6f3b761f6da"
+    },
+    "segmentation": {
+      "version": "totalsegmentator-2.11.0-aorta-fast-on-E07-2mm-NCCT-v1",
+      "task": "total/aorta/fast",
+      "package_version": "2.11.0",
+      "code_sha256": "d56eac99bc364e8345833255a7415966ffcdf7dc8cb14cd2b6ab8b1f99314da5",
+      "weights": {
+        "totalseg_fast": {
+          "path": "weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+          "size": 164939235,
+          "sha256": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac"
+        },
+        "totalseg_crop": {
+          "path": "weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth",
+          "size": 164951587,
+          "sha256": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+        }
+      }
+    },
+    "hard_mask_sha256": "959ddb9ade2840b2e0664cc236b0725a6ace24192e52a8098381cfc2738e024b",
+    "prior_hu_sha256": "0118a20c8abb9e298a0dee554e33dde7adf222097ca26ecbe86ba9a5e2426a33",
+    "shape": [
+      85,
+      109,
+      133
+    ],
+    "affine": [
+      [
+        1.99609375,
+        0.0,
+        0.0,
+        -319.375
+      ],
+      [
+        0.0,
+        1.99609375,
+        0.0,
+        -299.4140625
+      ],
+      [
+        0.0,
+        0.0,
+        2.0074626865671643,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "mask_voxels": 97214,
+    "historical_array_exact": false,
+    "cache": {
+      "path": "priors/JI181012CT3011.npz",
+      "size": 6162101,
+      "sha256": "8203a5b4a9efc3617fb3e861bcf3de09e72380d52cf3e55071b614400b9abb8c"
+    }
+  },
+  "z_c": {
+    "C-503": 17.375,
+    "C-1208": 18.25,
+    "C-2026": 11.0625
+  },
+  "p_c_members": {
+    "C-503": 0.9999999715466527,
+    "C-1208": 0.99999998813888,
+    "C-2026": 0.9999843104502723
+  },
+  "p_c": 0.9999947567119349,
+  "z_r": {
+    "R-503": 6.890625,
+    "R-1208": 6.2734375
+  },
+  "p_r_members": {
+    "R-503": 0.9989837559589321,
+    "R-1208": 0.9981178140899236
+  },
+  "p_r": 0.9985507850244278,
+  "p_final": 0.9992727708681814,
+  "predicted_label": 1,
+  "roi_occupancy": [
+    229854,
+    145520
+  ],
+  "classifier_bounds": [
+    [
+      22,
+      202
+    ],
+    [
+      0,
+      160
+    ],
+    [
+      0,
+      160
+    ]
+  ],
+  "threshold": 0.5,
+  "weight_sha256": {
+    "C-503": "3912315a506d3e33fe285c3e851418cba3fc337c86fa5b189abebef2b6371353",
+    "C-1208": "492a5c07e7d02a9f96effe2bb21d017a25151ead00df025f6fa453cc0e8b8603",
+    "C-2026": "a0f03ca61d466290fadb79602bf8e4c9ed04171e0ae06a8b4ce7bb7906b18597",
+    "R-503": "c808b5073e4f484d54bcd062f50d27e8984edd1f12334a919b16d848c1d7121c",
+    "R-1208": "90f02f79e93f3b865d2910b3f60311df4a3577a2dc79cd58aea1374ff14e7ebf"
+  }
+}
