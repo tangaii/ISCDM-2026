@@ -1,0 +1,857 @@
+{
+  "status": "PASS",
+  "cohort": "Val40 only",
+  "case_count": 40,
+  "unique_case_count": 40,
+  "labels": {
+    "0": 20,
+    "1": 20
+  },
+  "source_split_logic": "Pinned E07 selected_cases.csv Val40 selection, duplicate exclusions retained",
+  "generation_result_source": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/results/G1_V5_val",
+  "generation_output_directory": "/model/ISCDM-2026/experiments/experiment10_v5_cross_generator_joint_optimization/runs/G1_generation/output_dev",
+  "generation_reference_means": {
+    "roi_mae_hu": 125.473866,
+    "roi_psnr_db": 29.604369,
+    "roi_ssim_local_3d": 0.714809
+  },
+  "generation_actual_means": {
+    "roi_mae_hu": 125.47386615930941,
+    "roi_psnr_db": 29.604369109772296,
+    "roi_ssim_local_3d": 0.7148093028498128
+  },
+  "generation_mean_abs_differences": {
+    "roi_mae_hu": 1.593094083318647e-07,
+    "roi_psnr_db": 1.0977229791819809e-07,
+    "roi_ssim_local_3d": 3.0284981278327905e-07
+  },
+  "all_reference_roi_qc_pass": true,
+  "all_40_source_cta_scta_same_native_grid": true,
+  "roi_protocol": "Pinned E07 local aorta proxy, fixed reference masks, canonical 2 mm evaluation grid, HU clip [-1000, 3000]",
+  "generation_metrics_reused": true,
+  "case_slice_metrics_recomputed": true,
+  "global_roi_abs_error_p99_hu": 419.9474560546873,
+  "global_roi_abs_error_p995_hu": 459.40885253906293,
+  "classification_source": "E16 Val40 ensemble records + E17 verified candidate replay for E15 local member probabilities",
+  "classification_formula_max_abs_difference": 1.7401851293286086e-08,
+  "classification_confusion": {
+    "TP": 20,
+    "TN": 20,
+    "FP": 0,
+    "FN": 0
+  },
+  "classification_metrics_referenced": {
+    "n": 40,
+    "positive": 20,
+    "negative": 20,
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "acc": 1.0,
+    "ba": 1.0,
+    "sen": 1.0,
+    "spe": 1.0,
+    "f1": 1.0,
+    "brier": 0.01744691808510309,
+    "logloss": 0.07690854110926018,
+    "ece": 0.0654439607375308,
+    "tn": 20,
+    "fp": 0,
+    "fn": 0,
+    "tp": 20,
+    "threshold": 0.5,
+    "numeric": {
+      "p_exact_zero": 0,
+      "p_exact_one": 0,
+      "probability_ties": 0
+    },
+    "internal_score": 1.0
+  },
+  "model_identity": {
+    "system": "V5+E16 G2",
+    "status": "FROZEN",
+    "config_sha256": "428528c68b561601d7268332a82af82f1320715fefa69495d582f89d6430ab1c",
+    "manifest_config_sha256": "428528c68b561601d7268332a82af82f1320715fefa69495d582f89d6430ab1c",
+    "config_matches_manifest": true,
+    "weight_sha256": {
+      "generator_v2": "35e6a60597f5e318cfd6c5b3595a07ef96890b7161953c65be7573218ff273ce",
+      "generator_v4": "a85aa1e0f5ca1dadf276b1e604eace9f036e339a724f6e3a0cf431d5fddd5233",
+      "generator_v5_refiner": "fa624f411eb47c52983eb9eaf50b50132289e39331c18c82e9c0247dd7712263",
+      "C-503": "3912315a506d3e33fe285c3e851418cba3fc337c86fa5b189abebef2b6371353",
+      "C-1208": "492a5c07e7d02a9f96effe2bb21d017a25151ead00df025f6fa453cc0e8b8603",
+      "C-2026": "a0f03ca61d466290fadb79602bf8e4c9ed04171e0ae06a8b4ce7bb7906b18597",
+      "R-503": "c808b5073e4f484d54bcd062f50d27e8984edd1f12334a919b16d848c1d7121c",
+      "R-1208": "90f02f79e93f3b865d2910b3f60311df4a3577a2dc79cd58aea1374ff14e7ebf",
+      "TotalSegmentator-297": "1e38e40356adc2706a662e365405a97f862d62a7da65f6bf81d025aee1b979ac",
+      "TotalSegmentator-298": "3489323a4b759506ab46b489eb78b72142f2143aea6e6d828604d754bd7a9270"
+    },
+    "classifier_formula": "p_c=(expit(z_C503)+expit(z_C1208)+expit(z_C2026))/3; p_r=(expit(z_R503)+expit(z_R1208))/2; p_final=0.5*p_c+0.5*p_r",
+    "threshold": 0.5,
+    "v5": {
+      "name": "V5 aorta-aware coarse-to-fine CTA synthesis",
+      "protocol": "aorta-v5-residual-3d-2mm-v1",
+      "precision": "bf16",
+      "gain": 1.0,
+      "compact_batch_size": 96,
+      "native_reconstruction_batch_size": 24,
+      "channels_last_3d": true,
+      "weights": {
+        "v2": "weights/generation/generator_v2.pt",
+        "v4": "weights/generation/generator_v4.pt",
+        "v5_refiner": "weights/generation/refiner_v5.pt"
+      },
+      "total_segmentator": {
+        "version": "2.11.0",
+        "task": "total",
+        "roi_subset": [
+          "aorta"
+        ],
+        "fast": true,
+        "no_derived_masks": true,
+        "weights": {
+          "3mm": "weights/totalsegmentator/Dataset297_TotalSegmentator_total_3mm_1559subj",
+          "6mm": "weights/totalsegmentator/Dataset298_TotalSegmentator_total_6mm_1559subj"
+        }
+      }
+    },
+    "reproduction_acceptance": "PASS"
+  },
+  "official_final_submission_files": "read-only during this analysis",
+  "test_cohorts_accessed": false,
+  "training_or_parameter_search": false,
+  "elapsed_seconds": 97.6311262883246,
+  "slice_selection_rule": "exclude E07 ROI slices below 100 voxels when any eligible slice exists; representative closest to case median MAE; mechanism slice is eligible-slice maximum MAE",
+  "anonymous_id_mapping": "results/case_id_map_internal.csv; presentation assets use only Sxx/Fxx labels",
+  "native_grid_audit": {
+    "CT201604030139": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        833
+      ],
+      "spacing_xyz_mm": [
+        0.791015625,
+        0.791015625,
+        0.44999998807907104
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT201611080420": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        825
+      ],
+      "spacing_xyz_mm": [
+        0.880859375,
+        0.880859375,
+        0.44999995827674866
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT201707310619": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        761
+      ],
+      "spacing_xyz_mm": [
+        0.732421875,
+        0.732421875,
+        0.5
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT201712190543": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        819
+      ],
+      "spacing_xyz_mm": [
+        0.802734375,
+        0.802734375,
+        0.44999998807907104
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT201805060194": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        851
+      ],
+      "spacing_xyz_mm": [
+        0.84765625,
+        0.84765625,
+        0.44999998807907104
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT201810250483": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        799
+      ],
+      "spacing_xyz_mm": [
+        0.73828125,
+        0.73828125,
+        0.44999998807907104
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT201812191037": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        690
+      ],
+      "spacing_xyz_mm": [
+        0.68359375,
+        0.68359375,
+        0.5
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT201901210756": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        664
+      ],
+      "spacing_xyz_mm": [
+        0.84765625,
+        0.84765625,
+        0.5
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT201910110551": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        858
+      ],
+      "spacing_xyz_mm": [
+        0.697265625,
+        0.697265625,
+        0.44999998807907104
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT201912231078": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        825
+      ],
+      "spacing_xyz_mm": [
+        0.728515625,
+        0.728515625,
+        0.44999998807907104
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202007220572": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        793
+      ],
+      "spacing_xyz_mm": [
+        0.876953125,
+        0.876953125,
+        0.44999998807907104
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202011290008": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        453
+      ],
+      "spacing_xyz_mm": [
+        0.87890625,
+        0.87890625,
+        0.800000011920929
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202106171371": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        782
+      ],
+      "spacing_xyz_mm": [
+        0.921875,
+        0.921875,
+        0.44999998807907104
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202109221826": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        503
+      ],
+      "spacing_xyz_mm": [
+        0.7421875,
+        0.7421875,
+        0.5
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202112230330": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        447
+      ],
+      "spacing_xyz_mm": [
+        0.7739999890327454,
+        0.7739999890327454,
+        0.800000011920929
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202201170714": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        501
+      ],
+      "spacing_xyz_mm": [
+        0.8046875,
+        0.8046875,
+        0.800000011920929
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202202240192": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        586
+      ],
+      "spacing_xyz_mm": [
+        0.68359375,
+        0.68359375,
+        0.45000001788139343
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202203080072": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        734
+      ],
+      "spacing_xyz_mm": [
+        0.818359375,
+        0.818359375,
+        0.44999998807907104
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202204071447": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        418
+      ],
+      "spacing_xyz_mm": [
+        0.7049999833106995,
+        0.7049999833106995,
+        1.0
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202205030479": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        479
+      ],
+      "spacing_xyz_mm": [
+        0.83203125,
+        0.83203125,
+        0.699999988079071
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202207111382": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        430
+      ],
+      "spacing_xyz_mm": [
+        0.796999990940094,
+        0.796999990940094,
+        0.800000011920929
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202207180378": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        413
+      ],
+      "spacing_xyz_mm": [
+        0.8880000114440918,
+        0.8880000114440918,
+        0.800000011920929
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202210040011": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        730
+      ],
+      "spacing_xyz_mm": [
+        0.732421875,
+        0.732421875,
+        0.44999998807907104
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202211150385": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        499
+      ],
+      "spacing_xyz_mm": [
+        0.7820000052452087,
+        0.7820000052452087,
+        0.800000011920929
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202212051043": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        352
+      ],
+      "spacing_xyz_mm": [
+        0.66015625,
+        0.66015625,
+        1.0
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202212150060": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        470
+      ],
+      "spacing_xyz_mm": [
+        0.681640625,
+        0.681640625,
+        0.699999988079071
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202302081175": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        402
+      ],
+      "spacing_xyz_mm": [
+        0.7265625,
+        0.7265625,
+        0.699999988079071
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202302150655": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        369
+      ],
+      "spacing_xyz_mm": [
+        0.681640625,
+        0.681640625,
+        0.699999988079071
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202303020954": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        921
+      ],
+      "spacing_xyz_mm": [
+        0.7129999995231628,
+        0.7129999995231628,
+        0.30000001192092896
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202303030014": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        743
+      ],
+      "spacing_xyz_mm": [
+        0.927734375,
+        0.927734375,
+        0.44999998807907104
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202304101609": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        1197
+      ],
+      "spacing_xyz_mm": [
+        0.6980000138282776,
+        0.6980000138282776,
+        0.30000001192092896
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202305080747": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        1237
+      ],
+      "spacing_xyz_mm": [
+        0.8270000219345093,
+        0.8270000219345093,
+        0.30000001192092896
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202307060600": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        1022
+      ],
+      "spacing_xyz_mm": [
+        0.6859999895095825,
+        0.6859999895095825,
+        0.30000001192092896
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202307251860": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        120
+      ],
+      "spacing_xyz_mm": [
+        0.83203125,
+        0.83203125,
+        3.0
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202308220021": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        801
+      ],
+      "spacing_xyz_mm": [
+        0.9765625,
+        0.9765625,
+        0.44999998807907104
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202308231190": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        627
+      ],
+      "spacing_xyz_mm": [
+        0.759765625,
+        0.759765625,
+        0.5
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202310181377": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        359
+      ],
+      "spacing_xyz_mm": [
+        0.751953125,
+        0.751953125,
+        1.0
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202311061556": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        509
+      ],
+      "spacing_xyz_mm": [
+        0.673828125,
+        0.673828125,
+        0.699999988079071
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202311200032": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        871
+      ],
+      "spacing_xyz_mm": [
+        0.93359375,
+        0.93359375,
+        0.44999998807907104
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    },
+    "CT202311220665": {
+      "same_native_grid": true,
+      "shape_xyz": [
+        512,
+        512,
+        466
+      ],
+      "spacing_xyz_mm": [
+        0.705078125,
+        0.705078125,
+        0.800000011920929
+      ],
+      "max_affine_difference_mm": 0.0,
+      "qforms_match": true,
+      "sforms_match": true
+    }
+  },
+  "selected_cases": [
+    {
+      "case_id": "S01",
+      "category": "成功案例A",
+      "source_anonymous_case_id": "V035",
+      "selection_reason": "阳性且生成质量位于前25%，最终分类正确且真实类别置信度高"
+    },
+    {
+      "case_id": "S02",
+      "category": "成功案例B",
+      "source_anonymous_case_id": "V027",
+      "selection_reason": "阴性且生成质量位于前25%，最终分类正确且真实类别置信度高"
+    },
+    {
+      "case_id": "S03",
+      "category": "成功案例C",
+      "source_anonymous_case_id": "V003",
+      "selection_reason": "全局分支落在错误类别方向，局部增强分支给出正确方向证据，融合后分类正确"
+    },
+    {
+      "case_id": "F01",
+      "category": "困难案例A",
+      "source_anonymous_case_id": "V011",
+      "selection_reason": "阳性病例中生成综合质量分最低，量化指标位于后四分位"
+    },
+    {
+      "case_id": "F02",
+      "category": "困难案例B",
+      "source_anonymous_case_id": "V009",
+      "selection_reason": "阴性病例中生成综合质量分最低，量化指标位于后四分位"
+    },
+    {
+      "case_id": "F03",
+      "category": "困难案例C",
+      "source_anonymous_case_id": "V012",
+      "selection_reason": "不与成功互补病例重复；其余病例中最终概率距0.5最近且分支分歧明显，最终分类仍正确"
+    }
+  ],
+  "selected_case_ids_unique": true,
+  "all_selected_final_predictions_correct": true,
+  "generation_rank_method": "Per-metric 40-case percentile ranks, direction adjusted so higher is better; mean used for selection only",
+  "slide_case_count": 2,
+  "slide_cases": {
+    "success": [
+      "S01",
+      "S02"
+    ],
+    "difficult": [
+      "F01",
+      "F03"
+    ]
+  },
+  "font_cjk_requested": "宋体",
+  "font_cjk_used": "Noto Sans CJK SC",
+  "font_cjk_fallback_reason": "服务器没有可用宋体，使用Noto Sans CJK SC；附OFL许可证",
+  "font_english_requested": "Times New Roman",
+  "font_english_used": "Liberation Serif",
+  "font_english_fallback_reason": "服务器没有Times New Roman，使用Liberation Serif",
+  "window_width_hu": 800.0,
+  "window_level_hu": 200.0,
+  "evaluation_hu_clip": [
+    -1000.0,
+    3000.0
+  ],
+  "error_map_global_vmin_hu": 0.0,
+  "error_map_global_p99_vmax_hu": 419.9474560546873,
+  "error_map_p99_source": "all 40 E07 reference aortic ROI voxels after official HU clipping",
+  "visual_space": "E07 reference ROI grid; NCCT and V5 sCTA resampled with official evaluator, CTA reused from fixed E07 cache",
+  "model_input_prior_visualized": "TotalSegmentator hard aorta mask, independently projected to E07 grid for contour; not used as evaluation ROI",
+  "selected_local_residual_replays": 12,
+  "local_logit_identity_verified": true,
+  "local_residual_replay_max_probability_abs_difference": 0.0,
+  "case_slice_audit_rows": 12,
+  "figure_pixels": {
+    "slide": [
+      3840,
+      2160
+    ],
+    "individual": [
+      3000,
+      2000
+    ]
+  },
+  "visualization_runtime_seconds": 57.552639715373516,
+  "selected_cases_local_member_forwards_this_run": 0,
+  "selected_cases_local_member_forwards_reused": 12,
+  "total_local_member_forwards": 14,
+  "recorded_case_collection_seconds": 97.6311262883246,
+  "recorded_final_visualization_seconds": 57.552639715373516,
+  "recorded_primary_script_seconds": 155.1837660036981,
+  "runtime_note": "Recorded primary script time is case collection plus final visualization rebuild; first-pass local classifier replay time was not retained as a separate timer. The audit counts 14 local-member forward passes across the full selection process, with 12 outputs for the final six cases."
+}

@@ -1,0 +1,8 @@
+Font: Noto Sans CJK SC Regular OTF
+Family metadata copyright: © 2014–2021 Adobe (http://www.adobe.com/).
+Noto is a trademark of Google Inc.
+License: SIL Open Font License 1.1. The complete license text is in OFL.txt.
+License metadata URL: http://scripts.sil.org/OFL
+
+English and numeric display font: Liberation Serif, supplied by the host system.
+The requested Times New Roman and Songti fonts were unavailable on this server.

@@ -1,0 +1,13 @@
+﻿case_id,cut_type,e07_slice_index,slice_world_z_mm,slice_roi_area_mm2,slice_roi_voxels,slice_roi_mae_hu,slice_signed_bias_hu,slice_reason,evaluation_space
+S01,代表性切片,144,179.14998,2024.0703,508,74.882812,45.4165,主动脉ROI面积≥100体素，切片MAE最接近病例中位数,"E07 reference ROI physical grid, 2 mm axial plane"
+S01,局部机制切片,64,19.149983,458.20488,115,96.552292,45.666378,有效ROI面积内该病例切片MAE最高，仅作为局部误差示例,"E07 reference ROI physical grid, 2 mm axial plane"
+S02,代表性切片,99,-238.60501,2709.3854,680,83.932907,-74.28286,主动脉ROI面积≥100体素，切片MAE最接近病例中位数,"E07 reference ROI physical grid, 2 mm axial plane"
+S02,局部机制切片,25,-386.97501,398.43903,100,119.75854,-114.02171,有效ROI面积内该病例切片MAE最高，仅作为局部误差示例,"E07 reference ROI physical grid, 2 mm axial plane"
+S03,代表性切片,58,-670.29993,556.79586,139,90.175194,90.049141,主动脉ROI面积≥100体素，切片MAE最接近病例中位数,"E07 reference ROI physical grid, 2 mm axial plane"
+S03,局部机制切片,108,-570.29993,1049.5001,262,198.87975,198.18703,有效ROI面积内该病例切片MAE最高，仅作为局部误差示例,"E07 reference ROI physical grid, 2 mm axial plane"
+F01,代表性切片,155,-420.80172,2097.1515,524,232.23549,-129.95531,主动脉ROI面积≥100体素，切片MAE最接近病例中位数,"E07 reference ROI physical grid, 2 mm axial plane"
+F01,局部机制切片,99,-532.92756,416.22855,104,290.17975,-216.22626,有效ROI面积内该病例切片MAE最高，仅作为局部误差示例,"E07 reference ROI physical grid, 2 mm axial plane"
+F02,代表性切片,134,-964.82389,1446.4569,361,278.11642,-276.68008,主动脉ROI面积≥100体素，切片MAE最接近病例中位数,"E07 reference ROI physical grid, 2 mm axial plane"
+F02,局部机制切片,42,-1148.657,504.85754,126,402.03726,-401.4097,有效ROI面积内该病例切片MAE最高，仅作为局部误差示例,"E07 reference ROI physical grid, 2 mm axial plane"
+F03,代表性切片,12,50.773539,936.33171,235,63.588921,-59.049797,主动脉ROI面积≥100体素，切片MAE最接近病例中位数,"E07 reference ROI physical grid, 2 mm axial plane"
+F03,局部机制切片,118,262.53929,1020.0039,256,100.10452,-94.220528,有效ROI面积内该病例切片MAE最高，仅作为局部误差示例,"E07 reference ROI physical grid, 2 mm axial plane"
